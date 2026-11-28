@@ -1,0 +1,298 @@
+{
+  "analysis": {
+    "productName": "TP-Link Archer BE450 (BE7200 デュアルバンドWi-Fi 7ルーター)",
+    "parentAsin": "B0DG1JKNTQ",
+    "productDescription": "6GHz帯を省くことで手頃な価格を実現しつつ、最大7.2Gbps（5GHz: 5764Mbps + 2.4GHz: 1376Mbps）のWi-Fi 7通信と10Gbps/2.5Gbps有線ポートを備えた高コストパフォーマンスなデュアルバンド無線LANルーター（Amazon.co.jp限定モデル）。",
+    "productUsage": [
+      "10ギガ・2.5ギガ光回線の高速インターネット通信",
+      "Wi-Fi 7対応スマートフォン・PCでの低遅延かつ高速な無線通信",
+      "EasyMeshを利用した複数台構成での家全体のメッシュWi-Fi構築",
+      "USB 3.0ポートを活用した簡易NAS・メディアサーバー運用"
+    ],
+    "positivePoints": [
+      "5GHz帯最大5,764Mbps（4ストリーム）＋2.4GHz帯最大1,376Mbps（4ストリーム）のWi-Fi 7デュアルバンド（BE7200）に対応",
+      "10Gbps WAN/LANポート×1、2.5Gbps WAN/LANポート×1、1Gbps LANポート×3の充実した有線ポート構成を搭載",
+      "10Gbps有線ポート搭載のWi-Fi 7ルーターとして1万円台後半（￥17,999）という競合比で非常に低い価格設定",
+      "アンテナ内蔵のスリム筐体（176×59×200mm）で縦置き・横置き・壁掛けの3通りの設置方法に対応",
+      "国内主要IPv6 IPoE方式（MAP-E、DS-Lite等）、MLO（Multi-Link Operation）、EasyMesh、USB 3.0ポートに対応",
+      "専門メディアのiPerf3実測検証において、近距離で2Gbps超、木造3階建ての1階設置・3階窓際でも673Mbpsの高速通信を記録"
+    ],
+    "negativePoints": [
+      "6GHz帯に非対応のデュアルバンド仕様であり、320MHz幅通信や6GHz帯による干渉回避は利用できない",
+      "IPv6 IPoE接続時およびブリッジ（アクセスポイント）モード動作時は、VPN機能やHomeShieldの一部セキュリティ機能が利用不可となる",
+      "初期設定ではMLO（Multi-Link Operation）やOFDMA、MU-MIMOなどが無効化されており、利用環境に応じて手動で有効化する必要がある",
+      "Amazon.co.jp限定モデルのため、家電量販店などの実店舗で実物を確認して購入することができない"
+    ],
+    "useCases": [
+      "10ギガ光回線を契約し、コストを抑えて10Gbpsの有線・無線環境を導入したい戸建て・マンション",
+      "iPhone 16シリーズ以降のWi-Fi 7対応スマートフォンや最新PCの通信性能を引き出したい家庭",
+      "2階建て・3階建て住宅で2台以上のEasyMesh構成を組み、離れた部屋や地下・ガレージまで安定した電波を届けたい環境",
+      "省スペースでインテリアに馴染む縦置きや壁掛け設置でルーターを目立たせたくないリビング"
+    ],
+    "userStories": [
+      {
+        "userType": "木造3階建て住宅のユーザー（専門メディア実機検証）",
+        "scenario": "10Gbps環境での単体設置および2台による無線メッシュWi-Fi構築の速度検証",
+        "experience": "競合のトライバンドWi-Fi 7ルーターは3～5万円台と高価だったため、10GbE対応かつ手頃な本機を選択。1階に設置してWi-Fi 7対応PCで計測したところ近距離で2Gbps超えを達成し、3階入口でも942Mbps、最も遠い窓際でも673Mbpsという高い実用速度を確認できた。さらに2台で無線バックホールのメッシュを組んだ際も、5GHz/2.4GHzともに4ストリームの帯域余裕があるためデュアルバンド特有の速度低下が目立たず、縦置き・横置き・壁掛けが選べる筐体の扱いやすさも高評価だった。一方でMLOは初期状態でオフになっており、環境に合わせて手動設定する必要があった。",
+        "supportingSourceIds": [
+          "src-3"
+        ],
+        "sentiment": "positive"
+      },
+      {
+        "userType": "Apple製品を中心とした複数台利用環境（IT系メディア検証）",
+        "scenario": "ワークスペース・リビング・地下ガレージの3拠点メッシュ構築とiPhone 16 Proでの速度テスト",
+        "experience": "従来のWi-Fi 5ルーターでは昼や夕方の混雑時間帯に速度が300Mbps程度まで落ち込み、地下のコンクリート製ガレージでは22Mbpsしか出ない不満を解消するため、価格が手頃な本機を3台導入してメッシュ構築した。結果、混雑時間帯でもiPhone 16 Proで1Gbpsの高速通信を維持でき、リビングで550Mbps、これまで諦めていた地下ガレージでも180Mbpsを達成して動画配信も可能なレベルに改善した。ただ、HomeShieldの高度な機能を活用したい場合や利用環境によっては仕様上の制約も確認する必要がある。",
+        "supportingSourceIds": [
+          "src-4"
+        ],
+        "sentiment": "positive"
+      },
+      {
+        "userType": "10G回線環境のアクセスポイント運用ユーザー",
+        "scenario": "10Gbpsポートを活用したアクセスポイント（AP）モードでの長期稼働",
+        "experience": "10Gbpsポートを備えたコスパの良いWi-Fi 7機としてアクセスポイント用途で導入。高速処理を行うルーターゆえに稼働時は本体がほんのりと温かくなる程度の発熱はあるものの、熱暴走などの不安定さはなく安定稼働している。ただし、APモードやIPv6 IPoE接続時はVPNやHomeShieldの一部機能が制限される点は購入前に把握しておくべきポイントだと感じた。",
+        "supportingSourceIds": [
+          "src-2",
+          "src-5"
+        ],
+        "sentiment": "mixed"
+      }
+    ],
+    "userImpression": "「6GHz帯を省く代わりに、10Gbpsポートと5764Mbpsの高速Wi-Fi 7を2万円以下で手に入れられる」という実用本位の割り切りが、専門メディアおよび一般ユーザーの双方から極めて高く評価されている。6GHz帯非対応という明確な制約についても、現実的には壁や障害物に強い5GHz帯（4ストリーム）の方が長距離通信やデュアルバンドメッシュで安定しやすいという実測結果から、むしろ合理的なコスト削減として好意的に受け止められている。一方で、IPv6 IPoE接続時・APモード時の機能制限やMLOの初期無効仕様については理解した上で導入する層が多く、予算を抑えて10G回線とWi-Fi 7環境を整えたい実利重視のユーザーは高い満足度を得ている反面、6GHz帯のクリーンな320MHz幅通信を必須とするヘビーユーザーには上位トライバンド機が推奨される。",
+    "sources": [
+      {
+        "id": "src-1",
+        "name": "Amazon.co.jp 公式商品ページ (B0DG1JKNTQ)",
+        "url": "https://www.amazon.co.jp/dp/B0DG1JKNTQ",
+        "tier": "high",
+        "evidenceType": "primary",
+        "publishedAt": "2024-10-24",
+        "author": "Amazon / TP-Link",
+        "conflictOfInterest": "possible",
+        "notes": "価格￥17,999（セール時）、BE7200 (5764+1376Mbps)、10G+2.5G+1G×3ポート、EasyMesh、HomeShield、簡易包装および壁紙特典を確認。"
+      },
+      {
+        "id": "src-2",
+        "name": "TP-Link 日本公式サイト Archer BE450 製品ページ",
+        "url": "https://www.tp-link.com/jp/home-networking/wifi-router/archer-be450/",
+        "tier": "high",
+        "evidenceType": "primary",
+        "publishedAt": "2024-10-24",
+        "author": "TP-Link Japan",
+        "conflictOfInterest": "possible",
+        "notes": "公式スペック（寸法176×59×200mm、内蔵アンテナ、USB 3.0×1、電源12V 2.5A、動作温度0℃～40℃、IPv6 IPoE対応）およびIPv6 IPoE・ブリッジモード時のVPN/HomeShield一部機能制限の注記を確認。"
+      },
+      {
+        "id": "src-3",
+        "name": "INTERNET Watch「たった2万円ちょっとで10GbE対応！ 縦置き！ の新世代Wi-Fi 7ルーター『Archer BE450』」",
+        "url": "https://internet.watch.impress.co.jp/docs/topic/shimizu_sp/1636301.html",
+        "tier": "high",
+        "evidenceType": "secondary",
+        "publishedAt": "2024-11-25",
+        "author": "清水 理史",
+        "conflictOfInterest": "none",
+        "notes": "実機計測によるiPerf3速度（近距離2Gbps超、3階入口942Mbps、窓際673Mbps）、2台メッシュ時の4ストリームによる安定性、MAP-E/DS-Lite対応、縦置き・横置き・壁掛け対応、Cat6aケーブル同梱、MLO初期無効仕様を確認。"
+      },
+      {
+        "id": "src-4",
+        "name": "Mac Fan Portal「Wi-Fi7対応ルータ『Archer BE450』レビュー！」",
+        "url": "https://macfan.book.mynavi.jp/article/41079/",
+        "tier": "medium",
+        "evidenceType": "secondary",
+        "publishedAt": "2025-04-15",
+        "author": "Mac Fan Portal 編集部",
+        "conflictOfInterest": "none",
+        "notes": "iPhone 16 Proによる混雑時間帯での1Gbps発揮、3台メッシュ構成での1階リビング550Mbps・地下ガレージ180Mbpsの実測結果を確認。"
+      },
+      {
+        "id": "src-5",
+        "name": "Win And I net「TP-Link Archer BE450 簡易レビュー、10Gポート利用のアクセスポイントとしての使用感」",
+        "url": "https://winandinet.jp/entry/tp-link-archer-be450-review/",
+        "tier": "low",
+        "evidenceType": "secondary",
+        "publishedAt": "2026-07-01",
+        "author": "Win And I net",
+        "conflictOfInterest": "none",
+        "notes": "10Gポートを利用したアクセスポイント運用時の安定性と、本体発熱がほんのり温かい程度で実用に支障がない点を確認。"
+      }
+    ],
+    "claims": [
+      {
+        "claim": "6GHz帯非対応のデュアルバンドでも実測2Gbps超えかつ長距離・メッシュ環境で高いスループットを発揮する",
+        "category": "comparativeAdvantage",
+        "confidence": "high",
+        "supportingSourceIds": [
+          "src-3",
+          "src-4"
+        ],
+        "crossChecked": true,
+        "notes": "INTERNET WatchのiPerf3実測（近距離2Gbps超、3階窓際673Mbps）とMac Fan PortalのiPhone 16 Pro・地下ガレージ180Mbps計測の2系統で一致して確認。"
+      },
+      {
+        "claim": "10Gbps光回線（MAP-E / DS-Lite等のIPv6 IPoE）に対応し、初心者でも容易に設定できる",
+        "category": "quality",
+        "confidence": "high",
+        "supportingSourceIds": [
+          "src-2",
+          "src-3"
+        ],
+        "crossChecked": true,
+        "notes": "TP-Link公式仕様とINTERNET Watch実機レビュー（ASAHIネット DS-Lite手動設定およびTetherアプリでの簡単設定）の双方で確認。"
+      },
+      {
+        "claim": "IPv6 IPoE接続時やブリッジモード時はHomeShieldおよびVPNの一部機能に制限が生じる",
+        "category": "quality",
+        "confidence": "high",
+        "supportingSourceIds": [
+          "src-2",
+          "src-5"
+        ],
+        "crossChecked": true,
+        "notes": "TP-Link公式サイトの注記および実利用レビューで確認済み。"
+      }
+    ],
+    "lastInvestigated": "2026-11-29",
+    "investigatedPrice": "￥17,999",
+    "competitiveAnalysis": [
+      {
+        "name": "バッファロー WSR6500BE6P/NBK",
+        "asin": "B0FSCNXC6B",
+        "priceComparison": "対象商品より高価な価格帯だが、10Gbps有線ポートは非搭載で2.5Gbpsポート止まりとなっている。",
+        "featureComparison": [
+          "共通点：6GHz帯を省いたデュアルバンドWi-Fi 7（5GHz最大5,764Mbps）で、EasyMeshやMLOに対応する点。",
+          "相違点：Archer BE450は10Gbps＋2.5Gbps有線ポートと2.4GHz 4ストリーム（1,376Mbps）を備えるのに対し、WSR6500BE6P/NBKは2.5Gbps WAN＋1Gbps LAN構成で、日本のセキュリティ基準JC-STAR適合や国内メーカーサポートを強みとする。"
+        ],
+        "differentiators": [
+          "Archer BE450の利点：10ギガ光回線の速度をフルに活かしたい方や、2万円以下で10G+2.5Gの高速有線ポートまで揃えたいコスパ重視層なら迷わずこちらが最適。",
+          "WSR6500BE6P/NBKの利点：10Gポートは不要で、国内メーカー製によるサポート体制やJC-STAR適合の安心感、従来のバッファロー製ルーターからの設定引き継ぎを優先する方に適している。"
+        ]
+      },
+      {
+        "name": "バッファロー WSR6500BE6P/N10G",
+        "asin": "B0GY4L7J9V",
+        "priceComparison": "同じ10Gbpsポート搭載のデュアルバンドWi-Fi 7モデルでありながら、対象商品より大幅に高額な価格設定となっている。",
+        "featureComparison": [
+          "共通点：デュアルバンドWi-Fi 7（5GHz 5,764Mbps）と10Gbps有線ポートを搭載し、10ギガ回線に対応する点。",
+          "相違点：Archer BE450は10Gに加えて2.5Gポートも搭載し価格も1万円台後半に抑えられている一方、WSR6500BE6P/N10Gは日本メーカー製かつJC-STAR適合モデルとして展開されている。"
+        ],
+        "differentiators": [
+          "Archer BE450の利点：同じ10G対応デュアルバンドWi-Fi 7環境を1万円以上安く構築でき、2.5Gポートも備えるためコストパフォーマンスを最優先するなら圧倒的にこちら。",
+          "WSR6500BE6P/N10Gの利点：予算に余裕があり、国内メーカーのブランド信頼性やセキュリティ適合基準（JC-STAR）を重視して選びたい方に向いている。"
+        ]
+      },
+      {
+        "name": "バッファロー WXR9300BE6P/N",
+        "asin": "B0DG8WHVH3",
+        "priceComparison": "6GHz帯対応のトライバンド上位モデルのため対象商品より1万円以上高価だが、仕様差相応の価格差である。",
+        "featureComparison": [
+          "共通点：Wi-Fi 7、10Gbps有線ポート、MLO、EasyMeshに対応し、5GHz帯が最大5,764Mbpsである点。",
+          "相違点：Archer BE450はアンテナ内蔵のコンパクト筐体かつデュアルバンド（5GHz+2.4GHz）だが、WXR9300BE6P/Nは大型の外付け可動式アンテナを備え6GHz帯（最大2,882Mbps）にも対応する。"
+        ],
+        "differentiators": [
+          "Archer BE450の利点：6GHz帯対応端末が少なく、すっきりした内蔵アンテナデザインと2万円以下の導入コストを重視する家庭ならこちらで十分な高速通信が得られる。",
+          "WXR9300BE6P/Nの利点：5GHz帯が混雑しやすい集合住宅で干渉の少ない6GHz帯を使いたい方や、外付けアンテナの角度調整で電波指向性を細かく詰めたい方に適している。"
+        ]
+      },
+      {
+        "name": "ASUS ROG STRIX GS-BE7200X",
+        "asin": "B0FS16PPPR",
+        "priceComparison": "同じBE7200クラスのデュアルバンド機だが、ゲーミング特化付加価値の分だけ対象商品より高価になっている。",
+        "featureComparison": [
+          "共通点：5GHz 5,764Mbps＋2.4GHz 1,376Mbps（BE7200）のデュアルバンドWi-Fi 7仕様と、10G＋2.5G有線ポートを搭載する点。",
+          "相違点：Archer BE450は家庭向けのスリム筐体・USB 3.0搭載で価格を抑えているのに対し、ROG STRIX GS-BE7200Xはゲーミング専用SSIDやゲーム通信の優先制御機能、3年保証を備える。"
+        ],
+        "differentiators": [
+          "Archer BE450の利点：同等の無線・有線スペックを約8,000円安く手に入れられるため、一般的なテレワークや動画視聴、家庭用メインルーターとして選ぶならこちらが断然お得。",
+          "ROG STRIX GS-BE7200Xの利点：オンラインゲームのパケット優先制御やゲーミング専用SSID、メーカー3年保証といったゲーム特化機能に価値を感じるゲーマー向け。"
+        ]
+      },
+      {
+        "name": "ASUS RT-BE92U(A)/E",
+        "asin": "B0DM8PTZS1",
+        "priceComparison": "トライバンド対応かつ無料セキュリティ機能付きのため対象商品より1万円以上高価だが、機能面での差別化が明確。",
+        "featureComparison": [
+          "共通点：Wi-Fi 7、10Gbpsポート、MLO、メッシュWi-Fiに対応し、縦置きも可能な設計である点。",
+          "相違点：Archer BE450はデュアルバンドで初期費用が安いがHomeShieldの一部機能が有料なのに対し、RT-BE92U(A)/Eは6GHz帯対応のトライバンドで月額無料の「AiProtection」と3年保証を備える。"
+        ],
+        "differentiators": [
+          "Archer BE450の利点：トライバンドや高度な無料セキュリティ機能よりも、10G回線対応Wi-Fi 7を最安クラスで導入できるコスパを優先するならこちら。",
+          "RT-BE92U(A)/Eの利点：6GHz帯を活用したい方や、追加サブスク費用なしで高度なネットワークセキュリティ（AiProtection）と3年保証を利用したい方に適している。"
+        ]
+      },
+      {
+        "name": "TP-Link Archer BE220",
+        "asin": "B0DJQMPKRH",
+        "priceComparison": "対象商品の半額以下のエントリー価格だが、有線・無線ともにスペックが一段階抑えられている。",
+        "featureComparison": [
+          "共通点：同メーカーのデュアルバンドWi-Fi 7ルーターで、EasyMeshやTetherアプリでの簡単設定に対応する点。",
+          "相違点：Archer BE450はBE7200（4ストリーム）＋10G/2.5Gポート＋USB 3.0を搭載するのに対し、BE220はBE3600（2ストリーム）で有線ポートも1Gbps止まりとなっている。"
+        ],
+        "differentiators": [
+          "Archer BE450の利点：10ギガ・2.5ギガ回線を契約している場合や、複数台の同時接続・メッシュ構築でも速度を落としたくないなら4ストリーム＋10Gポートの本機一択。",
+          "Archer BE220の利点：1Gbpsの光回線で接続台数も少ない一人暮らし環境など、1万円以下でとにかく安くWi-Fi 7を試したい場合に適している。"
+        ]
+      },
+      {
+        "name": "TP-Link Archer BE700",
+        "asin": "B0DNMMCBVH",
+        "priceComparison": "対象商品の約2倍の価格帯となる上位トライバンドモデルであり、求める通信規模に応じた明確な棲み分けがある。",
+        "featureComparison": [
+          "共通点：同メーカーのWi-Fi 7ルーターで、10Gbpsポートと2.5Gbpsポート、USB 3.0を備える点。",
+          "相違点：Archer BE450は5GHz+2.4GHzのBE7200デュアルバンドだが、BE700は6GHz帯（320MHz幅・最大11,528Mbps）を含むBE15000トライバンドに対応する。"
+        ],
+        "differentiators": [
+          "Archer BE450の利点：320MHz幅対応の6GHz機器をほとんど持っておらず、実用十分な速度と1万円台後半の圧倒的な価格優位性を求めるならこちら。",
+          "Archer BE700の利点：Wi-Fi 7の真価である6GHz帯・320MHz幅の超高速通信をフル活用したい最新PC・スマホユーザーや、極端に端末数が多い環境向け。"
+        ]
+      }
+    ],
+    "recommendation": {
+      "targetUsers": [
+        "10ギガ・2.5ギガ光回線を契約しており、競合の10G対応Wi-Fi 7ルーターより1万円以上安く高速環境を構築したいコスパ重視のユーザー",
+        "6GHz帯対応機器は少なくても、iPhone 16/17シリーズなどのWi-Fi 7対応スマホで5GHz帯の高速・長距離安定通信を活かしたい家庭",
+        "外付けアンテナのないすっきりしたデザインで、縦置き・横置き・壁掛けなど設置場所を選ばず柔軟にレイアウトしたい人"
+      ],
+      "pros": [
+        "10Gbps＋2.5Gbpsポートと5GHz 4ストリームのWi-Fi 7を1万円台後半で導入でき、回線契約のポテンシャルを無駄なく引き出せる",
+        "壁や障害物に強い5GHz帯が4ストリーム構成のため、離れた部屋や2台メッシュ構築時でも速度落ちが少なく家中快適に通信できる",
+        "Tetherアプリによる簡単な初期設定と縦・横・壁掛けの3Way設置により、初心者でも省スペースで無理なく導入・運用できる"
+      ],
+      "cons": [
+        "6GHz帯に非対応のため、6GHz帯の320MHz幅通信や電波混雑回避を必須とする場合は上位のトライバンド機種を検討すること",
+        "IPv6 IPoE接続時やアクセスポイントモードではVPNやHomeShieldの一部機能が制限されるため、高度なルーター機能を併用したい場合は事前に仕様を確認すること",
+        "MLOなどのWi-Fi 7機能は初期状態でオフになっているため、利用端末の対応状況に合わせて管理画面やアプリから手動で有効化すること"
+      ],
+      "score": 87,
+      "scoreRationale": "[基本点: 70] (固定)\n[加点: +5] (BE7200クラスのWi-Fi 7と10Gbps＋2.5Gbps有線ポートを両立した高い基本性能)\n[加点: +2] (EasyMesh・MLO・USB 3.0簡易NAS・MAP-E/DS-Lite等のIPv6 IPoE対応による高い実用性)\n[減点: -4] (6GHz帯に非対応のデュアルバンド構成のため、320MHz幅通信や6GHz帯の低干渉メリットを享受できない点)\n[加点: +9] (10GbE搭載Wi-Fi 7ルーターとして1万円台後半という競合製品を大幅に下回る優れたコストパフォーマンス)\n[加点: +3] (アンテナ内蔵のスリム筐体で縦置き・横置き・壁掛けの3通りの設置に対応できる高い汎用性)\n[加点: +2] (Tetherアプリによる簡単な初期設定と、専門メディア実測でも確認された近距離2Gbps超・長距離の安定通信)\n[減点: -2] (IPv6 IPoE接続時やアクセスポイントモード時にVPNやHomeShieldの一部機能が制限される制約)\n[加点: +2] (6GHz帯をあえて省き日本の10G光回線環境に最適化した高コスパ設計の独自性)\n[合計: 87]"
+    },
+    "technicalSpecs": {
+      "dimensions": {
+        "height": "200mm",
+        "width": "176mm",
+        "depth": "59mm",
+        "weight": "約600g"
+      },
+      "weight": "約600g",
+      "connectivity": [
+        "Wi-Fi 7 (IEEE 802.11be/ax/ac/n/a/g/b デュアルバンド)",
+        "5GHz: 最大5,764Mbps (4ストリーム)",
+        "2.4GHz: 最大1,376Mbps (4ストリーム)",
+        "10Gbps WAN/LANポート × 1",
+        "2.5Gbps WAN/LANポート × 1",
+        "1Gbps LANポート × 3",
+        "USB 3.0ポート × 1 (NTFS / exFAT / HFS+ / FAT32対応)"
+      ],
+      "other": [
+        "アンテナ: 内蔵アンテナ（ビームフォーミング対応）",
+        "設置方法: 縦置き・横置き・壁掛け対応",
+        "IPv6対応: IPv6 IPoE (MAP-E / DS-Lite / IPv6オプション等)",
+        "主な機能: MLO (Multi-Link Operation)、EasyMesh対応、TP-Link HomeShield、VPNサーバー/クライアント (OpenVPN / PPTP / L2TP / WireGuard)",
+        "USB共有機能: Sambaサーバー、FTPサーバー、メディアサーバー",
+        "電源: 12V 2.5A / 動作温度: 0℃～40℃",
+        "※6GHz帯非対応（デュアルバンド仕様）",
+        "※IPv6 IPoE接続時およびブリッジモード時はVPN・HomeShieldの一部機能が利用不可"
+      ]
+    }
+  }
+}
