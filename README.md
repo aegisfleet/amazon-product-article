@@ -82,7 +82,7 @@ Amazon Creators API と Antigravity CLI（`agy`）を活用した商品調査・
 | **[ブランド管理システム](docs/brand-management.md)** | ブランド定義マッチャー、単語境界（`\b`）誤判定防止規約、自動抽出とページ生成仕様 |
 | **[キャッシュ & データアーキテクチャ](docs/cache-and-data-architecture.md)** | 本番（56MB）と開発用ダミーキャッシュの2層設計、TTL、ステータス遷移、リセット運用 |
 | **[フロントエンド & UIアーキテクチャ](docs/frontend-architecture.md)** | HugoテンプレートとVanilla JSカード描画の同期規約、M3バッジ、検索・比較機能の仕様 |
-| **[読者リクエスト処理システム](docs/user-requests-system.md)** | Google Forms / GAS / Issue連携による読者調査リクエストの受付と自動投入フロー |
+| **[読者リクエスト処理システム](docs/user-requests-system.md)** | Google Forms / GAS / GitHub Actions連携による読者調査リクエストの受付と自動調査フロー |
 | **[サイトデザイン設計ガイドライン](DESIGN.md)** | Material Design 3 (M3) トークン、タイポグラフィ、サーフェス階層、コントラスト規定 |
 | **[スクリプト利用リファレンス](scripts/README.md)** | 調査・保守・バリデーション用 Python / TypeScript スクリプトのコマンド仕様 |
 
