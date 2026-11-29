@@ -11,7 +11,7 @@
 | ドキュメント | 概要 | 主な対象読者 / 参照タイミング |
 |---|---|---|
 | **[自動記事更新・生成システム](article-automation-system.md)** | 商品探索からAntigravity CLIによるAI調査、PR検証・自動マージ、記事生成、Hugoデプロイ、定期リフレッシュに至る自律パイプライン全体の解説。 | システムアーキテクチャの把握、GitHub Actionsパイプライン改修時 |
-| **[読者リクエスト処理システム](user-requests-system.md)** | Google Forms / GAS / GitHub Issue を連携させた読者からの商品調査リクエスト受付・自動投入フローの設計。 | リクエスト受付フォームやGASスクリプトの保守時 |
+| **[読者リクエスト処理システム](user-requests-system.md)** | Google Forms / GAS / GitHub Actions・Antigravity CLI を連携させた読者からの商品調査リクエスト受付・自動調査フローの設計。 | リクエスト受付フォームやGASスクリプトの保守時 |
 
 ### 2. データ構造 & キャッシュ管理
 
