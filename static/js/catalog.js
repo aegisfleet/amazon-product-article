@@ -207,6 +207,19 @@
         }
     }
 
+    function renderKeepaGraph(asin, title) {
+        const sectionEl = document.getElementById('catalog-keepa-section');
+        const linkEl = document.getElementById('catalog-keepa-link');
+        const imageEl = document.getElementById('catalog-keepa-image');
+        if (!sectionEl || !linkEl || !imageEl || !ASIN_REGEX.test(asin || '')) return;
+
+        const normalizedAsin = encodeURIComponent(asin.toUpperCase());
+        linkEl.href = `https://keepa.com/#!product/5-${normalizedAsin}`;
+        imageEl.src = `https://graph.keepa.com/pricehistory.png?asin=${normalizedAsin}&domain=5&amazon=1&new=1&used=1&salesrank=1&bb=1&range=365&width=700&height=350`;
+        imageEl.alt = `${title} の価格履歴グラフ`;
+        sectionEl.style.display = 'block';
+    }
+
     function renderProduct(record, homeUrl, siteTitle, dataset) {
         const loadingEl = document.getElementById('catalog-loading');
         const productEl = document.getElementById('catalog-product');
@@ -250,6 +263,7 @@
 
         renderShopLinks(record, dataset);
         renderSecondaryActions(record, homeUrl, dataset);
+        renderKeepaGraph(record.asin, title);
 
         if (loadingEl) loadingEl.style.display = 'none';
         if (productEl) productEl.style.display = 'block';
