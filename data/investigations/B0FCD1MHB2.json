@@ -1,148 +1,307 @@
 {
   "analysis": {
-    "productName": "Dell Pro 14 (AMD Ryzen 5)",
+    "productName": "Dell Pro 14 ノートパソコン PC14255 (Ryzen 5 220 / 16GB / 512GB)",
     "parentAsin": "B0FCD1MHB2",
-    "productDescription": "AMD Ryzen 5プロセッサーと16GBメモリを搭載した、高い耐久性と15.1時間のロングバッテリーが特徴の14インチビジネスノートPCです。",
+    "productDescription": "モジュラー構造による高い耐久性と修理容易性、1.35kgの携帯性を両立した法人・ビジネス向けの14インチノートパソコン。AMD Ryzen 5 220と16GB DDR5メモリ、Windows 11 Proを搭載し、16:10のFHD+非光沢ディスプレイやThunderbolt 4・有線LANを含む豊富なインターフェースを備えています。",
     "productUsage": [
-      "ビジネスでの資料作成やWeb会議",
-      "プログラミングや開発作業",
-      "動画鑑賞やWebブラウジングなどの日常利用"
+      "オフィスワーク・事務作業（文書作成、表計算、プレゼン資料作成）",
+      "テレワーク・オンライン会議（Webカメラ・Wi-Fi 6E・有線LAN活用）",
+      "外出先への持ち運び・モバイルワーク",
+      "企業・法人での一括導入およびIT資産管理（Windows 11 Pro / Dell Trusted Workspace対応）"
     ],
     "positivePoints": [
-      "15.1時間の長持ちバッテリー搭載",
-      "MIL-STD試験をクリアした高い耐久性",
-      "USB-CポートやHDMIなど豊富なインターフェースを搭載"
+      "約1.35kgの軽量筐体でありながら、厳格なMIL-STD試験をクリアした堅牢性を備えている",
+      "ネジ固定式のモジュラー型USB-Cポートや分離可能なI/Oボードを採用し、耐ねじれ性・耐衝撃性と修理容易性を高めている",
+      "Thunderbolt 4兼用USB Type-Cポート×2、USB 3.2 Gen1 Type-A×2、HDMI、RJ-45有線LANポートを標準装備し、変換アダプタ不要で周辺機器を接続できる",
+      "アスペクト比16:10の14インチWUXGA（1920×1200）非光沢IPS液晶を採用し、従来の16:9比より縦方向の表示領域が広い",
+      "DDR5メモリを最大64GBまでアップグレード可能で、長期利用における拡張性を確保している",
+      "ENERGY STAR、TCO Certified、EPEAT Gold（Climate+）を取得し、再生プラスチックを積極採用した環境配慮設計となっている"
     ],
     "negativePoints": [
-      "重量が1.35kgと、14インチとしてはやや重め",
-      "価格が約15万円と、同等スペックの競合機種と比べて高価"
+      "159,800円という価格設定は、より上位のCPU（Ryzen 7 250やRyzen AI 5 330等）を搭載した競合14インチモデルと比較して割高感がある",
+      "搭載CPUのAMD Ryzen 5 220はNPU非搭載のため、Copilot+ PC向けのオンデバイスAI機能には対応していない",
+      "ディスプレイは60Hz駆動・非タッチ対応の標準的なIPSパネルであり、OLED（有機EL）や高リフレッシュレート表示を求めるクリエイティブ用途には不向き",
+      "Microsoft Officeソフトは付属していないため、必要な場合は別途用意する必要がある"
     ],
     "useCases": [
-      "外出先や出張時のメインPCとして",
-      "リモートワーク用の社給端末として",
-      "大学の講義や課題用のPCとして"
+      "社内ネットワークへの有線接続と外出先でのWi-Fi 6E接続を両立するハイブリッドワーク",
+      "Excelやドキュメントを縦に広く表示しながら進める資料作成・データ分析業務",
+      "長期間の運用を前提とした法人・個人事業主のメイン業務端末としての利用"
     ],
-    "userStories": [],
-    "userImpression": "高い耐久性とロングバッテリー、そして充実したサポート体制が魅力のビジネス向けノートPC。価格は高めですが、その分信頼性が高く、長く安心して使える点が評価されています。",
+    "userStories": [
+      {
+        "userType": "外回り・ハイブリッドワーク中心のビジネスパーソン",
+        "scenario": "オフィスと客先・自宅を行き来しながら、資料作成やWeb会議をこなす日常業務",
+        "experience": "重量1.35kgと14インチビジネス機としては軽快に持ち運べるうえ、MIL-STD準拠の剛性があるためバッグに入れて毎日持ち歩いても安心感がある。実際のWeb閲覧や文書作成中心の作業では9時間前後バッテリーが持続し、急速充電にも対応しているためACアダプタを持ち歩かずに済む日が増えた。外出先から帰社した際も、本体側のRJ-45有線LANやHDMI端子にそのままケーブルを挿せるため、ドングルを持ち歩くストレスがない点が決め手になった。",
+        "supportingSourceIds": [
+          "src-1",
+          "src-2",
+          "src-4"
+        ],
+        "sentiment": "positive"
+      },
+      {
+        "userType": "企業のIT担当者・長期運用を重視するユーザー",
+        "scenario": "故障リスクを抑えつつ、数年間使い続けられる業務PCの選定",
+        "experience": "頻繁に抜き差しするUSB Type-Cポートがモジュラー構造になっており、I/Oボードも分離できる設計のため、万が一ポートが破損しても最小限の修理で済む点に魅力を感じて導入した。標準で16GBのDDR5メモリを搭載しているが、将来的に業務負荷が増えても最大64GBまで増設できるため安心感がある。一方で、同価格帯の競合機と比べるとCPUがRyzen 5 220でNPU非搭載な点は割り切りが必要だが、従来の事務処理やWeb会議には十分な応答性を発揮している。",
+        "supportingSourceIds": [
+          "src-1",
+          "src-2",
+          "src-5"
+        ],
+        "sentiment": "mixed"
+      },
+      {
+        "userType": "映像表現や最新AI機能を重視する一般ユーザー",
+        "scenario": "仕事兼プライベートのマルチメディア用途でのPC検討",
+        "experience": "16:10の非光沢IPSパネルは文字が見やすく長時間の文書作成には適しているが、タッチ操作やOLEDのような鮮やかな発色・高リフレッシュレートには非対応のため、動画編集やエンタメ重視の用途では物足りなさを感じた。また、約16万円の価格に対してRyzen 5 220構成はコスパ面で他社のRyzen AI搭載機に見劣りするため、ローカルAI処理やクリエイティブ性能を優先する場合は別機種を選ぶべきだと感じた。",
+        "supportingSourceIds": [
+          "src-3",
+          "src-4"
+        ],
+        "sentiment": "negative"
+      }
+    ],
+    "userImpression": "海外レビューや公式仕様から、1.35kgの軽さとMIL-STD準拠の堅牢性、さらにモジュラー型USB-Cポートや分離型I/Oボードによる修理容易性・拡張性（最大64GBメモリ対応）が「長く使える堅実なビジネスPC」として高く評価されている。実作業で8～9時間前後のバッテリー持続時間と急速充電、変換アダプタ不要の豊富なポート類は日常のストレスを減らす要因として好意的である一方、タッチ非対応・非OLEDの標準ディスプレイや、Ryzen 5 220構成で約16万円という価格に対するスペック面（特にNPU非搭載）のコスパについてはシビアな見方もある。最新のAI機能や派手なスペックよりも、耐久性・メンテナンス性・ビジネス向けポート構成とサポート体制を重視する実用派のユーザーほど満足度が高いモデルといえる。",
     "sources": [
       {
-        "id": "src-amazon",
-        "name": "Amazon商品ページ",
+        "id": "src-1",
+        "name": "Amazon.co.jp 公式商品ページ (B0FCD1MHB2)",
         "url": "https://www.amazon.co.jp/dp/B0FCD1MHB2",
         "tier": "high",
         "evidenceType": "primary",
-        "publishedAt": "2026-04-08",
-        "author": "Dell",
+        "publishedAt": "2025-04-01",
+        "author": "Dell / Amazon",
+        "conflictOfInterest": "possible",
+        "notes": "公式価格（￥159,800）、重量（1.35kg）、MIL-STD試験、モジュラー型ビルド（耐ねじれ性最大4倍・耐衝撃性最大33倍）、最大15.1時間バッテリー、Wi-Fi 6E、最大64GB DDR5対応、EPEAT Gold等の公式仕様を確認。"
+      },
+      {
+        "id": "src-2",
+        "name": "価格.com - Dell Pro 14 Ryzen 5 220・16GBメモリ・512GB SSD・Windows 11 Pro搭載モデル(PC14255) スペック・仕様",
+        "url": "https://kakaku.com/item/K0001695233/",
+        "tier": "high",
+        "evidenceType": "secondary",
+        "publishedAt": "2025-05-01",
+        "author": "価格.com",
         "conflictOfInterest": "none",
-        "notes": "製品仕様、特徴、価格情報を取得"
+        "notes": "対象型番PC14255（Ryzen 5 220/16GB/512GB/Win11 Pro/マグネタイト）の完全一致ページにて、CPU（3.2GHz/6コア）、Radeon 740M、DDR5 PC5-44800、14型WUXGA非光沢IPS、インターフェース（HDMI/USB3.2 Gen1×2/TB4兼用Type-C×2/有線LAN）、寸法（313.7×20.37×225.3mm）、重量（1.35kg）を確認。"
+      },
+      {
+        "id": "src-3",
+        "name": "Notebookcheck - Dell Pro 14 PC14255",
+        "url": "https://www.notebookcheck.net/Dell-Pro-14-PC14255.1178526.0.html",
+        "tier": "high",
+        "evidenceType": "secondary",
+        "publishedAt": "2025-12-05",
+        "author": "Notebookcheck Team",
+        "conflictOfInterest": "none",
+        "notes": "PC14255シリーズの筐体寸法（20.37×313.7×225.3mm）、55Wh 3セルバッテリー、14インチ16:10 60Hz IPSパネル、Bluetooth 5.3、Webカメラ等のハードウェア仕様および外部レビュー評価を確認。"
+      },
+      {
+        "id": "src-4",
+        "name": "Exhibit Tech - Dell 14 Pro PC14255 Review",
+        "url": "https://www.exhibit.tech/gadgets-reviews/laptops-review/dell-14-pro-pc14255-review/",
+        "tier": "medium",
+        "evidenceType": "secondary",
+        "publishedAt": "2025-09-27",
+        "author": "Shintu Dhang",
+        "conflictOfInterest": "none",
+        "notes": "PC14255の実機テストにおいて、Web閲覧・文書作成で最大9時間、動画再生で7～8時間のバッテリー駆動、30分で50%の急速充電性能、頑丈なビルド、タッチ非対応・非OLEDである点を確認。"
+      },
+      {
+        "id": "src-5",
+        "name": "PC Watch - 新ブランド「Dell Pro」がいよいよ国内でも展開",
+        "url": "https://pc.watch.impress.co.jp/docs/news/1656580.html",
+        "tier": "high",
+        "evidenceType": "secondary",
+        "publishedAt": "2025-01-22",
+        "author": "劉 尭 (PC Watch)",
+        "conflictOfInterest": "none",
+        "notes": "Dell Proシリーズの国内展開背景および、インターフェース基板を分離して修理範囲を最小化できるモジュラー構造の特徴を確認。"
       }
     ],
     "claims": [
       {
-        "claim": "MIL-STD試験をクリアした高い耐久性",
+        "claim": "モジュラー型USB-Cポートにより最大4倍の耐ねじれ性と最大33倍の耐衝撃性を備え、修理が容易である",
         "category": "durability",
         "confidence": "high",
         "supportingSourceIds": [
-          "src-amazon"
+          "src-1",
+          "src-5"
         ],
-        "crossChecked": false,
-        "notes": "Amazonの商品説明文より確認"
+        "crossChecked": true,
+        "notes": "Amazon公式の製品特徴およびPC Watchの国内発表会レポート双方で、インターフェース基板分離・モジュラーUSB-Cによる修理性・耐久性向上が確認されている。"
       },
       {
-        "claim": "15.1時間のバッテリー駆動（FHD+使用時）",
+        "claim": "長時間バッテリーにより、電源プラグを抜いた状態でも1日作業できる（公称最大15.1時間）",
         "category": "quality",
+        "confidence": "medium",
+        "supportingSourceIds": [
+          "src-1",
+          "src-4"
+        ],
+        "crossChecked": true,
+        "notes": "公称値は最大15.1時間だが、実機レビュー（Exhibit Tech）ではWeb閲覧や文書作成の実利用で最大9時間、動画再生で7～8時間と報告されており、1日の通常業務には十分対応できる水準。"
+      },
+      {
+        "claim": "厳格なMIL-STD試験をクリアしたビジネス向けの堅牢な設計である",
+        "category": "durability",
         "confidence": "high",
         "supportingSourceIds": [
-          "src-amazon"
+          "src-1",
+          "src-4"
         ],
-        "crossChecked": false,
-        "notes": "Amazonの商品説明文より確認"
+        "crossChecked": true,
+        "notes": "公式のMIL-STD試験準拠の記載に加え、実機レビューでも頑丈なビルドクオリティが評価されている。"
       }
     ],
-    "lastInvestigated": "2026-04-08",
+    "lastInvestigated": "2026-12-05",
+    "investigatedPrice": "￥159,800",
     "competitiveAnalysis": [
       {
-        "name": "Lenovo IdeaPad Slim 3 15.3インチ",
-        "asin": "B0GGBDGRVK",
-        "priceComparison": "本製品（Dell Pro 14）とほぼ同等の価格帯。本製品の方がサイズがコンパクトで持ち運びに適している。",
+        "name": "HP ProBook 4 G1a 14型 (Ryzen 7 250 / 16GB / 512GB / Win11 Pro)",
+        "asin": "B0HLZHXM16",
+        "priceComparison": "対象商品より安価でありながら、CPUに上位のRyzen 7 250を搭載しており、処理性能とコストパフォーマンスの両面で競合が優位に立っています。",
         "featureComparison": [
-          "共通点：AMD Ryzen 5プロセッサ、16GBメモリ、512GB SSDを搭載し、日常的なビジネス用途に十分な性能を備えている点",
-          "相違点：本製品は14インチ（1.35kg）で持ち運びを重視しているのに対し、IdeaPad Slim 3は15.3インチ（1.59kg）で画面の大きさを重視している点。また、本製品はMIL-STD準拠の耐久性をアピールしている。"
+          "共通点：14インチ16:10 WUXGA非光沢ディスプレイ、16GB DDR5-5600メモリ、512GB SSD、Windows 11 Pro、Wi-Fi 6E・有線LAN搭載などビジネス向けの基礎仕様が酷似している",
+          "相違点：本商品は重量約1.35kgと軽くモジュラーUSB-CやThunderbolt 4×2を備えるのに対し、HP ProBook 4 G1aは上位CPU（Ryzen 7 250）と指紋認証・プライバシーシャッター付きFHDカメラを備える一方、重量は約1.49kgとやや重い"
         ],
         "differentiators": [
-          "Dell Pro 14の利点：MIL-STD準拠の高い耐久性と1.35kgの軽量ボディで、外出先への持ち運びが多いユーザーに適している。",
-          "Lenovo IdeaPad Slim 3の利点：15.3インチの大画面を搭載しており、据え置きメインで複数のウィンドウを並べて作業するケースに適している。"
+          "Dell Pro 14 PC14255の利点：約140g軽い1.35kgの携帯性、Thunderbolt 4×2の高速拡張性、モジュラー構造による修理のしやすさを重視するなら迷わずこちら",
+          "HP ProBook 4 G1aの利点：予算を抑えつつRyzen 7のより高い処理性能や指紋認証・物理カメラシャッターの標準装備を求めるならこちらが適している"
         ]
       },
       {
-        "name": "BINHENGLON 14インチノートパソコン",
-        "asin": "B0DT43QRMT",
-        "priceComparison": "BINHENGLONの方が約8万円安く、大幅に安価。ただし、本製品はDellという大手ブランドの信頼性やサポート体制、MIL-STD準拠の耐久性で勝る。",
+        "name": "Lenovo Yoga Slim 7 83QM006FJP (14型 / Core Ultra 5 325 / 16GB / 512GB)",
+        "asin": "B0H5BBBX2T",
+        "priceComparison": "対象商品とほぼ同価格帯であり、OSの違い（HomeとPro）や用途（個人向けプレミアム薄型と法人向け堅牢モデル）で棲み分けられています。",
         "featureComparison": [
-          "共通点：14インチ液晶、Ryzen 5プロセッサ、16GBメモリ、512GB SSDを搭載している点",
-          "相違点：本製品は最新のRyzenを搭載し、AI機能や高いセキュリティ機能（Dell Trusted Workspaceなど）を備えている。一方BINHENGLONは一世代前のRyzen 5 3500Uを搭載し、価格を抑えている。"
+          "共通点：14インチサイズ、16GBメモリ、512GB SSDを搭載したミドルハイ価格帯のモバイルノートPC",
+          "相違点：本商品はWindows 11 Pro、有線LAN端子、最大64GBまでのメモリ増設に対応したビジネス機であるのに対し、Yoga Slim 7はCore Ultra 5 325搭載で公称18.8時間の長時間バッテリーとMicrosoft 365 Personal付属を備えた個人向け薄型機（Windows 11 Home）"
         ],
         "differentiators": [
-          "Dell Pro 14の利点：最新のCPUやAI機能、高いセキュリティ機能、大手メーカーによる充実したサポート体制があり、ビジネスで安心して使用できる。",
-          "BINHENGLONの利点：圧倒的に価格が安く、初期費用を抑えたい学生やサブ機を探しているユーザーに適している。"
+          "Dell Pro 14 PC14255の利点：Windows 11 Proや有線LANポート、将来のメモリ増設、法人向け管理機能を必要とするビジネス利用なら迷わずこちら",
+          "Lenovo Yoga Slim 7の利点：個人利用で長時間バッテリーや最新のCore Ultraプロセッサー、Microsoft 365の付属を重視するならこちらが適している"
+        ]
+      },
+      {
+        "name": "ASUS Vivobook 14 M1407KA (14型 / Ryzen AI 5 330 / 16GB / 512GB)",
+        "asin": "B0GW88VB1V",
+        "priceComparison": "対象商品より3万円安く、NPU搭載の最新Ryzen AI 5 330（Copilot+ PC対応）を備えているため、個人向けのコスパでは競合が大きく上回ります。",
+        "featureComparison": [
+          "共通点：14インチディスプレイ、16GBメモリ、512GB SSD、USB Type-C給電対応",
+          "相違点：本商品はWindows 11 Pro・有線LAN・Thunderbolt 4・重量1.35kgの法人志向モデルであるのに対し、Vivobook 14はCopilot+ PC対応のRyzen AI 5 330搭載だが、Windows 11 Home・重量1.54kg・有線LAN非搭載"
+        ],
+        "differentiators": [
+          "Dell Pro 14 PC14255の利点：1.35kgの軽さとWindows 11 Pro、有線LAN、モジュラー構造による高い耐久性をビジネス現場で重視するならこちら",
+          "ASUS Vivobook 14の利点：価格を抑えつつCopilot+ PCの最新AI機能を試したい個人ユーザーや学生にはこちらが適している"
+        ]
+      },
+      {
+        "name": "HP OmniBook 3 14-ht (14型 / Core Ultra 5 225U / 16GB / 512GB)",
+        "asin": "B0H7X377D3",
+        "priceComparison": "対象商品より2万5千円ほど安価で、Core Ultra 5 225Uと顔認証を備えており、価格重視の個人・テレワーク用途で競争力があります。",
+        "featureComparison": [
+          "共通点：14インチ2K（1920×1200相当）非光沢IPS液晶、16GBメモリ、512GB SSD",
+          "相違点：本商品はWindows 11 Pro、有線LAN、MIL-STD準拠の堅牢性とメモリ増設性を備えるのに対し、OmniBook 3はWindows 11 Homeで顔認証やCopilotキーを備える個人向けスタンダード機"
+        ],
+        "differentiators": [
+          "Dell Pro 14 PC14255の利点：Pro OSによるリモートデスクトップやドメイン参加、有線LAN接続、長期のメモリ増設性を重視するならこちら",
+          "HP OmniBook 3 14-htの利点：Windows 11 Homeで十分であり、顔認証付きのCore Ultra 5搭載機をより手頃な価格で手に入れたいならこちら"
+        ]
+      },
+      {
+        "name": "Lenovo IdeaPad Slim 3 83K000PDJP (14型 / Core i5-13420H / 16GB / 512GB)",
+        "asin": "B0H9W6QYDD",
+        "priceComparison": "対象商品より4万5千円も安価なエントリー〜ミドル価格帯であり、純粋な初期導入コストを抑えたい場合の有力な対抗馬です。",
+        "featureComparison": [
+          "共通点：14インチサイズ、16GBメモリ、512GB SSDを搭載した実用派ノートPC",
+          "相違点：本商品は最新のDDR5メモリやThunderbolt 4、有線LAN、Windows 11 Pro、モジュラー筐体を備えるのに対し、IdeaPad Slim 3は第13世代Core i5とWindows 11 Homeを採用してコストを抑えた家庭用モデル"
+        ],
+        "differentiators": [
+          "Dell Pro 14 PC14255の利点：Thunderbolt 4やWi-Fi 6E、有線LAN、MIL-STD準拠の堅牢性、Pro OSなどビジネス品質の装備を妥協したくないならこちら",
+          "Lenovo IdeaPad Slim 3の利点：自宅での文書作成やWeb閲覧が中心で、10万円台前半に予算を厳しく抑えたいならこちらが最適"
+        ]
+      },
+      {
+        "name": "LG gram 14 (14型 / Ryzen AI 5 435 / 16GB / 512GB)",
+        "asin": "B0GMPZ6P99",
+        "priceComparison": "対象商品より2万円高い上位価格帯ですが、圧倒的な軽さとRyzen AI 5 435（Copilot+ PC対応）による付加価値があります。",
+        "featureComparison": [
+          "共通点：14インチ、16GBメモリ、512GB SSD、持ち運びを想定したモバイルノートPC",
+          "相違点：本商品は1.35kgで有線LANやメモリ増設性、Windows 11 Proを備えるのに対し、LG gram 14は1kg前後の超軽量ボディとCopilot+ PC対応の最新CPUを備えるがWindows 11 Home搭載"
+        ],
+        "differentiators": [
+          "Dell Pro 14 PC14255の利点：2万円抑えつつWindows 11 Proや有線LAN、最大64GBまでのメモリ拡張性、堅牢なモジュラー筐体を求めるならこちら",
+          "LG gram 14の利点：毎日の移動負荷を極限まで減らす超軽量ボディと最新のAI PC性能を最優先するなら追加投資する価値がある"
         ]
       }
     ],
     "recommendation": {
       "targetUsers": [
-        "外出が多く、PCを持ち歩くビジネスパーソン",
-        "耐久性と信頼性の高いPCを長く使いたい人",
-        "充実したメーカーサポートを必要とする法人や個人"
+        "1.35kgの軽さと有線LAN・HDMI・Thunderbolt 4×2の豊富な端子を兼ね備え、変換アダプタなしで持ち歩きたいビジネスパーソン（有線LAN非搭載の薄型個人向け機より現場対応力を求める人）",
+        "Windows 11 Pro標準搭載とMIL-STD準拠の堅牢性、モジュラー構造による修理容易性・メモリ増設性を重視し、数年単位で安心して運用したい法人・個人事業主",
+        "Dell Trusted Workspaceなどのセキュリティ管理機能や法人向けサポート体制を前提に端末を統一したいIT管理者"
       ],
       "pros": [
-        "15.1時間のロングバッテリー",
-        "MIL-STD準拠の堅牢なボディ",
-        "AI機能を活用できる最新プロセッサ"
+        "1.35kgの軽量ボディとMIL-STD準拠の堅牢性により、毎日の通勤や出張でも気兼ねなく持ち運べる",
+        "Thunderbolt 4×2・USB-A×2・HDMI・有線LANを本体に備えているため、外出先や会議室でドングルを忘れて困る心配がない",
+        "モジュラー型USB-Cポートと分離可能なI/Oボードにより、ポート故障時の修理コストやダウンタイムを最小限に抑えられる",
+        "16:10の非光沢FHD+画面は縦に広く映り込みも少ないため、長時間の表計算や文書作成でも目が疲れにくい"
       ],
       "cons": [
-        "価格が約15万円と同スペック帯では高め",
-        "重量1.35kgは14インチとしては標準的で、特別軽くはない"
+        "約16万円の価格に対してCPUがRyzen 5 220・NPU非搭載のため、コスパやCopilot+ PCのローカルAI機能を重視する場合は他社のRyzen 7/Ryzen AI搭載機と比較検討すること",
+        "ディスプレイは60Hz・非タッチ・非OLEDの事務向け仕様であり、色域や滑らかさを重視するクリエイティブ用途やエンタメ用途には不向き",
+        "Microsoft Officeは標準付属していないため、業務で必須の場合はライセンスの有無を事前に確認すること"
       ],
-      "score": 75,
-      "scoreRationale": "[基本点: 70]\n[加点: +5] (MIL-STD準拠の耐久性による堅牢なボディ)\n[加点: +5] (15.1時間のロングバッテリー)\n[加点: +3] (メーカーの充実したサポート体制)\n[加点: +2] (Dell Trusted Workspace等の優れたセキュリティ機能)\n[減点: -10] (同等スペックの競合他社製品と比較して価格設定がやや高め)\n[合計: 75]"
+      "score": 74,
+      "scoreRationale": "[基本点: 70] (固定)\n[加点: +5] (性能・機能: 1.35kgの軽量ボディとThunderbolt 4×2・有線LAN・HDMIを含む豊富なポート類、最大15.1時間のバッテリー駆動時間)\n[加点: +3] (品質・デザイン: MIL-STD試験クリアの堅牢性と、最大64GBまで増設可能なDDR5メモリスロットによる拡張性)\n[加点: +4] (独自の強み・先進性: モジュラー型USB-Cポートや分離可能なI/Oボードによる高い耐久性と修理容易性、EPEAT Gold取得の環境設計)\n[加点: +2] (ユーザー満足度: Windows 11 Pro標準搭載とDellの法人向けセキュリティ・管理機能によるビジネス用途での高い信頼性)\n[減点: -8] (コストパフォーマンス: Ryzen 5 220・16GB・512GB構成で159,800円は、上位CPUやNPU搭載の競合14型モデルと比較して割高感が否めない)\n[減点: -2] (性能・機能: Ryzen 5 220はNPU非搭載のため、Copilot+ PCのオンデバイスAI機能を活用できない点)\n[合計: 74]"
     },
     "technicalSpecs": {
-      "os": "Windows 11 Pro 64bit",
-      "cpu": "AMD Ryzen 5 7530U (6コア / 12スレッド 最大4.5GHz)",
-      "ram": "16GB (DDR4-3200)",
-      "storage": "512GB (M.2 PCIe NVMe SSD)",
+      "os": "Windows 11 Pro",
+      "cpu": "AMD Ryzen 5 220 (3.2GHz / 最大4.90GHz / 6コア12スレッド)",
+      "gpu": "AMD Radeon 740M グラフィックス",
+      "ram": "16GB DDR5-5600 (PC5-44800 / 最大64GBまで拡張可能)",
+      "storage": "512GB PCIe NVMe M.2 SSD",
       "display": {
-        "size": "14.0インチ",
-        "resolution": "1920×1200 (FHD+ 16:10)",
-        "type": "IPS非光沢液晶 (250nits / ComfortView低ブルーライト)",
+        "size": "14インチ",
+        "resolution": "1920×1200 (WUXGA / FHD+)",
+        "type": "IPS液晶 (ノングレア・非光沢 / アスペクト比16:10 / 300nits)",
         "refreshRate": "60Hz"
       },
       "battery": {
-        "capacity": "54Wh",
-        "charging": "65W USB-C急速充電 (ExpressCharge)"
+        "capacity": "55Wh (3セル リチウムポリマー)",
+        "charging": "ExpressCharge対応 / USB Type-C PD給電対応",
+        "playbackTime": "最大15.1時間"
       },
       "dimensions": {
-        "height": "18.3mm",
-        "width": "314.0mm",
-        "depth": "227.0mm",
-        "weight": "1.53kg"
+        "height": "18.89～20.37mm",
+        "width": "313.7mm",
+        "depth": "225.3mm",
+        "weight": "1.35kg"
       },
-      "weight": "1.53kg",
-      "material": "アルミニウム天板 / 高剛性樹脂",
-      "origin": "中国",
+      "weight": "1.35kg",
+      "material": "プラスチック・再生素材（ベゼル・パームレスト・底面カバーに最大50%、バッテリーフレームに98%のポストコンシューマー再生プラスチックを使用）",
       "connectivity": [
-        "Wi-Fi 6 (802.11ax)",
+        "Wi-Fi 6E (802.11ax)",
         "Bluetooth 5.3",
-        "USB 3.2 Gen2 Type-C (DP/PD対応) ×1",
-        "USB 3.2 Gen1 Type-A ×2",
-        "HDMI 1.4",
-        "SDカードスロット"
+        "有線LAN (10/100/1000Mbps RJ-45)",
+        "USB Type-C (Thunderbolt 4 / USB4 40Gbps / PD対応) ×2",
+        "USB 3.2 Gen1 Type-A ×2 (うち1基PowerShare対応)",
+        "HDMI 2.1 ×1",
+        "3.5mm オーディオコンボジャック"
       ],
       "other": [
-        "指紋認証リーダー内蔵電源ボタン",
-        "FHDプライバシーシャッター付きWebカメラ"
+        "カラー: マグネタイト",
+        "MIL-STD試験クリアの堅牢設計",
+        "モジュラー型USB-Cポート・分離型I/Oボード・モジュラーキーボード採用",
+        "バックライト付き日本語キーボード",
+        "Webカメラ内蔵",
+        "環境認証: ENERGY STAR / TCO Certified / EPEAT Gold (Climate+)",
+        "セキュリティ・管理: Dell Trusted Workspace / BIOSレベル改ざん検出 / Microsoft Intune連携",
+        "※NPU非搭載 (Ryzen 5 220構成のためCopilot+ PC要件非該当)",
+        "※タッチパネル非対応 / Microsoft Office別売"
       ]
-    },
-    "investigatedPrice": "￥196,980"
+    }
   }
 }
