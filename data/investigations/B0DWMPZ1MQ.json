@@ -1,0 +1,318 @@
+{
+  "analysis": {
+    "productName": "NEC Aterm 7200D8BE Wi-Fi 7 ルーター AM-7200D8BE",
+    "parentAsin": "B0DFHNQ7F5",
+    "productDescription": "NECプラットフォームズ製のWi-Fi 7対応デュアルバンドルーター（Amazon.co.jp限定モデル、通常版PA-7200D8BEと同等品）。6GHz帯をあえて省き5GHz帯・2.4GHz帯各4ストリームの計8ストリーム構成と10Gbps WANポート、IoTセキュリティ基準JC-STAR★1適合を備え、中長距離の安定した高速通信を実現する。",
+    "productUsage": [
+      "10ギガ・1ギガ光回線における自宅のメインWi-Fiルーター（親機）",
+      "戸建てや広いマンションでのメッシュWi-Fi親機・中継機運用",
+      "2.5Gbps有線LANポートを活用したゲーミングPCやNASの高速有線接続",
+      "多数のスマートフォンやIoT家電を同時接続するファミリー向けネットワーク構築"
+    ],
+    "positivePoints": [
+      "5GHz帯（最大5,764Mbps・4ストリーム）と2.4GHz帯（最大1,376Mbps・4ストリーム）の合計8ストリーム構成により、実測で1F下り2,130Mbps・3F入口でも1,030Mbpsと中長距離でも高い実効速度を維持していることが外部実機検証で確認されている",
+      "WAN側に10Gbpsポート×1、LAN側に2.5Gbpsポート×1および1Gbpsポート×3を搭載し、10ギガ光回線の帯域を活かした高速有線・無線通信に対応している",
+      "経済産業省・IPAのIoTセキュリティ要件適合評価制度「JC-STAR★1」を取得済み（Ver 1.4.1以降、同等品PA-7200D8BEとして登録）であり、WPA3や「見えて安心ネット」「こども安心ネットタイマー」等のセキュリティ機能を備える",
+      "Wi-Fi 7の主要技術であるMLO（Multi-Link Operation：MLMR/eMLSR）およびメッシュ中継機能（最大9台のメッシュ中継機・最大36台接続）に対応し、親機・子機・中継機をスイッチで切り替えて運用できる",
+      "家電レビュー専門誌『家電批評』において「年間総合ベストバイ」を2年連続受賞しており、内蔵アンテナによる幅54mmのスリムな筐体と本体質量の約39%への再生プラスチック採用を両立している",
+      "Amazon.co.jp限定モデル（AM-7200D8BE）特典として、ツメ折れ防止LANケーブルが同梱されている"
+    ],
+    "negativePoints": [
+      "Wi-Fi 7対応でありながら6GHz帯および320MHzチャンネル幅に非対応のデュアルバンド仕様のため、6GHz帯の空いた帯域を用いた超高速・低遅延通信は利用できない",
+      "調査時点のAmazon価格（￥48,928）は、同等のデュアルバンド10Gbps対応機（TP-Link Archer BE450：￥17,999）や6GHz帯対応のトライバンド10Gbps機（バッファロー WXR9300BE6P/N：￥29,730、TP-Link Archer BE700：￥34,980）と比較して大幅に割高となっている",
+      "外部実機検証において、MLO接続時に親機から離れた3F窓際などで5GHz帯から2.4GHz帯へ切り替わると下り実効速度が66.5Mbpsまで低下する現象が確認されており（5GHz固定時は300Mbps）、長距離での帯域切替挙動に注意が必要",
+      "USBポート（簡易NAS・USBディスク共有）、VPNサーバー機能、リンクアグリゲーション（LAG）機能を搭載していない",
+      "専用アプリ「Aterm ホームネットワークリンク」による初期設定や管理UIについて、洗練度に改善の余地があるとの指摘がある"
+    ],
+    "useCases": [
+      "ドコモ光10ギガやNURO光などの10Gbps回線を契約し、安定したWi-Fi 7環境を構築したい戸建て・マンション世帯",
+      "6GHz帯の電波が届きにくい間取りや壁の多い住環境で、到達性に優れた5GHz帯4ストリームの恩恵を受けたい場合",
+      "国内メーカー製かつJC-STAR★1適合のセキュリティ基準を満たしたルーターを長期間安心して使いたいケース",
+      "将来的に同機種を増設してメッシュWi-Fiネットワークへ拡張したい場合"
+    ],
+    "userStories": [
+      {
+        "userType": "3階建て戸建てで高速回線を利用するPCユーザー",
+        "scenario": "1Fにルーター親機を設置し、2F・3Fの仕事部屋やリビングでWi-Fi 7対応ノートPCを無線接続する環境",
+        "experience": "競合の安価なトライバンド機は6GHz帯が遠距離で減衰しやすい点に懸念があり、5GHz帯4ストリームと国内メーカーの安定性を決め手にAM-7200D8BEを選択。1Fでは下り2,130Mbpsを記録し、2Fや3F入口でも実測1Gbps超えの高速通信を維持できた。一方で3F窓際まで離れるとMLOが2.4GHz帯へ切り替わり速度が66.5Mbpsまで落ち込む場面があったため、5GHz帯を優先する運用に切り替えることで300Mbps前後の実用速度を確保できている。",
+        "supportingSourceIds": [
+          "src-4"
+        ],
+        "sentiment": "mixed"
+      },
+      {
+        "userType": "セキュリティと接続安定性を重視する家庭ユーザー",
+        "scenario": "家族のスマホやPC、スマート家電を多数接続しながら、安全なホームネットワークを維持したい場面",
+        "experience": "安価な海外メーカー製ルーターと比較して「国内メーカーの信頼性」と「JC-STAR★1適合」の安心感を決め手に購入。Amazon限定版にはツメ折れ防止LANケーブルが付属し、内蔵アンテナのスリムな筐体は棚の隙間にもすっきり収まった。ファームウェアをVer 1.4.1以降へ更新することでJC-STAR基準のセキュリティ対策も適用でき、見えて安心ネット機能で接続端末の把握も容易になった。",
+        "supportingSourceIds": [
+          "src-1",
+          "src-2",
+          "src-5"
+        ],
+        "sentiment": "positive"
+      },
+      {
+        "userType": "スマホアプリでの初期設定を行う一般ユーザー",
+        "scenario": "旧型ルーターからAterm 7200D8BEへ買い替えて初期設定ウィザードを実行する場面",
+        "experience": "「Aterm ホームネットワークリンク」アプリの画面案内とヒートマップ機能に期待して導入した。基本的なインターネット接続設定や宅内の電波状況の見える化は行えるものの、アプリの初期設定フローや管理画面のUIはやや昔ながらの印象があり、他社製最新ルーターの洗練されたアプリ操作感と比べると少し戸惑う部分もあった。ただし一度設定を完了してしまえば通信自体は極めて安定している。",
+        "supportingSourceIds": [
+          "src-1",
+          "src-4"
+        ],
+        "sentiment": "mixed"
+      }
+    ],
+    "userImpression": "専門メディアの実機検証やユーザー評価を総合すると、本機は「あえて6GHz帯を省き、5GHz/2.4GHz各4ストリームの8ストリーム構成にリソースを集中させた堅実な実用機」として通信の安定性と中長距離の実効速度が高く評価されている。特に国内メーカー製であることやJC-STAR★1適合によるセキュリティ面の信頼感、内蔵アンテナのスリムな設置性は大きな満足ポイントとなっている。一方で、6GHz帯非対応やUSB・VPNサーバー非搭載といった機能面の割り切りに加え、調査時点の価格（￥48,928）は競合の10Gbps対応Wi-Fi 7ルーターと比べてかなり高水準であるため、「価格よりもNEC Atermの信頼性・中長距離安定性・JC-STAR適合を最優先するユーザー」には満足度が高い一方、「コスパや6GHz帯のピーク速度を求めるユーザー」は他社機や通常流通版・セール時の価格を比較検討すべき製品という評価に落ち着いている。",
+    "sources": [
+      {
+        "id": "src-1",
+        "name": "Amazon.co.jp 商品公式ページ (B0DWMPZ1MQ)",
+        "url": "https://www.amazon.co.jp/dp/B0DWMPZ1MQ",
+        "tier": "high",
+        "evidenceType": "primary",
+        "publishedAt": "2025-03-13",
+        "author": "Amazon.co.jp / NECプラットフォームズ",
+        "conflictOfInterest": "possible",
+        "notes": "AM-7200D8BEの公式製品特徴（MLO、WAN 10Gbps/LAN 2.5Gbps、ヒートマップ機能、再生プラスチック約39%、ツメ折れ防止LANケーブル付属、PA-7200D8BE同等品表記）および価格￥48,928を確認"
+      },
+      {
+        "id": "src-2",
+        "name": "Aterm 7200D8BE 製品情報ページ | Aterm Station",
+        "url": "https://aterm.jp/product/atermstation/product/warpstar/7200d8be/",
+        "tier": "high",
+        "evidenceType": "primary",
+        "publishedAt": "2025-03-13",
+        "author": "NECプラットフォームズ",
+        "conflictOfInterest": "possible",
+        "notes": "8ストリーム構成、家電批評年間総合ベストバイ2年連続受賞、メッシュ中継機能（最大9台・端末36台）、JC-STAR適合案内を確認"
+      },
+      {
+        "id": "src-3",
+        "name": "Aterm 7200D8BE：仕様 | Aterm Station",
+        "url": "https://aterm.jp/product/atermstation/product/warpstar/7200d8be/spec.html",
+        "tier": "high",
+        "evidenceType": "primary",
+        "publishedAt": "2025-03-13",
+        "author": "NECプラットフォームズ",
+        "conflictOfInterest": "possible",
+        "notes": "WAN/LANポート仕様、無線規格・伝送速度、セキュリティ（WPA3-SAE等）、JC-STAR★1登録番号2025100100000784、外形寸法54×215×200.5mm、質量約0.8kg、消費電力最大約25Wを確認"
+      },
+      {
+        "id": "src-4",
+        "name": "Atermに待望のWi-Fi 7対応モデル！ 8ストリームで安定性を狙ったミドルレンジの「Aterm 7200D8BE」【イニシャルB】",
+        "url": "https://internet.watch.impress.co.jp/docs/column/shimizu/2000027.html",
+        "tier": "high",
+        "evidenceType": "secondary",
+        "publishedAt": "2025-03-24",
+        "author": "清水理史 (INTERNET Watch)",
+        "conflictOfInterest": "none",
+        "notes": "AM-7200D8BE実機を用いたiperf3ベンチマーク（1F下り2130Mbps/上り1640Mbps、2F下り1190Mbps、3F入口下り1030Mbps、3F窓際MLO時66.5Mbps/5GHz時300Mbps）、USB/VPN非搭載、アプリUIや競合比較価格の課題を検証"
+      },
+      {
+        "id": "src-5",
+        "name": "発売後にIoTセキュリティ基準“JC-STAR”に適合したNEC「Aterm 7200D8BE」の対応状況をチェック。【イニシャルB】",
+        "url": "https://internet.watch.impress.co.jp/docs/column/shimizu/2126670.html",
+        "tier": "high",
+        "evidenceType": "secondary",
+        "publishedAt": "2026-07-27",
+        "author": "清水理史 (INTERNET Watch)",
+        "conflictOfInterest": "none",
+        "notes": "Amazon限定版AM-7200D8BE（本体背面表記PM-7200D8BE）もPA-7200D8BEと同等品としてJC-STAR★1適合対象であること、および適合にはファームウェアVer 1.4.1以降への更新が必要であることを確認"
+      },
+      {
+        "id": "src-6",
+        "name": "NECプラットフォームズ、「Aterm 7200D8BE」のJC-STAR★1取得発表",
+        "url": "https://internet.watch.impress.co.jp/docs/news/2062160.html",
+        "tier": "high",
+        "evidenceType": "secondary",
+        "publishedAt": "2025-11-11",
+        "author": "INTERNET Watch編集部",
+        "conflictOfInterest": "none",
+        "notes": "Aterm 7200D8BEのJC-STAR★1適合取得に関する公式発表を確認"
+      }
+    ],
+    "claims": [
+      {
+        "claim": "5GHz帯と2.4GHz帯の計8ストリーム＋MLO対応により、中長距離でも安定した高速通信を実現する",
+        "category": "comparativeAdvantage",
+        "confidence": "high",
+        "supportingSourceIds": [
+          "src-2",
+          "src-4"
+        ],
+        "crossChecked": true,
+        "notes": "公式の検証値に加え、独立メディアINTERNET Watchのiperf3実機測定で1F下り2,130Mbps、2F下り1,190Mbps、3F入口下り1,030Mbpsを記録しており主張と一致。ただし3F窓際など極端な遠距離ではMLOの2.4GHz切替による速度低下に留意が必要"
+      },
+      {
+        "claim": "Amazon限定モデルAM-7200D8BEはPA-7200D8BEと同等であり、IoTセキュリティ基準JC-STAR★1に適合している",
+        "category": "safety",
+        "confidence": "high",
+        "supportingSourceIds": [
+          "src-1",
+          "src-3",
+          "src-5",
+          "src-6"
+        ],
+        "crossChecked": true,
+        "notes": "NECプラットフォームズ公式確認およびINTERNET Watchの実機検証により、AM-7200D8BEもPA-7200D8BEと同等にJC-STAR★1適合対象（Ver 1.4.1以降）であることが裏付けられている"
+      },
+      {
+        "claim": "10Gbps WANポートと2.5Gbps LANポート搭載により、10ギガ光回線や高速有線機器の性能を活かせる",
+        "category": "quality",
+        "confidence": "high",
+        "supportingSourceIds": [
+          "src-1",
+          "src-3",
+          "src-4"
+        ],
+        "crossChecked": true,
+        "notes": "公式仕様表および実機レビューにてWAN 10GBASE-T×1、LAN 2.5GBASE-T×1の搭載と10Gbps環境下での2Gbps超えスループットが確認されている"
+      }
+    ],
+    "lastInvestigated": "2026-12-05",
+    "investigatedPrice": "￥48,928",
+    "competitiveAnalysis": [
+      {
+        "name": "TP-Link Archer BE450 (BE7200)",
+        "asin": "B0DG1JKNTQ",
+        "priceComparison": "対象商品より大幅に安価であり、同じBE7200デュアルバンド・10Gbpsポート搭載クラスでありながら圧倒的なコスト優位性を持つ。",
+        "featureComparison": [
+          "共通点：Wi-Fi 7デュアルバンド（5GHz 5,764Mbps＋2.4GHz 1,376Mbps）、MLO対応、10Gbps有線ポート搭載",
+          "相違点：本機は国内NEC製で5GHz/2.4GHz各4ストリーム（計8ストリーム）かつJC-STAR★1適合。Archer BE450はUSBポート・VPNサーバー機能を備える一方、海外メーカー製でストリーム構成や国内サポート体制が異なる"
+        ],
+        "differentiators": [
+          "NEC Aterm AM-7200D8BEの利点：国内メーカーの信頼性、JC-STAR★1適合の安全性、8ストリームによる中長距離の安定性を重視するならこちら",
+          "TP-Link Archer BE450の利点：同じBE7200・10Gbpsクラスを半額以下の予算で導入したい、USB共有やVPNサーバー機能も欲しいなら迷わずこちら"
+        ]
+      },
+      {
+        "name": "バッファロー WXR9300BE6P/N",
+        "asin": "B0DG8WHVH3",
+        "priceComparison": "対象商品より2万円近く安価でありながら、6GHz帯を含むトライバンドと10Gbps WAN/LANポートを備え、機能対価格のバランスが非常に優れている。",
+        "featureComparison": [
+          "共通点：国内大手メーカー製、Wi-Fi 7対応、10Gbps WANポート搭載、JC-STAR適合、メッシュWi-Fi対応",
+          "相違点：WXR9300BE6P/Nは6GHz帯（2,882Mbps）を含むトライバンド6ストリーム＋可動式外付けアンテナ仕様。本機は6GHz帯非対応のデュアルバンド8ストリーム＋アンテナ内蔵スリム筐体"
+        ],
+        "differentiators": [
+          "NEC Aterm AM-7200D8BEの利点：外付けアンテナのないすっきりした設置性と、5GHz帯4ストリームによる壁越し・複数階での安定性を求める場合に適する",
+          "バッファロー WXR9300BE6P/Nの利点：同じ国内メーカー製・JC-STAR適合で、より低価格かつ6GHz帯対応のトライバンド環境を手に入れたいならこちら"
+        ]
+      },
+      {
+        "name": "バッファロー WSR6500BE6P/NBK",
+        "asin": "B0FSCNXC6B",
+        "priceComparison": "対象商品の半額以下と非常に安価。有線10Gbpsが不要で2.5Gbps回線までで十分な環境であればコストメリットが大きい。",
+        "featureComparison": [
+          "共通点：国内メーカー製、Wi-Fi 7デュアルバンド（5GHz 5,764Mbps＋2.4GHz 688Mbps前後）、内蔵アンテナ筐体、JC-STAR適合",
+          "相違点：本機はWAN 10Gbpsポート・2.4GHz帯4ストリーム（1,376Mbps）を搭載。WSR6500BE6PはWAN 2.5Gbpsまでで2.4GHz帯が2ストリーム（688Mbps）"
+        ],
+        "differentiators": [
+          "NEC Aterm AM-7200D8BEの利点：10ギガ光回線の契約者や、2.4GHz帯のIoT機器を多数同時接続する環境では本機が優位",
+          "バッファロー WSR6500BE6P/NBKの利点：1ギガ～2.5ギガ回線環境で予算を2万円台前半に抑えつつ国内製Wi-Fi 7を導入したいならこちら"
+        ]
+      },
+      {
+        "name": "TP-Link Archer BE700 (BE15000)",
+        "asin": "B0DNMMCBVH",
+        "priceComparison": "対象商品より1万円以上安価でありながら、6GHz帯320MHz幅対応のトライバンドBE15000スペックを備えており、スペック対価格比では大きくリードする。",
+        "featureComparison": [
+          "共通点：Wi-Fi 7対応、10Gbps WANポート搭載、2.5Gbps LANポート搭載、MLO・メッシュ対応",
+          "相違点：Archer BE700は6GHz帯（最大11,528Mbps・320MHz幅）対応のトライバンド＋VPN対応。本機は6GHz帯非対応のデュアルバンド＋国内NEC製・JC-STAR★1適合"
+        ],
+        "differentiators": [
+          "NEC Aterm AM-7200D8BEの利点：日本メーカーの長期サポートやJC-STAR適合、IPv6 IPoE（国内回線）との実績ある親和性を最優先するならこちら",
+          "TP-Link Archer BE700の利点：6GHz帯の320MHz幅による最大11Gbps超のピーク速度やトライバンド性能をより安い価格で手に入れたいならこちら"
+        ]
+      },
+      {
+        "name": "バッファロー WXR18000BE10P/N",
+        "asin": "B0CSKCFZF3",
+        "priceComparison": "対象商品より約1万円高価なハイエンドフラッグシップ機。予算に余裕があり最高峰の無線・有線スペックを求める層向けの価格差となっている。",
+        "featureComparison": [
+          "共通点：国内大手メーカー製、Wi-Fi 7対応、10Gbps WAN搭載、JC-STAR適合、MLO・メッシュ対応",
+          "相違点：WXR18000BE10P/Nは6GHz帯含むトライバンド10ストリーム（最大11,529Mbps）＋有線10Gbps LANポートも搭載した大型外付けアンテナ機。本機はデュアルバンド8ストリーム＋小型内蔵アンテナ機"
+        ],
+        "differentiators": [
+          "NEC Aterm AM-7200D8BEの利点：大型外付けアンテナの威圧感を避け、省スペースで十分な高速安定通信を得たい場合に適する",
+          "バッファロー WXR18000BE10P/Nの利点：10Gbps有線LANと6GHz帯11Gbps超を妥協なく追求するフラッグシップ志向なら迷わずこちら"
+        ]
+      },
+      {
+        "name": "TP-Link Archer BE400 (BE6500)",
+        "asin": "B0DRHSSLFS",
+        "priceComparison": "対象商品の約3分の1以下の低価格帯モデル。10Gbps回線を契約していないユーザーにとって圧倒的に導入しやすい価格差である。",
+        "featureComparison": [
+          "共通点：Wi-Fi 7デュアルバンド（5GHz 5,764Mbps）、MLO対応、2.5Gbps LANポート搭載",
+          "相違点：本機はWAN 10Gbps搭載かつ2.4GHz帯4ストリーム、JC-STAR★1適合のNEC製。Archer BE400は有線ポートが最大2.5Gbpsで2.4GHz帯は2ストリーム（688Mbps）"
+        ],
+        "differentiators": [
+          "NEC Aterm AM-7200D8BEの利点：10Gbps光回線の活用、2.4GHz帯の同時接続耐性、国内セキュリティ基準JC-STAR適合を重視するならこちら",
+          "TP-Link Archer BE400の利点：1ギガ光回線環境で初期投資を最小限に抑えてWi-Fi 7へ移行したいならこちら"
+        ]
+      },
+      {
+        "name": "TP-Link Archer GE800 (BE19000)",
+        "asin": "B0DK4TWH1Y",
+        "priceComparison": "対象商品より約1万1千円高価なゲーミング特化型ハイエンド機。価格差に見合う豊富な10G/2.5Gポートとゲーミング機能を備える。",
+        "featureComparison": [
+          "共通点：Wi-Fi 7対応、10Gbps WANポート搭載、MLO対応",
+          "相違点：Archer GE800はトライバンドBE19000、10Gポート×2＋2.5Gポート×4、ゲームブースト機能やRGBライトを搭載。本機は汎用ホームルーターで省スペース・低消費電力（最大約25W）設計"
+        ],
+        "differentiators": [
+          "NEC Aterm AM-7200D8BEの利点：リビングに馴染むシンプルな外観と省電力性、国内メーカーの安心感を求める一般家庭向け",
+          "TP-Link Archer GE800の利点：複数の10Gbps有線機器の接続や低遅延ゲーミング最適化機能を求めるヘビーゲーマー向け"
+        ]
+      }
+    ],
+    "recommendation": {
+      "targetUsers": [
+        "海外メーカー製より国内NECプラットフォームズ製の安定性・信頼性と「JC-STAR★1」適合のセキュリティ基準を最優先するユーザー",
+        "6GHz帯の電波減衰を避けつつ、10ギガ光回線の速度を戸建ての複数階や離れた部屋まで安定して届けたい家庭",
+        "外付けアンテナのないスリムなデザインと、ツメ折れ防止LANケーブル付属のAmazon限定パッケージを求めるユーザー"
+      ],
+      "pros": [
+        "5GHz・2.4GHz各4ストリームの計8ストリーム構成により、壁や階を挟んだ中長距離でも実測1Gbps超えの高速・安定通信を維持しやすい",
+        "10Gbps WANと2.5Gbps LANを備え、10ギガ光回線や高速PC・NASのポテンシャルを無駄なく引き出せる",
+        "IoTセキュリティ基準「JC-STAR★1」適合と「見えて安心ネット」により、家庭内ネットワークの安全性を客観基準で担保できる",
+        "幅54mmのスリムな内蔵アンテナ筐体と再生プラスチック約39%採用により、リビングや棚の隙間にもすっきり設置できる"
+      ],
+      "cons": [
+        "調査時点価格（￥48,928）は同等スペックの海外製ルーターや6GHz対応国内競合機よりかなり割高なため、購入前にセール価格や通常版PA-7200D8BEの相場を確認すること",
+        "6GHz帯・320MHz幅に非対応のため、Wi-Fi 7対応スマホやPCで6GHz帯の超高速通信をフル活用したい場合はトライバンド機を検討すべき",
+        "USBストレージ共有やVPNサーバー機能は非搭載のため、これらのルーター内蔵機能を必要とする場合は他機種を選ぶこと",
+        "JC-STAR★1適合状態にするにはファームウェアをVer 1.4.1以降へアップデートする必要がある点に留意すること"
+      ],
+      "score": 75,
+      "scoreRationale": "[基本点: 70] (固定)\n[加点: +6] (5GHz・2.4GHz各4ストリーム計8ストリーム＋MLO対応により実測で1F下り2130Mbps・3F入口1030Mbpsと中長距離でも高い実効速度を発揮)\n[加点: +3] (WAN 10GbpsおよびLAN 2.5Gbpsポート×1を搭載し10ギガ光回線や高速機器の有線接続に対応)\n[減点: -4] (6GHz帯および320MHz幅に非対応のデュアルバンド仕様であり、混雑の少ない6GHz帯を活用した超高速通信には非対応)\n[減点: -12] (調査時点価格￥48,928は同等デュアルバンド10G対応のTP-Link Archer BE450や上位トライバンド機バッファロー WXR9300BE6P/Nより大幅に割高)\n[加点: +3] (アンテナ内蔵のスリムで設置しやすい筐体設計に加え、本体質量の約39%に再生プラスチックを採用した環境配慮設計)\n[加点: +4] (国内大手NECプラットフォームズ製で家電批評年間総合ベストバイを2年連続受賞するなど高い安定性と信頼性を獲得)\n[減点: -2] (専用アプリの初期設定ウィザードや管理UIの洗練度、長距離でのMLO帯域切替時の速度低下に一部改善の余地あり)\n[加点: +5] (IoTセキュリティ基準「JC-STAR★1」適合取得および見えて安心ネット・こども安心ネットタイマー等の充実したセキュリティ機能)\n[加点: +2] (Amazon限定特典としてツメ折れ防止LANケーブルが付属し、最大9台のメッシュ中継機接続に対応)\n[合計: 75]"
+    },
+    "technicalSpecs": {
+      "dimensions": {
+        "height": "200.5mm",
+        "width": "54mm",
+        "depth": "215mm",
+        "weight": "800g"
+      },
+      "weight": "800g",
+      "material": "再生プラスチック（本体質量の約39%）",
+      "connectivity": [
+        "Wi-Fi 7 (Draft IEEE 802.11be：5GHz 最大5,764Mbps / 2.4GHz 最大1,376Mbps)",
+        "Wi-Fi 6/5/4 (IEEE 802.11ax/ac/n/a/g/b)",
+        "WAN：10Gbps (10GBASE-T/5GBASE-T/2.5GBASE-T/1000BASE-T/100BASE-TX) × 1",
+        "LAN：2.5Gbps (2.5GBASE-T/1000BASE-T/100BASE-TX) × 1",
+        "LAN：1Gbps (1000BASE-T/100BASE-TX) × 3"
+      ],
+      "other": [
+        "アンテナ：内蔵8本（5GHz帯 送信4×受信4 / 2.4GHz帯 送信4×受信4）",
+        "MLO対応（同時モード：MLMR / eMLSR）",
+        "メッシュ中継機能（親機・中継機・子機対応、最大9台接続）",
+        "IoTセキュリティ基準：JC-STAR★1適合（登録番号：2025100100000784、Ver 1.4.1以降）",
+        "暗号化・セキュリティ：WPA3-SAE (AES)、WPA2-PSK、見えて安心ネット、こども安心ネットタイマー",
+        "IPv6対応（IPv6 over IPv4：MAP-E / DS-Lite）",
+        "消費電力：最大約25W（AC100V）",
+        "付属品：ツメ折れ防止LANケーブル（Amazon.co.jp限定）",
+        "※6GHz帯および320MHzチャンネル幅非対応",
+        "※USBポート・VPNサーバー・LAG非搭載"
+      ]
+    }
+  }
+}
