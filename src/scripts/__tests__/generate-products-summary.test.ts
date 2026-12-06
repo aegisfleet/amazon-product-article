@@ -175,6 +175,36 @@ score: 90
       expect(writtenJson[1]?.score).toBe(80);
     });
 
+    it('二重引用符内のアポストロフィを含むカテゴリ名と引用符なしカテゴリ名を正しく抽出すること', () => {
+      const quotedBlock = `---
+asin: "B0TEST0001"
+title: "テスト商品1"
+categories:
+  - "Men's Fashion"
+  - "Shoes"
+score: 85
+---
+`;
+      const quotedInline = `---
+asin: "B0TEST0002"
+title: "テスト商品2"
+categories: ["Men's Fashion", "Accessories"]
+score: 80
+---
+`;
+      const unquotedBlock = `---
+asin: "B0TEST0003"
+title: "テスト商品3"
+categories:
+  - 家電・カメラ
+score: 75
+---
+`;
+      expect(parseProductSummary(quotedBlock, 'https://www.amazon-hikaku.com/')?.category).toBe("Men's Fashion");
+      expect(parseProductSummary(quotedInline, 'https://www.amazon-hikaku.com/')?.category).toBe("Men's Fashion");
+      expect(parseProductSummary(unquotedBlock, 'https://www.amazon-hikaku.com/')?.category).toBe('家電・カメラ');
+    });
+
     it('ディレクトリが存在しない場合は空配列を返しファイルを作成しないこと', async () => {
       const nonExistentDir = path.join(tempDir, 'non-existent');
       const result = await generateProductsSummary({

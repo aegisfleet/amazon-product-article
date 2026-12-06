@@ -45,6 +45,8 @@
         const asin = String(item?.asin || '').toUpperCase();
         const isDeal = Boolean(dealAsins && asin && dealAsins.has(asin));
 
+        // 未採点（score <= 0 や欠損）は迷品(CURSED)と区別する
+        if (!Number.isFinite(score) || score <= 0) return 'R';
         if (score <= 50) return 'CURSED';
         if (score >= 90 && isDeal) return 'UR';
         if (score >= 90) return 'SSR';
@@ -66,6 +68,7 @@
             if (!item || !item.asin) return false;
             const price = Number(item.price || 0);
             const score = Number(item.score || 0);
+            if (!Number.isFinite(score) || score <= 0) return false;
             const asin = String(item.asin).toUpperCase();
 
             if (budget === 'under3000' && (price <= 0 || price > 3000)) return false;
@@ -559,6 +562,7 @@
 
         const btnSingle = document.getElementById('gacha-btn-single');
         const btnMulti = document.getElementById('gacha-btn-multi');
+        const btnMultiSub = document.getElementById('gacha-btn-multi-sub');
         const poolStatusEl = document.getElementById('gacha-pool-status');
         const soundToggle = document.getElementById('gacha-sound-toggle');
         const skipToggle = document.getElementById('gacha-skip-toggle');
@@ -603,11 +607,24 @@
 
         function updatePoolStatus() {
             const pool = getCurrentPool();
+            const hasSrPlus = pool.some(function (item) {
+                return RARITY_ORDER[classifyRarity(item, dealAsins)] >= RARITY_ORDER.SR;
+            });
+            const canMulti = pool.length >= 10 && hasSrPlus;
             if (poolStatusEl) {
                 poolStatusEl.textContent = `現在の排出対象：${pool.length.toLocaleString('ja-JP')} 商品`;
             }
             if (btnSingle) btnSingle.disabled = pool.length === 0;
-            if (btnMulti) btnMulti.disabled = pool.length === 0;
+            if (btnMulti) btnMulti.disabled = !canMulti;
+            if (btnMultiSub) {
+                if (pool.length < 10) {
+                    btnMultiSub.textContent = `10件未満のため単発のみ（現在${pool.length}件）`;
+                } else if (!hasSrPlus) {
+                    btnMultiSub.textContent = 'SR以上（80点+）不在のため単発のみ';
+                } else {
+                    btnMultiSub.textContent = 'SR以上（80点+）1枠確定';
+                }
+            }
         }
 
         function clearTimers() {
@@ -651,7 +668,7 @@
             }
 
             resultsSection.hidden = false;
-            resultsSection.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+            resultsSection.scrollIntoView({ behavior: reduceMotion ? 'auto' : 'smooth', block: 'nearest' });
 
             // 統計更新
             stats.pulls += results.length;
@@ -684,6 +701,7 @@
         }
 
         function runPull(count) {
+            if (unbox.active) return;
             const pool = getCurrentPool();
             if (pool.length === 0) return;
             const results = drawGacha(pool, dealAsins, count, { mode: state.mode });
@@ -696,7 +714,7 @@
                 const ordered = orderForReveal(results);
                 const top = ordered[ordered.length - 1];
                 GachaAudio.playResult(top.rarity, soundOn);
-                renderResults(results, true);
+                renderResults(results, !skipAnim);
                 return;
             }
 
@@ -713,6 +731,7 @@
             lastTickPeel: 0,
             promotedShown: false,
             autoPeeling: false,
+            autoPeelRafId: null,
             drag: null,
             ignoreClick: false,
             soundOn: true,
@@ -878,14 +897,19 @@
             const step = function (now) {
                 if (!unbox.active || getPhase() !== 'closed') {
                     unbox.autoPeeling = false;
+                    unbox.autoPeelRafId = null;
                     return;
                 }
                 const k = Math.min(1, (now - startedAt) / duration);
                 setPeel(from + (1 - from) * (1 - (1 - k) * (1 - k)));
-                if (k < 1) globalThis.requestAnimationFrame(step);
-                else unbox.autoPeeling = false;
+                if (k < 1) {
+                    unbox.autoPeelRafId = globalThis.requestAnimationFrame(step);
+                } else {
+                    unbox.autoPeeling = false;
+                    unbox.autoPeelRafId = null;
+                }
             };
-            globalThis.requestAnimationFrame(step);
+            unbox.autoPeelRafId = globalThis.requestAnimationFrame(step);
         }
 
         function completePeel() {
@@ -970,8 +994,17 @@
         function finishUnbox() {
             if (!unbox.active) return;
             clearTimers();
+            if (unbox.autoPeelRafId !== null) {
+                globalThis.cancelAnimationFrame?.(unbox.autoPeelRafId);
+                unbox.autoPeelRafId = null;
+            }
+            unbox.autoPeeling = false;
             unbox.active = false;
-            overlay.hidden = true;
+            if (typeof overlay.close === 'function' && overlay.open) {
+                overlay.close();
+            } else {
+                overlay.hidden = true;
+            }
             overlay.classList.remove('gacha-shake');
             document.documentElement.style.overflow = '';
             document.removeEventListener('keydown', onOverlayKeydown);
@@ -994,7 +1027,11 @@
             unbox.returnFocus = returnFocus || null;
             preloadImages(unbox.sequence);
             setText(skipOverlayBtn, 'スキップ ≫');
-            overlay.hidden = false;
+            if (typeof overlay.showModal === 'function') {
+                if (!overlay.open) overlay.showModal();
+            } else {
+                overlay.hidden = false;
+            }
             document.documentElement.style.overflow = 'hidden';
             document.addEventListener('keydown', onOverlayKeydown);
             showSealedBox();
@@ -1035,6 +1072,12 @@
             });
         }
 
+        if (overlay) {
+            overlay.addEventListener('cancel', function (e) {
+                e.preventDefault();
+                finishUnbox();
+            });
+        }
         if (nextBtn) nextBtn.addEventListener('click', finishUnbox);
         if (skipOverlayBtn) skipOverlayBtn.addEventListener('click', finishUnbox);
 
@@ -1043,7 +1086,9 @@
             btn.addEventListener('click', function () {
                 state.budget = btn.getAttribute('data-gacha-budget') || 'all';
                 root.querySelectorAll('[data-gacha-budget]').forEach(function (b) {
-                    b.classList.toggle('is-active', b === btn);
+                    const active = b === btn;
+                    b.classList.toggle('is-active', active);
+                    b.setAttribute('aria-pressed', String(active));
                 });
                 updatePoolStatus();
             });
@@ -1053,7 +1098,9 @@
             btn.addEventListener('click', function () {
                 state.mode = btn.getAttribute('data-gacha-mode') || 'all';
                 root.querySelectorAll('[data-gacha-mode]').forEach(function (b) {
-                    b.classList.toggle('is-active', b === btn);
+                    const active = b === btn;
+                    b.classList.toggle('is-active', active);
+                    b.setAttribute('aria-pressed', String(active));
                 });
                 updatePoolStatus();
             });
@@ -1074,7 +1121,10 @@
 
         // データロード（products-summary.json + deals/index.json）
         Promise.all([
-            fetch('/products-summary.json').then(function (r) { return r.ok ? r.json() : []; }),
+            fetch('/products-summary.json').then(function (r) {
+                if (!r.ok) throw new Error(`Failed to load products-summary.json: HTTP ${r.status}`);
+                return r.json();
+            }),
             fetch('/deals/index.json').then(function (r) { return r.ok ? r.json() : []; }).catch(function () { return []; }),
         ]).then(function (loaded) {
             const summary = Array.isArray(loaded[0]) ? loaded[0] : [];

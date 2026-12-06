@@ -118,10 +118,10 @@
 }
 
 .gacha-pill.is-active {
-  background: linear-gradient(135deg, #f59e0b, #ec4899);
+  background: linear-gradient(135deg, #b45309, #be185d);
   border-color: transparent;
   color: #ffffff;
-  box-shadow: 0 4px 12px rgba(236, 72, 153, 0.35);
+  box-shadow: 0 4px 12px rgba(190, 24, 93, 0.35);
 }
 
 .gacha-pool-status {
@@ -243,10 +243,10 @@
 }
 
 [data-theme="dark"] .gacha-pill.is-active {
-  background: linear-gradient(135deg, #f59e0b, #ec4899);
+  background: linear-gradient(135deg, #b45309, #be185d);
   border-color: transparent;
   color: #ffffff;
-  box-shadow: 0 0 14px rgba(236, 72, 153, 0.55);
+  box-shadow: 0 0 14px rgba(190, 24, 93, 0.55);
 }
 
 [data-theme="dark"] .gacha-legend-tape {
@@ -272,6 +272,12 @@
   --tier-print: rgba(255, 255, 255, 0.88);
   position: fixed;
   inset: 0;
+  width: 100%;
+  height: 100%;
+  max-width: none;
+  max-height: none;
+  margin: 0;
+  border: none;
   z-index: 1200;
   display: flex;
   flex-direction: column;
@@ -289,6 +295,11 @@
   transition: background 0.4s ease;
 }
 
+.gacha-stage-overlay::backdrop {
+  background: transparent;
+}
+
+.gacha-stage-overlay:not([open]),
 .gacha-stage-overlay[hidden] {
   display: none;
 }
@@ -481,7 +492,6 @@
 /* 10連時は単発ポップアップを隠し、開封後に箱を小さくして10枚グリッドを目立たせる */
 .gacha-unbox-stage[data-mode="multi"] {
   padding-top: 1.8em;
-  transition: padding-top 0.35s ease;
 }
 
 .gacha-unbox-stage[data-mode="multi"] .gacha-pop-item {
@@ -496,7 +506,15 @@
   transform: scale(0.56);
   transform-origin: top center;
   margin-bottom: -6.4em;
-  transition: transform 0.45s cubic-bezier(0.22, 1, 0.36, 1), margin-bottom 0.45s ease;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .gacha-unbox-stage[data-mode="multi"] {
+    transition: padding-top 0.35s ease;
+  }
+  .gacha-unbox-stage[data-mode="multi"][data-phase="revealed"] .gacha-box {
+    transition: transform 0.45s cubic-bezier(0.22, 1, 0.36, 1), margin-bottom 0.45s ease;
+  }
 }
 
 /* ---- ステージ & 段ボール本体 ---- */
@@ -915,8 +933,8 @@
   font-size: 0.95rem;
   font-weight: 800;
   color: #fff;
-  background: linear-gradient(135deg, #f59e0b, #ec4899);
-  box-shadow: 0 8px 22px rgba(236, 72, 153, 0.45);
+  background: linear-gradient(135deg, #b45309, #be185d);
+  box-shadow: 0 8px 22px rgba(190, 24, 93, 0.45);
   cursor: pointer;
 }
 

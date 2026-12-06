@@ -34,8 +34,18 @@ const ASIN_REGEX = /asin:\s*["']?([A-Z0-9]{10})["']?/i;
 const TITLE_REGEX = /title:\s*["']?(.*?)["']?(?:\r?\n|$)/;
 const DESCRIPTION_REGEX = /description:\s*["']?(.*?)["']?(?:\r?\n|$)/;
 const BRAND_REGEX = /brand:\s*["']?(.*?)["']?(?:\r?\n|$)/;
-const CATEGORIES_INLINE_REGEX = /categories:\s*\[\s*["']?([^"'\]]+)/;
-const CATEGORIES_BLOCK_REGEX = /categories:\s*(?:\r?\n)+\s*-\s*["']?([^"'\r\n]+)["']?/;
+const CATEGORIES_INLINE_REGEX = /categories:[ \t]*\[[ \t]*("[^"\r\n]*"|'[^'\r\n]*'|[^,\]]+)/;
+const CATEGORIES_BLOCK_REGEX = /categories:[ \t]*(?:\r?\n)+[ \t]*-[ \t]*("[^"\r\n]*"|'[^'\r\n]*'|[^\r\n]+)/;
+
+function stripMatchingQuotes(raw: string): string {
+  const trimmed = raw.trim();
+  if (trimmed.length >= 2) {
+    if ((trimmed.startsWith('"') && trimmed.endsWith('"')) || (trimmed.startsWith("'") && trimmed.endsWith("'"))) {
+      return trimmed.slice(1, -1).trim();
+    }
+  }
+  return trimmed;
+}
 const PRICE_REGEX = /price:\s*["']?(.*?)["']?(?:\r?\n|$)/;
 const SCORE_REGEX = /score:\s*(\d+)/;
 const IMAGES_INLINE_REGEX = /images:\s*\[\s*["']([^"']+)["']/;
@@ -45,11 +55,11 @@ const IMAGE_SINGLE_REGEX = /image:\s*["']?([^"'\r\n]+)["']?/;
 export function extractFirstCategory(fm: string): string {
   const inlineMatch = CATEGORIES_INLINE_REGEX.exec(fm);
   if (inlineMatch?.[1]) {
-    return inlineMatch[1].trim();
+    return stripMatchingQuotes(inlineMatch[1]);
   }
   const blockMatch = CATEGORIES_BLOCK_REGEX.exec(fm);
   if (blockMatch?.[1]) {
-    return blockMatch[1].trim();
+    return stripMatchingQuotes(blockMatch[1]);
   }
   return '';
 }

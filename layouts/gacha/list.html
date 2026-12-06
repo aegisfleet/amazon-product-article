@@ -11,23 +11,23 @@
         <h1>Amazon商品ガチャ</h1>
         <p class="gacha-hero-sub">
             独自採点スコア付きの数千商品から運試し！ 届いた段ボールの<strong>ガムテープをベリッと剥がして開封</strong>しよう。<br>
-            90点超え×セール中の <strong>🌈UR神引き</strong> から、50点以下の <strong>💀地雷迷品</strong> まで全部入り。
+            90点以上×セール中の <strong>🌈UR神引き</strong> から、50点以下の <strong>💀地雷迷品</strong> まで全部入り。
         </p>
 
         <div class="gacha-controls">
             <div class="gacha-control-row" role="group" aria-label="予算縛り">
                 <span class="gacha-control-label">予算縛り:</span>
-                <button type="button" class="gacha-pill is-active" data-gacha-budget="all">すべて</button>
-                <button type="button" class="gacha-pill" data-gacha-budget="under3000">¥3,000以下</button>
-                <button type="button" class="gacha-pill" data-gacha-budget="under10000">¥10,000以下</button>
-                <button type="button" class="gacha-pill" data-gacha-budget="over30000">¥30,000以上(豪遊)</button>
+                <button type="button" class="gacha-pill is-active" aria-pressed="true" data-gacha-budget="all">すべて</button>
+                <button type="button" class="gacha-pill" aria-pressed="false" data-gacha-budget="under3000">¥3,000以下</button>
+                <button type="button" class="gacha-pill" aria-pressed="false" data-gacha-budget="under10000">¥10,000以下</button>
+                <button type="button" class="gacha-pill" aria-pressed="false" data-gacha-budget="over30000">¥30,000以上(豪遊)</button>
             </div>
             <div class="gacha-control-row" role="group" aria-label="排出モード">
                 <span class="gacha-control-label">モード:</span>
-                <button type="button" class="gacha-pill is-active" data-gacha-mode="all">闇鍋（全商品）</button>
-                <button type="button" class="gacha-pill" data-gacha-mode="deals">セール限定</button>
-                <button type="button" class="gacha-pill" data-gacha-mode="cursed_boost">💀迷品率3倍</button>
-                <button type="button" class="gacha-pill" data-gacha-mode="high_score">80点以上確定</button>
+                <button type="button" class="gacha-pill is-active" aria-pressed="true" data-gacha-mode="all">闇鍋（全商品）</button>
+                <button type="button" class="gacha-pill" aria-pressed="false" data-gacha-mode="deals">セール限定</button>
+                <button type="button" class="gacha-pill" aria-pressed="false" data-gacha-mode="cursed_boost">💀迷品率3倍</button>
+                <button type="button" class="gacha-pill" aria-pressed="false" data-gacha-mode="high_score">80点以上確定</button>
             </div>
             <div id="gacha-pool-status" class="gacha-pool-status" aria-live="polite">商品データを読み込み中…</div>
         </div>
@@ -44,7 +44,7 @@
                 <span class="material-symbols-outlined" aria-hidden="true">bolt</span>
                 <span>
                     10連ガチャを回す!!
-                    <span class="gacha-btn-sub">SR以上（80点+）1枠確定</span>
+                    <span id="gacha-btn-multi-sub" class="gacha-btn-sub">SR以上（80点+）1枠確定</span>
                 </span>
             </button>
         </div>
@@ -84,7 +84,7 @@
     </div>
 </div>
 
-<div id="gacha-stage-overlay" class="gacha-stage-overlay" hidden role="dialog" aria-modal="true" aria-label="段ボール開封ガチャ演出">
+<dialog id="gacha-stage-overlay" class="gacha-stage-overlay" aria-label="段ボール開封ガチャ演出">
     <div class="gacha-stage-topbar">
         <span id="gacha-stage-mode-tag" class="gacha-stage-mode-tag" hidden>📦 10連特大ボックス</span>
         <button type="button" id="gacha-skip-overlay-btn" class="gacha-skip-btn">スキップ ≫</button>
@@ -124,7 +124,7 @@
         <div id="gacha-reveal-meta" class="gacha-reveal-meta"></div>
         <button type="button" id="gacha-next-btn" class="gacha-next-btn">次の箱へ ▶</button>
     </div>
-</div>
+</dialog>
 
 <script src="{{ `js/gacha.js` | relURL }}" defer></script>
 {{- end -}}
