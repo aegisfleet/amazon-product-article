@@ -1,11 +1,22 @@
-<!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-5TLPZJ1M1D"></script>
+<!-- Google tag (gtag.js) — 本番ホストのみロード・計測 -->
 <script>
-  globalThis.dataLayer = globalThis.dataLayer || [];
-  function gtag() { dataLayer.push(arguments); }
-  gtag('js', new Date());
+  (function () {
+    var host = globalThis.location && globalThis.location.hostname;
+    if (host !== 'www.amazon-hikaku.com' && host !== 'amazon-hikaku.com') {
+      return;
+    }
+    globalThis.dataLayer = globalThis.dataLayer || [];
+    globalThis.gtag = function gtag() {
+      globalThis.dataLayer.push(arguments);
+    };
+    globalThis.gtag('js', new Date());
+    globalThis.gtag('config', 'G-5TLPZJ1M1D');
 
-  gtag('config', 'G-5TLPZJ1M1D');
+    var script = document.createElement('script');
+    script.async = true;
+    script.src = 'https://www.googletagmanager.com/gtag/js?id=G-5TLPZJ1M1D';
+    document.head.appendChild(script);
+  })();
 </script>
 
 <meta charset="UTF-8">
