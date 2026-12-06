@@ -96,13 +96,15 @@
 
 <div id="gacha-stage-overlay" class="gacha-stage-overlay" hidden role="dialog" aria-modal="true" aria-label="段ボール開封ガチャ演出">
     <div class="gacha-stage-topbar">
-        <ol id="gacha-stage-queue" class="gacha-stage-queue" aria-label="開封待ちの箱"></ol>
-        <button type="button" id="gacha-skip-overlay-btn" class="gacha-skip-btn">全部開ける ≫</button>
+        <span id="gacha-stage-mode-tag" class="gacha-stage-mode-tag" hidden>📦 10連特大ボックス</span>
+        <button type="button" id="gacha-skip-overlay-btn" class="gacha-skip-btn">スキップ ≫</button>
     </div>
     <div id="gacha-cutin-banner" class="gacha-cutin-banner">📦 お届け物です!</div>
     <div id="gacha-cutin-sub" class="gacha-cutin-sub">ガムテープを ➜ 方向にスワイプして剥がそう</div>
 
-    <div id="gacha-unbox-stage" class="gacha-unbox-stage" data-tier="R" data-phase="idle">
+    <div id="gacha-multi-pop" class="gacha-multi-pop" hidden aria-live="polite"></div>
+
+    <div id="gacha-unbox-stage" class="gacha-unbox-stage" data-tier="R" data-phase="idle" data-mode="single">
         <div class="gacha-box">
             <div class="gacha-beams" aria-hidden="true"></div>
             <div class="gacha-box-inside" aria-hidden="true"></div>

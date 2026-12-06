@@ -571,7 +571,8 @@
         const skipToggle = document.getElementById('gacha-skip-toggle');
         const overlay = document.getElementById('gacha-stage-overlay');
         const stage = document.getElementById('gacha-unbox-stage');
-        const queueEl = document.getElementById('gacha-stage-queue');
+        const modeTagEl = document.getElementById('gacha-stage-mode-tag');
+        const multiPopEl = document.getElementById('gacha-multi-pop');
         const tapeEl = document.getElementById('gacha-tape');
         const tapePrintEl = document.getElementById('gacha-tape-print');
         const popImg = document.getElementById('gacha-pop-img');
@@ -726,7 +727,6 @@
         const unbox = {
             active: false,
             sequence: [],
-            index: 0,
             peel: 0,
             lastTickPeel: 0,
             promotedShown: false,
@@ -745,8 +745,12 @@
             activeTimers.push(setTimeout(fn, motionDelay(ms)));
         }
 
-        function currentEntry() {
-            return unbox.sequence[unbox.index];
+        function isMulti() {
+            return unbox.sequence.length > 1;
+        }
+
+        function topEntry() {
+            return unbox.sequence[unbox.sequence.length - 1];
         }
 
         function getPhase() {
@@ -772,21 +776,6 @@
             if (el) el.textContent = text;
         }
 
-        function renderQueue() {
-            if (!queueEl) return;
-            queueEl.textContent = '';
-            queueEl.hidden = unbox.sequence.length <= 1;
-            unbox.sequence.forEach(function (entry, i) {
-                const opened = i < unbox.index || (i === unbox.index && getPhase() === 'revealed');
-                const li = document.createElement('li');
-                li.className = `tier-${opened ? entry.rarity : getTapeTier(entry)}`;
-                li.classList.toggle('is-current', i === unbox.index);
-                li.classList.toggle('is-opened', opened);
-                li.setAttribute('aria-label', `${i + 1}箱目${opened ? '（開封済み）' : ''}`);
-                queueEl.appendChild(li);
-            });
-        }
-
         function setPopImage(item) {
             if (!popImg) return;
             popImg.alt = String(item?.title || '');
@@ -797,37 +786,80 @@
             }
         }
 
-        function showBox(index) {
+        function renderMultiPop(entries) {
+            if (!multiPopEl) return;
+            multiPopEl.textContent = '';
+            entries.forEach(function (entry, idx) {
+                const item = entry.item || {};
+                const rarity = entry.rarity || 'R';
+                const meta = RARITY_META[rarity] || RARITY_META.R;
+
+                const card = document.createElement('div');
+                card.className = `gacha-multi-card rarity-${rarity}`;
+                card.style.setProperty('--i', String(idx));
+
+                const badge = document.createElement('div');
+                badge.className = 'gacha-multi-badge';
+                badge.textContent = meta.badge;
+
+                const imgWrap = document.createElement('div');
+                imgWrap.className = 'gacha-multi-img-wrap';
+                const img = document.createElement('img');
+                img.className = 'gacha-multi-img';
+                img.decoding = 'async';
+                img.alt = String(item.title || '');
+                if (isSafeImageUrl(item.image)) {
+                    img.src = item.image;
+                }
+                imgWrap.appendChild(img);
+
+                const score = document.createElement('div');
+                score.className = 'gacha-multi-score';
+                score.textContent = `${item.score ?? '-'}点`;
+
+                card.appendChild(badge);
+                card.appendChild(imgWrap);
+                card.appendChild(score);
+                multiPopEl.appendChild(card);
+            });
+            multiPopEl.hidden = false;
+        }
+
+        function showSealedBox() {
             clearTimers();
-            unbox.index = index;
             unbox.peel = 0;
             unbox.lastTickPeel = 0;
             unbox.promotedShown = false;
             unbox.autoPeeling = false;
             unbox.drag = null;
 
-            const entry = currentEntry();
+            const entry = topEntry();
             const tapeTier = getTapeTier(entry);
-            const total = unbox.sequence.length;
+            const multi = isMulti();
 
             stage.style.setProperty('--peel', '0');
+            stage.dataset.mode = multi ? 'multi' : 'single';
             stage.classList.remove('is-peeling', 'is-promoting');
             overlay.classList.remove('gacha-shake');
+            if (modeTagEl) modeTagEl.hidden = !multi;
+            if (multiPopEl) {
+                multiPopEl.hidden = true;
+                multiPopEl.textContent = '';
+            }
             if (revealInfo) revealInfo.hidden = true;
             setTier(tapeTier);
             setPhase('closed');
             setText(tapePrintEl, tapeTier === 'CURSED' ? TAPE_PRINT_CURSED : TAPE_PRINT_NORMAL);
-            setPopImage(entry.item);
-            setText(cutinBanner, total > 1 ? `📦 ${index + 1}箱目 / 全${total}箱` : '📦 お届け物です!');
+            if (!multi) setPopImage(entry.item);
+            setText(cutinBanner, multi ? '📦 10連特大ボックス到着!' : '📦 お届け物です!');
             setText(cutinSub, RARITY_META[tapeTier].teaser);
             restartClass(stage, 'is-dropping');
-            renderQueue();
             GachaAudio.playDrop(unbox.soundOn);
             tapeEl.focus({ preventScroll: true });
         }
 
         function maybePromote() {
-            const entry = currentEntry();
+            const entry = topEntry();
             if (!entry?.promoted || unbox.promotedShown || unbox.peel < PROMOTE_AT) return;
             unbox.promotedShown = true;
             setTier(entry.rarity);
@@ -890,47 +922,63 @@
         }
 
         function revealItem() {
-            const entry = currentEntry();
+            const entry = topEntry();
             const meta = RARITY_META[entry.rarity] || RARITY_META.R;
             setTier(entry.rarity);
             setPhase('revealed');
             setText(cutinBanner, meta.banner);
-            setText(cutinSub, meta.sub);
+            setText(cutinSub, isMulti() ? `${unbox.sequence.length}個の商品が一気に飛び出した!!` : meta.sub);
             GachaAudio.playResult(entry.rarity, unbox.soundOn);
+            if (isMulti()) {
+                renderMultiPop(unbox.sequence);
+            }
             if (entry.rarity === 'UR' || entry.rarity === 'SSR') {
                 launchConfetti(confettiCanvas, entry.rarity);
             }
             if (entry.rarity === 'UR' || entry.rarity === 'CURSED') {
                 restartClass(overlay, 'gacha-shake');
             }
-            renderQueue();
-            schedule(showRevealInfo, 560);
+            schedule(showRevealInfo, isMulti() ? 700 : 560);
         }
 
         function showRevealInfo() {
-            const entry = currentEntry();
-            const item = entry.item || {};
-            const meta = RARITY_META[entry.rarity] || RARITY_META.R;
-            const price = Number(item.price || 0);
-            const remaining = unbox.sequence.length - unbox.index - 1;
-            setText(revealRarity, meta.label);
-            setText(revealTitle, String(item.title || item.asin || ''));
-            setText(revealMeta, [
-                price > 0 ? `¥${price.toLocaleString('ja-JP')}` : '価格確認',
-                `${item.score ?? '-'}点`,
-                item.category || '',
-            ].filter(Boolean).join(' ｜ '));
-            setText(nextBtn, remaining > 0 ? `次の箱を開ける ▶（残り${remaining}箱）` : '結果一覧を見る ▶');
-            if (revealInfo) revealInfo.hidden = false;
-            nextBtn?.focus({ preventScroll: true });
-        }
-
-        function nextBox() {
-            if (unbox.index < unbox.sequence.length - 1) {
-                showBox(unbox.index + 1);
+            if (isMulti()) {
+                const counts = { UR: 0, SSR: 0, SR: 0, R: 0, CURSED: 0 };
+                let totalPrice = 0;
+                let scoreSum = 0;
+                unbox.sequence.forEach(function (entry) {
+                    counts[entry.rarity] = (counts[entry.rarity] || 0) + 1;
+                    const p = Number(entry.item?.price || 0);
+                    if (p > 0) totalPrice += p;
+                    scoreSum += Number(entry.item?.score || 0);
+                });
+                const summary = ['UR', 'SSR', 'SR', 'R', 'CURSED']
+                    .filter(function (r) { return counts[r] > 0; })
+                    .map(function (r) { return `${RARITY_META[r].badge}×${counts[r]}`; })
+                    .join(' ');
+                const avgScore = Math.round(scoreSum / unbox.sequence.length);
+                setText(revealRarity, summary);
+                setText(revealTitle, `10連開封完了！（平均 ${avgScore}点）`);
+                setText(revealMeta, totalPrice > 0 ? `合計 ¥${totalPrice.toLocaleString('ja-JP')}` : '');
             } else {
-                finishUnbox();
+                const entry = topEntry();
+                const item = entry.item || {};
+                const meta = RARITY_META[entry.rarity] || RARITY_META.R;
+                const price = Number(item.price || 0);
+                setText(revealRarity, meta.label);
+                setText(revealTitle, String(item.title || item.asin || ''));
+                setText(revealMeta, [
+                    price > 0 ? `¥${price.toLocaleString('ja-JP')}` : '価格確認',
+                    `${item.score ?? '-'}点`,
+                    item.category || '',
+                ].filter(Boolean).join(' ｜ '));
             }
+            setText(nextBtn, '結果一覧を見る ▶');
+            if (revealInfo) {
+                revealInfo.classList.toggle('is-multi', isMulti());
+                revealInfo.hidden = false;
+            }
+            nextBtn?.focus({ preventScroll: true });
         }
 
         function onOverlayKeydown(e) {
@@ -963,11 +1011,11 @@
             unbox.soundOn = soundOn;
             unbox.returnFocus = returnFocus || null;
             preloadImages(unbox.sequence);
-            setText(skipOverlayBtn, unbox.sequence.length > 1 ? '全部開ける ≫' : 'スキップ ≫');
+            setText(skipOverlayBtn, 'スキップ ≫');
             overlay.hidden = false;
             document.documentElement.style.overflow = 'hidden';
             document.addEventListener('keydown', onOverlayKeydown);
-            showBox(0);
+            showSealedBox();
         }
 
         if (tapeEl) {
@@ -1005,7 +1053,7 @@
             });
         }
 
-        if (nextBtn) nextBtn.addEventListener('click', nextBox);
+        if (nextBtn) nextBtn.addEventListener('click', finishUnbox);
         if (skipOverlayBtn) skipOverlayBtn.addEventListener('click', finishUnbox);
 
         // フィルターピル
