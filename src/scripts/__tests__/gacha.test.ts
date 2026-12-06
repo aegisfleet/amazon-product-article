@@ -25,7 +25,6 @@ interface GachaApi {
     count: number,
     options?: { mode?: string; rng?: () => number },
   ) => GachaDrawResult[];
-  buildShareText: (results: Array<{ item: Partial<GachaItem>; rarity: Rarity }>, modeLabel?: string) => string;
   getTapeTier: (entry: { rarity: Rarity; promoted?: boolean }) => Rarity;
   orderForReveal: <T extends { item: Partial<GachaItem>; rarity: Rarity }>(results: T[]) => T[];
   computePeelProgress: (startProgress: number, startX: number, currentX: number, width: number) => number;
@@ -80,21 +79,6 @@ describe('gacha.js', () => {
     expect(uniqueAsins.size).toBe(10);
     const hasSrOrHigher = results.some((r: { rarity: string }) => ['UR', 'SSR', 'SR'].includes(r.rarity));
     expect(hasSrOrHigher).toBe(true);
-  });
-
-  test('buildShareText formats summary counts, total price, and highlight', () => {
-    const text = gacha.buildShareText(
-      [
-        { item: sampleItems[0]!, rarity: 'UR' },
-        { item: sampleItems[6]!, rarity: 'CURSED' },
-      ],
-      '闇鍋・¥3,000以下',
-    );
-    expect(text).toContain('🌈UR×1');
-    expect(text).toContain('💀地雷×1');
-    expect(text).toContain('神セールイヤホン');
-    expect(text).toContain('#Amazon商品ガチャ');
-    expect(text).toContain('https://www.amazon-hikaku.com/gacha/');
   });
 
   test('getTapeTier disguises promoted UR/SSR boxes with a lower-tier tape color', () => {

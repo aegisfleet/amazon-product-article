@@ -4,7 +4,7 @@
  *
  * - products-summary.json + deals/index.json を読み込み、完全静的でガチャを実行
  * - レアリティ: UR(90+ & セール) / SSR(90+) / SR(80-89) / R(51-79) / CURSED(50以下・迷品地雷)
- * - 10連はSR以上1枠確定、昇格カットイン、Web Audio API 合成SE、Canvas紙吹雪、Xシェア、GA4計測対応
+ * - 10連はSR以上1枠確定、昇格カットイン、Web Audio API 合成SE、Canvas紙吹雪、GA4計測対応
  */
 (function () {
     'use strict';
@@ -217,52 +217,6 @@
         return Math.min(1, Math.max(base, base + delta * 1.15));
     }
 
-    /**
-     * 排出結果からX/Threads投稿用のシェアテキストを生成する。
-     * @param {Array<{ item: object, rarity: string }>} results
-     * @param {string} [modeLabel]
-     */
-    function buildShareText(results, modeLabel) {
-        if (!results || results.length === 0) return '';
-        const counts = { UR: 0, SSR: 0, SR: 0, R: 0, CURSED: 0 };
-        let totalPrice = 0;
-        let best = results[0];
-
-        results.forEach(function (entry) {
-            counts[entry.rarity] = (counts[entry.rarity] || 0) + 1;
-            const price = Number(entry.item?.price || 0);
-            if (price > 0) totalPrice += price;
-            const bestRank = RARITY_ORDER[best.rarity] || 0;
-            const curRank = RARITY_ORDER[entry.rarity] || 0;
-            if (curRank > bestRank || (curRank === bestRank && Number(entry.item?.score || 0) > Number(best.item?.score || 0))) {
-                best = entry;
-            }
-        });
-
-        const pullTitle = results.length >= 10 ? '10連ガチャ' : '単発ガチャ';
-        const modePart = modeLabel ? `（${modeLabel}）` : '';
-        const summaryParts = [];
-        if (counts.UR > 0) summaryParts.push(`🌈UR×${counts.UR}`);
-        if (counts.SSR > 0) summaryParts.push(`👑SSR×${counts.SSR}`);
-        if (counts.SR > 0) summaryParts.push(`✨SR×${counts.SR}`);
-        if (counts.R > 0) summaryParts.push(`🔹R×${counts.R}`);
-        if (counts.CURSED > 0) summaryParts.push(`💀地雷×${counts.CURSED}`);
-
-        const rawTitle = String(best.item?.title || '');
-        const shortTitle = rawTitle.length > 36 ? `${rawTitle.slice(0, 36)}…` : rawTitle;
-        const bestPrice = Number(best.item?.price || 0);
-        const priceText = bestPrice > 0 ? `¥${bestPrice.toLocaleString('ja-JP')}` : '価格確認';
-        const totalLine = results.length >= 10 && totalPrice > 0 ? ` / 総額¥${totalPrice.toLocaleString('ja-JP')}` : '';
-
-        return [
-            `【Amazon徹底比較 ${pullTitle}${modePart}】`,
-            `${summaryParts.join(' ')}${totalLine}`,
-            `ハイライト：${shortTitle}（${best.item?.score ?? '-'}点・${priceText}）`,
-            '#Amazon商品ガチャ',
-            'https://www.amazon-hikaku.com/gacha/',
-        ].join('\n');
-    }
-
     // ---- Web Audio API 合成SE ----
 
     const GachaAudio = (function () {
@@ -470,7 +424,7 @@
         return typeof url === 'string' && /^https?:\/\//i.test(url);
     }
 
-    function createCardElement(entry, index) {
+    function createCardElement(entry, index, dealInfo) {
         const item = entry.item;
         const rarity = entry.rarity;
         const meta = RARITY_META[rarity] || RARITY_META.R;
@@ -519,6 +473,25 @@
         detailLink.textContent = String(item.title || asinUpper);
         title.appendChild(detailLink);
         body.appendChild(title);
+
+        const rawDesc = String(item.description || '').trim();
+        if (rawDesc && rawDesc !== '>-') {
+            const desc = document.createElement('p');
+            desc.className = 'gacha-card-desc';
+            desc.textContent = rawDesc;
+            body.appendChild(desc);
+        }
+
+        if (dealInfo) {
+            const dealRow = document.createElement('div');
+            dealRow.className = 'gacha-card-deal-row';
+            const dealBadge = document.createElement('span');
+            dealBadge.className = 'gacha-card-deal-badge';
+            const pct = Number(dealInfo.savings_percentage || 0);
+            dealBadge.textContent = pct > 0 ? `🔥 ${Math.round(pct)}%OFF` : '🔥 セール対象';
+            dealRow.appendChild(dealBadge);
+            body.appendChild(dealRow);
+        }
 
         const priceRow = document.createElement('div');
         priceRow.className = 'gacha-card-price-row';
@@ -591,8 +564,6 @@
         const resultsSection = document.getElementById('gacha-results-section');
         const summaryCountsEl = document.getElementById('gacha-summary-counts');
         const summaryMetaEl = document.getElementById('gacha-summary-meta');
-        const shareXBtn = document.getElementById('gacha-share-x');
-        const copyShareBtn = document.getElementById('gacha-copy-share');
         const gridEl = document.getElementById('gacha-grid');
         const statsTextEl = document.getElementById('gacha-stats-text');
         const resetStatsBtn = document.getElementById('gacha-reset-stats');
@@ -600,7 +571,8 @@
 
         let allItems = [];
         const dealAsins = new Set();
-        const state = { budget: 'all', mode: 'all', lastShareText: '' };
+        const dealMap = new Map();
+        const state = { budget: 'all', mode: 'all' };
         let activeTimers = [];
         let stats = loadStats();
 
@@ -627,12 +599,6 @@
             activeTimers = [];
         }
 
-        function getModeLabel() {
-            const budgetMap = { all: '', under3000: '¥3,000以下', under10000: '¥10,000以下', over30000: '¥30,000以上' };
-            const modeMap = { all: '闇鍋', deals: 'セール限定', cursed_boost: '迷品率3倍', high_score: '80点以上確定' };
-            return [modeMap[state.mode], budgetMap[state.budget]].filter(Boolean).join('・');
-        }
-
         function renderResults(results, celebrate) {
             if (!resultsSection || !gridEl) return;
             gridEl.textContent = '';
@@ -647,7 +613,8 @@
                 const price = Number(entry.item?.price || 0);
                 if (price > 0) totalPrice += price;
                 scoreSum += Number(entry.item?.score || 0);
-                gridEl.appendChild(createCardElement(entry, idx));
+                const asinUpper = String(entry.item?.asin || '').toUpperCase();
+                gridEl.appendChild(createCardElement(entry, idx, dealMap.get(asinUpper)));
             });
 
             if (summaryCountsEl) {
@@ -665,11 +632,6 @@
                 const avgScore = results.length > 0 ? Math.round(scoreSum / results.length) : 0;
                 const pricePart = totalPrice > 0 ? `合計 ¥${totalPrice.toLocaleString('ja-JP')}` : '';
                 summaryMetaEl.textContent = [pricePart, `平均 ${avgScore}点`].filter(Boolean).join(' ｜ ');
-            }
-
-            state.lastShareText = buildShareText(results, getModeLabel());
-            if (shareXBtn) {
-                shareXBtn.href = `https://x.com/intent/tweet?text=${encodeURIComponent(state.lastShareText)}`;
             }
 
             resultsSection.hidden = false;
@@ -1084,25 +1046,6 @@
         if (btnSingle) btnSingle.addEventListener('click', function () { runPull(1); });
         if (btnMulti) btnMulti.addEventListener('click', function () { runPull(10); });
 
-        if (copyShareBtn) {
-            copyShareBtn.addEventListener('click', function () {
-                if (!state.lastShareText || !navigator.clipboard) return;
-                navigator.clipboard.writeText(state.lastShareText).then(function () {
-                    const prev = copyShareBtn.textContent;
-                    copyShareBtn.textContent = 'コピーしました!';
-                    setTimeout(function () { copyShareBtn.textContent = prev; }, 1600);
-                }).catch(function () {});
-            });
-        }
-
-        if (shareXBtn) {
-            shareXBtn.addEventListener('click', function () {
-                if (globalThis.ApaAnalytics && typeof globalThis.ApaAnalytics.sendEvent === 'function') {
-                    globalThis.ApaAnalytics.sendEvent('gacha_share', { platform: 'x', pool_mode: state.mode });
-                }
-            });
-        }
-
         if (resetStatsBtn) {
             resetStatsBtn.addEventListener('click', function () {
                 stats = { pulls: 0, ur: 0, ssr: 0, cursed: 0 };
@@ -1121,7 +1064,10 @@
             const summary = Array.isArray(loaded[0]) ? loaded[0] : [];
             const deals = Array.isArray(loaded[1]) ? loaded[1] : [];
             deals.forEach(function (d) {
-                if (d && d.asin) dealAsins.add(String(d.asin).toUpperCase());
+                if (!d || !d.asin) return;
+                const asinUpper = String(d.asin).toUpperCase();
+                dealAsins.add(asinUpper);
+                dealMap.set(asinUpper, d);
             });
             allItems = summary;
             updatePoolStatus();
@@ -1136,7 +1082,6 @@
         classifyRarity: classifyRarity,
         filterPool: filterPool,
         drawGacha: drawGacha,
-        buildShareText: buildShareText,
         getTapeTier: getTapeTier,
         orderForReveal: orderForReveal,
         computePeelProgress: computePeelProgress,
