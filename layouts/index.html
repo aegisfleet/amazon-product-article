@@ -90,6 +90,10 @@
                 <span class="material-symbols-outlined deals-link-icon" aria-hidden="true">local_fire_department</span>
                 <span>セール対象商品</span>
             </a>
+            <a href="{{ `gacha/` | relURL }}" class="gacha-link" id="gacha-link" data-hero-entry="gacha">
+                <span class="material-symbols-outlined gacha-link-icon" aria-hidden="true">casino</span>
+                <span>商品ガチャ</span>
+            </a>
             {{- with .Site.Params.productRequestFormUrl -}}
             <a href="{{ . }}" target="_blank" rel="noopener noreferrer" class="request-link" id="request-link" data-hero-entry="request" aria-label="商品調査リクエストフォーム（新しいタブで開く）">
                 <span class="material-symbols-outlined request-link-icon" aria-hidden="true">edit_note</span>
