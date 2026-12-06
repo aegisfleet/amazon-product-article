@@ -15759,7 +15759,7 @@ legend.font-size-label {
   background: var(--color-bg-card);
   color: var(--color-text-main);
   padding: 0.5rem 0.5rem;
-  border: 1px solid rgba(168, 85, 247, 0.38);
+  border: 1px solid rgba(168, 85, 247, 0.3);
   border-radius: 9999px;
   font-weight: 600;
   font-size: 0.8125rem;
@@ -15775,11 +15775,7 @@ legend.font-size-label {
 .gacha-link-icon {
   font-size: 1rem;
   line-height: 1;
-  color: #9333ea;
-}
-
-[data-theme="dark"] .gacha-link-icon {
-  color: #c084fc;
+  color: inherit;
 }
 
 @media (min-width: 640px) {
