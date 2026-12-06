@@ -19,11 +19,27 @@
 </script>
 <div class="container" style="padding-top: var(--spacing-xl); padding-bottom: var(--spacing-xl); text-align: center;">
     <div style="font-size: 4rem; font-weight: 700; color: var(--color-primary); line-height: 1;">404</div>
-    <h1 style="font-size: 1.5rem; margin-top: var(--spacing-sm); margin-bottom: var(--spacing-md);">ページが見つかりませんでした</h1>
-    <p style="color: var(--color-text-secondary); max-width: 500px; margin: 0 auto var(--spacing-lg);">
+    <h1 id="not-found-heading" style="font-size: 1.5rem; margin-top: var(--spacing-sm); margin-bottom: var(--spacing-md);">ページが見つかりませんでした</h1>
+    <p id="not-found-description" style="color: var(--color-text-secondary); max-width: 540px; margin: 0 auto var(--spacing-lg);">
         お探しのページは移動または削除された可能性があります。<br>
         URLをご確認いただくか、トップページから商品をお探しください。
     </p>
+
+    <div id="asin-rescue-panel" hidden style="max-width: 540px; margin: 0 auto var(--spacing-lg); padding: var(--spacing-md); border: 1px solid var(--color-border); border-radius: var(--radius-lg); background: var(--color-bg-secondary, transparent);">
+        <p style="margin: 0 0 var(--spacing-md); color: var(--color-text-secondary); font-size: 0.95rem; line-height: 1.6;">
+            ASIN <strong id="asin-rescue-code"></strong> の個別調査レポートは現在公開されていません（在庫切れによる非公開、または未調査の商品の可能性があります）。<br>
+            カタログページで参考価格やKeepa価格推移を確認するか、Amazonで最新状況をチェックできます。
+        </p>
+        <div style="display: flex; gap: var(--spacing-sm); justify-content: center; flex-wrap: wrap;">
+            <a id="asin-rescue-catalog-link" href="/catalog/" class="btn-primary" style="display: inline-flex; align-items: center; gap: 0.5rem; padding: 0.75rem 1.5rem; border-radius: var(--radius-full); text-decoration: none;">
+                <span class="material-symbols-outlined" aria-hidden="true">analytics</span> カタログで価格・推移を見る
+            </a>
+            <a id="asin-rescue-amazon-link" href="https://www.amazon.co.jp/" target="_blank" rel="noopener noreferrer" class="btn-secondary" data-track-product="1" data-mall="amazon" data-position="not_found_asin" style="display: inline-flex; align-items: center; gap: 0.5rem; padding: 0.75rem 1.5rem; border-radius: var(--radius-full); text-decoration: none; border: 1px solid var(--color-border);">
+                <span class="material-symbols-outlined" aria-hidden="true">open_in_new</span> Amazonで最新価格を見る
+            </a>
+        </div>
+    </div>
+
     <div style="display: flex; gap: var(--spacing-sm); justify-content: center; flex-wrap: wrap;">
         <a href="/" class="btn-primary" style="display: inline-flex; align-items: center; gap: 0.5rem; padding: 0.75rem 1.5rem; border-radius: var(--radius-full); text-decoration: none;">
             <span class="material-symbols-outlined" aria-hidden="true">home</span> トップページへ戻る
@@ -33,4 +49,43 @@
         </a>
     </div>
 </div>
+<script>
+  (function () {
+    try {
+      var path = globalThis.location.pathname;
+      var match = /^\/(?:articles\/)?([A-Za-z0-9]{10})\/?$/i.exec(path);
+      if (!match) return;
+
+      var asin = match[1].toUpperCase();
+      var panel = document.getElementById('asin-rescue-panel');
+      var codeEl = document.getElementById('asin-rescue-code');
+      var catalogLink = document.getElementById('asin-rescue-catalog-link');
+      var amazonLink = document.getElementById('asin-rescue-amazon-link');
+      var headingEl = document.getElementById('not-found-heading');
+      var descEl = document.getElementById('not-found-description');
+
+      if (headingEl) {
+        headingEl.textContent = 'この商品の詳細レポートは見つかりませんでした';
+      }
+      if (descEl) {
+        descEl.hidden = true;
+      }
+      if (codeEl) {
+        codeEl.textContent = asin;
+      }
+      if (catalogLink) {
+        catalogLink.setAttribute('href', '/catalog/?asin=' + encodeURIComponent(asin));
+      }
+      if (amazonLink) {
+        amazonLink.setAttribute('href', 'https://www.amazon.co.jp/dp/' + encodeURIComponent(asin) + '?tag=aegis-22');
+        amazonLink.setAttribute('data-asin', asin);
+      }
+      if (panel) {
+        panel.hidden = false;
+      }
+    } catch (e) {
+      // ignore
+    }
+  })();
+</script>
 {{- end -}}
