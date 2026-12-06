@@ -50,12 +50,21 @@ describe('ScoreAnomalyAuditor', () => {
   });
 
   describe('calculateScoreAuditHash', () => {
-    it('returns identical hash for identical inputs and changes when score changes', () => {
-      const a = makeInput();
-      const b = makeInput();
-      const c = makeInput({ score: 95 });
+    it('returns identical hash for identical inputs and changes when score, price, or user stories change', () => {
+      const a = makeInput({ currentPrice: 1000, investigatedPrice: 1000, savingsPercentage: 10 });
+      const b = makeInput({ currentPrice: 1000, investigatedPrice: 1000, savingsPercentage: 10 });
+      const c = makeInput({ currentPrice: 2000, investigatedPrice: 1000, savingsPercentage: 10 });
+      const d = makeInput({
+        currentPrice: 1000,
+        investigatedPrice: 1000,
+        savingsPercentage: 10,
+        userStoriesText: '別の体験談',
+      });
+      const e = makeInput({ score: 95 });
       expect(calculateScoreAuditHash(a)).toBe(calculateScoreAuditHash(b));
       expect(calculateScoreAuditHash(a)).not.toBe(calculateScoreAuditHash(c));
+      expect(calculateScoreAuditHash(a)).not.toBe(calculateScoreAuditHash(d));
+      expect(calculateScoreAuditHash(a)).not.toBe(calculateScoreAuditHash(e));
     });
   });
 
@@ -97,13 +106,17 @@ describe('ScoreAnomalyAuditor', () => {
   });
 
   describe('isScoreAnomaly', () => {
+    it('returns null when answer is missing', () => {
+      expect(isScoreAnomaly(undefined)).toBeNull();
+    });
+
     it('detects non-appropriate choices above confidence threshold', () => {
       expect(
         isScoreAnomaly({
           choice: 'overrated',
           confidence: 0.72,
           probabilities: { appropriate: 0.18, overrated: 0.72 },
-        }).isAnomaly,
+        })?.isAnomaly,
       ).toBe(true);
 
       expect(
@@ -111,7 +124,7 @@ describe('ScoreAnomalyAuditor', () => {
           choice: 'appropriate',
           confidence: 0.85,
           probabilities: { appropriate: 0.85, overrated: 0.1 },
-        }).isAnomaly,
+        })?.isAnomaly,
       ).toBe(false);
     });
 
@@ -121,7 +134,7 @@ describe('ScoreAnomalyAuditor', () => {
         confidence: 0.42,
         probabilities: { appropriate: 0.42, overrated: 0.35, rationale_mismatch: 0.23 },
       });
-      expect(res.isAnomaly).toBe(true);
+      expect(res?.isAnomaly).toBe(true);
     });
   });
 
@@ -230,10 +243,52 @@ describe('ScoreAnomalyAuditor', () => {
       });
 
       expect(result.abortedByApiError).toBe(true);
-      expect(result.apiCallsMade).toBe(1);
+      expect(result.apiCallsMade).toBe(2);
       expect(result.findings).toHaveLength(1);
       expect(result.findings[0]?.asin).toBe('B000FAIL01');
       expect(auditCache.get('B000FAIL01')?.choice).toBe('overrated');
+    });
+
+    it('re-emits uncompleted cached anomalies without re-calling API, and skips missing answer keys', async () => {
+      const cachePath = path.join(tempDir, 'score-audit-cache.json');
+      const auditCache = new ScoreAuditCache(cachePath);
+      const now = new Date('2026-12-06T00:00:00Z');
+
+      const pendingAnomaly = makeInput({ asin: 'B000PEND01', score: 97 });
+      auditCache.set(pendingAnomaly.asin, {
+        inputHash: calculateScoreAuditHash(pendingAnomaly),
+        choice: 'overrated',
+        confidence: 0.89,
+        appropriateProb: 0.05,
+        isAnomaly: true,
+        auditedAt: '2026-12-05T00:00:00Z',
+      });
+
+      const missingKeyItem = makeInput({ asin: 'B000MISS01', score: 96 });
+
+      const decideMock = jest.fn<Promise<DecisionResponse>, [DecisionRequest]>().mockResolvedValue({
+        answers: {},
+      });
+
+      const auditor = new ScoreAnomalyAuditor({
+        decisionClient: { decide: decideMock },
+        auditCache,
+      });
+
+      const result = await auditor.auditCandidates([pendingAnomaly, missingKeyItem], {
+        maxFindings: 3,
+        maxApiCalls: 5,
+        delayMs: 0,
+        now,
+      });
+
+      expect(result.reusedAnomalyFromCache).toBe(1);
+      expect(result.apiCallsMade).toBe(1);
+      expect(result.missingAnswerAsins).toEqual(['B000MISS01']);
+      expect(result.findings).toHaveLength(1);
+      expect(result.findings[0]?.asin).toBe('B000PEND01');
+      expect(result.findings[0]?.fromCache).toBe(true);
+      expect(auditCache.get('B000MISS01')).toBeUndefined();
     });
 
     it('respects maxApiCalls limit', async () => {

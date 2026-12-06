@@ -50,7 +50,8 @@ async function findAndOutputAnomalyAsins(maxProducts: number, dryRun: boolean): 
   );
 
   const inputs = ScoreAnomalyAuditor.loadInputsFromDisk();
-  const decisionClient = !dryRun && apiKey ? new GeminiDecisionClient({ apiKey }) : undefined;
+  // 呼び出し回数上限と待機間隔をScoreAnomalyAuditor側で一元管理するためmaxRetries: 0を指定
+  const decisionClient = !dryRun && apiKey ? new GeminiDecisionClient({ apiKey, maxRetries: 0 }) : undefined;
   const auditor = new ScoreAnomalyAuditor(decisionClient ? { decisionClient } : {});
 
   const result = await auditor.auditCandidates(inputs, {
@@ -63,7 +64,7 @@ async function findAndOutputAnomalyAsins(maxProducts: number, dryRun: boolean): 
   });
 
   logger.info(
-    `Audit summary: scanned=${result.totalScanned}, preFiltered=${result.preFilteredCount}, skippedCooldown=${result.skippedByCooldown}, skippedCache=${result.skippedByCache}, apiCalls=${result.apiCallsMade}, findings=${result.findings.length}`,
+    `Audit summary: scanned=${result.totalScanned}, preFiltered=${result.preFilteredCount}, skippedCooldown=${result.skippedByCooldown}, skippedCache=${result.skippedByCache}, reusedAnomaly=${result.reusedAnomalyFromCache}, apiCalls=${result.apiCallsMade}, missingAnswers=${result.missingAnswerAsins.length}, findings=${result.findings.length}`,
   );
 
   if (dryRun) {
