@@ -1,0 +1,141 @@
+name: Score Anomaly Investigation
+
+on:
+  schedule:
+    # 毎日 04:23 JST (= 19:23 UTC) に実行し、最大3件のスコア異常商品を再調査
+    - cron: '23 19 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  find-anomaly-products:
+    name: Find Score Anomaly Products
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    outputs:
+      asins: ${{ steps.find.outputs.asins }}
+      products-found: ${{ steps.find.outputs.products-found }}
+
+    steps:
+    - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      with:
+        persist-credentials: false
+
+    - name: Install pnpm
+      uses: pnpm/action-setup@73e46992e05b19abd31f2f3c20e0e7370d762115 # v6.1.1
+
+    - name: Use Node.js
+      uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+      with:
+        node-version: '22'
+        cache: 'pnpm'
+
+    - name: Install dependencies
+      run: pnpm install --frozen-lockfile --ignore-scripts
+
+    - name: Build project
+      run: pnpm run build
+
+    - name: Restore score audit cache
+      uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+      with:
+        path: data/score-audit-cache.json
+        key: score-audit-cache-${{ github.run_id }}
+        restore-keys: |
+          score-audit-cache-
+
+    - name: Find score anomaly candidates with Gemini Decision 1
+      id: find
+      env:
+        GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        MAX_INVESTIGATION_PRODUCTS: '3'
+        SCORE_AUDIT_MAX_API_CALLS: '15'
+        SCORE_AUDIT_DELAY_MS: '4500'
+        SCORE_AUDIT_COOLDOWN_DAYS: '30'
+        SCORE_AUDIT_CACHE_TTL_DAYS: '60'
+      run: pnpm run investigate:score-anomaly
+
+  product-search:
+    name: Fetch Latest Product Data & Generate Prompts
+    needs: find-anomaly-products
+    if: needs.find-anomaly-products.outputs.products-found == 'true'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    outputs:
+      has-prompts: ${{ steps.prompts.outputs.has-prompts }}
+
+    steps:
+    - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      with:
+        persist-credentials: false
+
+    - name: Install pnpm
+      uses: pnpm/action-setup@73e46992e05b19abd31f2f3c20e0e7370d762115 # v6.1.1
+
+    - name: Use Node.js
+      uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+      with:
+        node-version: '22'
+        cache: 'pnpm'
+
+    - name: Install dependencies
+      run: pnpm install --frozen-lockfile --ignore-scripts
+
+    - name: Build project
+      run: pnpm run build
+
+    - name: Run product search
+      id: search
+      env:
+        AMAZON_CREATORS_APPLICATION_ID: ${{ secrets.AMAZON_CREATORS_APPLICATION_ID }}
+        AMAZON_CREATORS_CREDENTIAL_ID: ${{ secrets.AMAZON_CREATORS_CREDENTIAL_ID }}
+        AMAZON_CREATORS_CREDENTIAL_SECRET: ${{ secrets.AMAZON_CREATORS_CREDENTIAL_SECRET }}
+        AMAZON_PARTNER_TAG: ${{ secrets.AMAZON_PARTNER_TAG }}
+        INPUT_ASINS: ${{ needs.find-anomaly-products.outputs.asins }}
+      run: pnpm run search:products
+
+    - name: Generate investigation prompts
+      id: prompts
+      if: steps.search.outputs.products-found == 'true'
+      env:
+        MAX_INVESTIGATION_PRODUCTS: '3'
+      run: pnpm run investigate:score-anomaly -- --investigate
+
+    - name: Upload investigation prompts
+      if: steps.prompts.outputs.has-prompts == 'true'
+      uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+      with:
+        name: score-anomaly-prompts
+        path: data/prompts/
+        retention-days: 7
+
+  agy-investigation:
+    name: Antigravity Investigation
+    needs: product-search
+    if: needs.product-search.outputs.has-prompts == 'true'
+    runs-on: [self-hosted, e2-micro, agy]
+    permissions:
+      contents: read
+
+    steps:
+    - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      with:
+        persist-credentials: false
+
+    - name: Download investigation prompts
+      uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+      with:
+        name: score-anomaly-prompts
+        path: data/prompts/
+
+    - name: Run Antigravity CLI investigation
+      env:
+        AMAZON_CREATORS_APPLICATION_ID: ${{ secrets.AMAZON_CREATORS_APPLICATION_ID }}
+        AMAZON_CREATORS_CREDENTIAL_ID: ${{ secrets.AMAZON_CREATORS_CREDENTIAL_ID }}
+        AMAZON_CREATORS_CREDENTIAL_SECRET: ${{ secrets.AMAZON_CREATORS_CREDENTIAL_SECRET }}
+        AMAZON_PARTNER_TAG: ${{ secrets.AMAZON_PARTNER_TAG }}
+      run: bash .github/workflows/scripts/investigate-products.sh
