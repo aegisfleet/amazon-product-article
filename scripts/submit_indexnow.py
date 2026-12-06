@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
 """Submit recently added, updated, or deleted article URLs to IndexNow in a batch.
 
-Collects net file changes from git history over the specified lookback window,
-maps them to canonical production URLs on www.amazon-hikaku.com, and submits
-them in chunks of up to 10,000 URLs to https://api.indexnow.org/indexnow.
+Collects net file changes on the mainline (--first-parent) over the specified
+lookback window, maps them to canonical production URLs on www.amazon-hikaku.com,
+and submits them in chunks of up to 10,000 URLs to https://api.indexnow.org/indexnow.
 """
 
 from __future__ import annotations
@@ -17,11 +17,14 @@ import urllib.error
 import urllib.request
 from pathlib import Path
 
-DEFAULT_HOST = "www.amazon-hikaku.com"
-DEFAULT_ENDPOINT = "https://api.indexnow.org/indexnow"
+SITE_HOST = "www.amazon-hikaku.com"
+INDEXNOW_ENDPOINT = "https://api.indexnow.org/indexnow"
+REPO_ROOT = Path(__file__).resolve().parent.parent
+INDEXNOW_KEY_FILE = REPO_ROOT / "static" / "630aceef63889f76a0b78adea8c8c1a1.txt"
 MAX_URLS_PER_BATCH = 10_000
 INVESTIGATION_RE = re.compile(r"^data/investigations/([A-Za-z0-9]{10})\.json$")
 RECOMMENDATIONS_PATH = "data/recommendations/today.json"
+TARGET_PATHS = ("data/investigations", RECOMMENDATIONS_PATH)
 
 
 def parse_changed_paths(git_output: str) -> list[str]:
@@ -43,7 +46,7 @@ def parse_changed_paths(git_output: str) -> list[str]:
     return paths
 
 
-def paths_to_urls(paths: list[str], host: str = DEFAULT_HOST) -> list[str]:
+def paths_to_urls(paths: list[str], host: str = SITE_HOST) -> list[str]:
     """Map changed repository file paths to canonical site URLs (deduplicated & sorted)."""
     base = f"https://{host}"
     urls: set[str] = set()
@@ -60,22 +63,37 @@ def paths_to_urls(paths: list[str], host: str = DEFAULT_HOST) -> list[str]:
     return sorted(urls)
 
 
+def _is_shallow_repository(cwd: str | None) -> bool:
+    res = subprocess.run(
+        ["git", "rev-parse", "--is-shallow-repository"],
+        cwd=cwd,
+        check=True,
+        capture_output=True,
+        text=True,
+    )
+    return res.stdout.strip().lower() == "true"
+
+
 def collect_changed_paths(hours: int, repo_dir: Path | None = None) -> list[str]:
-    """Collect net file changes within the last `hours` hours safely (ignoring shallow grafts)."""
+    """Collect net mainline file changes within the last `hours` hours.
+
+    Uses `--first-parent` so branch commits authored earlier but merged within the
+    lookback window are included. Raises RuntimeError if a shallow clone does not
+    contain a base commit older than `hours` hours.
+    """
     cwd = str(repo_dir) if repo_dir else None
     base_res = subprocess.run(
-        ["git", "rev-list", "-n", "1", f"--before={hours} hours ago", "HEAD"],
+        ["git", "rev-list", "--first-parent", "-n", "1", f"--before={hours} hours ago", "HEAD"],
         cwd=cwd,
         check=True,
         capture_output=True,
         text=True,
     )
     base_sha = base_res.stdout.strip()
-    target_paths = ["data/investigations", RECOMMENDATIONS_PATH]
 
     if base_sha:
         diff_res = subprocess.run(
-            ["git", "diff", "--name-status", f"{base_sha}..HEAD", "--", *target_paths],
+            ["git", "diff", "--name-status", f"{base_sha}..HEAD", "--", *TARGET_PATHS],
             cwd=cwd,
             check=True,
             capture_output=True,
@@ -83,27 +101,32 @@ def collect_changed_paths(hours: int, repo_dir: Path | None = None) -> list[str]
         )
         return parse_changed_paths(diff_res.stdout)
 
-    # Fallback when history is shallower than `hours`: exclude 0-parent shallow boundary commits.
-    log_res = subprocess.run(
-        [
-            "git",
-            "log",
-            "--min-parents=1",
-            f"--since={hours} hours ago",
-            "--name-status",
-            "--pretty=format:",
-            "--",
-            *target_paths,
-        ],
+    if _is_shallow_repository(cwd):
+        raise RuntimeError(
+            f"Shallow repository does not contain a mainline commit older than {hours} hours; "
+            "fetch full history (fetch-depth: 0) to avoid silently missing changed URLs."
+        )
+
+    # Full repository whose entire history is newer than `hours`: diff from empty tree.
+    empty_tree_res = subprocess.run(
+        ["git", "hash-object", "-t", "tree", "/dev/null"],
         cwd=cwd,
         check=True,
         capture_output=True,
         text=True,
     )
-    return parse_changed_paths(log_res.stdout)
+    empty_tree = empty_tree_res.stdout.strip()
+    diff_res = subprocess.run(
+        ["git", "diff", "--name-status", f"{empty_tree}..HEAD", "--", *TARGET_PATHS],
+        cwd=cwd,
+        check=True,
+        capture_output=True,
+        text=True,
+    )
+    return parse_changed_paths(diff_res.stdout)
 
 
-def load_key(key_file: Path) -> str:
+def load_key(key_file: Path = INDEXNOW_KEY_FILE) -> str:
     """Read and validate the IndexNow key from its verification text file."""
     key = key_file.read_text(encoding="utf-8").strip()
     if not re.fullmatch(r"[A-Za-z0-9-]{8,128}", key):
@@ -115,24 +138,22 @@ def load_key(key_file: Path) -> str:
 
 def submit_batch(
     urls: list[str],
-    host: str,
     key: str,
-    endpoint: str = DEFAULT_ENDPOINT,
     timeout: int = 30,
 ) -> tuple[int, str, str | None]:
-    """POST a single batch of URLs to the IndexNow API.
+    """POST a single batch of URLs to the official IndexNow API.
 
     Returns (status_code, response_body, retry_after_header).
     """
     payload = {
-        "host": host,
+        "host": SITE_HOST,
         "key": key,
-        "keyLocation": f"https://{host}/{key}.txt",
+        "keyLocation": f"https://{SITE_HOST}/{key}.txt",
         "urlList": urls,
     }
     data = json.dumps(payload).encode("utf-8")
     req = urllib.request.Request(
-        endpoint,
+        INDEXNOW_ENDPOINT,
         data=data,
         method="POST",
         headers={
@@ -151,9 +172,6 @@ def submit_batch(
 def build_parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(description="Submit recently changed article URLs to IndexNow.")
     parser.add_argument("--hours", type=int, default=13, help="Lookback window in hours (default: 13)")
-    parser.add_argument("--host", default=DEFAULT_HOST, help=f"Site host (default: {DEFAULT_HOST})")
-    parser.add_argument("--key-file", type=Path, required=True, help="Path to static/<key>.txt")
-    parser.add_argument("--endpoint", default=DEFAULT_ENDPOINT, help=f"IndexNow endpoint (default: {DEFAULT_ENDPOINT})")
     parser.add_argument("--dry-run", action="store_true", help="Print URLs without sending HTTP requests")
     return parser
 
@@ -164,9 +182,9 @@ def main(argv: list[str] | None = None) -> int:
         print("Error: --hours must be a positive integer", file=sys.stderr)
         return 2
 
-    key = load_key(args.key_file)
+    key = load_key()
     changed_paths = collect_changed_paths(args.hours)
-    urls = paths_to_urls(changed_paths, host=args.host)
+    urls = paths_to_urls(changed_paths)
 
     if not urls:
         print(f"No changed URLs found in the last {args.hours} hours; skipping IndexNow submission.")
@@ -182,17 +200,15 @@ def main(argv: list[str] | None = None) -> int:
 
     for offset in range(0, len(urls), MAX_URLS_PER_BATCH):
         batch = urls[offset : offset + MAX_URLS_PER_BATCH]
-        status, body, retry_after = submit_batch(
-            urls=batch,
-            host=args.host,
-            key=key,
-            endpoint=args.endpoint,
-        )
+        status, body, retry_after = submit_batch(urls=batch, key=key)
         print(f"IndexNow batch ({len(batch)} URLs): HTTP {status}")
         if status in (200, 202):
             continue
         if status == 429:
-            msg = f"IndexNow rate limited (HTTP 429). Retry-After={retry_after or 'unspecified'}. Skipping without failing."
+            msg = (
+                f"IndexNow rate limited (HTTP 429). "
+                f"Retry-After={retry_after or 'unspecified'}. Skipping without failing."
+            )
             print(f"::warning::{msg}")
             return 0
         print(f"::error::IndexNow submission failed (HTTP {status}): {body[:500]}", file=sys.stderr)

@@ -34,17 +34,14 @@ jobs:
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
-          fetch-depth: 500
+          fetch-depth: 0
 
       - name: Submit recently changed URLs to IndexNow
         env:
           INPUT_HOURS: ${{ github.event.inputs.hours || '13' }}
           INPUT_DRY_RUN: ${{ github.event.inputs.dry_run || 'false' }}
         run: |
-          args=(
-            --hours "${INPUT_HOURS}"
-            --key-file "static/630aceef63889f76a0b78adea8c8c1a1.txt"
-          )
+          args=(--hours "${INPUT_HOURS}")
           if [ "${INPUT_DRY_RUN}" = "true" ]; then
             args+=(--dry-run)
           fi
