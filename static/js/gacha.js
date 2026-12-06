@@ -1,6 +1,6 @@
 /**
  * gacha.js
- * Amazon商品ドパガキガチャ (/gacha/)
+ * Amazon商品ガチャ (/gacha/)
  *
  * - products-summary.json + deals/index.json を読み込み、完全静的でガチャを実行
  * - レアリティ: UR(90+ & セール) / SSR(90+) / SR(80-89) / R(51-79) / CURSED(50以下・迷品地雷)
@@ -513,7 +513,11 @@
 
         const title = document.createElement('h3');
         title.className = 'gacha-card-title';
-        title.textContent = String(item.title || asinUpper);
+        const detailLink = document.createElement('a');
+        detailLink.className = 'gacha-card-main-link';
+        detailLink.href = `/${encodeURIComponent(asinLower)}/`;
+        detailLink.textContent = String(item.title || asinUpper);
+        title.appendChild(detailLink);
         body.appendChild(title);
 
         const priceRow = document.createElement('div');
@@ -532,13 +536,8 @@
         const actions = document.createElement('div');
         actions.className = 'gacha-card-actions';
 
-        const detailLink = document.createElement('a');
-        detailLink.className = 'gacha-card-link gacha-card-link-detail';
-        detailLink.href = `/${encodeURIComponent(asinLower)}/`;
-        detailLink.textContent = '詳細レポート';
-
         const amazonLink = document.createElement('a');
-        amazonLink.className = 'gacha-card-link gacha-card-link-amazon';
+        amazonLink.className = 'btn-amazon-small gacha-card-amazon';
         amazonLink.href = `https://www.amazon.co.jp/dp/${encodeURIComponent(asinUpper)}?tag=${AFFILIATE_TAG}`;
         amazonLink.target = '_blank';
         amazonLink.rel = 'noopener noreferrer';
@@ -550,9 +549,14 @@
         amazonLink.setAttribute('data-category', String(item.category || ''));
         amazonLink.setAttribute('data-price', priceNum > 0 ? String(priceNum) : '');
         amazonLink.setAttribute('data-score', String(item.score ?? ''));
-        amazonLink.textContent = 'Amazonで見る';
+        amazonLink.setAttribute('aria-label', `${String(item.title || asinUpper)}をAmazonで見る`);
+        const cartIcon = document.createElement('span');
+        cartIcon.className = 'material-symbols-outlined icon-cart';
+        cartIcon.setAttribute('aria-hidden', 'true');
+        cartIcon.textContent = 'shopping_cart';
+        amazonLink.appendChild(cartIcon);
+        amazonLink.appendChild(document.createTextNode(' Amazonで見る'));
 
-        actions.appendChild(detailLink);
         actions.appendChild(amazonLink);
         body.appendChild(actions);
         card.appendChild(body);
