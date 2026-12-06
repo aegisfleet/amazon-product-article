@@ -1,4 +1,38 @@
-const gacha = require('../../../static/js/gacha.js');
+import { createRequire } from 'node:module';
+
+interface GachaItem {
+  asin: string;
+  title: string;
+  category?: string;
+  price: number;
+  score: number;
+}
+
+type Rarity = 'UR' | 'SSR' | 'SR' | 'R' | 'CURSED';
+
+interface GachaDrawResult {
+  item: GachaItem;
+  rarity: Rarity;
+  promoted?: boolean;
+}
+
+interface GachaApi {
+  classifyRarity: (item: Partial<GachaItem>, dealAsins: Set<string>) => Rarity;
+  filterPool: (items: GachaItem[], dealAsins: Set<string>, filters: { budget?: string; mode?: string }) => GachaItem[];
+  drawGacha: (
+    pool: GachaItem[],
+    dealAsins: Set<string>,
+    count: number,
+    options?: { mode?: string; rng?: () => number },
+  ) => GachaDrawResult[];
+  buildShareText: (results: Array<{ item: Partial<GachaItem>; rarity: Rarity }>, modeLabel?: string) => string;
+  getTapeTier: (entry: { rarity: Rarity; promoted?: boolean }) => Rarity;
+  orderForReveal: <T extends { item: Partial<GachaItem>; rarity: Rarity }>(results: T[]) => T[];
+  computePeelProgress: (startProgress: number, startX: number, currentX: number, width: number) => number;
+}
+
+const nodeRequire = createRequire(__filename);
+const gacha = nodeRequire('../../../static/js/gacha.js') as GachaApi;
 
 describe('gacha.js', () => {
   const sampleItems = [
@@ -18,11 +52,11 @@ describe('gacha.js', () => {
   const dealAsins = new Set(['B0UR000001']);
 
   test('classifyRarity maps score and deal status accurately', () => {
-    expect(gacha.classifyRarity(sampleItems[0], dealAsins)).toBe('UR');
-    expect(gacha.classifyRarity(sampleItems[1], dealAsins)).toBe('SSR');
-    expect(gacha.classifyRarity(sampleItems[2], dealAsins)).toBe('SR');
-    expect(gacha.classifyRarity(sampleItems[3], dealAsins)).toBe('R');
-    expect(gacha.classifyRarity(sampleItems[6], dealAsins)).toBe('CURSED');
+    expect(gacha.classifyRarity(sampleItems[0]!, dealAsins)).toBe('UR');
+    expect(gacha.classifyRarity(sampleItems[1]!, dealAsins)).toBe('SSR');
+    expect(gacha.classifyRarity(sampleItems[2]!, dealAsins)).toBe('SR');
+    expect(gacha.classifyRarity(sampleItems[3]!, dealAsins)).toBe('R');
+    expect(gacha.classifyRarity(sampleItems[6]!, dealAsins)).toBe('CURSED');
   });
 
   test('filterPool applies budget and mode filters', () => {
@@ -51,8 +85,8 @@ describe('gacha.js', () => {
   test('buildShareText formats summary counts, total price, and highlight', () => {
     const text = gacha.buildShareText(
       [
-        { item: sampleItems[0], rarity: 'UR' },
-        { item: sampleItems[6], rarity: 'CURSED' },
+        { item: sampleItems[0]!, rarity: 'UR' },
+        { item: sampleItems[6]!, rarity: 'CURSED' },
       ],
       '闇鍋・¥3,000以下',
     );
@@ -61,5 +95,44 @@ describe('gacha.js', () => {
     expect(text).toContain('神セールイヤホン');
     expect(text).toContain('#Amazon商品ガチャ');
     expect(text).toContain('https://www.amazon-hikaku.com/gacha/');
+  });
+
+  test('getTapeTier disguises promoted UR/SSR boxes with a lower-tier tape color', () => {
+    expect(gacha.getTapeTier({ rarity: 'UR', promoted: true })).toBe('SR');
+    expect(gacha.getTapeTier({ rarity: 'SSR', promoted: true })).toBe('R');
+    expect(gacha.getTapeTier({ rarity: 'UR', promoted: false })).toBe('UR');
+    expect(gacha.getTapeTier({ rarity: 'CURSED', promoted: false })).toBe('CURSED');
+    expect(gacha.getTapeTier({ rarity: 'SR', promoted: true })).toBe('SR');
+  });
+
+  test('orderForReveal moves the best box to the end and keeps the rest in draw order', () => {
+    const entries: Array<{ item: Partial<GachaItem>; rarity: Rarity }> = [
+      { item: sampleItems[3]!, rarity: 'R' },
+      { item: sampleItems[1]!, rarity: 'SSR' },
+      { item: sampleItems[6]!, rarity: 'CURSED' },
+      { item: sampleItems[0]!, rarity: 'UR' },
+      { item: sampleItems[2]!, rarity: 'SR' },
+    ];
+    const ordered = gacha.orderForReveal(entries);
+    expect(ordered.map((e: { rarity: string }) => e.rarity)).toEqual(['R', 'SSR', 'CURSED', 'SR', 'UR']);
+    expect(entries[3]?.rarity).toBe('UR'); // 元配列は破壊しない
+    expect(gacha.orderForReveal([])).toEqual([]);
+  });
+
+  test('orderForReveal breaks rarity ties by higher score', () => {
+    const ordered = gacha.orderForReveal([
+      { item: { asin: 'A', score: 92 }, rarity: 'SSR' },
+      { item: { asin: 'B', score: 97 }, rarity: 'SSR' },
+      { item: { asin: 'C', score: 70 }, rarity: 'R' },
+    ]);
+    expect(ordered.map((e: { item: { asin: string } }) => e.item.asin)).toEqual(['A', 'C', 'B']);
+  });
+
+  test('computePeelProgress only peels forward and clamps to 0..1', () => {
+    expect(gacha.computePeelProgress(0, 100, 100, 200)).toBe(0);
+    expect(gacha.computePeelProgress(0, 100, 200, 200)).toBeCloseTo(0.575);
+    expect(gacha.computePeelProgress(0.3, 100, 20, 200)).toBe(0.3); // 左方向には戻らない
+    expect(gacha.computePeelProgress(0.5, 0, 1000, 200)).toBe(1);
+    expect(gacha.computePeelProgress(0.4, 0, 50, 0)).toBe(0.4); // 幅0は現状維持
   });
 });

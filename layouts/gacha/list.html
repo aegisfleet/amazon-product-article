@@ -10,7 +10,7 @@
         </div>
         <h1>Amazon商品ドパガキガチャ</h1>
         <p class="gacha-hero-sub">
-            独自採点スコア付きの数千商品から運試し！<br>
+            独自採点スコア付きの数千商品から運試し！ 届いた段ボールの<strong>ガムテープをベリッと剥がして開封</strong>しよう。<br>
             90点超え×セール中の <strong>🌈UR神引き</strong> から、50点以下の <strong>💀地雷迷品</strong> まで全部入り。
         </p>
 
@@ -66,6 +66,7 @@
             <span>✨SR: 80〜89点</span>
             <span>🔹R: 51〜79点</span>
             <span>💀地雷: 50点以下</span>
+            <span class="gacha-legend-tape">📦 ガムテープの色＝レア度のヒント（剥がす途中で色が変わることも…!?）</span>
         </div>
     </section>
 
@@ -93,11 +94,44 @@
     </div>
 </div>
 
-<div id="gacha-stage-overlay" class="gacha-stage-overlay" hidden role="dialog" aria-modal="true" aria-label="ガチャ演出">
-    <div id="gacha-orb" class="gacha-orb" aria-hidden="true"></div>
-    <div id="gacha-cutin-banner" class="gacha-cutin-banner">🎰 抽選中…</div>
-    <div id="gacha-cutin-sub" class="gacha-cutin-sub">運命の商品を引き寄せています</div>
-    <button type="button" id="gacha-skip-overlay-btn" class="gacha-skip-btn">スキップ ≫</button>
+<div id="gacha-stage-overlay" class="gacha-stage-overlay" hidden role="dialog" aria-modal="true" aria-label="段ボール開封ガチャ演出">
+    <div class="gacha-stage-topbar">
+        <ol id="gacha-stage-queue" class="gacha-stage-queue" aria-label="開封待ちの箱"></ol>
+        <button type="button" id="gacha-skip-overlay-btn" class="gacha-skip-btn">全部開ける ≫</button>
+    </div>
+    <div id="gacha-cutin-banner" class="gacha-cutin-banner">📦 お届け物です!</div>
+    <div id="gacha-cutin-sub" class="gacha-cutin-sub">ガムテープを ➜ 方向にスワイプして剥がそう</div>
+
+    <div id="gacha-unbox-stage" class="gacha-unbox-stage" data-tier="R" data-phase="idle">
+        <div class="gacha-box">
+            <div class="gacha-beams" aria-hidden="true"></div>
+            <div class="gacha-box-inside" aria-hidden="true"></div>
+            <div class="gacha-box-flap gacha-box-flap-back" aria-hidden="true"></div>
+            <div class="gacha-pop-item" aria-hidden="true">
+                <img id="gacha-pop-img" class="gacha-pop-img" alt="" decoding="async">
+            </div>
+            <div class="gacha-smoke" aria-hidden="true"><span></span><span></span><span></span></div>
+            <div class="gacha-box-front" aria-hidden="true">
+                <span class="gacha-box-label">徹底比較便<small>AMAZON-HIKAKU.COM</small></span>
+                <span class="gacha-box-sticker">取扱注意<br>精密機器</span>
+                <span class="gacha-box-arrows">⇧⇧</span>
+            </div>
+            <div class="gacha-box-flap gacha-box-flap-front" aria-hidden="true"></div>
+            <div class="gacha-box-seam-glow" aria-hidden="true"></div>
+            <button type="button" id="gacha-tape" class="gacha-tape" aria-label="ガムテープを剥がして箱を開ける">
+                <span class="gacha-tape-strip"><span id="gacha-tape-print" class="gacha-tape-print">徹底比較便 ✦ 徹底比較便 ✦ 徹底比較便 ✦ 徹底比較便</span></span>
+                <span class="gacha-tape-curl"></span>
+                <span class="gacha-tape-hint" aria-hidden="true">ベリッと剥がす ➜</span>
+            </button>
+        </div>
+    </div>
+
+    <div id="gacha-reveal-info" class="gacha-reveal-info" hidden>
+        <div id="gacha-reveal-rarity" class="gacha-reveal-rarity"></div>
+        <div id="gacha-reveal-title" class="gacha-reveal-title"></div>
+        <div id="gacha-reveal-meta" class="gacha-reveal-meta"></div>
+        <button type="button" id="gacha-next-btn" class="gacha-next-btn">次の箱へ ▶</button>
+    </div>
 </div>
 
 <script src="{{ `js/gacha.js` | relURL }}" defer></script>

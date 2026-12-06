@@ -18,15 +18,21 @@
     };
 
     const RARITY_META = {
-        UR: { label: 'UR 神引き', badge: '🌈 UR', banner: '🌈 UR 神引き確定!!', sub: 'スコア90点超え × 開催中セール!!' },
-        SSR: { label: 'SSR 大当たり', badge: '👑 SSR', banner: '👑 SSR 大当たり!!', sub: '独自スコア90点以上の殿堂入り級!' },
-        SR: { label: 'SR 優良', badge: '✨ SR', banner: '✨ SR ゲット!', sub: 'スコア80点以上の堅実モデル' },
-        R: { label: 'R 標準', badge: '🔹 R', banner: '🔹 R 排出', sub: '用途が合えばアリな定番帯' },
-        CURSED: { label: '💀 地雷迷品', badge: '💀 迷品', banner: '⚠️ 警告：迷品館行き!!', sub: 'スコア50点以下の地雷枠を引いてしまった…' },
+        UR: { label: 'UR 神引き', badge: '🌈 UR', banner: '🌈 UR 神引き確定!!', sub: 'スコア90点超え × 開催中セール!!', teaser: '虹色のテープ!?!? 継ぎ目から光が漏れている!!' },
+        SSR: { label: 'SSR 大当たり', badge: '👑 SSR', banner: '👑 SSR 大当たり!!', sub: '独自スコア90点以上の殿堂入り級!', teaser: '金色のテープ!! 箱がガタガタ揺れている…!' },
+        SR: { label: 'SR 優良', badge: '✨ SR', banner: '✨ SR ゲット!', sub: 'スコア80点以上の堅実モデル', teaser: '紫のテープ…! 中身に期待してよさそう' },
+        R: { label: 'R 標準', badge: '🔹 R', banner: '🔹 R 排出', sub: '用途が合えばアリな定番帯', teaser: 'ガムテープを ➜ 方向にスワイプして剥がそう' },
+        CURSED: { label: '💀 地雷迷品', badge: '💀 迷品', banner: '⚠️ 警告：迷品館行き!!', sub: 'スコア50点以下の地雷枠を引いてしまった…', teaser: '⚠ ボロボロの箱…なんだか嫌な予感がする' },
     };
 
     const STORAGE_KEY = 'apa_gacha_stats_v1';
     const AFFILIATE_TAG = 'aegis-22';
+    /** テープをこの割合まで剥がした時点で昇格演出（テープ色変化）を発生させる */
+    const PROMOTE_AT = 0.45;
+    /** ドラッグを離した際、この割合以上剥がれていれば残りを自動で剥がし切る */
+    const AUTO_COMPLETE_AT = 0.6;
+    const TAPE_PRINT_NORMAL = '徹底比較便 ✦ 徹底比較便 ✦ 徹底比較便 ✦ 徹底比較便';
+    const TAPE_PRINT_CURSED = '⚠ 取扱注意 ⚠ 迷品在中 ⚠ 返品不可 ⚠';
 
     /**
      * 商品の独自スコアとセール有無からレアリティを判定する。
@@ -159,6 +165,59 @@
     }
 
     /**
+     * 段ボールに貼られたガムテープの色（剥がす前に見えるレア度のヒント）を決める。
+     * 昇格対象は低いティアの色で偶装し、剥がす途中で本来の色に変化させる。
+     * @param {{ rarity: string, promoted?: boolean }} entry
+     * @returns {'UR' | 'SSR' | 'SR' | 'R' | 'CURSED'}
+     */
+    function getTapeTier(entry) {
+        const rarity = entry?.rarity || 'R';
+        if (!entry?.promoted) return rarity;
+        if (rarity === 'UR') return 'SR';
+        if (rarity === 'SSR') return 'R';
+        return rarity;
+    }
+
+    /**
+     * 開封順を決める。最高レア（同レアなら高スコア）の箱を最後に回し、他は抽選順を維持する。
+     * @template {{ item: object, rarity: string }} T
+     * @param {Array<T>} results
+     * @returns {Array<T>}
+     */
+    function orderForReveal(results) {
+        if (!Array.isArray(results) || results.length <= 1) return (results || []).slice();
+        let topIdx = 0;
+        for (let i = 1; i < results.length; i++) {
+            const cur = RARITY_ORDER[results[i].rarity] || 0;
+            const top = RARITY_ORDER[results[topIdx].rarity] || 0;
+            const curScore = Number(results[i].item?.score || 0);
+            const topScore = Number(results[topIdx].item?.score || 0);
+            if (cur > top || (cur === top && curScore > topScore)) topIdx = i;
+        }
+        const ordered = results.slice();
+        const top = ordered.splice(topIdx, 1)[0];
+        ordered.push(top);
+        return ordered;
+    }
+
+    /**
+     * ドラッグ量からガムテープの剥がれ具合（0〜1）を算出する。
+     * 右方向への移動のみを加算し、一度剥がした部分は戻らない（単調増加）。
+     * @param {number} startProgress ドラッグ開始時点の剥がれ具合
+     * @param {number} startX ドラッグ開始時のX座標
+     * @param {number} currentX 現在のX座標
+     * @param {number} width テープの幅（px）
+     * @returns {number}
+     */
+    function computePeelProgress(startProgress, startX, currentX, width) {
+        const base = Math.min(1, Math.max(0, Number(startProgress) || 0));
+        if (!(width > 0)) return base;
+        const delta = ((Number(currentX) || 0) - (Number(startX) || 0)) / width;
+        // 指の移動量より少し多めに剥がして、スマホの狭い画面でも剥がし切りやすくする
+        return Math.min(1, Math.max(base, base + delta * 1.15));
+    }
+
+    /**
      * 排出結果からX/Threads投稿用のシェアテキストを生成する。
      * @param {Array<{ item: object, rarity: string }>} results
      * @param {string} [modeLabel]
@@ -223,6 +282,40 @@
             return ctx;
         }
 
+        let noiseBuffer = null;
+
+        function getNoiseBuffer(ac) {
+            if (noiseBuffer) return noiseBuffer;
+            const length = Math.floor(ac.sampleRate * 0.6);
+            noiseBuffer = ac.createBuffer(1, length, ac.sampleRate);
+            const data = noiseBuffer.getChannelData(0);
+            for (let i = 0; i < length; i++) {
+                data[i] = Math.random() * 2 - 1;
+            }
+            return noiseBuffer;
+        }
+
+        /** バンドパスしたホワイトノイズで「ベリッ」というテープ音を合成する */
+        function playNoise(duration, freq, gainVal, startOffset) {
+            const ac = ensureContext();
+            if (!ac) return;
+            const now = ac.currentTime + (startOffset || 0);
+            const src = ac.createBufferSource();
+            src.buffer = getNoiseBuffer(ac);
+            const filter = ac.createBiquadFilter();
+            filter.type = 'bandpass';
+            filter.frequency.setValueAtTime(freq, now);
+            filter.Q.value = 0.8;
+            const gain = ac.createGain();
+            gain.gain.setValueAtTime(gainVal, now);
+            gain.gain.exponentialRampToValueAtTime(0.001, now + duration);
+            src.connect(filter);
+            filter.connect(gain);
+            gain.connect(ac.destination);
+            src.start(now, Math.random() * 0.3);
+            src.stop(now + duration);
+        }
+
         function playTone(freq, startOffset, duration, type, gainVal) {
             const ac = ensureContext();
             if (!ac) return;
@@ -240,11 +333,25 @@
         }
 
         return {
-            playSpin: function (enabled) {
+            playDrop: function (enabled) {
                 if (!enabled) return;
-                playTone(330, 0, 0.08, 'sine', 0.06);
-                playTone(440, 0.08, 0.08, 'sine', 0.06);
-                playTone(554, 0.16, 0.1, 'sine', 0.07);
+                playTone(120, 0.32, 0.16, 'sine', 0.14);
+                playNoise(0.08, 400, 0.08, 0.32);
+            },
+            playPeelTick: function (enabled) {
+                if (!enabled) return;
+                playNoise(0.05, 1600 + Math.random() * 1400, 0.1);
+            },
+            playRip: function (enabled) {
+                if (!enabled) return;
+                playNoise(0.26, 2600, 0.18);
+                playNoise(0.2, 1100, 0.12, 0.06);
+            },
+            playOpen: function (enabled) {
+                if (!enabled) return;
+                playTone(196, 0, 0.12, 'sine', 0.1);
+                playTone(392, 0.05, 0.16, 'triangle', 0.08);
+                playTone(784, 0.12, 0.22, 'triangle', 0.06);
             },
             playPromote: function (enabled) {
                 if (!enabled) return;
@@ -463,7 +570,16 @@
         const soundToggle = document.getElementById('gacha-sound-toggle');
         const skipToggle = document.getElementById('gacha-skip-toggle');
         const overlay = document.getElementById('gacha-stage-overlay');
-        const orb = document.getElementById('gacha-orb');
+        const stage = document.getElementById('gacha-unbox-stage');
+        const queueEl = document.getElementById('gacha-stage-queue');
+        const tapeEl = document.getElementById('gacha-tape');
+        const tapePrintEl = document.getElementById('gacha-tape-print');
+        const popImg = document.getElementById('gacha-pop-img');
+        const revealInfo = document.getElementById('gacha-reveal-info');
+        const revealRarity = document.getElementById('gacha-reveal-rarity');
+        const revealTitle = document.getElementById('gacha-reveal-title');
+        const revealMeta = document.getElementById('gacha-reveal-meta');
+        const nextBtn = document.getElementById('gacha-next-btn');
         const cutinBanner = document.getElementById('gacha-cutin-banner');
         const cutinSub = document.getElementById('gacha-cutin-sub');
         const skipOverlayBtn = document.getElementById('gacha-skip-overlay-btn');
@@ -512,7 +628,7 @@
             return [modeMap[state.mode], budgetMap[state.budget]].filter(Boolean).join('・');
         }
 
-        function renderResults(results) {
+        function renderResults(results, celebrate) {
             if (!resultsSection || !gridEl) return;
             gridEl.textContent = '';
             gridEl.classList.toggle('is-single', results.length === 1);
@@ -562,12 +678,12 @@
             saveStats(stats);
             renderStats();
 
-            // 最高レア演出（紙吹雪・画面シェイク）
-            if (counts.UR > 0) {
+            // 最高レア演出（開封演出をスキップした場合のみ。開封中は箱ごとに演出済み）
+            if (celebrate && counts.UR > 0) {
                 launchConfetti(confettiCanvas, 'UR');
                 root.classList.add('gacha-shake');
                 setTimeout(function () { root.classList.remove('gacha-shake'); }, 500);
-            } else if (counts.SSR > 0) {
+            } else if (celebrate && counts.SSR > 0) {
                 launchConfetti(confettiCanvas, 'SSR');
             }
 
@@ -590,67 +706,307 @@
             const results = drawGacha(pool, dealAsins, count, { mode: state.mode });
             if (results.length === 0) return;
 
-            const soundOn = Boolean(soundToggle && soundToggle.checked);
-            const skipAnim = Boolean(skipToggle && skipToggle.checked);
+            const soundOn = Boolean(soundToggle?.checked);
+            const skipAnim = Boolean(skipToggle?.checked);
 
-            // 演出上の最高レア決定（すべて地雷ならCURSED、それ以外は最高ランク）
-            let topEntry = results[0];
-            results.forEach(function (entry) {
-                if (RARITY_ORDER[entry.rarity] > RARITY_ORDER[topEntry.rarity]) {
-                    topEntry = entry;
-                }
-            });
-
-            if (skipAnim || !overlay || !orb || !cutinBanner || !cutinSub) {
-                GachaAudio.playResult(topEntry.rarity, soundOn);
-                renderResults(results);
+            if (skipAnim || !overlay || !stage || !tapeEl) {
+                const ordered = orderForReveal(results);
+                const top = ordered[ordered.length - 1];
+                GachaAudio.playResult(top.rarity, soundOn);
+                renderResults(results, true);
                 return;
             }
 
-            clearTimers();
-            const finish = function () {
-                clearTimers();
-                overlay.hidden = true;
-                renderResults(results);
-            };
+            startUnbox(results, soundOn, count >= 10 ? btnMulti : btnSingle);
+        }
 
-            if (skipOverlayBtn) {
-                skipOverlayBtn.onclick = finish;
-            }
+        // ---- 段ボール開封演出（ガムテープを剥がして商品が飛び出す） ----
 
-            overlay.hidden = false;
-            orb.className = 'gacha-orb';
-            cutinBanner.textContent = count >= 10 ? '🎰 10連ガチャ回転中…' : '🎰 抽選中…';
-            cutinSub.textContent = '運命の商品を引き寄せています';
-            GachaAudio.playSpin(soundOn);
+        const reduceMotion = Boolean(globalThis.matchMedia?.('(prefers-reduced-motion: reduce)').matches);
+        const unbox = {
+            active: false,
+            sequence: [],
+            index: 0,
+            peel: 0,
+            lastTickPeel: 0,
+            promotedShown: false,
+            autoPeeling: false,
+            drag: null,
+            ignoreClick: false,
+            soundOn: true,
+            returnFocus: null,
+        };
 
-            const hasPromote = topEntry.promoted && (topEntry.rarity === 'UR' || topEntry.rarity === 'SSR');
-            if (hasPromote) {
-                activeTimers.push(setTimeout(function () {
-                    orb.className = 'gacha-orb tier-SR';
-                    cutinBanner.textContent = '⚡ 昇格チャンス!!';
-                    cutinSub.textContent = '光がさらに強くなっていく…!!';
-                    GachaAudio.playPromote(soundOn);
-                }, 480));
-                activeTimers.push(setTimeout(function () {
-                    const meta = RARITY_META[topEntry.rarity];
-                    orb.className = `gacha-orb tier-${topEntry.rarity}`;
-                    cutinBanner.textContent = meta.banner;
-                    cutinSub.textContent = meta.sub;
-                    GachaAudio.playResult(topEntry.rarity, soundOn);
-                }, 1050));
-                activeTimers.push(setTimeout(finish, 1850));
+        function motionDelay(ms) {
+            return reduceMotion ? 0 : ms;
+        }
+
+        function schedule(fn, ms) {
+            activeTimers.push(setTimeout(fn, motionDelay(ms)));
+        }
+
+        function currentEntry() {
+            return unbox.sequence[unbox.index];
+        }
+
+        function getPhase() {
+            return stage.dataset.phase;
+        }
+
+        function setPhase(phase) {
+            stage.dataset.phase = phase;
+        }
+
+        function setTier(tier) {
+            overlay.dataset.tier = tier;
+        }
+
+        function restartClass(el, className) {
+            el.classList.remove(className);
+            // reflow を挟んで CSS アニメーションを再始動させる
+            el.getBoundingClientRect();
+            el.classList.add(className);
+        }
+
+        function setText(el, text) {
+            if (el) el.textContent = text;
+        }
+
+        function renderQueue() {
+            if (!queueEl) return;
+            queueEl.textContent = '';
+            queueEl.hidden = unbox.sequence.length <= 1;
+            unbox.sequence.forEach(function (entry, i) {
+                const opened = i < unbox.index || (i === unbox.index && getPhase() === 'revealed');
+                const li = document.createElement('li');
+                li.className = `tier-${opened ? entry.rarity : getTapeTier(entry)}`;
+                li.classList.toggle('is-current', i === unbox.index);
+                li.classList.toggle('is-opened', opened);
+                li.setAttribute('aria-label', `${i + 1}箱目${opened ? '（開封済み）' : ''}`);
+                queueEl.appendChild(li);
+            });
+        }
+
+        function setPopImage(item) {
+            if (!popImg) return;
+            popImg.alt = String(item?.title || '');
+            if (isSafeImageUrl(item?.image)) {
+                popImg.src = item.image;
             } else {
-                activeTimers.push(setTimeout(function () {
-                    const meta = RARITY_META[topEntry.rarity];
-                    orb.className = `gacha-orb tier-${topEntry.rarity}`;
-                    cutinBanner.textContent = meta.banner;
-                    cutinSub.textContent = meta.sub;
-                    GachaAudio.playResult(topEntry.rarity, soundOn);
-                }, 550));
-                activeTimers.push(setTimeout(finish, 1300));
+                popImg.removeAttribute('src');
             }
         }
+
+        function showBox(index) {
+            clearTimers();
+            unbox.index = index;
+            unbox.peel = 0;
+            unbox.lastTickPeel = 0;
+            unbox.promotedShown = false;
+            unbox.autoPeeling = false;
+            unbox.drag = null;
+
+            const entry = currentEntry();
+            const tapeTier = getTapeTier(entry);
+            const total = unbox.sequence.length;
+
+            stage.style.setProperty('--peel', '0');
+            stage.classList.remove('is-peeling', 'is-promoting');
+            overlay.classList.remove('gacha-shake');
+            if (revealInfo) revealInfo.hidden = true;
+            setTier(tapeTier);
+            setPhase('closed');
+            setText(tapePrintEl, tapeTier === 'CURSED' ? TAPE_PRINT_CURSED : TAPE_PRINT_NORMAL);
+            setPopImage(entry.item);
+            setText(cutinBanner, total > 1 ? `📦 ${index + 1}箱目 / 全${total}箱` : '📦 お届け物です!');
+            setText(cutinSub, RARITY_META[tapeTier].teaser);
+            restartClass(stage, 'is-dropping');
+            renderQueue();
+            GachaAudio.playDrop(unbox.soundOn);
+            tapeEl.focus({ preventScroll: true });
+        }
+
+        function maybePromote() {
+            const entry = currentEntry();
+            if (!entry?.promoted || unbox.promotedShown || unbox.peel < PROMOTE_AT) return;
+            unbox.promotedShown = true;
+            setTier(entry.rarity);
+            restartClass(stage, 'is-promoting');
+            setText(cutinBanner, '⚡ テープの色が変わった!? 昇格!!');
+            setText(cutinSub, '剥がしきる前から光が漏れ出している…!!');
+            GachaAudio.playPromote(unbox.soundOn);
+        }
+
+        function setPeel(value) {
+            if (getPhase() !== 'closed') return;
+            const p = Math.min(1, Math.max(unbox.peel, Number(value) || 0));
+            unbox.peel = p;
+            stage.style.setProperty('--peel', p.toFixed(3));
+            stage.classList.toggle('is-peeling', p > 0);
+            if (p - unbox.lastTickPeel >= 0.07) {
+                unbox.lastTickPeel = p;
+                GachaAudio.playPeelTick(unbox.soundOn);
+            }
+            maybePromote();
+            if (p >= 1) completePeel();
+        }
+
+        function autoPeel() {
+            if (getPhase() !== 'closed' || unbox.autoPeeling) return;
+            if (reduceMotion) {
+                setPeel(1);
+                return;
+            }
+            unbox.autoPeeling = true;
+            const from = unbox.peel;
+            const duration = 120 + 480 * (1 - from);
+            const startedAt = performance.now();
+            const step = function (now) {
+                if (!unbox.active || getPhase() !== 'closed') {
+                    unbox.autoPeeling = false;
+                    return;
+                }
+                const k = Math.min(1, (now - startedAt) / duration);
+                setPeel(from + (1 - from) * (1 - (1 - k) * (1 - k)));
+                if (k < 1) globalThis.requestAnimationFrame(step);
+                else unbox.autoPeeling = false;
+            };
+            globalThis.requestAnimationFrame(step);
+        }
+
+        function completePeel() {
+            setPhase('opening');
+            stage.classList.remove('is-peeling');
+            setText(cutinBanner, 'ビリビリッ!!');
+            setText(cutinSub, '');
+            GachaAudio.playRip(unbox.soundOn);
+            schedule(openBox, 420);
+        }
+
+        function openBox() {
+            setPhase('open');
+            GachaAudio.playOpen(unbox.soundOn);
+            schedule(revealItem, 220);
+        }
+
+        function revealItem() {
+            const entry = currentEntry();
+            const meta = RARITY_META[entry.rarity] || RARITY_META.R;
+            setTier(entry.rarity);
+            setPhase('revealed');
+            setText(cutinBanner, meta.banner);
+            setText(cutinSub, meta.sub);
+            GachaAudio.playResult(entry.rarity, unbox.soundOn);
+            if (entry.rarity === 'UR' || entry.rarity === 'SSR') {
+                launchConfetti(confettiCanvas, entry.rarity);
+            }
+            if (entry.rarity === 'UR' || entry.rarity === 'CURSED') {
+                restartClass(overlay, 'gacha-shake');
+            }
+            renderQueue();
+            schedule(showRevealInfo, 560);
+        }
+
+        function showRevealInfo() {
+            const entry = currentEntry();
+            const item = entry.item || {};
+            const meta = RARITY_META[entry.rarity] || RARITY_META.R;
+            const price = Number(item.price || 0);
+            const remaining = unbox.sequence.length - unbox.index - 1;
+            setText(revealRarity, meta.label);
+            setText(revealTitle, String(item.title || item.asin || ''));
+            setText(revealMeta, [
+                price > 0 ? `¥${price.toLocaleString('ja-JP')}` : '価格確認',
+                `${item.score ?? '-'}点`,
+                item.category || '',
+            ].filter(Boolean).join(' ｜ '));
+            setText(nextBtn, remaining > 0 ? `次の箱を開ける ▶（残り${remaining}箱）` : '結果一覧を見る ▶');
+            if (revealInfo) revealInfo.hidden = false;
+            nextBtn?.focus({ preventScroll: true });
+        }
+
+        function nextBox() {
+            if (unbox.index < unbox.sequence.length - 1) {
+                showBox(unbox.index + 1);
+            } else {
+                finishUnbox();
+            }
+        }
+
+        function onOverlayKeydown(e) {
+            if (e.key === 'Escape') finishUnbox();
+        }
+
+        function finishUnbox() {
+            if (!unbox.active) return;
+            clearTimers();
+            unbox.active = false;
+            overlay.hidden = true;
+            overlay.classList.remove('gacha-shake');
+            document.documentElement.style.overflow = '';
+            document.removeEventListener('keydown', onOverlayKeydown);
+            renderResults(unbox.sequence, false);
+            unbox.returnFocus?.focus({ preventScroll: true });
+        }
+
+        function preloadImages(entries) {
+            entries.forEach(function (entry) {
+                if (!isSafeImageUrl(entry.item?.image)) return;
+                const img = new Image();
+                img.src = entry.item.image;
+            });
+        }
+
+        function startUnbox(results, soundOn, returnFocus) {
+            unbox.active = true;
+            unbox.sequence = orderForReveal(results);
+            unbox.soundOn = soundOn;
+            unbox.returnFocus = returnFocus || null;
+            preloadImages(unbox.sequence);
+            setText(skipOverlayBtn, unbox.sequence.length > 1 ? '全部開ける ≫' : 'スキップ ≫');
+            overlay.hidden = false;
+            document.documentElement.style.overflow = 'hidden';
+            document.addEventListener('keydown', onOverlayKeydown);
+            showBox(0);
+        }
+
+        if (tapeEl) {
+            tapeEl.addEventListener('pointerdown', function (e) {
+                unbox.ignoreClick = false;
+                if (getPhase() !== 'closed' || unbox.autoPeeling) return;
+                unbox.drag = { startX: e.clientX, startPeel: unbox.peel, moved: false };
+                tapeEl.setPointerCapture?.(e.pointerId);
+            });
+            tapeEl.addEventListener('pointermove', function (e) {
+                const drag = unbox.drag;
+                if (!drag) return;
+                const dx = e.clientX - drag.startX;
+                if (!drag.moved && Math.abs(dx) < 6) return;
+                drag.moved = true;
+                const rect = tapeEl.getBoundingClientRect();
+                setPeel(computePeelProgress(drag.startPeel, drag.startX, e.clientX, rect.width));
+            });
+            const endDrag = function () {
+                const drag = unbox.drag;
+                unbox.drag = null;
+                if (!drag?.moved) return;
+                unbox.ignoreClick = true;
+                if (unbox.peel >= AUTO_COMPLETE_AT) autoPeel();
+            };
+            tapeEl.addEventListener('pointerup', endDrag);
+            tapeEl.addEventListener('pointercancel', endDrag);
+            // タップ・Enter/Space では一気に剥がす
+            tapeEl.addEventListener('click', function () {
+                if (unbox.ignoreClick) {
+                    unbox.ignoreClick = false;
+                    return;
+                }
+                autoPeel();
+            });
+        }
+
+        if (nextBtn) nextBtn.addEventListener('click', nextBox);
+        if (skipOverlayBtn) skipOverlayBtn.addEventListener('click', finishUnbox);
 
         // フィルターピル
         root.querySelectorAll('[data-gacha-budget]').forEach(function (btn) {
@@ -729,6 +1085,9 @@
         filterPool: filterPool,
         drawGacha: drawGacha,
         buildShareText: buildShareText,
+        getTapeTier: getTapeTier,
+        orderForReveal: orderForReveal,
+        computePeelProgress: computePeelProgress,
     };
 
     if (typeof module !== 'undefined' && module.exports) {
