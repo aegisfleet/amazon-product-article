@@ -439,10 +439,12 @@
         ribbon.className = 'gacha-card-ribbon';
         const badgeSpan = document.createElement('span');
         badgeSpan.textContent = meta.badge;
-        const scoreTag = document.createElement('span');
-        scoreTag.textContent = entry.promoted ? '⚡昇格!' : `${item.score ?? '-'}点`;
         ribbon.appendChild(badgeSpan);
-        ribbon.appendChild(scoreTag);
+        if (entry.promoted) {
+            const promoteTag = document.createElement('span');
+            promoteTag.textContent = '⚡昇格!';
+            ribbon.appendChild(promoteTag);
+        }
         card.appendChild(ribbon);
 
         const imgWrap = document.createElement('div');
@@ -462,7 +464,21 @@
 
         const cat = document.createElement('div');
         cat.className = 'gacha-card-cat';
-        cat.textContent = [item.category, item.brand].filter(Boolean).join(' / ') || 'Amazon商品';
+        if (item.category) {
+            const catTag = document.createElement('span');
+            catTag.className = 'gacha-card-cat-tag';
+            catTag.textContent = String(item.category);
+            cat.appendChild(catTag);
+        }
+        if (item.brand) {
+            const brandSpan = document.createElement('span');
+            brandSpan.className = 'gacha-card-brand';
+            brandSpan.textContent = String(item.brand);
+            cat.appendChild(brandSpan);
+        }
+        if (!item.category && !item.brand) {
+            cat.textContent = 'Amazon商品';
+        }
         body.appendChild(cat);
 
         const title = document.createElement('h3');

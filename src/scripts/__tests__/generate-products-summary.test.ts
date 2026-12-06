@@ -70,6 +70,19 @@ images:
       expect(item?.image).toBe('https://m.media-amazon.com/images/I/first.jpg');
     });
 
+    it('ブロックスタイルのカテゴリリストから先頭カテゴリを抽出できること', () => {
+      const content = `---
+title: "ブロックカテゴリ商品"
+asin: "B000000005"
+categories:
+  - 小説・文芸・人文
+  - 文学
+---
+`;
+      const item = parseProductSummary(content, 'https://www.amazon-hikaku.com/');
+      expect(item?.category).toBe('小説・文芸・人文');
+    });
+
     it('画像が存在しない場合は空文字になること', () => {
       const content = `---
 title: "画像なし商品"

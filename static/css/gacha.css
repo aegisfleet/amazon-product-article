@@ -1073,9 +1073,33 @@
 }
 
 .gacha-card-cat {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.35rem;
   font-size: 0.72rem;
   color: var(--color-text-secondary, #64748b);
   font-weight: 600;
+}
+
+.gacha-card-cat-tag {
+  display: inline-block;
+  padding: 0.1rem 0.45rem;
+  border-radius: 6px;
+  font-size: 0.68rem;
+  font-weight: 700;
+  background: var(--md-sys-color-primary-container, #eef2ff);
+  color: var(--md-sys-color-on-primary-container, #3730a3);
+  max-width: 100%;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.gacha-card-brand {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
 }
 
 .gacha-card-title {
