@@ -15743,3 +15743,134 @@ legend.font-size-label {
   background: rgba(148, 163, 184, 0.16);
   color: var(--color-text-muted);
 }
+
+/* --- Home Page: Gacha Link Button & Odd-count Mobile Span --- */
+@media (max-width: 639px) {
+  .quick-nav-group > :last-child:nth-child(odd) {
+    grid-column: 1 / -1;
+  }
+}
+
+.gacha-link {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.35rem;
+  background: var(--color-bg-card);
+  color: var(--color-text-main);
+  padding: 0.5rem 0.5rem;
+  border: 1px solid rgba(168, 85, 247, 0.3);
+  border-radius: 9999px;
+  font-weight: 600;
+  font-size: 0.8125rem;
+  text-decoration: none;
+  white-space: nowrap;
+  box-shadow: var(--shadow-sm);
+  position: relative;
+  overflow: hidden;
+  box-sizing: border-box;
+  width: 100%;
+}
+
+.gacha-link-icon {
+  font-size: 1rem;
+  line-height: 1;
+  color: inherit;
+}
+
+@media (min-width: 640px) {
+  .gacha-link {
+    font-size: 0.95rem;
+    padding: 0.5rem 1rem;
+    gap: var(--spacing-sm);
+    width: auto;
+  }
+  .gacha-link-icon {
+    font-size: 1.1rem;
+  }
+}
+
+.gacha-link:hover {
+  border-color: #9333ea;
+  box-shadow: var(--shadow-md);
+}
+
+/* --- Article Footer: Compact Gacha Entry Banner --- */
+.article-gacha-banner {
+  margin-top: var(--spacing-xl, 2rem);
+}
+
+.article-gacha-banner-link {
+  display: flex;
+  align-items: center;
+  gap: 0.85rem;
+  padding: 1rem 1.25rem;
+  border-radius: var(--radius-lg, 14px);
+  background: var(--color-bg-card);
+  border: 1px solid rgba(168, 85, 247, 0.35);
+  color: var(--color-text-main);
+  text-decoration: none;
+  box-shadow: var(--shadow-sm);
+}
+
+.article-gacha-banner-icon {
+  font-size: 1.75rem;
+  color: inherit;
+  flex-shrink: 0;
+}
+
+.article-gacha-banner-body {
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+  min-width: 0;
+  flex: 1;
+}
+
+.article-gacha-banner-title {
+  font-size: 0.98rem;
+  font-weight: 700;
+  color: var(--color-text-main);
+}
+
+.article-gacha-banner-desc {
+  font-size: 0.82rem;
+  color: var(--color-text-secondary);
+  line-height: 1.45;
+}
+
+.article-gacha-banner-cta {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.45rem 0.95rem;
+  border-radius: 9999px;
+  background: linear-gradient(135deg, #b45309, #be185d);
+  color: #ffffff;
+  font-size: 0.82rem;
+  font-weight: 700;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .gacha-link,
+  .article-gacha-banner-link {
+    transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+  }
+  .gacha-link:hover,
+  .article-gacha-banner-link:hover {
+    transform: translateY(-1px);
+  }
+}
+
+@media (max-width: 639px) {
+  .article-gacha-banner-link {
+    flex-wrap: wrap;
+    padding: 0.9rem 1rem;
+  }
+  .article-gacha-banner-cta {
+    width: 100%;
+    margin-top: 0.25rem;
+  }
+}

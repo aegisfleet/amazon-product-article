@@ -900,6 +900,16 @@
                     }
                 })();
             </script>
+            <section class="article-gacha-banner" aria-label="Amazon商品ガチャへの案内">
+                <a href="{{ `gacha/` | relURL }}" class="article-gacha-banner-link" data-hero-entry="gacha_article">
+                    <span class="material-symbols-outlined article-gacha-banner-icon" aria-hidden="true">casino</span>
+                    <span class="article-gacha-banner-body">
+                        <span class="article-gacha-banner-title">別の掘り出し物を運試し！Amazon商品ガチャ</span>
+                        <span class="article-gacha-banner-desc">段ボールのガムテープを剥がして開封。90点以上の神コスパから迷品までランダム抽選</span>
+                    </span>
+                    <span class="article-gacha-banner-cta">回してみる</span>
+                </a>
+            </section>
         </article>
 
         <aside class="article-sidebar" aria-label="記事の目次・クイックナビ">
@@ -992,6 +1002,11 @@
                             <span class="material-symbols-outlined sidebar-widget-arrow" aria-hidden="true">chevron_right</span>
                         </a>
                         {{- end -}}
+                        <a href="{{ `gacha/` | relURL }}" class="sidebar-widget-link" data-hero-entry="gacha_sidebar">
+                            <span class="material-symbols-outlined" aria-hidden="true">casino</span>
+                            <span class="sidebar-widget-link-text">Amazon商品ガチャで運試し</span>
+                            <span class="material-symbols-outlined sidebar-widget-arrow" aria-hidden="true">chevron_right</span>
+                        </a>
                         <button type="button" class="sidebar-widget-search-btn" onclick="document.getElementById('search-modal-trigger')?.click()">
                             <span class="material-symbols-outlined" aria-hidden="true">search</span>
                             <span>キーワード・スペック検索</span>
