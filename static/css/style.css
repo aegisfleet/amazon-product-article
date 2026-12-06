@@ -15815,12 +15815,8 @@ legend.font-size-label {
 
 .article-gacha-banner-icon {
   font-size: 1.75rem;
-  color: #9333ea;
+  color: inherit;
   flex-shrink: 0;
-}
-
-[data-theme="dark"] .article-gacha-banner-icon {
-  color: #c084fc;
 }
 
 .article-gacha-banner-body {
