@@ -1,0 +1,130 @@
+{{- define "main" -}}
+<link rel="stylesheet" href="{{ `css/gacha.css` | relURL }}">
+<canvas id="gacha-confetti-canvas" class="gacha-confetti-canvas" aria-hidden="true"></canvas>
+
+<div id="gacha-app" class="container gacha-page">
+    <section class="gacha-hero" aria-label="Amazon商品ガチャ">
+        <div class="gacha-hero-badge">
+            <span class="material-symbols-outlined" aria-hidden="true" style="font-size: 1rem;">casino</span>
+            SCORE × DEAL × ガチャ
+        </div>
+        <h1>Amazon商品ガチャ</h1>
+        <p class="gacha-hero-sub">
+            独自採点スコア付きの数千商品から運試し！ 届いた段ボールの<strong>ガムテープをベリッと剥がして開封</strong>しよう。<br>
+            90点以上×セール中の <strong>🌈UR神引き</strong> から、50点以下の <strong>💀地雷迷品</strong> まで全部入り。
+        </p>
+
+        <div class="gacha-controls">
+            <div class="gacha-control-row" role="group" aria-label="予算縛り">
+                <span class="gacha-control-label">予算縛り:</span>
+                <button type="button" class="gacha-pill is-active" aria-pressed="true" data-gacha-budget="all">すべて</button>
+                <button type="button" class="gacha-pill" aria-pressed="false" data-gacha-budget="under3000">¥3,000以下</button>
+                <button type="button" class="gacha-pill" aria-pressed="false" data-gacha-budget="under10000">¥10,000以下</button>
+                <button type="button" class="gacha-pill" aria-pressed="false" data-gacha-budget="over30000">¥30,000以上(豪遊)</button>
+            </div>
+            <div class="gacha-control-row" role="group" aria-label="排出モード">
+                <span class="gacha-control-label">モード:</span>
+                <button type="button" class="gacha-pill is-active" aria-pressed="true" data-gacha-mode="all">闇鍋（全商品）</button>
+                <button type="button" class="gacha-pill" aria-pressed="false" data-gacha-mode="deals">セール限定</button>
+                <button type="button" class="gacha-pill" aria-pressed="false" data-gacha-mode="cursed_boost">💀迷品率3倍</button>
+                <button type="button" class="gacha-pill" aria-pressed="false" data-gacha-mode="high_score">80点以上確定</button>
+            </div>
+            <div id="gacha-pool-status" class="gacha-pool-status" aria-live="polite">商品データを読み込み中…</div>
+        </div>
+
+        <div class="gacha-action-row">
+            <button type="button" id="gacha-btn-single" class="gacha-btn gacha-btn-single" disabled>
+                <span class="material-symbols-outlined" aria-hidden="true">casino</span>
+                <span>
+                    単発ガチャ
+                    <span class="gacha-btn-sub">1回お試し</span>
+                </span>
+            </button>
+            <button type="button" id="gacha-btn-multi" class="gacha-btn gacha-btn-multi" disabled>
+                <span class="material-symbols-outlined" aria-hidden="true">bolt</span>
+                <span>
+                    10連ガチャを回す!!
+                    <span id="gacha-btn-multi-sub" class="gacha-btn-sub">SR以上（80点+）1枠確定</span>
+                </span>
+            </button>
+        </div>
+
+        <div class="gacha-options-row">
+            <label class="gacha-toggle-label">
+                <input type="checkbox" id="gacha-sound-toggle" checked>
+                <span>🔊 効果音（SE）</span>
+            </label>
+            <label class="gacha-toggle-label">
+                <input type="checkbox" id="gacha-skip-toggle">
+                <span>⏩ 演出スキップ</span>
+            </label>
+        </div>
+
+        <div class="gacha-rarity-legend">
+            <span>🌈UR: 90点+&amp;セール</span>
+            <span>👑SSR: 90点+</span>
+            <span>✨SR: 80〜89点</span>
+            <span>🔹R: 51〜79点</span>
+            <span>💀地雷: 50点以下</span>
+            <span class="gacha-legend-tape">📦 ガムテープの色＝レア度のヒント（剥がす途中で色が変わることも…!?）</span>
+        </div>
+    </section>
+
+    <section id="gacha-results-section" class="gacha-results-section" hidden aria-live="polite">
+        <div class="gacha-summary-bar">
+            <div id="gacha-summary-counts" class="gacha-summary-counts"></div>
+            <div id="gacha-summary-meta" class="gacha-summary-meta"></div>
+        </div>
+        <div id="gacha-grid" class="gacha-grid"></div>
+    </section>
+
+    <div class="gacha-stats-bar">
+        <span id="gacha-stats-text">通算 0 回転</span>
+        <button type="button" id="gacha-reset-stats" class="gacha-reset-btn">戦績リセット</button>
+    </div>
+</div>
+
+<dialog id="gacha-stage-overlay" class="gacha-stage-overlay" aria-label="段ボール開封ガチャ演出">
+    <div class="gacha-stage-topbar">
+        <span id="gacha-stage-mode-tag" class="gacha-stage-mode-tag" hidden>📦 10連特大ボックス</span>
+        <button type="button" id="gacha-skip-overlay-btn" class="gacha-skip-btn">スキップ ≫</button>
+    </div>
+    <div id="gacha-cutin-banner" class="gacha-cutin-banner">📦 お届け物です!</div>
+    <div id="gacha-cutin-sub" class="gacha-cutin-sub">ガムテープを ➜ 方向にスワイプして剥がそう</div>
+
+    <div id="gacha-multi-pop" class="gacha-multi-pop" hidden aria-live="polite"></div>
+
+    <div id="gacha-unbox-stage" class="gacha-unbox-stage" data-tier="R" data-phase="idle" data-mode="single">
+        <div class="gacha-box">
+            <div class="gacha-beams" aria-hidden="true"></div>
+            <div class="gacha-box-inside" aria-hidden="true"></div>
+            <div class="gacha-box-flap gacha-box-flap-back" aria-hidden="true"></div>
+            <div class="gacha-pop-item" aria-hidden="true">
+                <img id="gacha-pop-img" class="gacha-pop-img" alt="" decoding="async">
+            </div>
+            <div class="gacha-smoke" aria-hidden="true"><span></span><span></span><span></span></div>
+            <div class="gacha-box-front" aria-hidden="true">
+                <span class="gacha-box-label">徹底比較便<small>AMAZON-HIKAKU.COM</small></span>
+                <span class="gacha-box-sticker">取扱注意<br>精密機器</span>
+                <span class="gacha-box-arrows">⇧⇧</span>
+            </div>
+            <div class="gacha-box-flap gacha-box-flap-front" aria-hidden="true"></div>
+            <div class="gacha-box-seam-glow" aria-hidden="true"></div>
+            <button type="button" id="gacha-tape" class="gacha-tape" aria-label="ガムテープを剥がして箱を開ける">
+                <span class="gacha-tape-strip"><span id="gacha-tape-print" class="gacha-tape-print">徹底比較便 ✦ 徹底比較便 ✦ 徹底比較便 ✦ 徹底比較便</span></span>
+                <span class="gacha-tape-curl"></span>
+                <span class="gacha-tape-hint" aria-hidden="true">ベリッと剥がす ➜</span>
+            </button>
+        </div>
+    </div>
+
+    <div id="gacha-reveal-info" class="gacha-reveal-info" hidden>
+        <div id="gacha-reveal-rarity" class="gacha-reveal-rarity"></div>
+        <div id="gacha-reveal-title" class="gacha-reveal-title"></div>
+        <div id="gacha-reveal-meta" class="gacha-reveal-meta"></div>
+        <button type="button" id="gacha-next-btn" class="gacha-next-btn">次の箱へ ▶</button>
+    </div>
+</dialog>
+
+<script src="{{ `js/gacha.js` | relURL }}" defer></script>
+{{- end -}}

@@ -70,6 +70,19 @@ images:
       expect(item?.image).toBe('https://m.media-amazon.com/images/I/first.jpg');
     });
 
+    it('ブロックスタイルのカテゴリリストから先頭カテゴリを抽出できること', () => {
+      const content = `---
+title: "ブロックカテゴリ商品"
+asin: "B000000005"
+categories:
+  - 小説・文芸・人文
+  - 文学
+---
+`;
+      const item = parseProductSummary(content, 'https://www.amazon-hikaku.com/');
+      expect(item?.category).toBe('小説・文芸・人文');
+    });
+
     it('画像が存在しない場合は空文字になること', () => {
       const content = `---
 title: "画像なし商品"
@@ -160,6 +173,36 @@ score: 90
       expect(writtenJson[0]?.description).toBe('商品Bの説明');
       expect(writtenJson[1]?.asin).toBe('B00000000A');
       expect(writtenJson[1]?.score).toBe(80);
+    });
+
+    it('二重引用符内のアポストロフィを含むカテゴリ名と引用符なしカテゴリ名を正しく抽出すること', () => {
+      const quotedBlock = `---
+asin: "B0TEST0001"
+title: "テスト商品1"
+categories:
+  - "Men's Fashion"
+  - "Shoes"
+score: 85
+---
+`;
+      const quotedInline = `---
+asin: "B0TEST0002"
+title: "テスト商品2"
+categories: ["Men's Fashion", "Accessories"]
+score: 80
+---
+`;
+      const unquotedBlock = `---
+asin: "B0TEST0003"
+title: "テスト商品3"
+categories:
+  - 家電・カメラ
+score: 75
+---
+`;
+      expect(parseProductSummary(quotedBlock, 'https://www.amazon-hikaku.com/')?.category).toBe("Men's Fashion");
+      expect(parseProductSummary(quotedInline, 'https://www.amazon-hikaku.com/')?.category).toBe("Men's Fashion");
+      expect(parseProductSummary(unquotedBlock, 'https://www.amazon-hikaku.com/')?.category).toBe('家電・カメラ');
     });
 
     it('ディレクトリが存在しない場合は空配列を返しファイルを作成しないこと', async () => {

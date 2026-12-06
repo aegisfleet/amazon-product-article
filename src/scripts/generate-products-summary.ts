@@ -34,12 +34,35 @@ const ASIN_REGEX = /asin:\s*["']?([A-Z0-9]{10})["']?/i;
 const TITLE_REGEX = /title:\s*["']?(.*?)["']?(?:\r?\n|$)/;
 const DESCRIPTION_REGEX = /description:\s*["']?(.*?)["']?(?:\r?\n|$)/;
 const BRAND_REGEX = /brand:\s*["']?(.*?)["']?(?:\r?\n|$)/;
-const CATEGORIES_REGEX = /categories:\s*\[\s*["']?([^"'\]]+)/;
+const CATEGORIES_INLINE_REGEX = /categories:[ \t]*\[[ \t]*("[^"\r\n]*"|'[^'\r\n]*'|[^,\]]+)/;
+const CATEGORIES_BLOCK_REGEX = /categories:[ \t]*(?:\r?\n)+[ \t]*-[ \t]*("[^"\r\n]*"|'[^'\r\n]*'|[^\r\n]+)/;
+
+function stripMatchingQuotes(raw: string): string {
+  const trimmed = raw.trim();
+  if (trimmed.length >= 2) {
+    if ((trimmed.startsWith('"') && trimmed.endsWith('"')) || (trimmed.startsWith("'") && trimmed.endsWith("'"))) {
+      return trimmed.slice(1, -1).trim();
+    }
+  }
+  return trimmed;
+}
 const PRICE_REGEX = /price:\s*["']?(.*?)["']?(?:\r?\n|$)/;
 const SCORE_REGEX = /score:\s*(\d+)/;
 const IMAGES_INLINE_REGEX = /images:\s*\[\s*["']([^"']+)["']/;
 const IMAGES_BLOCK_REGEX = /images:\s*(?:\r?\n)+\s*-\s*["']?([^"'\r\n]+)["']?/;
 const IMAGE_SINGLE_REGEX = /image:\s*["']?([^"'\r\n]+)["']?/;
+
+export function extractFirstCategory(fm: string): string {
+  const inlineMatch = CATEGORIES_INLINE_REGEX.exec(fm);
+  if (inlineMatch?.[1]) {
+    return stripMatchingQuotes(inlineMatch[1]);
+  }
+  const blockMatch = CATEGORIES_BLOCK_REGEX.exec(fm);
+  if (blockMatch?.[1]) {
+    return stripMatchingQuotes(blockMatch[1]);
+  }
+  return '';
+}
 
 export function extractFirstImage(fm: string): string {
   const inlineMatch = IMAGES_INLINE_REGEX.exec(fm);
@@ -85,7 +108,7 @@ export function parseProductSummary(content: string, baseUrl: string): ProductSu
   const title = TITLE_REGEX.exec(fm)?.[1]?.trim() ?? '';
   const description = DESCRIPTION_REGEX.exec(fm)?.[1]?.trim() ?? '';
   const brand = BRAND_REGEX.exec(fm)?.[1]?.trim() ?? '';
-  const category = CATEGORIES_REGEX.exec(fm)?.[1]?.trim() ?? '';
+  const category = extractFirstCategory(fm);
   const priceRaw = PRICE_REGEX.exec(fm)?.[1] ?? '';
   const price = parsePrice(priceRaw);
   const score = Number.parseInt(SCORE_REGEX.exec(fm)?.[1] ?? '0', 10) || 0;
