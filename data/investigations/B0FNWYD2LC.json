@@ -1,188 +1,277 @@
 {
   "analysis": {
-    "productName": "NASync DH2300",
+    "productName": "UGREEN NASync DH2300",
     "parentAsin": "B0FNWYD2LC",
-    "productDescription": "個人や家庭向けのコンパクトな2ベイデスクトップNASです。最大60TB（30TB HDD×2）のストレージに対応し、写真や動画の自動バックアップ、NFCによるワンタッチ接続機能を備えています。",
+    "productDescription": "個人や家庭向けに設計されたコンパクトな2ベイデスクトップNASです。最大64TB（32TB×2台・RAID 0構成時）のストレージとAI写真分類機能、NFCワンタッチ接続を備え、買い切り型のパーソナルクラウドとして手軽に運用できます。",
     "productUsage": [
-      "写真や動画の自動バックアップと整理",
-      "スマホやパソコンからのデータアクセス",
-      "家族や友人とのデータ共有"
+      "スマートフォンの写真・動画の自動バックアップとAI整理",
+      "PCやMac（Time Machine対応）のデータバックアップ",
+      "家族・友人とのファイルやアルバムの共有",
+      "4K HDMI出力やネットワーク経由でのメディア再生"
     ],
     "positivePoints": [
-      "初期設定が3ステップで簡単で、NFCを搭載し次回以降の接続もスムーズ",
-      "月額料金なしで生涯使えるパーソナルクラウド",
-      "AIによる写真の人物・シーン・場所ごとの自動分類機能"
+      "8コアARMプロセッサ（Rockchip RK3576）と4GB LPDDR4Xメモリを搭載し、同価格帯のエントリーNAS（1GB〜2GB機が主流）を上回る基本スペックを備えている",
+      "NFCワンタッチ接続および専用アプリによる3ステップの初期設定に対応し、PC不要でスマートフォンからでも短時間でセットアップを完了できる",
+      "最大64TB（32TB HDD×2台）の大容量構成に対応し、AIによる人物・シーン・場所別の写真自動分類および重複画像削除機能を搭載している",
+      "背面に4K出力対応のHDMIポートとUSB 3.2 Gen 1ポート（Type-C×1、Type-A×2）を備え、2年間のメーカー保証が付帯する"
     ],
     "negativePoints": [
-      "HDDは付属しておらず別途購入が必要",
-      "オンボードメモリ（4GB）は拡張不可"
+      "HDD/SSDは付属しておらず、運用には別途NAS向けドライブの購入が必要となる",
+      "4GBのオンボードメモリは固定仕様のため後から増設・拡張ができない",
+      "有線LANポートは1GbE（1基）のみで、2.5GbE以上の高速ネットワーク接続には対応していない",
+      "エントリー向けOS構成のため、公式のDockerコンテナや仮想マシン（VM）の稼働には非対応である"
     ],
     "useCases": [
-      "スマートフォンの写真や動画の容量不足解消",
-      "家庭内でのデータ一元管理と共有",
-      "外出先からの自宅データへのアクセス"
+      "iCloudやGoogleフォトなどのクラウドストレージ月額課金を見直し、自宅に大容量の写真・動画保存先を構築する",
+      "クラウドサービスと自宅NASを併用した二重バックアップ環境を構築し、大切な思い出を安全に保管する",
+      "MacのTime Machineバックアップ先や家族で共有するデータサーバーとして利用する",
+      "テレビやモニターにHDMI接続して、保存した4K動画や家族の写真を大画面で再生する"
     ],
     "userStories": [
       {
-        "userType": "家族ユーザー",
-        "scenario": "子供の写真や動画の整理",
-        "experience": "スマートフォンの容量が常に不足していましたが、NASync DH2300を導入してから自動でバックアップされるようになり、容量を気にせず撮影できるようになりました。AIが子供の写真を自動で分類し、アルバムを作ってくれる機能は非常に便利で、家族との共有もリンクひとつで簡単に行えます。NFC機能による接続もスムーズで、NASに不慣れな妻でも簡単にアクセスできています。",
+        "userType": "クラウド併用を検討していた個人ユーザー",
+        "scenario": "Googleフォトの月額課金見直しと二重バックアップ構築",
+        "experience": "Googleフォトの2TBプランを家族でシェアしていましたが、今後も支払い続けるランニングコストやクラウド一本に依存するリスクが気になり、自宅にもデータを残せるDH2300を導入しました。本体にスマートフォンをNFCタッチするだけでWi-Fiに接続でき、4TB HDDを2台装着したRAID 1構成でもHDD挿入時間を除けば約5分で初期設定が完了しました。クラウドの利便性を残しつつ、手元にデータがある安心感を得られた点が購入の決め手になりました。",
         "supportingSourceIds": [
-          "src-1"
+          "src-3"
+        ],
+        "sentiment": "positive"
+      },
+      {
+        "userType": "写真・音楽を管理したい家庭・オーディオユーザー",
+        "scenario": "家族写真の整理とMac・オーディオデータの集中管理",
+        "experience": "ガンメタリック調の筐体は業務用NASのような無骨さがなく、デスクやオーディオラックにも違和感なく設置できました。PCからのドラッグ＆ドロップ保存やMacのTime Machineバックアップ（容量制限設定対応）が安定して動作するほか、AIが顔・物体・場所ごとに写真を自動分類してくれるため、これまでAirDropで都度送っていた家族への写真共有がフォルダ共有だけで完結するようになり、日常のデータ管理が大幅に楽になりました。",
+        "supportingSourceIds": [
+          "src-4"
         ],
         "sentiment": "positive"
       }
     ],
-    "userImpression": "NASの専門知識がない初心者でも扱いやすい設計が高く評価されています。特にAIによる写真整理機能や、NFCを用いた簡単接続は日常使いでの利便性を高めており、クラウドストレージの代替として買い切り型のパーソナルクラウドを求める層に好評です。",
+    "userImpression": "専門知識がなくてもスマートフォン中心で約5分程度でセットアップできる手軽さと、ガンメタリック筐体の質感の高さ、AI写真分類の実用性が初心者からNAS経験者まで幅広く高く評価されています。HDD別売りや1GbE仕様・メモリ4GB固定・Docker/VM非対応といったエントリー機ならではの制約は存在するものの、仮想化や超高速転送を必要としない一般的な家庭での写真バックアップやクラウド課金削減という用途においては十分に許容できる範囲と受け止められています。総じて『難しい設定や高度なサーバー機能は不要で、家族の写真やPCデータを手頃に一元管理したい人』が満足しやすく、『Docker運用や2.5GbE以上の高速環境を求めるパワーユーザー』は上位機を選ぶべきという評価に落ち着いています。",
     "sources": [
       {
         "id": "src-1",
-        "name": "Amazon商品ページ",
+        "name": "Amazon.co.jp 公式商品ページ（UGREEN NASync DH2300）",
         "url": "https://www.amazon.co.jp/dp/B0FNWYD2LC",
         "tier": "high",
         "evidenceType": "primary",
-        "publishedAt": "2026-04-08",
-        "author": "Amazon",
+        "publishedAt": "2026-12-06",
+        "author": "Amazon / UGREEN",
         "conflictOfInterest": "none",
-        "notes": "商品の特徴、仕様、機能に関する公式情報"
+        "notes": "価格、セール情報、最大64TB（32TB×2）対応、4GBオンボードメモリ、1GbEポート、NFC機能、2年保証などの基本仕様を確認"
+      },
+      {
+        "id": "src-2",
+        "name": "UGREEN NASync DH2300 公式製品ページ",
+        "url": "https://ai.ugreen.com/products/ugreen-nasync-dh2300-nas-storage",
+        "tier": "high",
+        "evidenceType": "primary",
+        "publishedAt": "2025-11-20",
+        "author": "UGREEN",
+        "conflictOfInterest": "none",
+        "notes": "Rockchip A72+A53 8コアCPU、4GB LPDDR4X、1GbE LAN、4K HDMI、寸法（L151×W98×H213.7mm）、DockerおよびVM非対応の公式注記を確認"
+      },
+      {
+        "id": "src-3",
+        "name": "「思い出を預けっぱなし」にしない NAS「UGREEN DH2300」を買った【私の2025】 - Impress Watch",
+        "url": "https://www.watch.impress.co.jp/docs/topic/2074664.html",
+        "tier": "high",
+        "evidenceType": "secondary",
+        "publishedAt": "2025-12-29",
+        "author": "株式会社インプレス",
+        "conflictOfInterest": "none",
+        "notes": "Googleフォトからの併用移行の動機、NFCタッチによる接続と約5分の初期設定、4TB×2台のRAID 1運用レビューを確認"
+      },
+      {
+        "id": "src-4",
+        "name": "ヘビーユーザーも使いやすさに太鼓判！UGREENのエントリーNAS「NASync DH2300」で写真／音楽を管理してみた - PHILE WEB",
+        "url": "https://www.phileweb.com/review/article/202511/20/6283.html",
+        "tier": "high",
+        "evidenceType": "secondary",
+        "publishedAt": "2025-11-20",
+        "author": "土方久明",
+        "conflictOfInterest": "none",
+        "notes": "筐体デザインと質感、セットアップ手順、Mac Time Machine対応、AI写真自動分類、ネットワークオーディオ運用における評価を確認"
       }
     ],
     "claims": [
       {
-        "claim": "最大60TBのストレージに対応",
+        "claim": "NFCワンタッチ接続と簡単なステップにより、NAS初心者でも短時間で初期設定・接続できる",
         "category": "quality",
         "confidence": "high",
         "supportingSourceIds": [
-          "src-1"
+          "src-1",
+          "src-3",
+          "src-4"
         ],
-        "crossChecked": false,
-        "notes": "商品仕様として明記。30TB HDDを2台RAID 0で構成した場合"
+        "crossChecked": true,
+        "notes": "Impress Watchの実機レビューでNFCタッチ接続とHDD挿入後約5分の初期設定完了が確認され、PHILE WEBでも初心者が迷わず進められる点が評価されている"
       },
       {
-        "claim": "AIによる写真自動分類機能搭載",
+        "claim": "AIによる写真の人物・シーン・場所ごとの自動分類および整理機能を備える",
+        "category": "comparativeAdvantage",
+        "confidence": "high",
+        "supportingSourceIds": [
+          "src-1",
+          "src-4"
+        ],
+        "crossChecked": true,
+        "notes": "Amazon公式説明およびPHILE WEBの実機テストの双方で、顔・物体・場所ベースの軽快な自動分類とアルバム生成が確認されている"
+      },
+      {
+        "claim": "最大64TBの大容量ストレージと4K HDMI出力に対応する一方、Dockerや仮想マシンには非対応である",
         "category": "quality",
         "confidence": "high",
         "supportingSourceIds": [
-          "src-1"
+          "src-1",
+          "src-2"
         ],
-        "crossChecked": false,
-        "notes": "商品特徴に明記"
+        "crossChecked": true,
+        "notes": "AmazonページおよびUGREEN公式製品ページにて32TB×2台（最大64TB）対応・4K HDMI搭載と、Docker/VM非対応の仕様制約が明記されている"
       }
     ],
-    "lastInvestigated": "2026-04-08",
+    "lastInvestigated": "2026-12-06",
+    "investigatedPrice": "￥28,025",
     "competitiveAnalysis": [
       {
         "name": "Synology DiskStation DS223j",
-        "asin": "B0C68WHF8M",
-        "priceComparison": "対象商品の「NASync DH2300」は26,300円、競合の「DS223j」は36,000円。対象商品の方が約1万円安く導入コストを抑えられます。",
+        "asin": "B0C8814GKB",
+        "priceComparison": "対象商品の方が約4,800円安く購入でき、エントリークラスとしての初期導入コストを抑えやすい価格差です。",
         "featureComparison": [
-          "共通点：2ベイ搭載で家庭や個人向けのNASキット（HDD別売）である点。写真の管理やデータバックアップ機能に注力している点。",
-          "相違点：対象商品（DH2300）はNFC搭載で初期設定や接続が極めて簡単な点と、メモリが4GB搭載されている点（DS223jは1GB）。"
+          "共通点：2ベイ搭載の家庭・ライトユーザー向けNASキット（HDD別売り）で、1GbE有線LANを備える点。",
+          "相違点：対象商品（DH2300）はメモリ4GBとNFC接続・4K HDMI出力を備えるのに対し、DS223jはメモリ1GB（DDR4）でHDMIやNFCを搭載せず、Synology独自の成熟したDSM OSを採用している点。"
         ],
         "differentiators": [
-          "NASync DH2300の利点：初心者でも扱いやすいNFC接続やAI写真整理機能があり、メモリも4GB搭載でコストパフォーマンスに優れている点",
-          "DS223jの利点：Synologyの成熟したOS（DSM）が利用でき、豊富なアプリ群や細かな設定、サポートの厚みがある点"
+          "NASync DH2300の利点：価格を抑えつつ4GBの大容量メモリとNFCワンタッチ接続・HDMI出力を備えており、コスパと直感的な扱いやすさを最優先するなら迷わずこちらが適しています。",
+          "Synology DiskStation DS223jの利点：国内正規代理店による電話サポートや長年の実績があるSynology DSM環境、豊富な公式パッケージの安定性を重視する場合に適しています。"
+        ]
+      },
+      {
+        "name": "ASUSTOR Drivestor 2 Gen 2 AS1202T",
+        "asin": "B0FTFSGBB1",
+        "priceComparison": "両製品はほぼ同価格帯（数百円差）で競合しており、機能面の方向性で選ぶ関係にあります。",
+        "featureComparison": [
+          "共通点：2ベイのエントリー向けNASキット（HDD別売り）で、家庭での写真バックアップやファイル共有に適している点。",
+          "相違点：対象商品（DH2300）はメモリ4GBとNFC・4K HDMIを搭載し1GbE仕様である一方、AS1202Tは2.5GbE高速有線LANポートとメーカー3年保証を備え、メモリは1GBである点。"
+        ],
+        "differentiators": [
+          "NASync DH2300の利点：4GBメモリの余裕による快適な写真整理やNFCによる簡単なスマホ連携、テレビへ直接繋げる4K HDMI出力を求めるならこちらが有利です。",
+          "ASUSTOR Drivestor 2 Gen 2 AS1202Tの利点：PCとの有線接続で2.5GbEの高速ファイル転送を活かしたい場合や、3年間の長期メーカー保証を重視するユーザーに適しています。"
         ]
       },
       {
         "name": "QNAP TS-233",
-        "asin": "B09VPH7K1R",
-        "priceComparison": "対象商品の「NASync DH2300」は26,300円、競合の「TS-233」は32,800円。対象商品の方が安価です。",
+        "asin": "B09TDWPFTW",
+        "priceComparison": "対象商品の方が約11,000円以上安く、予算重視で導入しやすい価格設定です。",
         "featureComparison": [
-          "共通点：2ベイ搭載の家庭向けNASで、写真・動画のバックアップやパーソナルクラウドとして利用できる点。",
-          "相違点：対象商品（DH2300）はメモリ4GB搭載、競合（TS-233）はメモリ2GB搭載。また、対象商品にはNFCワンタッチ接続機能がある。"
+          "共通点：2ベイ・1GbEポート・NPU内蔵ARMプロセッサを搭載した家庭向けパーソナルクラウドNASである点。",
+          "相違点：対象商品（DH2300）はメモリ4GB・4K HDMI・NFCを搭載するのに対し、TS-233はメモリ2GBでHDMI非搭載ながら、スナップショット機能やQTS OSによる多機能な管理環境を備える点。"
         ],
         "differentiators": [
-          "NASync DH2300の利点：価格が安く、NFCによる手軽な接続やAIによる写真整理機能など、初心者に特化した機能が豊富な点",
-          "TS-233の利点：QNAPの豊富なアプリケーション環境（QTS）や、スナップショット機能による強固なデータ保護が可能な点"
+          "NASync DH2300の利点：1万円以上安い価格で2倍の4GBメモリとHDMI出力・NFC機能を手に入れられるため、初めてNASを買う一般家庭にはこちらが合理的です。",
+          "QNAP TS-233の利点：ランサムウェア対策にも有効なスナップショット機能や、QNAPの豊富なアプリ群（QTS）を使った細かな設定管理を行いたい場合に適しています。"
+        ]
+      },
+      {
+        "name": "TERRAMASTER F2-212",
+        "asin": "B0CD7GSKRF",
+        "priceComparison": "競合の方が約7,400円安く、とにかく本体価格を最小限に抑えたい層向けの価格差です。",
+        "featureComparison": [
+          "共通点：2ベイ・1GbEポートを備え、HDD別売りで家庭・SOHO向けのファイル共有やバックアップに使える点。",
+          "相違点：対象商品（DH2300）はメモリ4GB・NFC・4K HDMI出力と初心者向けアプリを備えるのに対し、F2-212はメモリ1GBでNFCやHDMI出力は非搭載である点。"
+        ],
+        "differentiators": [
+          "NASync DH2300の利点：4GBメモリの動作余裕と洗練されたスマホアプリ・AI写真整理・NFC接続の使いやすさを求めるなら、価格差以上の快適さが得られます。",
+          "TERRAMASTER F2-212の利点：複雑なAI機能やNFCは不要で、シンプルなSMB/NFS共有用NASとして初期費用を極力2万円前後に抑えたい場合に適しています。"
         ]
       },
       {
         "name": "QNAP TS-216G",
-        "asin": "B0D7HVN6P7",
-        "priceComparison": "対象商品の「NASync DH2300」は26,300円、競合の「TS-216G」は44,800円。対象商品の方が約18,000円安価です。",
+        "asin": "B0D4KTMMWT",
+        "priceComparison": "対象商品の方が約23,000円以上安く、エントリーモデルとして圧倒的に導入しやすい価格差です。",
         "featureComparison": [
-          "共通点：2ベイ搭載でメモリ4GB（オンボード）を備える家庭・SOHO向けNASである点。",
-          "相違点：競合の「TS-216G」は2.5GbEポートとNPU（AI処理特化ユニット）を搭載し、ネットワークとAI処理の高速化を図っている点。"
+          "共通点：2ベイ搭載・4GBメモリ（オンボード）・NPUによるAI画像処理に対応する家庭向けNASである点。",
+          "相違点：TS-216Gは2.5GbE高速LANポートやスナップショット・多機能なQTSアプリに対応する上位仕様である一方、対象商品（DH2300）は1GbEながらHDMI出力とNFC接続を備え価格を大きく抑えている点。"
         ],
         "differentiators": [
-          "NASync DH2300の利点：初期導入コストが大幅に安く、NFC接続などガジェットに不慣れなユーザーでも直感的に使いやすい点",
-          "TS-216Gの利点：2.5GbEによる高速なデータ転送と、NPUを活用した高度なAI画像認識・処理能力を求める場合"
+          "NASync DH2300の利点：2.5GbE環境がなく一般的なWi-Fi経由でのスマホバックアップが中心であれば、約半額近いコストで同等の4GBメモリとAI写真整理を利用できるこちらが最適です。",
+          "QNAP TS-216Gの利点：2.5GbEの高速転送と4GBメモリ・スナップショットによる高度なデータ保護をすべて妥協なく揃えたい中級者向けです。"
         ]
       },
       {
-        "name": "ASUSTOR AS1102TL Drivestor 2 Lite",
-        "asin": "B0CDPYW48K",
-        "priceComparison": "対象商品の「NASync DH2300」は26,300円、競合の「AS1102TL」は27,800円（参考価格帯）。価格差は小さいですが対象商品が若干安価です。",
+        "name": "UGREEN NASync DXP2800",
+        "asin": "B0DXKZV61R",
+        "priceComparison": "同ブランドの上位機種であり、対象商品の方が約21,000円以上安価なエントリーモデルという位置づけです。",
         "featureComparison": [
-          "共通点：2ベイ搭載のエントリー向けNASである点。",
-          "相違点：対象商品（DH2300）はメモリ4GB搭載でNFC接続に対応。競合（AS1102TL）はメモリ1GB搭載でツールレス設計を採用。"
+          "共通点：同じUGREEN製の2ベイNASで、直感的な専用OSとAI写真整理機能、4K HDMI出力を備える点。",
+          "相違点：上位機（DXP2800）はIntel N100クアッドコアCPU、拡張可能な8GB DDR5メモリ、2.5GbE LAN、M.2 NVMeスロット×2を備えDockerやVMに対応するのに対し、DH2300はARMベース・4GB固定・1GbEでDocker/VM非対応である点。"
         ],
         "differentiators": [
-          "NASync DH2300の利点：同価格帯でありながら4GBの大容量メモリを搭載しており、複数人でのアクセスやAI機能が快適に動作する点",
-          "AS1102TLの利点：ドライバー不要でHDDを組み込める手軽さと、ASUSTORの各種専用アプリを利用できる点"
+          "NASync DH2300の利点：Dockerや仮想マシンを使わず、写真・動画のバックアップと家族共有だけであれば2万円以上コストを浮かせられるため、ライトユーザーにはこちらが合理的です。",
+          "UGREEN NASync DXP2800の利点：Dockerでセルフホストアプリを動かしたり、2.5GbE＋SSDキャッシュで高速な動画編集用ストレージを構築したいパワーユーザーに適しています。"
         ]
       },
       {
         "name": "Synology DiskStation DS223",
         "asin": "B0BRNBVTJK",
-        "priceComparison": "対象商品の「NASync DH2300」は26,300円、競合の「DS223」は54,680円。対象商品の方が半額以下で導入可能です。",
+        "priceComparison": "対象商品の方が約25,000円以上安く、約半額近い予算で本体を購入できます。",
         "featureComparison": [
-          "共通点：2ベイ搭載で、データバックアップやファイル共有を主目的とするNASである点。",
-          "相違点：競合（DS223）はBtrfsファイルシステムや高度なスナップショットに対応したミドルクラス機。対象商品（DH2300）はメモリ4GBを搭載しつつも機能をシンプルにまとめたエントリー機。"
+          "共通点：2ベイ・1GbEポートを備え、RAID 1等による冗長化と家庭・SOHO向けデータ管理に対応する点。",
+          "相違点：DS223はBtrfsファイルシステムによるスナップショットや高度なバックアップ機能を備えたミドルクラス機である一方、対象商品（DH2300）は4GBメモリやNFC・HDMIを備えつつ機能をシンプルに絞ったエントリー機である点。"
         ],
         "differentiators": [
-          "NASync DH2300の利点：価格が非常に安く、家庭での写真や動画の保存・共有という用途に十分なスペックと使い勝手を提供している点",
-          "DS223の利点：より高度なデータ保護機能（スナップショット等）や、ビジネス用途にも耐えうる堅牢なファイル管理機能が必要な場合"
-        ]
-      },
-      {
-        "name": "UGREEN NASync DXP2800",
-        "asin": "B0GCD5KHBS",
-        "priceComparison": "対象商品の「NASync DH2300」は26,300円、同ブランド上位機種の「DXP2800」は59,060円。対象商品の方が安価なエントリーモデルです。",
-        "featureComparison": [
-          "共通点：同じUGREEN製の2ベイNASで、使いやすい専用OSとAI写真管理機能を備える点。",
-          "相違点：上位機（DXP2800）はIntel N100搭載、メモリ8GB、2.5GbE、M.2スロット×2、HDMI出力を備える高スペックモデル。"
-        ],
-        "differentiators": [
-          "NASync DH2300の利点：初期コストを抑えつつ、UGREENの使いやすいUIやNFC接続を体験できるエントリー機として最適な点",
-          "DXP2800の利点：より高速なCPU/ネットワークと、M.2 SSDキャッシュ等による高いパフォーマンスを求めるハイエンドユーザー向け"
+          "NASync DH2300の利点：予算を抑えてスマホ写真のクラウド代替や家庭内共有を気軽に始めたい場合、半額近いコストで必要十分な機能が揃うこちらが適しています。",
+          "Synology DiskStation DS223の利点：Btrfsのスナップショットによる誤削除・ランサムウェア対策や、SOHO・小規模オフィス向けの堅牢な運用体制を求める場合に適しています。"
         ]
       }
     ],
     "recommendation": {
       "targetUsers": [
-        "初めてNASを導入する家庭ユーザー",
-        "スマートフォンの写真や動画のバックアップを自動化したい人",
-        "月額課金のクラウドストレージから乗り換えたい人"
+        "Synology DS223jやQNAP TS-233などの競合エントリー機より低予算で、4GBメモリの余裕ある2ベイNASを導入したい初心者",
+        "iCloudやGoogleフォトの月額課金を見直し、NFC接続やAI自動分類で家族の写真・動画を簡単に自宅管理したい家庭ユーザー",
+        "MacのTime MachineバックアップやテレビへのHDMI直接出力を手軽に活用したいライトユーザー"
       ],
       "pros": [
-        "3ステップで完了する簡単な初期設定とNFC接続",
-        "価格に対して大容量な4GBメモリを搭載",
-        "AIによる便利な写真自動分類機能"
+        "NFCでスマホをかざすだけの簡単接続と約5分の初期設定で、NASに不慣れでも挫折せず使い始められる",
+        "2万円台後半の価格ながら8コアCPUと4GBメモリを搭載し、AIによる写真自動分類やTime Machineも快適に動作する",
+        "ガンメタリック調の洗練された筐体デザインで、リビングやデスク周りに置いても生活空間になじむ"
       ],
       "cons": [
-        "HDDは別途購入が必要",
-        "メモリの増設・拡張は不可"
+        "HDDは付属していないため、本体とは別にNAS向け88.9mm（3.5型）/63.5mm（2.5型）HDDの購入予算を見積もっておくこと",
+        "メモリは4GB固定（増設不可）かつDocker・VM非対応のため、将来サーバー用途でアプリを拡張したい場合は上位機（DXP2800等）を検討すること",
+        "有線LANは1GbEまでの対応となるため、PCから大容量動画データを頻繁に高速転送したい場合は2.5GbE対応機を選ぶこと"
       ],
-      "score": 85,
-      "scoreRationale": "[基本点: 70]\n[加点: +10] (同価格帯のエントリーNASと比較して4GBの大容量メモリを搭載しておりコスパが高い)\n[加点: +5] (NFCによるワンタッチ接続など初心者への配慮が優れている)\n[加点: +5] (AIによる写真自動分類機能が家庭での利用に実用的)\n[減点: -5] (メモリの拡張ができないため、将来的なパフォーマンスアップの余地がない)\n[合計: 85]"
+      "score": 84,
+      "scoreRationale": "[基本点: 70]\n[加点: +8] (2万円台後半の価格帯で8コアARMプロセッサと4GBメモリを搭載し、同価格帯の1GB/2GB機に対して高いコストパフォーマンス)\n[加点: +5] (NFCワンタッチ接続と約5分で完了する簡単な初期設定により、NAS初心者でも導入しやすい実用性)\n[加点: +4] (AIによる人物・シーン別の写真自動分類や4K HDMI出力、2年間保証など家庭用クラウド代替としての完成度)\n[加点: +3] (ガンメタリック調の洗練されたデザインとリビングに置きやすいコンパクト設計)\n[減点: -4] (有線LANが1GbEのみ、かつメモリ4GBオンボード固定・Docker/VM非対応で将来の拡張性・高速転送に制約がある)\n[減点: -2] (HDDは別売りのため、導入時にはNAS向けHDDの追加購入費用が必要)\n[合計: 84]"
     },
     "technicalSpecs": {
+      "os": "UGOS Pro",
+      "cpu": "Rockchip RK3576 (8コア ARM Cortex-A72 + Cortex-A53 / NPU内蔵)",
+      "ram": "4GB LPDDR4X (オンボード・増設不可)",
+      "storage": "2ベイ SATA (88.9mm / 63.5mm HDD/SSD対応、最大64TB ※32TB×2台構成時、ドライブ別売)",
       "dimensions": {
-        "height": "151mm",
+        "height": "213.7mm",
         "width": "98mm",
-        "depth": "214mm"
+        "depth": "151mm",
+        "weight": "約950g"
       },
-      "weight": "未公表",
-      "capacity": "2ベイ (最大60TB ※30TBx2構成時)",
-      "memory": "4GB オンボードメモリ (拡張不可)",
-      "processor": "高性能プロセッサー (詳細未公表)",
-      "network": "1GbEポート x 1",
-      "supportedDrives": "88.9mm/63.5mm SATA HDD/SSD",
-      "features": "NFCワンタッチ接続, AI写真分類, 4K動画再生",
-      "warranty": "2年間"
-    },
-    "investigatedPrice": "￥33,190"
+      "weight": "約950g",
+      "connectivity": [
+        "1GbE 有線LAN × 1",
+        "USB 3.2 Gen 1 Type-C × 1",
+        "USB 3.2 Gen 1 Type-A × 2",
+        "HDMI 2.0 (4K 60Hz出力対応) × 1",
+        "NFC (ワンタッチ接続対応)"
+      ],
+      "other": [
+        "対応RAID: Basic / JBOD / RAID 0 / RAID 1",
+        "AIによる写真自動分類・重複画像削除機能",
+        "Mac Time Machineバックアップ対応",
+        "メーカー保証: 2年間",
+        "※HDD/SSD別売り",
+        "※メモリ増設不可（オンボード固定）",
+        "※Docker・仮想マシン(VM)非対応"
+      ]
+    }
   }
 }
