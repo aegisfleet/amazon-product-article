@@ -27,6 +27,7 @@
     "investigate": "ts-node src/scripts/investigation-cli.ts",
     "investigate:recommendations": "ts-node src/scripts/today-recommendation-cli.ts",
     "investigate:price-discrepancy": "ts-node src/scripts/investigate-price-discrepancy-cli.ts",
+    "investigate:score-anomaly": "ts-node src/scripts/investigate-score-anomaly-cli.ts",
     "investigate:uncovered-deals": "ts-node src/scripts/investigate-uncovered-deals-cli.ts",
     "investigate:user-requests": "ts-node src/scripts/investigate-user-requests-cli.ts",
     "extract:sale-candidates": "ts-node src/scripts/extract-sale-candidates.ts",
