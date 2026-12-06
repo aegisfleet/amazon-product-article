@@ -1,0 +1,104 @@
+{{- define "main" -}}
+<link rel="stylesheet" href="{{ `css/gacha.css` | relURL }}">
+<canvas id="gacha-confetti-canvas" class="gacha-confetti-canvas" aria-hidden="true"></canvas>
+
+<div id="gacha-app" class="container gacha-page">
+    <section class="gacha-hero" aria-label="Amazon商品ドパガキガチャ">
+        <div class="gacha-hero-badge">
+            <span class="material-symbols-outlined" aria-hidden="true" style="font-size: 1rem;">casino</span>
+            SCORE × DEAL × 迷品館
+        </div>
+        <h1>Amazon商品ドパガキガチャ</h1>
+        <p class="gacha-hero-sub">
+            独自採点スコア付きの数千商品から運試し！<br>
+            90点超え×セール中の <strong>🌈UR神引き</strong> から、50点以下の <strong>💀地雷迷品</strong> まで全部入り。
+        </p>
+
+        <div class="gacha-controls">
+            <div class="gacha-control-row" role="group" aria-label="予算縛り">
+                <span class="gacha-control-label">予算縛り:</span>
+                <button type="button" class="gacha-pill is-active" data-gacha-budget="all">すべて</button>
+                <button type="button" class="gacha-pill" data-gacha-budget="under3000">¥3,000以下</button>
+                <button type="button" class="gacha-pill" data-gacha-budget="under10000">¥10,000以下</button>
+                <button type="button" class="gacha-pill" data-gacha-budget="over30000">¥30,000以上(豪遊)</button>
+            </div>
+            <div class="gacha-control-row" role="group" aria-label="排出モード">
+                <span class="gacha-control-label">モード:</span>
+                <button type="button" class="gacha-pill is-active" data-gacha-mode="all">闇鍋（全商品）</button>
+                <button type="button" class="gacha-pill" data-gacha-mode="deals">セール限定</button>
+                <button type="button" class="gacha-pill" data-gacha-mode="cursed_boost">💀迷品率3倍</button>
+                <button type="button" class="gacha-pill" data-gacha-mode="high_score">80点以上確定</button>
+            </div>
+            <div id="gacha-pool-status" class="gacha-pool-status" aria-live="polite">商品データを読み込み中…</div>
+        </div>
+
+        <div class="gacha-action-row">
+            <button type="button" id="gacha-btn-single" class="gacha-btn gacha-btn-single" disabled>
+                <span class="material-symbols-outlined" aria-hidden="true">casino</span>
+                <span>
+                    単発ガチャ
+                    <span class="gacha-btn-sub">1回お試し</span>
+                </span>
+            </button>
+            <button type="button" id="gacha-btn-multi" class="gacha-btn gacha-btn-multi" disabled>
+                <span class="material-symbols-outlined" aria-hidden="true">bolt</span>
+                <span>
+                    10連ガチャを回す!!
+                    <span class="gacha-btn-sub">SR以上（80点+）1枠確定</span>
+                </span>
+            </button>
+        </div>
+
+        <div class="gacha-options-row">
+            <label class="gacha-toggle-label">
+                <input type="checkbox" id="gacha-sound-toggle" checked>
+                <span>🔊 効果音（SE）</span>
+            </label>
+            <label class="gacha-toggle-label">
+                <input type="checkbox" id="gacha-skip-toggle">
+                <span>⏩ 演出スキップ</span>
+            </label>
+        </div>
+
+        <div class="gacha-rarity-legend">
+            <span>🌈UR: 90点+&amp;セール</span>
+            <span>👑SSR: 90点+</span>
+            <span>✨SR: 80〜89点</span>
+            <span>🔹R: 51〜79点</span>
+            <span>💀地雷: 50点以下</span>
+        </div>
+    </section>
+
+    <section id="gacha-results-section" class="gacha-results-section" hidden aria-live="polite">
+        <div class="gacha-summary-bar">
+            <div>
+                <div id="gacha-summary-counts" class="gacha-summary-counts"></div>
+                <div id="gacha-summary-meta" class="gacha-summary-meta" style="margin-top: 0.35rem;"></div>
+            </div>
+            <div class="gacha-share-actions">
+                <a id="gacha-share-x" href="https://x.com/intent/tweet" target="_blank" rel="noopener noreferrer" class="gacha-share-btn gacha-share-btn-x">
+                    Xで結果をシェア
+                </a>
+                <button type="button" id="gacha-copy-share" class="gacha-share-btn">
+                    結果をコピー
+                </button>
+            </div>
+        </div>
+        <div id="gacha-grid" class="gacha-grid"></div>
+    </section>
+
+    <div class="gacha-stats-bar">
+        <span id="gacha-stats-text">通算 0 回転</span>
+        <button type="button" id="gacha-reset-stats" class="gacha-reset-btn">戦績リセット</button>
+    </div>
+</div>
+
+<div id="gacha-stage-overlay" class="gacha-stage-overlay" hidden role="dialog" aria-modal="true" aria-label="ガチャ演出">
+    <div id="gacha-orb" class="gacha-orb" aria-hidden="true"></div>
+    <div id="gacha-cutin-banner" class="gacha-cutin-banner">🎰 抽選中…</div>
+    <div id="gacha-cutin-sub" class="gacha-cutin-sub">運命の商品を引き寄せています</div>
+    <button type="button" id="gacha-skip-overlay-btn" class="gacha-skip-btn">スキップ ≫</button>
+</div>
+
+<script src="{{ `js/gacha.js` | relURL }}" defer></script>
+{{- end -}}
