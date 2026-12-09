@@ -1,172 +1,282 @@
 {
   "analysis": {
-    "productName": "UGREEN Revodok USB-C ハブ 7-in-1 CM639",
-    "parentAsin": "B0F29L7PZC",
-    "productDescription": "最大3画面の外部出力に対応した、USB-Cドッキングステーション。100W PD急速充電と10Gbpsのデータ転送ポートを備え、マルチタスクの効率を大幅に向上させます。",
+    "productName": "UGREEN Revodok USB-Cハブ ドッキングステーション 3画面出力 (35625 / CM639)",
+    "parentAsin": "B0HDYSHDPJ",
+    "productDescription": "HDMI×2とDisplayPort×1の計3つの映像出力端子を備え、最大4K@60Hzの3画面出力に対応するUSB-Cドッキングステーション。4つの10Gbps高速USBポートと最大100W入力（PCへ最大85W給電）のPD 3.0ポートを搭載し、ケーブル1本でデスク環境を一括拡張できる。",
     "productUsage": [
-      "ノートパソコンの画面拡張（最大3画面）",
-      "USBデバイスの接続と10Gbps高速データ転送",
-      "ノートPCの100W PD急速充電"
+      "Windowsノートパソコンのマルチモニター（最大3画面）拡張",
+      "外付けSSD等との10Gbps高速データ転送および周辺機器の一括接続",
+      "最大100W PD充電器を用いたノートPCへの急速パススルー給電（最大85W）"
     ],
     "positivePoints": [
-      "HDMIポート2つとDisplayPort1つを搭載し、最大3つの外部ディスプレイに4K@60Hzで出力可能",
-      "USB 3.2 Gen2対応のUSB-AおよびUSB-Cポートにより、最大10Gbpsの高速データ転送を実現",
-      "最大100WのPD急速充電に対応（PC本体への給電は最大85W）",
-      "放熱性に優れた高品質なアルミニウム合金素材を採用"
+      "HDMI×2（4K@60Hz）とDisplayPort×1（4K@60Hz）を搭載し、Windows環境ではMSTにより最大3台の外部モニターへ独立した画面拡張が可能",
+      "データ転送用のUSB-C 3.2 Gen 2×2およびUSB-A 3.2 Gen 2×2の計4ポートすべてが最大10Gbpsの高速転送に対応",
+      "最大100WのPD 3.0入力に対応し、ドック本体で15Wを確保しつつPCへ最大85Wを安定供給できるためバスパワー機器の切断が起きにくい",
+      "放熱性と耐久性に優れたアルミニウム合金筐体を採用し、実売4,000円台半ばという手頃な価格帯を実現"
     ],
     "negativePoints": [
-      "Mac OSデバイスでは拡張デュアルスクリーン/トリプルスクリーン表示においてミラーモード（同じ画面の複製）に制限される場合がある（MST非対応）",
-      "SD/microSDカードスロットや有線LANポートは非搭載"
+      "macOSはMST非対応のため、複数の外部モニターを接続してもすべて同じ画面（ミラーリング）になり独立したマルチ画面拡張ができない",
+      "有線LAN（イーサネット）ポートおよびSD/microSDカードスロットが非搭載",
+      "前面のUSB-C 3.2ポート×2はデータ転送専用であり、映像出力やPC/スマホへの大電力PD充電には非対応",
+      "高負荷時はアルミ筐体が温かくなるほか、PCを差し替えた際にモニター認識まで5～10秒程度待つ場合がある"
     ],
     "useCases": [
-      "テレワークでのマルチモニター環境構築",
-      "複数のUSBデバイスや外部ストレージとの高速データ連携",
-      "充電ポートが少ないノートPCの機能拡張と同時充電"
+      "在宅ワークやオフィスでのマルチモニター環境構築と、外出時のケーブル1本での着脱",
+      "仕事用PCと私用PCをUSB-Cケーブル1本の差し替えだけで同じマルチモニター環境に切り替える運用",
+      "大容量動画やRAWデータの外付けSSDへの高速転送を伴う編集作業"
     ],
-    "userStories": [],
-    "userImpression": "3画面出力対応でありながらコンパクトで、価格設定も手頃なためコストパフォーマンスが非常に高いと評価される製品。特にWindows環境でのマルチモニター構築において強力な機能を発揮するが、Macユーザーは画面拡張の仕様に注意が必要。",
+    "userStories": [
+      {
+        "userType": "Windows ノートPC・ミニPCの2台使いユーザー",
+        "scenario": "仕事用のThinkPad L13と私用のGEEKOM A6で、2台のフルHDモニターを共用するデスク環境",
+        "experience": "当初は充電器内蔵のAnker Prime 14-in-1も候補に挙げていたが、必要なのは2画面出力と基本のUSB端子であり予算も大幅に抑えられる本製品を選んだ。購入から約1年間、2台のモニターをHDMIで繋いだまま本製品のUSB-CケーブルをPC間で手動差し替えしているが、どちらのPCでも問題なく別々の画面として拡張表示できている。PCを差し替えてから画面が映るまで毎回5～10秒ほど待つ点だけは購入前に分からなかった不満だが、待てば安定して作業環境に戻るため許容して使い続けている。",
+        "supportingSourceIds": [
+          "src-wagaya-kento"
+        ],
+        "sentiment": "mixed"
+      },
+      {
+        "userType": "マルチモニター環境のテレワーカー",
+        "scenario": "会議や移動のたびにHDMI・電源・USB機器を毎回抜き差ししていた作業環境",
+        "experience": "PCの端子が摩耗するほどのケーブル抜き差しストレスを解消したく、4,000円台で3画面出力と全ポート10Gbps対応を両立する本製品を選択した。デスクに戻ってUSB-Cケーブルを1本挿すだけで3画面出力・外付けSSD認識・急速充電が一気に立ち上がり、離席や移動のストレスがなくなった。240gの適度な重みで太いモニターケーブルを複数挿してもデスク上で浮いたり滑ったりせず安定感がある。高負荷時はアルミ筐体が温かくなるが、パッシブ冷却として熱を逃がしているため速度低下を感じたことはない。",
+        "supportingSourceIds": [
+          "src-note-hiro",
+          "src-amazon-b0cr6j2hck"
+        ],
+        "sentiment": "positive"
+      }
+    ],
+    "userImpression": "4,000円台という手頃な価格で「3画面4K@60Hz出力」「全ポート10Gbps対応」「85Wパススルー給電」を揃えたコストパフォーマンスの高さが広く支持されている。特にWindowsユーザーがケーブル1本でマルチモニターと高速SSD環境を切り替えられる点が好評で満足度が高い一方、macOSでの拡張制限（ミラーリング止まり）や有線LAN・SDスロット非搭載、PC差し替え時の数秒の待機時間を事前に把握せずに購入するとミスマッチが起きやすい。",
     "sources": [
       {
         "id": "src-amazon-b0cr6j2hck",
-        "name": "Amazon.co.jp: UGREEN Revodok USB-C ハブ ドッキングステーション 3画面出力",
+        "name": "Amazon.co.jp: UGREEN Revodok USB-Cハブ ドッキングステーション 3画面出力 (B0CR6J2HCK)",
         "url": "https://www.amazon.co.jp/dp/B0CR6J2HCK",
         "tier": "high",
         "evidenceType": "primary",
-        "publishedAt": "2026-04-17",
-        "author": "Ugreen Japan Co., Ltd",
+        "publishedAt": "2026-12-09",
+        "author": "Ugreen Group Limited",
         "conflictOfInterest": "possible",
-        "notes": "製品仕様、価格、対応OS（Macはミラーモード制限の記載あり）、出力仕様の確認"
+        "notes": "公式スペック（HDMI×2、DP×1、USB-C 3.2×2、USB-A 3.2×2、100W PD入力/85W出力、アルミ筐体、寸法・重量）および実売価格（￥4,598）を確認"
+      },
+      {
+        "id": "src-ugreen-sg",
+        "name": "UGREEN Official Store (SG): UGREEN 35625 Revodok 8 in 1 USB C Hub Triple Display Docking Station",
+        "url": "https://ugreen.com.sg/products/ugreen-35625-revodok-8-in-1-usb-c-hub-triple-display-docking-station-d",
+        "tier": "high",
+        "evidenceType": "primary",
+        "publishedAt": "2026-12-09",
+        "author": "UGREEN",
+        "conflictOfInterest": "possible",
+        "notes": "型番35625のポート構成（HDMI×2、DP×1、10Gbps USB-C 3.2 Gen 2×2、10Gbps USB-A 3.2 Gen 2×2、100W PD）およびトリプルディスプレイ仕様を確認"
+      },
+      {
+        "id": "src-wagaya-kento",
+        "name": "わが家の買いもの検討室: UGREEN Revodok Pro 308（8-in-1・35625）レビュー",
+        "url": "https://wagaya-kento.com/ugreen-revodok-pro-308-review/",
+        "tier": "medium",
+        "evidenceType": "secondary",
+        "publishedAt": "2026-08-01",
+        "author": "わが家の買いもの検討室",
+        "conflictOfInterest": "possible",
+        "notes": "本体裏面表記（Model CM639 / P/N 35625）の一致確認。ThinkPad L13とGEEKOM A6で約1年使用した実体験（2画面拡張、PC差し替え後5～10秒の待ち時間、Anker Primeを見送った理由）を取得"
+      },
+      {
+        "id": "src-note-hiro",
+        "name": "note: 【3画面拡張】UGREEN Revodok 8-in-1（35625）を買って使い倒したら、ケーブル地獄から解放された話",
+        "url": "https://note.com/calm_panda756/n/nf363ef09b93a",
+        "tier": "medium",
+        "evidenceType": "secondary",
+        "publishedAt": "2026-04-01",
+        "author": "hiro",
+        "conflictOfInterest": "possible",
+        "notes": "ケーブル1本での環境切り替えの快適さ、85W給電（本体15W消費）によるSSD接続の安定性、アルミ筐体の発熱特性、MacのSSTミラーリング制限の注意点を取得"
       }
     ],
     "claims": [
       {
-        "claim": "最大3画面の同時出力に対応（HDMI×2、DP×1、いずれも最大4K@60Hz）",
+        "claim": "HDMI×2とDisplayPort×1により最大3画面の4K@60Hz同時出力に対応（Windows MST環境）",
         "category": "comparativeAdvantage",
         "confidence": "high",
         "supportingSourceIds": [
-          "src-amazon-b0cr6j2hck"
+          "src-amazon-b0cr6j2hck",
+          "src-ugreen-sg",
+          "src-note-hiro"
         ],
-        "crossChecked": false,
-        "notes": "製品仕様より"
+        "crossChecked": true,
+        "notes": "メーカー公式および実機レビューで仕様を確認済み。ただしmacOSではSST制限により外部モニターはミラーリング表示となる点に注意が必要"
       },
       {
-        "claim": "最大10Gbpsのデータ転送が可能（USB-A 3.2、USB-C 3.2ポート）",
+        "claim": "USB-CおよびUSB-Aの計4つのデータポートすべてが最大10Gbps（USB 3.2 Gen 2）に対応",
         "category": "comparativeAdvantage",
         "confidence": "high",
         "supportingSourceIds": [
-          "src-amazon-b0cr6j2hck"
+          "src-amazon-b0cr6j2hck",
+          "src-ugreen-sg",
+          "src-note-hiro"
         ],
-        "crossChecked": false,
-        "notes": "製品仕様より"
+        "crossChecked": true,
+        "notes": "廉価なハブに見られるUSB 2.0/5Gbps混在ではなく、4ポートすべてが10Gbps対応であることを公式情報およびレビューで確認"
+      },
+      {
+        "claim": "100W PD入力によりPCへ最大85Wの安定給電とバスパワー機器の同時利用が可能",
+        "category": "durability",
+        "confidence": "high",
+        "supportingSourceIds": [
+          "src-amazon-b0cr6j2hck",
+          "src-note-hiro"
+        ],
+        "crossChecked": true,
+        "notes": "本体が15Wを確保することで外付けSSDの強制切断を防ぎつつ最大85WをPCへ供給できる点をクロスチェック済み（要100W対応充電器・ケーブル）"
       }
     ],
-    "lastInvestigated": "2026-04-17",
+    "lastInvestigated": "2026-12-09",
+    "investigatedPrice": "￥4,598",
     "competitiveAnalysis": [
       {
-        "name": "UGREEN 7 in 1 Revodok Pro USB C ドッキングステーション (B0D1XSKZRJ)",
+        "name": "UGREEN 7 in 1 Revodok Pro USB Cハブ 2HDMI出力 (B0D1XSKZRJ)",
         "asin": "B0D1XSKZRJ",
-        "priceComparison": "本商品よりも安価だが、画面出力はHDMI×2の2画面までとなる。",
+        "priceComparison": "本商品よりやや安価に購入できる同ブランドの姉妹モデルだが、価格差は小さく3画面目の出力が必要かどうかが分かれ目となる。",
         "featureComparison": [
-          "共通点：100W PD充電、10Gbpsデータ転送(USB-A, USB-C)、有線LANやSDスロットがない点",
-          "相違点：本商品はDisplayPortを含む3画面出力に対応しているが、競合はHDMI×2の2画面出力のみ対応"
+          "共通点：100W PD充電（85W出力）、10Gbps高速データ転送（USB-A/USB-C）、有線LAN・SDスロット非搭載、アルミ筐体",
+          "相違点：本商品はHDMI×2＋DP×1の最大3画面出力に対応しているが、競合はHDMI×2の最大2画面出力までとなる"
         ],
         "differentiators": [
-          "UGREEN Revodok 7-in-1 CM639の利点：3台の外部モニターを利用したい場合に最適",
-          "UGREEN 7 in 1 Revodok Pro (B0D1XSKZRJ)の利点：外部モニターが2台以下で十分な場合、より安価に導入可能"
+          "UGREEN Revodok 35625の利点：DisplayPort端子を備えたモニターを含め、最大3台の外部ディスプレイを接続したいなら迷わずこちら",
+          "UGREEN Revodok Pro 2HDMI (B0D1XSKZRJ)の利点：外部モニターはHDMI接続の2台までで十分であり、少しでも導入コストを抑えたい場合に適している"
         ]
       },
       {
-        "name": "UGREEN ドッキングステーション 14-in-1 (CM843)",
-        "asin": "B0FGHX59G2",
-        "priceComparison": "本商品の約2.7倍の価格設定。",
+        "name": "UGREEN Revodok Pro 12-in-1 USB-Cハブ (B0DRP1F6R7)",
+        "asin": "B0DRP1F6R7",
+        "priceComparison": "本商品より約3,000円ほど高価な上位モデル。追加ポート（LAN・SD/TF・オーディオ）にその価格差を見出せるかが判断基準。",
         "featureComparison": [
-          "共通点：最大3画面の外部出力に対応、100W PD充電、10Gbpsデータ転送",
-          "相違点：競合はDP×2＋HDMI×1の構成で、有線LAN、SD/TFカードリーダー、オーディオジャックなど14ポートを備えるハイエンドモデル。4K@120Hz(DP)出力にも対応"
+          "共通点：2HDMI＋DPによる4K@60Hzの3画面出力、100W PD充電、10Gbps USB-Cポート×2",
+          "相違点：本商品はデータ用USB-Aも10Gbps対応だが、競合はUSB-Aが2.0を含む代わりに1000Mbps有線LAN・SD/TFカードスロット・3.5mmオーディオ端子を搭載"
         ],
         "differentiators": [
-          "UGREEN Revodok 7-in-1 CM639の利点：コンパクトで持ち運びやすく、低価格で3画面出力を実現できる",
-          "UGREEN ドッキングステーション 14-in-1 (CM843)の利点：有線LANやSDカードなど多様なポートが必要な場合や、より高リフレッシュレートでの出力が求められる環境に適している"
+          "UGREEN Revodok 35625の利点：有線LANやSDカードが不要で、USB-Aポートも含めてすべて10Gbpsの高速データ転送を安価に使いたいなら本商品が圧倒的に高コスパ",
+          "UGREEN Revodok Pro 12-in-1の利点：カメラのSDカード読み込みや安定した有線LAN接続、有線イヤホンの接続まで1台で完結させたい場合に適している"
         ]
       },
       {
-        "name": "エレコム ドッキングステーション 13in1 DST-W14",
+        "name": "UGREEN Revodok Pro 10-in-1 USB-Cハブ (B0BXDQS4BD)",
+        "asin": "B0BXDQS4BD",
+        "priceComparison": "本商品より約1,400円ほど高価だが、有線LANとカードリーダーの有無による妥当な価格差。",
+        "featureComparison": [
+          "共通点：UGREEN製アルミ筐体、100W PD急速充電、4K@60Hz対応HDMI×2",
+          "相違点：本商品は3画面出力（DP搭載）かつ全USBが10Gbps対応だが、競合は2画面出力・USB転送速度5Gbpsとなる代わりに1Gbps有線LANとSD/TFカードリーダーを備える"
+        ],
+        "differentiators": [
+          "UGREEN Revodok 35625の利点：3画面出力と10Gbpsの高速SSD転送を重視し、ネットワークはWi-Fiで十分なユーザーに最適",
+          "UGREEN Revodok Pro 10-in-1の利点：モニターは2台までで良く、出先やオフィスで有線LANやSDカードスロットを頻繁に使う場合に適している"
+        ]
+      },
+      {
+        "name": "NOVOO 11-in-1 USB Cハブ ドッキングステーション (B0FPWT7T8H)",
+        "asin": "B0FPWT7T8H",
+        "priceComparison": "本商品より数百円高い同価格帯の競合モデル。ポートの豊富さか、全USB 10Gbps対応とブランド信頼性かの選択となる。",
+        "featureComparison": [
+          "共通点：2HDMI＋DPによる3画面出力（4K@60Hz）、100W PD充電、10Gbps高速データ転送ポート搭載",
+          "相違点：競合は有線LANやSD/TFカードスロットを含む11-in-1構成だがUSB 3.0ポートが混在。本商品はポートを絞った代わりに4つのUSBデータポートすべてが10Gbps対応"
+        ],
+        "differentiators": [
+          "UGREEN Revodok 35625の利点：複数の外付けSSDなど高速USB機器を同時に使いたい場合や、大手UGREENのサポート・ビルドクオリティを重視するならこちら",
+          "NOVOO 11-in-1の利点：1つのハブに有線LANやSD/TFカードリーダーまで安価に全部入りで揃えたい場合に適している"
+        ]
+      },
+      {
+        "name": "Selore 9in1 USB-C ドッキングステーション (B0FX3ZGZ3Y)",
+        "asin": "B0FX3ZGZ3Y",
+        "priceComparison": "本商品とほぼ同等の価格帯。VGA端子の有無やUSB転送速度の仕様差に注目して選ぶべき。",
+        "featureComparison": [
+          "共通点：2HDMI＋DP搭載、100W PD充電対応、低価格帯のマルチディスプレイハブ",
+          "相違点：競合はVGA端子と有線LANを搭載する代わりにUSB-AがUSB 3.0（5Gbps）止まり。本商品はVGA・LANがない代わりにUSB-A/Cともに10Gbps対応"
+        ],
+        "differentiators": [
+          "UGREEN Revodok 35625の利点：古いプロジェクター用のVGA端子が不要で、高速なUSB-C/A 10GbpsポートとUGREEN製の安定性を求める場合に最適",
+          "Selore 9in1の利点：会議室などで古いVGA端子のプロジェクターや有線LANを使う機会が多い場合に適している"
+        ]
+      },
+      {
+        "name": "Anker Nano ドッキングステーション 13-in-1 (B0FLD8KKN7)",
+        "asin": "B0FLD8KKN7",
+        "priceComparison": "本商品の約3.7倍の価格設定となる中～上位据え置きモデル。",
+        "featureComparison": [
+          "共通点：最大3画面同時出力（4K対応）、最大100W出力対応、10Gbps高速データ転送",
+          "相違点：競合は13ポートの据え置きベースからUSB-Cハブ部分を着脱して持ち運べる独自機構やSD/microSDスロットを備えるが、価格は大幅に高い"
+        ],
+        "differentiators": [
+          "UGREEN Revodok 35625の利点：着脱機構やカードリーダーは不要で、純粋に3画面出力と10Gbpsハブ機能を1万円以上安く手に入れたいなら迷わずこちら",
+          "Anker Nano 13-in-1の利点：デスクでは多ポートの据え置きドックとして使い、外出時だけ小型ハブを抜き出して持ち歩く運用をしたい場合に適している"
+        ]
+      },
+      {
+        "name": "エレコム ドッキングステーション 13in1 DST-W14 (B0DPQ6ZHGZ)",
         "asin": "B0DPQ6ZHGZ",
-        "priceComparison": "本商品よりも大幅に高価である。",
+        "priceComparison": "本商品の5倍以上の価格帯となるDisplayLink搭載ハイエンドモデル。",
         "featureComparison": [
-          "共通点：最大3画面の外部出力に対応、100W PD充電",
-          "相違点：競合はDisplayLinkチップを搭載しており、Macでも3画面の拡張（非ミラー）表示が可能。多数のポートを備える"
+          "共通点：最大3画面（4K/60Hz）の映像出力、100W USB PD対応",
+          "相違点：競合はDisplayLinkチップを内蔵しておりmacOSでも3画面の独立拡張が可能で有線LAN・SDスロット等も完備。本商品はMST方式のためWindows向け"
         ],
         "differentiators": [
-          "UGREEN Revodok 7-in-1 CM639の利点：Windowsユーザーや、映像出力にDisplayLinkチップを必要としない環境において、圧倒的に安価に3画面出力を構築できる",
-          "エレコム ドッキングステーション 13in1 DST-W14の利点：Mac環境で複数の画面をそれぞれ別の内容（拡張モード）で表示したい場合に必須となる"
-        ]
-      },
-      {
-        "name": "RayCue Macbook Pro/Air専用 14-IN-2 ドッキングステーション",
-        "asin": "B0FWHR4TD2",
-        "priceComparison": "本商品よりも高価である。",
-        "featureComparison": [
-          "共通点：最大3画面の出力に対応（Mac環境）、100W PD充電、10Gbpsデータ転送",
-          "相違点：競合はMacBook専用のデュアルUSB-C接続設計であり、MacでMST（マルチストリームトランスポート）による複数画面拡張が可能。SDスロットや有線LANも搭載"
-        ],
-        "differentiators": [
-          "UGREEN Revodok 7-in-1 CM639の利点：汎用的なUSB-Cケーブル接続のため、WindowsPCやタブレットなど幅広いデバイスで使用可能",
-          "RayCue Macbook Pro/Air専用 14-IN-2の利点：MacBook Pro/Airで安定してマルチディスプレイ（拡張表示）を行いたい場合に最適化されている"
-        ]
-      },
-      {
-        "name": "Anker Prime ドッキングステーション 14-in-1 (A83B3)",
-        "asin": "B0F8VNSTYC",
-        "priceComparison": "本商品と比較して非常に高価なプレミアムモデルである。",
-        "featureComparison": [
-          "共通点：最大3画面出力に対応、USB PD充電対応",
-          "相違点：競合はDisplayLinkチップ搭載、本体にディスプレイ内蔵、最大140W給電、最大8K出力対応など、最上位クラスの性能と多機能を持つ"
-        ],
-        "differentiators": [
-          "UGREEN Revodok 7-in-1 CM639の利点：コストを抑えて手軽に3画面出力を試したいユーザーに圧倒的な価格的優位性がある",
-          "Anker Prime ドッキングステーション 14-in-1 (A83B3)の利点：Macでの多画面拡張や、8K解像度、140Wの高出力など、妥協のない最高峰の環境を求めるクリエイターやプロユーザー向け"
+          "UGREEN Revodok 35625の利点：Windows PCユーザーであればDisplayLinkは不要なため、5分の1以下の価格で同等の3画面拡張環境を構築できる",
+          "エレコム DST-W14の利点：MacBook（macOS）で3台の外部モニターにそれぞれ異なる画面を拡張表示したい場合に必須となる選択肢"
         ]
       }
     ],
     "recommendation": {
       "targetUsers": [
-        "Windowsノートパソコンで安価に3画面以上のマルチモニター環境を構築したいユーザー",
-        "高速なデータ転送（10Gbps）と映像出力を1台のハブで済ませたいユーザー"
+        "WindowsノートPCやミニPCを使い、Ankerやエレコムの1～2万円台ドックより圧倒的に安く3画面の拡張モニター環境を構築したい人",
+        "安価なマルチハブに多いUSB 2.0混在を避け、USB-CもUSB-Aもすべて10Gbps対応の高速ポートで外付けSSD等を運用したい人",
+        "有線LANやSDカードスロットは不要で、ケーブル1本での電源・モニター・USB機器の一括着脱をスマートに実現したい人"
       ],
       "pros": [
-        "3画面出力対応ハブとしては非常にコストパフォーマンスが高い",
-        "10Gbpsの高速USBポート（Type-C/A）を備える",
-        "放熱性の高いアルミボディ"
+        "実売4,000円台半ばで2HDMI＋DPの3画面4K@60Hz出力と10Gbps×4ポートが手に入るため、予算を抑えつつデスク作業効率を劇的に高められる",
+        "帰宅後や会議後のデスク復帰時、USB-Cケーブルを1本挿すだけで3画面・高速SSD・最大85W急速充電がすべて揃い、配線の抜き差しストレスから解放される",
+        "ドック側が15Wを確保する給電設計により、モニター出力中にバスパワーの外付けSSDを繋いでも電力不足による切断が起きにくく安心して作業できる"
       ],
       "cons": [
-        "Mac環境では複数画面の拡張出力（それぞれ別画面）に制限がある可能性が高い",
-        "有線LANやSDカードリーダーがないため、これらが必要な場合は別途アダプタが必要"
+        "Mac（macOS）ユーザーは複数モニターを接続してもすべて同じ画面のミラーリングになるため、Macで独立したマルチ画面拡張をしたい場合はDisplayLink対応ドックを選ぶこと",
+        "有線LANポートやSD/microSDカードスロットが搭載されていないため、これらを日常的に使う人は別途アダプタを用意するか12-in-1等のモデルを検討すること",
+        "本体前面のUSB-Cポート2基はデータ転送専用のため、スマートフォンへの急速充電やUSB-Cモニターへの映像出力目的では購入しないよう注意すること",
+        "PCの差し替え直後はモニター認識まで5～10秒ほど待つ場合があるほか、PC側のUSB-C端子がDisplayPort Alt ModeおよびPD給電に対応しているか事前確認が必要"
       ],
-      "score": 93,
-      "scoreRationale": "[基本点: 70]\n[加点: +10] (同クラスの3画面出力対応ハブと比較して、4000円台という圧倒的なコストパフォーマンス)\n[加点: +8] (HDMI×2、DP×1による最大3画面出力と、10Gbps高速転送の実用性の高さ)\n[加点: +5] (UGREENブランドの信頼性と高品質なアルミ合金筐体)\n[合計: 93]"
+      "score": 86,
+      "scoreRationale": "[基本点: 70]\n[加点: +10] (実売4,598円でHDMI×2＋DP×1の3画面4K@60Hz出力、全4ポート10Gbps対応、100W PD入力を備える高いコストパフォーマンス)\n[加点: +6] (USB-C/Aともに10Gbpsの高速データ転送と最大85Wパススルー給電による高い実用性と安定性)\n[加点: +3] (放熱性に優れたアルミニウム合金筐体とケーブル接続時も安定する適度な重量設計)\n[加点: +4] (UGREENブランドの信頼性とケーブル1本で環境を切り替えられる高い利便性)\n[減点: -4] (macOSではMST非対応により複数画面接続時にミラーリングに制限され、独立したマルチ画面拡張ができない点)\n[減点: -2] (有線LANポートおよびSD/microSDカードスロットが非搭載である点)\n[減点: -1] (高負荷時の筐体の発熱や、PC差し替え時の画面認識に5～10秒程度の待ち時間が発生する場合がある点)\n[合計: 86]"
     },
     "technicalSpecs": {
+      "model": "35625 (CM639)",
+      "color": "グレー",
+      "material": "アルミニウム合金",
       "dimensions": {
-        "height": "23mm",
-        "width": "195mm",
-        "depth": "110mm"
+        "height": "16mm",
+        "width": "57mm",
+        "depth": "134mm",
+        "weight": "240g"
       },
       "weight": "240g",
-      "color": "グレー",
-      "model": "CM639",
       "ports": [
-        "HDMI (最大4K@60Hz) x 2",
-        "DisplayPort (最大4K@60Hz) x 1",
-        "USB-C 3.2 (最大10Gbps) x 1",
-        "USB-A 3.2 (最大10Gbps) x 2",
-        "USB-C PD 3.0 (入力最大100W / パススルー出力最大85W)"
+        "HDMI (最大4K@60Hz) × 2",
+        "DisplayPort (最大4K@60Hz) × 1",
+        "USB-C 3.2 Gen 2 (最大10Gbps / データ転送専用) × 2",
+        "USB-A 3.2 Gen 2 (最大10Gbps) × 2",
+        "USB-C PD 3.0 入力 (最大100W入力 / PCへ最大85Wパススルー給電) × 1"
       ],
-      "material": "アルミニウム合金",
+      "connectivity": [
+        "USB Type-C (DisplayPort Alt Mode対応ホスト接続)",
+        "HDMI 2.0 (最大4K@60Hz)",
+        "DisplayPort 1.4 (最大4K@60Hz)",
+        "USB 3.2 Gen 2 (10Gbps)",
+        "USB Power Delivery 3.0 (100W)"
+      ],
       "other": [
-        "Windows / Mac OS / Chrome OS 等に対応（※Mac OSは外部複数モニター出力時、ミラーモードに制限される場合あり）",
-        "2年間のメーカー保証"
+        "※macOSはMST非対応のため、複数外部モニター接続時はミラーリング（複製）表示に制限",
+        "※有線LANポート、SD/microSDカードスロット非搭載",
+        "※データ用USB-Cポート×2は映像出力およびPD充電非対応",
+        "※85W急速充電には別売りの100W対応PD充電器およびe-Marker内蔵USB-Cケーブルが必要",
+        "対応OS: Windows / macOS / Chrome OS / iPadOS 等（要DisplayPort Alt Mode対応USB-C端子）"
       ]
-    },
-    "investigatedPrice": "￥4,599"
+    }
   }
 }
