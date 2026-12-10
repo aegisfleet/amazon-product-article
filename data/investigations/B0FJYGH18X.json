@@ -1,186 +1,304 @@
 {
   "analysis": {
     "productName": "INNOCN QD-MiniLED 4K ゲーミングモニター GA27V1M",
-    "parentAsin": "B0FSLW2RQ2",
-    "productDescription": "27インチのQD-MiniLEDパネルを搭載し、2304ゾーンのローカルディミングと最大輝度1200nit（HDR1000）に対応したゲーミングモニター。4K@160HzとFHD@320Hzのデュアルモード切り替え機能を備え、用途に応じた最適な解像度とリフレッシュレートを利用できる。",
+    "parentAsin": "B0HDZ43Y45",
+    "productDescription": "27インチのFast IPSパネルに2304ゾーンのQD-MiniLEDバックライトとHDR1000を搭載したデュアルモード対応モニター。用途に応じて4K@160HzとFHD@320Hzをワンタッチで切り替えられ、90W給電のUSB Type-CやKVMスイッチも備える。",
     "productUsage": [
-      "競技性の高いFPSゲームのプレイ",
-      "高画質なAAAタイトルのプレイ",
-      "動画鑑賞・クリエイティブ作業"
+      "4K高精細グラフィックのRPG・AAAタイトルのプレイ",
+      "FHD 320Hzの超高速リフレッシュレートを活かした競技系FPSゲーム",
+      "HDR映像鑑賞および広色域を活かした写真・動画編集",
+      "USB Type-C（90W給電）とKVMスイッチを用いたノートPC・デスクトップPC兼用ワークスペース"
     ],
     "positivePoints": [
-      "2304ゾーンの細かなローカルディミングによる高コントラストとHDR1000の圧倒的な明るさ",
-      "4K(160Hz)とFHD(320Hz)をワンタッチで切り替えられるデュアルモード対応",
-      "90W給電対応のUSB Type-C端子を搭載し、ノートPCとの接続がケーブル1本で可能",
-      "DCI-P3・Adobe RGB・sRGBの各色域を99%カバーする広い色域"
+      "2304ゾーンの細かなローカルディミングと最大1200ニト（HDR1000）による高いコントラストと引き締まった黒表現",
+      "4K@160HzとFHD@320Hzをワンタッチで切り替え可能なデュアルモードおよび0.5ms応答・MPCS遅延低減技術",
+      "DCI-P3・Adobe RGB・sRGB各99%カバーかつ工場出荷時キャリブレーション（Delta E < 2）済みの広色域性能",
+      "USB Type-C（90W PD給電）、USBハブ、KVMスイッチ機能、照度センサー（自動調光）を統合した高い拡張性",
+      "本体および付属ケーブルまでホワイトで統一されたデザインと、高さ・チルト・スイベル・ピボット対応の多機能スタンド",
+      "無輝点保証への対応および背面配置で抜き差ししやすい端子レイアウト"
     ],
     "negativePoints": [
-      "27インチとしては6万3000円台と比較的高価な価格設定",
-      "重量が約4.5kgあり、モニターアーム等を使用する際は対応重量の確認が必要"
+      "2026年12月時点の実売価格が￥96,190と高騰しており、同クラスの競合Mini LED機やデュアルモード機と比べて割高な価格設定",
+      "内蔵スピーカーは音がこもり気味でステレオ感も弱く、音響面は実用的最低限レベル",
+      "最大200W対応の外付け電源ユニット（ACアダプター）が大きく、配線スペースを圧迫しやすい",
+      "Mini LED特有のローカルディミング挙動により、黒背景に細かい白文字を表示するデスクトップ作業時はハロー現象や輝度低下を避けるため設定切替が必要",
+      "Amazon商品ページ上では「DP 1.4×2」と記載されているが、公式サイトおよび実機ではDisplayPort 1.4は1基のみ",
+      "メーカー標準保証期間が1年間（3～5年保証の競合大手メーカー製品と比較して短め）"
     ],
     "useCases": [
-      "PlayStation 5などの最新ゲーム機で4K 120Hz/144Hzをフル活用する",
-      "映像制作や写真編集など、正確な色再現性が求められる作業",
-      "USB Type-Cケーブル一本でノートPCの充電と映像出力を同時に行う"
+      "RPGやオープンワールドゲームは4K@160Hz、FPSやバトロワ系ゲームはFHD@320Hzに切り替えて1台で遊び分ける",
+      "USB Type-Cケーブル1本でMacBookやノートPCへ90W給電しつつ映像出力・周辺機器共有を行う",
+      "KVMスイッチ機能を活用し、1組のキーボード・マウスで仕事用PCとゲーミングPCを切り替えて使う",
+      "PS5やXbox Series X/Sなどのコンシューマー機をHDMI 2.1で接続し、4K 120HzのHDR映像を楽しむ"
     ],
     "userStories": [
       {
-        "userType": "コアゲーマー",
-        "scenario": "FPSとRPGを両方プレイする環境",
-        "experience": "普段は4K@160Hzで美麗なグラフィックのRPGを楽しんでいるが、FPSをプレイする際はFHD@320Hzにワンタッチで切り替えて、圧倒的に滑らかな映像でプレイできるのが最大の決め手。Mini LEDの黒の沈み込みも素晴らしく、暗いシーンでも敵を視認しやすくなった。",
+        "userType": "PC・ゲーム兼用ユーザー（ガジェットレビュアー）",
+        "scenario": "1台のモニターで高画質ゲーム・競技FPS・デスクワークをこなす環境",
+        "experience": "競合の4K@160Hz単一モード機や有機ELモニターと比較して、焼き付きリスクがなく4K@160HzとFHD@320Hzを切り替えられる点と、2304ゾーンMini LEDの黒表現が決め手となった。HDRオン時のゲーム映像は非常に鮮やかで、背面に配置された端子やKVMスイッチによる複数PC切替も快適。一方、暗い背景に細かいアイコンが並ぶデスクトップ作業ではローカルディミングの影響で視認性が変わるため、作業時はオフに切り替えて運用している。",
         "supportingSourceIds": [
-          "src-1"
+          "src-2",
+          "src-3"
+        ],
+        "sentiment": "mixed"
+      },
+      {
+        "userType": "ホワイトデスク構築・ノートPC併用ユーザー",
+        "scenario": "白基調のデスク環境でMacBookやWindowsノートと接続する用途",
+        "experience": "ホワイトの筐体に加えて付属のHDMI・DP・Type-Cケーブルまで白で統一されている点が他のゲーミングモニターにはない魅力で選定した。Type-C 90W給電でケーブル1本接続ができ、照度センサーによる自動輝度調整も眩しすぎがちなMini LEDで実用的。ただし外付けの電源ユニットがかなり大きく、内蔵スピーカーの音質もチープなため、外部スピーカーの併用と電源アダプターの隠し場所の確保が必須と感じた。",
+        "supportingSourceIds": [
+          "src-3",
+          "src-4"
         ],
         "sentiment": "positive"
       }
     ],
-    "userImpression": "高画質な映像美を求めるユーザーから、競技性の高いゲームをプレイするユーザーまで幅広く支持されている。特に4K 160HzとFHD 320Hzのデュアルモードが高く評価されており、用途に合わせて最適な環境を構築できる点が強み。Mini LEDによるHDRの表現力も高く、価格に見合う価値があるとの声が多い。",
+    "userImpression": "2304ゾーンのQD-MiniLEDとHDR1000による圧倒的な映像美、そして4K@160HzとFHD@320Hzのデュアルモード切替の利便性は複数の実機レビューで高く評価されている。KVMスイッチや90W Type-C給電、照度センサー、ホワイト統一デザインといった実用面の完成度も高い。一方で、内蔵スピーカーの音質のチープさや大型ACアダプターの取り回し、ローカルディミング時のデスクトップ視認性には注意が必要とされている。特に2026年12月時点では価格が￥96,190まで上昇しているため、セール価格時ほどの割安感はなくなり、スペックの価値をフルに活かせるユーザー向けの製品となっている。",
     "sources": [
       {
         "id": "src-1",
-        "name": "Amazon商品ページ",
+        "name": "INNOCN 27インチ4K Mini LED HDR1000 クリエイターモニター | GA27V1M 公式製品ページ",
+        "url": "https://jp.innocn.com/products/innocn-ga27v1m-27inch-4k-160hz-creator-monitor",
+        "tier": "high",
+        "evidenceType": "primary",
+        "publishedAt": "2026-12-10",
+        "author": "INNOCN Japan",
+        "conflictOfInterest": "disclosed",
+        "notes": "公式スペック確認：画面サイズ27インチ、接続端子（HDMI2.1×2 / DP1.4×1 / 音声出力×1 / USB-A×2 / USB-B×1 / Type-C 3.1 90W給電×1）、標準輝度450cd/㎡、メーカー保証1年・30日間返金保証。"
+      },
+      {
+        "id": "src-2",
+        "name": "INNOCN GA27V1Mのレビュー。2304分割ローカルディミング、4K/FHD両対応のMiniLEDディスプレイを試す - ガルマックス",
+        "url": "https://garumax.com/innocn-ga27v1m-review",
+        "tier": "high",
+        "evidenceType": "secondary",
+        "publishedAt": "2025-10-01",
+        "author": "ガルマックス",
+        "conflictOfInterest": "unknown",
+        "notes": "2304分割ローカルディミングとHDR時の映像美を高評価。一方、ローカルディミングオン時のPCデスクトップ作業（細かいアイコンが暗くなる点）では設定切替が必要である旨を指摘。"
+      },
+      {
+        "id": "src-3",
+        "name": "INNOCN GA27V1M レビュー：27インチ・4K・MiniLEDで160Hz対応のゲーミングモニター – OREFOLDER",
+        "url": "https://orefolder.jp/2025/10/innocn-ga27v1m-review/",
+        "tier": "high",
+        "evidenceType": "secondary",
+        "publishedAt": "2025-10-07",
+        "author": "OREFOLDER",
+        "conflictOfInterest": "unknown",
+        "notes": "実機の端子構成（DP1.4×1, HDMI×2, USB-C 90W, USB-A×2, USB-B, 3.5mm）、KVMスイッチの実用性、ビルドクオリティ、高さ・角度・垂直回転対応スタンドを確認。大型外付け電源ユニット（最大200W）とスピーカー音質のチープさを欠点として指摘。"
+      },
+      {
+        "id": "src-4",
+        "name": "Innocn GA27V1M Mini LED 4Kモニターレビュー：MiniLEDの圧倒的な鮮やかさが魅力 | こまめブログ",
+        "url": "https://komameblog.jp/review/inoocn-ga27v1m/",
+        "tier": "high",
+        "evidenceType": "secondary",
+        "publishedAt": "2025-11-01",
+        "author": "こまめブログ",
+        "conflictOfInterest": "disclosed",
+        "notes": "スタンド含む実測サイズ（幅614mm×奥行き190mm×高さ516mm、重量約4.5kg）、白い付属ケーブル4種、照度センサーの実用性、内蔵スピーカーのこもり感、4K 160Hz時の残像検証結果を確認。"
+      },
+      {
+        "id": "src-5",
+        "name": "Amazon.co.jp 商品ページ (B0FJYGH18X)",
         "url": "https://www.amazon.co.jp/dp/B0FJYGH18X",
         "tier": "high",
         "evidenceType": "primary",
-        "publishedAt": "2026-07-08",
-        "author": "Amazon",
+        "publishedAt": "2026-12-10",
+        "author": "Amazon.co.jp",
         "conflictOfInterest": "possible",
-        "notes": "製品仕様、価格、機能説明"
+        "notes": "2026年12月10日時点の販売価格（￥96,190）、MPCS（ULL/LDモード）、無輝点保証対応、DCI-P3/Adobe RGB/sRGB 99%カバー、VESA 100×100mm対応等の仕様を確認。"
       }
     ],
     "claims": [
       {
-        "claim": "OLEDに匹敵する純粋で均一な画面を実現",
+        "claim": "2304ゾーンMini LEDと独自チューニングにより、OLEDに迫る高コントラストと純粋な黒表現を実現",
         "category": "comparativeAdvantage",
-        "confidence": "medium",
+        "confidence": "high",
         "supportingSourceIds": [
-          "src-1"
+          "src-1",
+          "src-2",
+          "src-4"
         ],
-        "crossChecked": false,
-        "notes": "Mini LEDの2304ゾーン分割により、OLEDに近いコントラストを実現しているというメーカーの主張。完全なOLEDほどの画素単位での発光制御ではないが、一般的な液晶に比べると圧倒的にOLEDに近い表現力を持つ。"
+        "crossChecked": true,
+        "notes": "実機レビュー2サイト以上で通常のIPS液晶を大きく上回る引き締まった黒表現とHDR映像美が確認されている。ただし黒い背景上の細かな白表示におけるハロー現象は構造上完全にはゼロにならない点も報告されている。"
+      },
+      {
+        "claim": "4K@160HzとFHD@320Hzをワンタッチで切り替えられ、競技系FPSと高画質ゲームの双方で高水準のパフォーマンスを発揮",
+        "category": "quality",
+        "confidence": "high",
+        "supportingSourceIds": [
+          "src-2",
+          "src-3",
+          "src-4"
+        ],
+        "crossChecked": true,
+        "notes": "実機レビューにてデュアルモードの切り替え動作とFHD 320Hzの滑らかさ、4K 160Hz時の実用的な応答性が確認されている。"
+      },
+      {
+        "claim": "DP 1.4×2、HDMI 2.1×2を含む充実した接続性",
+        "category": "quality",
+        "confidence": "low",
+        "supportingSourceIds": [
+          "src-1",
+          "src-3",
+          "src-4",
+          "src-5"
+        ],
+        "crossChecked": true,
+        "notes": "Amazon商品タイトルには「DP 1.4×2」と記載があるが、INNOCN公式ページおよび実機レビュー2サイトの背面写真・解説ではDisplayPort 1.4は1基のみであることが確認されており、Amazon側の表記誤りである。"
       }
     ],
-    "lastInvestigated": "2026-07-08",
+    "lastInvestigated": "2026-12-10",
+    "investigatedPrice": "￥96,190",
     "competitiveAnalysis": [
       {
         "name": "KOORUI S2741LM",
         "asin": "B0F487THG7",
-        "priceComparison": "対象商品とほぼ同等の価格帯。本商品は2304ゾーンだが、競合は1152ゾーンとなっている。",
+        "priceComparison": "対象商品より約3万円安い。同じMini LED・デュアルモード・90W Type-C給電を備えながら大幅に安価であり、コストパフォーマンスでは競合が優位。",
         "featureComparison": [
-          "共通点：27インチ4K Mini LED、4K@160Hz/FHD@320Hzのデュアルモード対応、Type-C 90W給電",
-          "相違点：本商品はローカルディミングが2304ゾーンでHDR1000対応、競合は1152ゾーンだがHDR1400対応"
+          "共通点：27インチFast IPS QD-MiniLED、4K@160Hz/FHD@320Hzデュアルモード、Type-C 90W給電、HDMI 2.1×2",
+          "相違点：本商品は2304ゾーン分割・HDR1000・ホワイト筐体・KVM・スピーカー内蔵。競合は1152ゾーン分割・HDR1400対応"
         ],
         "differentiators": [
-          "INNOCN GA27V1Mの利点：より細かい2304ゾーン分割による正確なバックライト制御を求めるなら迷わずこちら",
-          "KOORUI S2741LMの利点：ピーク輝度HDR1400のさらなる明るさを重視する人に適している"
+          "INNOCN GA27V1Mの利点：2倍細かい2304ゾーン分割によるハロー抑制と、ホワイト統一デザイン・内蔵スピーカー・無輝点保証を重視するなら迷わずこちら",
+          "KOORUI S2741LMの利点：ゾーン数の違いよりもピーク輝度HDR1400の明るさと約3万円のコスト削減を優先するならこちら"
+        ]
+      },
+      {
+        "name": "LG UltraGear 27G850A-B",
+        "asin": "B0DTYYQG2H",
+        "priceComparison": "対象商品より約1万6,000円安い。Mini LED非搭載の代わりにNano IPS BlackとDisplayPort 2.1を搭載しており、価格差を考慮したバランスに優れる。",
+        "featureComparison": [
+          "共通点：27インチ4K解像度、4K/FHDデュアルモード対応、非光沢パネル、DCI-P3 99%",
+          "相違点：本商品は2304ゾーンMini LED・HDR1000・Type-C 90W給電対応。競合はNano IPS Black・DisplayHDR 600・DisplayPort 2.1対応"
+        ],
+        "differentiators": [
+          "INNOCN GA27V1Mの利点：Mini LEDによる本格的なHDR1000の映像美と、ノートPCをケーブル1本で充電できる90W Type-C給電が必須ならこちら",
+          "LG UltraGear 27G850A-Bの利点：ローカルディミング特有のハロー現象を避けつつ、大手メーカーの安心感とDP 2.1対応の将来性を約1.6万円安く手に入れたいならこちら"
+        ]
+      },
+      {
+        "name": "IODATA GigaCrysta EX-GDU271JAD",
+        "asin": "B0FXWKCHYG",
+        "priceComparison": "対象商品より約4万6,000円安い（ほぼ半額）。Mini LEDやType-C給電を省くことで圧倒的な低価格を実現している。",
+        "featureComparison": [
+          "共通点：27インチ、4K@160Hz/FHD@320Hzのデュアルモード対応、応答速度0.5ms、無輝点保証対応",
+          "相違点：本商品はQD-MiniLED（2304ゾーン/HDR1000）・Type-C 90W・KVM搭載。競合は通常バックライトのAHVAパネルでType-C非搭載"
+        ],
+        "differentiators": [
+          "INNOCN GA27V1Mの利点：映画やHDRゲームでの圧倒的なコントラスト表現と、クリエイティブ作業・ノートPC接続も1台でこなす多機能性を求めるならこちら",
+          "IODATA EX-GDU271JADの利点：HDR画質やType-C給電は不要で、純粋に4K@160HzとFHD@320Hzの二刀流を国内メーカー保証で最も安く導入したいならこちら"
+        ]
+      },
+      {
+        "name": "LG 27GX700A-B",
+        "asin": "B0FMY19G96",
+        "priceComparison": "対象商品より約2万3,000円安い。解像度はWQHDだが、自発光タンデムOLEDを採用しておりゲーミング性能に対して非常に競争力のある価格。",
+        "featureComparison": [
+          "共通点：約27インチ（26.5/27型）、高コントラスト・広色域、アンチグレア、多機能スタンド",
+          "相違点：本商品は4K/FHD切替・Mini LED・焼き付きリスクなし・90W Type-C搭載。競合はWQHD@280Hz・タンデムOLED・応答速度0.03ms"
+        ],
+        "differentiators": [
+          "INNOCN GA27V1Mの利点：4Kの高精細さで仕事や写真編集もこなしつつ、OLEDの焼き付きを一切気にせず高コントラスト映像を楽しみたいならこちら",
+          "LG 27GX700A-Bの利点：4K解像度やType-C給電より、0.03msの圧倒的な応答速度とハロー現象ゼロの完全な黒表現を優先する純ゲーマーならこちら"
+        ]
+      },
+      {
+        "name": "IODATA GigaCrysta EX-GCU271HXAB",
+        "asin": "B0BQBJM92N",
+        "priceComparison": "対象商品より約2万3,000円安い。4K@160Hz・Type-C給電を備えつつMini LEDと320Hzモードを省いたミドルハイ価格帯。",
+        "featureComparison": [
+          "共通点：27インチ4K@160Hz、HDMI 2.1×2、USB Type-C搭載、内蔵スピーカー、高さ・縦回転対応",
+          "相違点：本商品はMini LED 2304ゾーン・FHD 320Hz切替・90W給電対応。競合は通常IPS（AHVA）でリモコン付属"
+        ],
+        "differentiators": [
+          "INNOCN GA27V1Mの利点：HDR1000の圧倒的映像美とFHD 320Hzの競技モード、90Wの高出力Type-C給電を必要とするならこちら",
+          "IODATA EX-GCU271HXABの利点：国内メーカーの手厚いサポートや付属リモコンでの快適な操作性を重視し、2万円以上予算を抑えたいならこちら"
+        ]
+      },
+      {
+        "name": "Acer Nitro VG272KV3bmiipx",
+        "asin": "B0CP7CCMW9",
+        "priceComparison": "対象商品より約4万7,000円安い。4K@160Hz対応のエントリー〜ミドルモデルであり、基本スペック以外の付加価値を抑えている。",
+        "featureComparison": [
+          "共通点：27インチ4K@160Hz、非光沢IPSパネル、応答速度0.5ms、HDMI 2.1対応、スピーカー内蔵",
+          "相違点：本商品はMini LED 2304ゾーン・HDR1000・FHD 320Hz・Type-C 90W・多機能スタンド。競合は標準LEDバックライト・Type-C非搭載"
+        ],
+        "differentiators": [
+          "INNOCN GA27V1Mの利点：単なる4K 160HzにとどまらないMini LEDの画質とデュアルモード・ハブ機能の完成度を求めるならこちら",
+          "Acer VG272KV3bmiipxの利点：とにかく5万円前後で4K 160Hzの高速IPSモニターを手に入れたいコスト重視派ならこちら"
         ]
       },
       {
         "name": "Dell S2725QC-A",
         "asin": "B0F23FWBJL",
-        "priceComparison": "対象商品より約2万円安い。Mini LED非搭載のため価格が抑えられている。",
+        "priceComparison": "対象商品より約5万円安い（半額以下）。120Hz駆動かつMini LED非搭載の一般・オフィス向け4Kモニターのため大幅に安価。",
         "featureComparison": [
-          "共通点：27インチ4K解像度、Type-C給電対応、内蔵スピーカー搭載",
-          "相違点：本商品はMini LED（2304ゾーン）でデュアルモード対応。競合は一般的なIPSパネル（エッジライト式）で120Hz駆動"
+          "共通点：27インチ4K解像度、IPS非光沢、Type-C給電対応、内蔵スピーカー、縦横回転・高さ調整対応、無輝点保証",
+          "相違点：本商品はMini LED（HDR1000）・160Hz/320Hz・0.5ms。競合は通常IPS（120Hz/4ms）だが無輝点5年保証"
         ],
         "differentiators": [
-          "INNOCN GA27V1Mの利点：Mini LEDによる圧倒的なコントラストとデュアルモードでの超高リフレッシュレートを必要とするゲーマー向け",
-          "Dell S2725QC-Aの利点：Mini LEDほどの画質は不要で、一般的な4K 120Hzモニターを手頃な価格で導入したい一般・ライトゲーマー向け"
-        ]
-      },
-      {
-        "name": "アイ・オー・データ LCD-GDQ271JLAQ",
-        "asin": "B0FC6C35N3",
-        "priceComparison": "対象商品よりわずかに安いが、解像度がWQHDである。",
-        "featureComparison": [
-          "共通点：27インチMini LED、HDR1000対応",
-          "相違点：本商品は4K（2304ゾーン/160Hz）。競合はWQHD（576ゾーン/200Hz）"
-        ],
-        "differentiators": [
-          "INNOCN GA27V1Mの利点：4K解像度とより細かい2304ゾーン分割を重視し、デュアルモードも活用したい人向け",
-          "アイ・オー・データ LCD-GDQ271JLAQの利点：4Kまでの解像度は不要で、WQHDで安定して200Hzを出せる国内メーカー製を求める人向け"
-        ]
-      },
-      {
-        "name": "LG 27UP600K-W",
-        "asin": "B0DSH5TT8F",
-        "priceComparison": "対象商品より約2.6万円安い。ゲーミング機能が省かれているため廉価。",
-        "featureComparison": [
-          "共通点：27インチ4K解像度、広色域（DCI-P3 95%以上）対応",
-          "相違点：本商品はMini LED 160Hz。競合は一般的なIPSで60Hz駆動、Type-C非搭載"
-        ],
-        "differentiators": [
-          "INNOCN GA27V1Mの利点：ゲーム用途での高リフレッシュレートとMini LEDのHDR表現力を求める人向け",
-          "LG 27UP600K-Wの利点：ゲーム用途ではなく、オフィスワークや動画鑑賞メインでコストを抑えたい人向け"
-        ]
-      },
-      {
-        "name": "Dell S2721QS",
-        "asin": "B08HGNYMWZ",
-        "priceComparison": "対象商品より大幅に安い。旧モデルかつ標準IPSのため。",
-        "featureComparison": [
-          "共通点：27インチ4K解像度、スピーカー内蔵",
-          "相違点：本商品はMini LED 160HzでType-C搭載。競合は標準IPS 60HzでType-C非搭載"
-        ],
-        "differentiators": [
-          "INNOCN GA27V1Mの利点：最新のMini LED技術とゲーミング性能を両立させたい人向け",
-          "Dell S2721QSの利点：リフレッシュレート60Hzで十分で、とにかく安く4Kモニターを手に入れたい人向け"
-        ]
-      },
-      {
-        "name": "cocopar HG-4K27",
-        "asin": "B0D66LQ1PX",
-        "priceComparison": "対象商品より半額以下。新興メーカーの標準IPSモデルのため。",
-        "featureComparison": [
-          "共通点：27インチ4K解像度",
-          "相違点：本商品はMini LED 160Hz。競合は標準IPS 60Hz"
-        ],
-        "differentiators": [
-          "INNOCN GA27V1Mの利点：信頼性と高次元のゲーミング体験、HDRの本格的な映像表現を求める人向け",
-          "cocopar HG-4K27の利点：ブランドを問わず、予算を最優先で4Kモニターが欲しい人向け"
+          "INNOCN GA27V1Mの利点：本格的なPCゲームやHDR映像制作に耐える160Hz/320Hzの描画性能とMini LEDの超高コントラストが必須ならこちら",
+          "Dell S2725QC-Aの利点：ゲームはライトに楽しむ程度で、5万円前後の予算とDellの5年間無輝点保証による長期の安心感を最優先するならこちら"
         ]
       }
     ],
     "recommendation": {
       "targetUsers": [
-        "美しい映像のRPGとフレームレート重視のFPSを両立させたいゲーマー（競合の単一リフレッシュレートモデルより適している人）",
-        "OLEDの焼き付きを心配せずに、高コントラストな映像表現を手に入れたい人"
+        "美しい映像のRPG（4K@160Hz）と競技系FPS（FHD@320Hz）を1台で妥協なく遊びたいコアゲーマー（単一モード機や非Mini LED機より高い汎用性を求める人）",
+        "有機ELの焼き付きリスクを避けつつ、2304ゾーンMini LEDとHDR1000による黒の締まり・高い輝度を求めるクリエイター・映画ファン",
+        "ホワイト基調のデスク環境を構築しつつ、90W Type-C給電とKVMスイッチでノートPC・デスクトップPCをスマートに切り替えたい人"
       ],
       "pros": [
-        "4K 160HzとFHD 320Hzのデュアルモードにより、ゲームのジャンルに合わせて設定を最適化でき、複数のモニターを用意する手間とスペースを省ける",
-        "2304ゾーンのMini LEDとHDR1000の圧倒的な明るさにより、映画やゲームの暗いシーンでも鮮明な映像を楽しめる"
+        "4K@160HzとFHD@320Hzをワンタッチで切り替えられるため、ゲームジャンルごとにモニターを買い分けたり複数台並べたりするスペースと手間が省ける",
+        "2304ゾーンの細かいローカルディミングと最大1200ニトの明るさにより、暗い洞窟の探索や夜間のシーンでも階調がつぶれず高い没入感を得られる",
+        "Type-C 90W給電とKVMスイッチ、照度センサーが揃っており、昼間の仕事から夜のゲームまでケーブル1本の配線と自動調光でストレスなく移行できる",
+        "白い本体だけでなく付属ケーブルまでホワイトで統一されており、見た目の一貫性にこだわったデスク構築がそのまま完成する"
       ],
       "cons": [
-        "重量が約4.5kgあるため、モニターアームを後付けする場合は耐荷重の確認が必要"
+        "現在価格が￥96,190と高価格帯にあるため、1152ゾーンの競合Mini LED機（約6.5万円）や通常バックライトのデュアルモード機（約5～8万円）との価格差を納得できるか事前に比較検討すること",
+        "内蔵スピーカーはこもり気味で迫力に欠けるため、ゲームや映画の音響を重視する人は別途ヘッドホンや外部スピーカーを用意すること",
+        "最大200Wの外付け電源ユニット（ACアダプター）が大きく重いため、モニター裏やデスク下に電源タップ・アダプターの配置スペースを確保すること",
+        "DisplayPort 1.4端子はAmazon表記の2基ではなく実機は1基のみであるため、複数台のPCをDP接続したい場合はHDMIやType-Cとの配分を確認すること"
       ],
-      "score": 93,
-      "scoreRationale": "[基本点: 70]\n[加点: +10] (2304ゾーンのMini LEDによる圧倒的な画質・コントラスト比)\n[加点: +8] (4K 160Hz/FHD 320Hzのデュアルモードによる汎用性の高さ)\n[加点: +5] (Type-C 90W給電対応による利便性の高さ)\n[合計: 93]"
+      "score": 82,
+      "scoreRationale": "[基本点: 70]\n[加点: +6] (2304ゾーンのQD-MiniLEDとHDR1000による圧倒的なコントラスト比と映像美)\n[加点: +4] (4K@160HzとFHD@320Hzを切り替えられるデュアルモードと0.5ms/MPCSの高速応答)\n[加点: +5] (Type-C 90W給電・KVMスイッチ・照度センサーを統合した高い利便性と拡張性)\n[加点: +2] (ホワイト基調でケーブルまで統一されたデザインと無輝点保証対応)\n[減点: -2] (内蔵スピーカーの音質がチープで外付け電源ユニットも大型である点)\n[加点: +3] (複数の実機レビューで高い評価を得ている映像品質と背面端子・スタンドの使い勝手)\n[減点: -2] (標準メーカー保証が1年間と短めな点およびAmazon商品ページのDP端子数誤記)\n[減点: -4] (調査時点価格が￥96,190と高騰しており、競合Mini LED機やデュアルモード機と比較して割高感がある点)\n[合計: 82]"
     },
     "technicalSpecs": {
+      "display": {
+        "size": "27インチ",
+        "resolution": "3840×2160 (4K) / 1920×1080 (FHD)",
+        "type": "Fast IPS (QD-MiniLED・非光沢)",
+        "refreshRate": "160Hz (4K) / 320Hz (FHD)"
+      },
       "dimensions": {
         "height": "516mm",
         "width": "614mm",
-        "depth": "190mm"
+        "depth": "190mm",
+        "weight": "約4.5kg"
       },
-      "weight": "4500g",
-      "resolution": "3840x2160",
-      "refreshRate": "160Hz",
-      "panelType": "QD-MiniLED",
-      "hdr": "HDR1000",
-      "interfaces": [
-        "HDMI 2.1 x2",
-        "DisplayPort 1.4 x2",
-        "USB Type-C (90W PD) x1",
-        "USBハブ"
+      "weight": "約4.5kg",
+      "connectivity": [
+        "HDMI 2.1×2",
+        "DisplayPort 1.4×1",
+        "USB Type-C (映像出力・90W PD給電)×1",
+        "USB-A (ダウンストリーム・KVM対応)×2",
+        "USB-B (アップストリーム)×1",
+        "3.5mm オーディオ出力×1"
       ],
       "other": [
-        "2304ゾーンローカルディミング",
-        "MPCS遅延低減技術",
-        "DCI-P3 99%カバー",
-        "VESA 100x100mm対応",
-        "スピーカー内蔵"
+        "バックライト: Mini LED (2304ゾーンローカルディミング)",
+        "HDR: HDR1000 (ピーク輝度1200ニト / 標準輝度450cd/m²)",
+        "応答速度: 0.5ms (MPCS遅延低減技術 ULL/LDモード搭載)",
+        "色域: DCI-P3 99% / Adobe RGB 99% / sRGB 99% (工場出荷時キャリブレーション Delta E < 2)",
+        "スタンド調整: 高さ・チルト・スイベル・ピボット (縦回転) 対応",
+        "VESAマウント: 100×100mm対応",
+        "機能: KVMスイッチ、DDC/CIプロトコル、照度センサー (自動調光)、RGB背面ライト、スピーカー内蔵",
+        "保証: 無輝点保証対応 / メーカー標準保証1年",
+        "※Amazon商品ページ上はDP 1.4×2と記載されているが実機はDP 1.4×1（最大消費電力200W・大型外付けACアダプター付属）"
       ]
-    },
-    "investigatedPrice": "￥68,990"
+    }
   }
 }
