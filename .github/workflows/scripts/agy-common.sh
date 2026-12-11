@@ -159,6 +159,7 @@ reset_investigation_cache_timestamp() {
     return 0
   fi
 
+  # shellcheck disable=SC2016 # ${...} below are JS template literals, not shell
   if ! ASIN="${asin}" SHARD_FILE="${shard_file}" node -e '
     const fs = require("fs");
     const asin = process.env.ASIN;
