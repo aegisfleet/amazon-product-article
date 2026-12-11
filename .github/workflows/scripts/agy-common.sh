@@ -129,6 +129,64 @@ run_agy() {
 }
 
 #######################################
+# Resets the Creators API cache timestamp for an investigated product so the
+# next deploy refetches it. Investigation reports are written from fresh
+# Amazon data, but the site displays the cached price; without this reset a
+# still-valid cache entry keeps showing the old price until its TTL expires
+# (2026-12-11: report updated while the cache still showed the old price).
+# Mirrors src/scripts/maintenance/reset-cache-timestamp.ts, inlined with
+# node because the agy runner has no installed node_modules for ts-node.
+# Arguments:
+#   target_path: Investigation report path (data/investigations/<ASIN>.json)
+# Returns:
+#   0 always; a missing cache entry is not an error (the product is fetched
+#   as brand-new on the next deploy anyway)
+#######################################
+reset_investigation_cache_timestamp() {
+  local -r target_path="$1"
+
+  if [[ "${target_path}" != data/investigations/*.json ]]; then
+    return 0
+  fi
+
+  local asin shard_key shard_file
+  asin="$(basename "${target_path}" .json)"
+  shard_key="${asin: -2}"
+  shard_file="data/cache/paapi/${shard_key}.json"
+
+  if [[ ! -f "${shard_file}" ]]; then
+    log_warn "Cache shard not found for ${asin}: ${shard_file} (skipping timestamp reset)"
+    return 0
+  fi
+
+  # shellcheck disable=SC2016 # ${...} below are JS template literals, not shell
+  if ! ASIN="${asin}" SHARD_FILE="${shard_file}" node -e '
+    const fs = require("fs");
+    const asin = process.env.ASIN;
+    const shardFile = process.env.SHARD_FILE;
+    const cache = JSON.parse(fs.readFileSync(shardFile, "utf8"));
+    if (!cache[asin]) {
+      console.log(`No cache entry for ${asin} in ${shardFile}; nothing to reset.`);
+      process.exit(0);
+    }
+    cache[asin].timestamp = 0; // Force refetch on the next deploy
+    const sortedKeys = Object.keys(cache).sort((a, b) => a.localeCompare(b));
+    const lines = sortedKeys.map((key) => `  "${key}": ${JSON.stringify(cache[key])}`);
+    fs.writeFileSync(shardFile, `{\n${lines.join(",\n")}\n}\n`, "utf8");
+    console.log(`Reset cache timestamp for ${asin} to 0 in ${shardFile}`);
+  '; then
+    log_warn "Failed to reset cache timestamp for ${asin}; continuing without it."
+    return 0
+  fi
+
+  if [[ -n "$(git status --porcelain "${shard_file}" 2>/dev/null)" ]]; then
+    log_info "Staging cache shard with reset timestamp: ${shard_file}"
+    git add "${shard_file}"
+  fi
+  return 0
+}
+
+#######################################
 # Commits changes in target_path, pushes to remote, and creates a PR.
 # Arguments:
 #   branch_name: Head branch name
@@ -177,6 +235,10 @@ commit_and_create_pr() {
 
   log_info "Staging ${target_path}..."
   git add "${target_path}"
+
+  # Force a cache refetch for the investigated product on the next deploy
+  # so the displayed price catches up with the updated report.
+  reset_investigation_cache_timestamp "${target_path}"
 
   log_info "Committing: ${commit_msg}"
   git commit -m "${commit_msg}"
