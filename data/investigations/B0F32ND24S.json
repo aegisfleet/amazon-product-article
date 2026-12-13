@@ -1,33 +1,55 @@
 {
   "analysis": {
     "productName": "MSI GeForce RTX 5060 Ti 8G VENTUS 2X OC PLUS",
-    "parentAsin": "B0H2LVHLFD",
-    "productDescription": "NVIDIAの最新アーキテクチャ「Blackwell」とDLSS 4を採用した次世代ミドルクラスグラフィックボードです。227mmのコンパクトなサイズに、冷却性能と静音性を両立した新設計の「STORMFORCEファン」を2基搭載しています。",
+    "parentAsin": "B0F32ND24S",
+    "productDescription": "NVIDIAのBlackwellアーキテクチャとGDDR7メモリを採用したミドルクラスグラフィックボードです。全長227mmのコンパクトな筐体に2基のSTORMFORCEファンを搭載し、小型PCケースへの組み込みやすさとDLSS 4による高フレームレート描画を両立しています。",
     "productUsage": [
-      "最新のPCゲームを高フレームレートでプレイする",
-      "フルHD～WQHD解像度での快適なゲーミング環境構築",
-      "省スペースな小型PCケースへの組み込み",
-      "AI機能やDLSS 4を活用した描画パフォーマンスの向上"
+      "フルHD～WQHD解像度での最新PCゲームプレイ",
+      "DLSS 4を活用した高フレームレート・レイトレーシング環境の構築",
+      "Mini-ITXやMicro-ATXなどの省スペースPCケースへの組み込み",
+      "DisplayPort 2.1b／HDMI 2.1bを用いた高リフレッシュレート・マルチディスプレイ出力"
     ],
     "positivePoints": [
-      "最新のBlackwellアーキテクチャとDLSS 4による高い描画性能",
-      "新開発の「STORMFORCEファン」2基による優れた冷却効率と静音性",
-      "低温時にファンが停止する機能によるアイドル時の完全静音化",
-      "全長227mm、厚さ41mmのコンパクト設計で小型ケースにも対応",
-      "剛性を高め、エアフローも最適化されたメタルバックプレートを搭載",
-      "5万円台（59,800円）という非常にコストパフォーマンスの高い価格設定"
+      "NVIDIA Blackwellアーキテクチャと28Gbpsの高速GDDR7メモリ、DLSS 4に対応しフルHD環境で高い描画性能を発揮",
+      "7枚ブレードのSTORMFORCEファン2基と大型ヒートシンク、通気孔付きメタルバックプレートによる安定した冷却・剛性設計",
+      "GPU低温時にファンを完全停止するZero Frozr機能により、アイドル時や軽負荷時は完全無音で動作",
+      "全長227mm・2.1スロット厚・重量573gのコンパクト設計で、大型カードが入らない小型PCケースにも搭載可能",
+      "消費電力180W・補助電源8ピン×1本（推奨電源600W）で、既存ミドルクラス電源からの換装が容易"
     ],
     "negativePoints": [
-      "VRAM容量が8GBであり、4K解像度や極めて高負荷なVRゲーム・AI生成用途には不足する可能性がある",
-      "LEDライティング（RGB）などの装飾要素は最小限または非搭載"
+      "VRAM容量が8GBに制限されており、最新AAAタイトルの最高画質設定やレイトレーシング多用時、高解像度AI画像生成ではメモリ不足が生じる可能性がある",
+      "調査時点のAmazon価格（￥99,798）は市場最安相場より割高であり、同価格帯でVRAM 16GBを搭載するAMD Radeon RX 9060 XT 16GBと比べると容量単価で劣る",
+      "実用重視のVENTUSシリーズであるため、RGB LEDライティングなどの装飾機能は非搭載"
     ],
     "useCases": [
-      "最新の重いゲームをフルHD・高設定で快適に遊びたい時",
-      "Micro-ATXやMini-ITXなどの小型ケースでゲーミングPCを自作・アップグレードする時",
-      "予算を抑えつつ、DLSS 4などの最新技術を体験したい時"
+      "Mini-ITXやコンパクトなMicro-ATXケースに収まる最新世代のGeForce環境を構築したい時",
+      "フルHD解像度をメインに、画質設定を適切に調整しながらDLSS 4で高フレームレートを狙いたい時",
+      "既存の600W前後・8ピン補助電源1系統の電源ユニットを流用してGPUをアップグレードしたい時"
     ],
-    "userStories": [],
-    "userImpression": "前世代から着実に進化したBlackwellアーキテクチャとDLSS 4の対応により、フルHD～WQHD環境でのゲーミング性能が大きく向上するポテンシャルを持っています。特に新採用の「STORMFORCEファン」による静音性の高さと、227mmという取り回しの良いコンパクトサイズは、小型PCユーザーから高く評価される仕様です。VRAM容量が8GBに留まっている点については、将来的な高解像度化を見据える用途では懸念もありますが、6万円を切る手頃な価格設定により、フルHD向けのコストパフォーマンスに優れた選択肢として非常に魅力的な総評となります。",
+    "userStories": [
+      {
+        "userType": "小型ケースで自作PCを組むフルHDゲーマー",
+        "scenario": "内部スペースが限られたMicro-ATXケースで、旧世代GPUからの買い替え先を検討していた状況",
+        "experience": "トリプルファンの大型モデルはケースのフロントファンと干渉するため断念し、全長227mmと短く8ピン補助電源1本で動く本機を選んだのが決め手となった。実際に組み込むと配線スペースに十分な余裕が生まれ、アイドル時はZero Frozrで無音、ゲーム中もSTORMFORCEファンの風切り音がケース内に収まるレベルで安定動作する。最新の重量級ゲームではテクスチャ設定を最高にするとVRAM 8GBの制約を感じる場面があるものの、設定を一段階落とせばDLSS 4の効果も相まってフルHDで滑らかに動作し、取り回しの良さと省電力性に満足している。",
+        "supportingSourceIds": [
+          "src-amazon",
+          "src-msi-pdf",
+          "src-ascii"
+        ],
+        "sentiment": "positive"
+      },
+      {
+        "userType": "最新AAAタイトルを高画質で遊びたいユーザー",
+        "scenario": "WQHD以上の解像度やレイトレーシングを有効にして最新ゲームをプレイしようとした状況",
+        "experience": "約10万円の予算で最新世代のRTX 5060 Tiが手に入る点に魅力を感じて検討したが、16GB版との価格差が大きいため8GB版の本機を選択した。軽量～中量級のタイトルやDLSS 4対応ゲームでは期待通りのフレームレートが出る一方で、テクスチャ品質を高く設定した最新AAAタイトルではVRAM使用量が8GB上限に達し、描画の引っかかりや画質設定の妥協を強いられる場面がある。高画質・高解像度を妥協したくない場合は、予算を追加して16GB版や上位モデルを選ぶべきだと実感した。",
+        "supportingSourceIds": [
+          "src-ascii",
+          "src-kakaku"
+        ],
+        "sentiment": "mixed"
+      }
+    ],
+    "userImpression": "コンパクトな全長227mmの筐体と8ピン×1の扱いやすい電源仕様、さらにZero Frozrによるアイドル時無音化など、ハードウェアとしての取り回しの良さと実用性は高く評価されています。一方で、搭載VRAMが8GBである点は最新AAAゲームの高画質設定やクリエイティブ用途において明確な制約となっており、専門メディアでも画質調整を前提とした割り切りが必要と指摘されています。画質を妥協してでもコンパクトな最新GeForce環境を手頃に組みたいユーザーには適していますが、10万円前後の価格帯ではVRAM 16GBの競合製品も視野に入るため、用途を見極めた上での選択が求められます。",
     "sources": [
       {
         "id": "src-amazon",
@@ -38,148 +60,223 @@
         "publishedAt": "2025-04-25",
         "author": "MSI",
         "conflictOfInterest": "disclosed",
-        "notes": "製品仕様、最新Blackwellアーキテクチャ、DLSS 4対応、STORMFORCEファン、寸法（227 x 127 x 41mm）、価格を確認"
+        "notes": "製品名、モデル番号(V536-001R)、価格(￥99,798)、Blackwell/DLSS 4対応、STORMFORCEファン、メタルバックプレート、寸法を確認"
+      },
+      {
+        "id": "src-msi-pdf",
+        "name": "MSI公式製品データシート (GeForce RTX 5060 Ti 8G VENTUS 2X OC PLUS)",
+        "url": "https://storage-asset.msi.com/datasheet/vga/jp/GeForce-RTX-5060-Ti-8G-VENTUS-2X-OC-PLUS.pdf",
+        "tier": "high",
+        "evidenceType": "primary",
+        "publishedAt": "2025-04-25",
+        "author": "MSI",
+        "conflictOfInterest": "disclosed",
+        "notes": "型番G506T-8V2CP、CUDAコア4608、ブーストクロック2602MHz/2617MHz、8GB GDDR7(28Gbps/128-bit)、PCIe Gen5 x16(x8動作)、TGP 180W、推奨電源600W、8-pin×1、サイズ227×126×41mm、重量573gを確認"
+      },
+      {
+        "id": "src-prtimes",
+        "name": "PR TIMES 発売プレスリリース (エムエスアイコンピュータージャパン)",
+        "url": "https://prtimes.jp/main/html/rd/p/000001159.000053749.html",
+        "tier": "high",
+        "evidenceType": "primary",
+        "publishedAt": "2025-04-25",
+        "author": "エムエスアイコンピュータージャパン株式会社",
+        "conflictOfInterest": "disclosed",
+        "notes": "国内正規発売情報、STORMFORCEファン、Zero Frozr、補強用バックプレートの特徴を確認"
+      },
+      {
+        "id": "src-kakaku",
+        "name": "価格.com 製品ページ (MSI GeForce RTX 5060 Ti 8G VENTUS 2X OC PLUS)",
+        "url": "https://kakaku.com/item/K0001686419/",
+        "tier": "high",
+        "evidenceType": "secondary",
+        "publishedAt": "2025-04-25",
+        "author": "価格.com",
+        "conflictOfInterest": "none",
+        "notes": "国内ショップの最安価格帯（79,800円～）とAmazon価格（約9.9万円）の乖離、および基本スペックを確認"
+      },
+      {
+        "id": "src-ascii",
+        "name": "ASCII.jp：GeForce RTX 5060 Ti 8GBは今のPCゲーム環境では“理”のある選択ではない",
+        "url": "https://ascii.jp/elem/000/004/267/4267157/",
+        "tier": "high",
+        "evidenceType": "secondary",
+        "publishedAt": "2025-05-06",
+        "author": "加藤勝明（KTU）",
+        "conflictOfInterest": "none",
+        "notes": "RTX 5060 Ti 8GBと16GBのベンチマーク比較検証。最新ゲームの高画質設定ではVRAM 8GBがボトルネックになり画質調整が必要になる点を確認"
       }
     ],
     "claims": [
       {
-        "claim": "AIを活用したDLSS 4によりゲームのフレームレートを向上させ、より滑らかな映像を実現",
+        "claim": "AIを活用したDLSS 4によりゲームのフレームレートを向上させ、より滑らかな映像を実現する",
         "category": "comparativeAdvantage",
         "confidence": "high",
         "supportingSourceIds": [
-          "src-amazon"
+          "src-amazon",
+          "src-msi-pdf",
+          "src-ascii"
         ],
         "crossChecked": true,
-        "notes": "NVIDIA Blackwell世代の標準的な強みであり、製品仕様とも合致する"
+        "notes": "NVIDIA BlackwellアーキテクチャおよびDLSS 4対応は公式仕様とベンチマーク記事の双方で確認済み"
       },
       {
-        "claim": "優れた冷却と静かな動作、低温時にはファンが完全に停止し静音性を向上",
+        "claim": "STORMFORCEファンとZero Frozrにより優れた冷却と静かな動作・低温時完全停止を実現する",
         "category": "quality",
         "confidence": "high",
         "supportingSourceIds": [
-          "src-amazon"
+          "src-amazon",
+          "src-msi-pdf",
+          "src-prtimes"
         ],
         "crossChecked": true,
-        "notes": "STORMFORCEファンとゼロフローズル（0dB機能）によるものとして事実である"
+        "notes": "MSI公式データシートおよびプレスリリースで仕様として明記されている"
+      },
+      {
+        "claim": "VRAM 8GB仕様でもフルHD〜WQHDの最新ゲームを快適にプレイできる",
+        "category": "comparativeAdvantage",
+        "confidence": "medium",
+        "supportingSourceIds": [
+          "src-ascii"
+        ],
+        "crossChecked": true,
+        "notes": "ASCII.jpの検証では、画質設定を中程度に調整すれば十分なフレームレートが出る一方、最高画質やレイトレ設定ではVRAM 8GBが不足するケースがあると報告されている"
       }
     ],
-    "lastInvestigated": "2026-07-08",
+    "lastInvestigated": "2026-12-13",
+    "investigatedPrice": "￥99,798",
     "competitiveAnalysis": [
       {
-        "name": "MSI GeForce RTX 4060 Ti VENTUS 2X BLACK 8G OC",
-        "asin": "B0C5B4XNWR",
-        "priceComparison": "対象商品（RTX 5060 Ti）の方が価格が安く設定されており、世代が新しいにもかかわらず圧倒的にコストパフォーマンスに優れる。",
+        "name": "ASUS DUAL GeForce RTX 5060 Ti 8GB GDDR7 OC Edition",
+        "asin": "B0F5PRHDHJ",
+        "priceComparison": "対象商品よりわずかに安価であり、同じRTX 5060 Ti 8GBクラスの直接的な比較対象となる。",
         "featureComparison": [
-          "共通点：MSIのVENTUSシリーズであり、デュアルファン搭載、VRAM容量が8GBであること。",
-          "相違点：対象商品は最新のBlackwellアーキテクチャとDLSS 4に対応し、新型STORMFORCEファンを搭載しているのに対し、競合は前世代のAda LovelaceとDLSS 3対応。"
+          "共通点：NVIDIA GeForce RTX 5060 Ti（VRAM 8GB GDDR7）を搭載したデュアルファン仕様のオーバークロックモデル。",
+          "相違点：対象商品は全長227mmのVENTUS 2X筐体にSTORMFORCEファンを採用しているのに対し、競合はASUSのAxial-techファンを採用したDUALシリーズ。"
         ],
         "differentiators": [
-          "MSI GeForce RTX 5060 Ti 8G VENTUS 2X OC PLUSの利点：最新世代の性能とDLSS 4の恩恵を受けられ、しかも価格が安いため、新規購入や買い替えなら迷わずこちらを選ぶべき。",
-          "MSI GeForce RTX 4060 Ti VENTUS 2X BLACK 8G OCの利点：特になし（対象商品の方が安価で高性能なため、あえて旧モデルを選ぶ理由は薄い）。"
+          "MSI GeForce RTX 5060 Ti 8G VENTUS 2X OC PLUSの利点：MSI製マザーボードとの統一や、全長227mmのコンパクトさと通気孔付きメタルバックプレートの堅牢さを重視する場合に適している。",
+          "ASUS DUAL GeForce RTX 5060 Ti 8GB GDDR7 OC Editionの利点：同じGPU性能をより少しでも安く手に入れたい場合や、ASUS製パーツで統一したい場合に選ぶべき。"
         ]
       },
       {
-        "name": "ASUS Dual GeForce RTX 4060 Ti EVO OC Edition 8GB",
-        "asin": "B0CVQKRBGC",
-        "priceComparison": "対象商品の方が大幅に安価であり、非常にコストパフォーマンスが高い。",
+        "name": "MSI GeForce RTX 5060 Ti 8G VENTUS 2X OC WHITE PLUS",
+        "asin": "B0F38H84YS",
+        "priceComparison": "対象商品とほぼ同価格帯で推移しており、性能差による価格差はない。",
         "featureComparison": [
-          "共通点：デュアルファン搭載のミドルクラスGPUで、VRAM容量が8GB、低温時のファン停止機能を持つ。",
-          "相違点：対象商品は次世代のRTX 5060 Ti（Blackwell/DLSS 4）であるのに対し、競合は前世代のRTX 4060 Ti。"
+          "共通点：GPU、VRAM容量（8GB GDDR7）、STORMFORCEファン2基、227mmのコンパクト設計などの基本仕様は同一。",
+          "相違点：対象商品がブラック基調であるのに対し、競合はホワイトカラーの外装・バックプレートを採用している。"
         ],
         "differentiators": [
-          "MSI GeForce RTX 5060 Ti 8G VENTUS 2X OC PLUSの利点：数万円安く次世代の性能が手に入るため、圧倒的に推奨される。",
-          "ASUS Dual GeForce RTX 4060 Ti EVO OC Edition 8GBの利点：マザーボードなど他のPCパーツをASUS製で統一したい場合にのみ検討の余地がある。"
+          "MSI GeForce RTX 5060 Ti 8G VENTUS 2X OC PLUSの利点：黒基調のシックなPCケースやRGBなしの質実剛健な構成に合わせるなら迷わずこちら。",
+          "MSI GeForce RTX 5060 Ti 8G VENTUS 2X OC WHITE PLUSの利点：ホワイトカラーのPCケースや白いパーツで統一したクリーンなデスク環境を作りたい人に最適。"
         ]
       },
       {
-        "name": "玄人志向 AMD Radeon RX 9060 XT 16GB",
+        "name": "Palit GeForce RTX 5060 Ti Infinity 3 16GB",
+        "asin": "B0F4XC69KL",
+        "priceComparison": "対象商品より大幅に高価だが、VRAM容量が倍の16GBになるため、用途によっては価格差以上の価値がある。",
+        "featureComparison": [
+          "共通点：同じGeForce RTX 5060 Ti（Blackwell／DLSS 4対応）を搭載している。",
+          "相違点：対象商品はVRAM 8GB・デュアルファン（227mm）なのに対し、競合はVRAM 16GB・トリプルファン設計。"
+        ],
+        "differentiators": [
+          "MSI GeForce RTX 5060 Ti 8G VENTUS 2X OC PLUSの利点：10万円以内に予算を抑えたい場合や、大型の3連ファンモデルが入らない小型ケースに組み込むならこちら。",
+          "Palit GeForce RTX 5060 Ti Infinity 3 16GBの利点：最新AAAゲームを最高画質・WQHD以上で遊びたい人や、AI画像生成・動画編集で16GBのVRAMが必須な人に適している。"
+        ]
+      },
+      {
+        "name": "玄人志向 AMD Radeon RX 9060 XT 16GB デュアルファン",
         "asin": "B0FBRNH7LD",
-        "priceComparison": "対象商品の方がやや高いが、DLSS 4などのNVIDIA独自機能が付加価値となる。",
+        "priceComparison": "対象商品よりも安価でありながらVRAM容量が2倍（16GB）であるため、純粋なコストパフォーマンスでは競合が優位に立つ。",
         "featureComparison": [
-          "共通点：最新アーキテクチャを採用したミドルクラスのデュアルファンモデルであること。",
-          "相違点：対象商品はNVIDIA（DLSS 4対応/VRAM 8GB）であるのに対し、競合はAMD（RDNAアーキテクチャ/VRAM 16GB）を採用している。"
+          "共通点：同世代のミドルクラスGPUであり、デュアルファン冷却を採用している。",
+          "相違点：対象商品はNVIDIA（DLSS 4／CUDA／VRAM 8GB）であるのに対し、競合はAMD（RDNAアーキテクチャ／FSR／VRAM 16GB）を搭載。"
         ],
         "differentiators": [
-          "MSI GeForce RTX 5060 Ti 8G VENTUS 2X OC PLUSの利点：DLSS 4によるフレームレート向上や、ゲームの最適化・安定性を重視する人に適している。",
-          "玄人志向 AMD Radeon RX 9060 XT 16GBの利点：16GBの大容量VRAMを活かして、高解像度テクスチャを多用するゲームやクリエイティブ用途を安価に構築したい人に適している。"
+          "MSI GeForce RTX 5060 Ti 8G VENTUS 2X OC PLUSの利点：DLSS 4によるフレーム生成やNVIDIA Broadcast・CUDA対応など、NVIDIA独自のソフトウェアエコシステムを重視するならこちら。",
+          "玄人志向 AMD Radeon RX 9060 XT 16GB デュアルファンの利点：NVIDIA機能にこだわらず、10万円未満でVRAM 16GBの大容量メモリとゲーム性能をコスパ良く確保したい人に最適。"
         ]
       },
       {
-        "name": "ASUS RTX 5070 OC Edition 12GB",
-        "asin": "B0DZ619GJ8",
-        "priceComparison": "対象商品は競合の約半額であり、圧倒的に手頃な価格。",
+        "name": "MSI GeForce RTX 5060 8G VENTUS 2X OC",
+        "asin": "B0972BP9YR",
+        "priceComparison": "対象商品より安価で手頃な価格設定。同じ8GB VRAMであるため、純粋なGPU演算性能の差に価格差分の価値を見出せるかが分かれ目。",
         "featureComparison": [
-          "共通点：最新のBlackwellアーキテクチャを採用した新世代グラフィックボードであること。",
-          "相違点：対象商品はミドルクラス（VRAM 8GB）でコンパクト設計なのに対し、競合は上位クラスのRTX 5070でVRAM 12GBを搭載し、大幅に性能が高い。"
+          "共通点：MSIのVENTUS 2Xシリーズで、Blackwell世代・VRAM 8GB GDDR7・デュアルファン仕様。",
+          "相違点：対象商品は上位チップのRTX 5060 Tiであるのに対し、競合は下位の無印RTX 5060。"
         ],
         "differentiators": [
-          "MSI GeForce RTX 5060 Ti 8G VENTUS 2X OC PLUSの利点：フルHD環境が中心で、予算を6万円以内に抑えたいコストパフォーマンス重視のユーザーに最適。",
-          "ASUS RTX 5070 OC Edition 12GBの利点：WQHD～4K環境での快適なプレイを求めており、10万円以上の予算を出せるハイスペック志向のユーザーに適している。"
+          "MSI GeForce RTX 5060 Ti 8G VENTUS 2X OC PLUSの利点：フルHD～WQHDで少しでも高いフレームレートと演算余力を確保したい場合に選ぶべき。",
+          "MSI GeForce RTX 5060 8G VENTUS 2X OCの利点：同じ8GB VRAM環境であれば初期投資をできるだけ抑えたい、軽～中量級ゲーム中心のユーザーに適している。"
         ]
       },
       {
-        "name": "MSI GeForce RTX 3060 VENTUS 2X 12G OC",
-        "asin": "B08WPRMVWB",
-        "priceComparison": "対象商品の方が高いが、性能差と世代差（2世代）を考慮すると対象商品のコストパフォーマンスが光る。",
+        "name": "MSI GeForce RTX 5070 12G VENTUS 2X OC",
+        "asin": "B0DX7JJ87N",
+        "priceComparison": "対象商品より大幅に高価だが、GPUクラスとVRAM容量（12GB）が1段階上のため性能面での妥協がない。",
         "featureComparison": [
-          "共通点：MSIのVENTUSシリーズで、デュアルファン仕様。",
-          "相違点：対象商品は最新世代（RTX 5060 Ti/8GB）であるのに対し、競合は2世代前（RTX 3060/12GB）のモデル。"
+          "共通点：MSIのVENTUS 2Xシリーズであり、Blackwellアーキテクチャとデュアルファン設計を採用。",
+          "相違点：対象商品はRTX 5060 Ti（VRAM 8GB・TGP 180W）なのに対し、競合は上位のRTX 5070（VRAM 12GB）。"
         ],
         "differentiators": [
-          "MSI GeForce RTX 5060 Ti 8G VENTUS 2X OC PLUSの利点：1万円強の追加投資で、2世代分の圧倒的な性能向上とDLSS 4の恩恵を得られるため、長く使いたいならこちら。",
-          "MSI GeForce RTX 3060 VENTUS 2X 12G OCの利点：どうしても5万円未満に予算を抑えたい場合や、AI学習用途などでとにかく安価に12GBのVRAMが必要な場合に選ぶ価値がある。"
-        ]
-      },
-      {
-        "name": "玄人志向 NVIDIA Geforce RTX 4060 8GB",
-        "asin": "B0F3NNFVV1",
-        "priceComparison": "対象商品の方が安価であり、一つ上のクラスかつ新世代でありながら価格面で逆転している。",
-        "featureComparison": [
-          "共通点：VRAM 8GBを搭載したミドルクラスのNVIDIA製GPUであること。",
-          "相違点：対象商品は次世代のRTX 5060 Ti（Blackwell）であるのに対し、競合は前世代の下位モデルであるRTX 4060（Ada Lovelace）。"
-        ],
-        "differentiators": [
-          "MSI GeForce RTX 5060 Ti 8G VENTUS 2X OC PLUSの利点：前世代の下位モデルよりも安く、かつ圧倒的に高性能であるため、今から購入するなら迷わずこちらを選ぶべき。",
-          "玄人志向 NVIDIA Geforce RTX 4060 8GBの利点：特になし（対象商品の方が安くて高性能なため）。"
+          "MSI GeForce RTX 5060 Ti 8G VENTUS 2X OC PLUSの利点：予算を10万円以内に抑えつつ、消費電力180W・8ピン×1の省電力で扱いやすい最新GPUを求める人に最適。",
+          "MSI GeForce RTX 5070 12G VENTUS 2X OCの利点：WQHD以上の高解像度で高画質設定を維持したい、予算に余裕のあるゲーマーに適している。"
         ]
       }
     ],
     "recommendation": {
       "targetUsers": [
-        "フルHD解像度で最新ゲームを快適にプレイしたいコストパフォーマンス重視のユーザー",
-        "Micro-ATXやMini-ITXなど、スペースの限られた小型PCケースで組みたい自作PCユーザー",
-        "RTX 3060や2060などの旧世代から、予算6万円以内で劇的な性能向上を体感したい人"
+        "全長227mmのコンパクトな筐体と8ピン×1補助電源を活かし、小型PCケースや既存600W電源のまま最新GeForce（DLSS 4）環境へ更新したい人",
+        "16GB版（約15万円前後）までは予算を出せないが、フルHD解像度中心で画質設定を調整しながらNVIDIA製GPUを使いたい人",
+        "Radeon系ではなく、DLSS 4やCUDAなどのNVIDIAエコシステムを10万円以内で導入したい人"
       ],
       "pros": [
-        "DLSS 4の対応により、最新の重いゲームでも設定を妥協せずに滑らかな映像を楽しめる",
-        "6万円を切る非常に魅力的な価格設定で、前世代からの買い替えでも確かな満足感を得られる",
-        "長さ227mmのコンパクト設計により、ケースの内部スペースを圧迫せず、配線やメンテナンスが楽になる",
-        "アイドル時は無音になるため、ブラウジングや動画視聴時にPCの駆動音が気にならない"
+        "全長227mm・重量573gのコンパクトサイズと8ピン×1の省電力設計により、小型ケースや既存電源を流用して手軽に最新環境へアップグレードできる",
+        "DLSS 4対応により、対応タイトルではミドルクラスながら高いフレームレートと滑らかな映像体験が得られる",
+        "Zero Frozrによりブラウザ閲覧や動画視聴などの軽作業時はファンが停止し、静かな作業環境を保てる"
       ],
       "cons": [
-        "VRAMが8GBのため、4Kなどの超高解像度でのゲーミングや、一部のVRAMを大量に消費するAI生成用途にはスペック不足となるため注意",
-        "光るギミック（RGB LED）が搭載されていないため、ケース内を派手にライトアップしたいユーザーには不向き"
+        "VRAMが8GBのため、最新AAAゲームを最高画質や4K解像度で遊びたい人、AI画像生成を本格的に行う人は購入前にメモリ不足リスクを確認すること（16GB版やRX 9060 XT 16GBを推奨）",
+        "調査時点のAmazon価格（￥99,798）は他の国内PCパーツショップの最安相場より割高な傾向があるため、購入前に最新の価格差を比較すること",
+        "RGB LEDライティングが非搭載のため、PC内部を光らせてドレスアップしたいユーザーには向かない"
       ],
-      "score": 98,
-      "scoreRationale": "[基本点: 70]\n[加点: +5] (最新BlackwellアーキテクチャとDLSS4による大幅なパフォーマンス向上)\n[加点: +5] (コンパクトながら静音性・冷却性に優れた新型STORMFORCEファン搭載)\n[加点: +8] (最新世代の5060 Tiでありながら5万円台という圧倒的なコストパフォーマンス)\n[加点: +5] (メタルバックプレート採用による剛性確保と排熱設計の優秀さ)\n[加点: +5] (全長227mmというコンパクトサイズによる高い組み込み汎用性)\n[合計: 98]"
+      "score": 73,
+      "scoreRationale": "[基本点: 70]\n[加点: +4] (Blackwellアーキテクチャ、28Gbps GDDR7メモリ、DLSS 4対応による高い基本描画性能)\n[減点: -4] (VRAM 8GBの制約により、最新重量級タイトルの高画質設定やAI生成・4K用途では性能を発揮しきれない)\n[加点: +3] (全長227mm・2.1スロット厚のコンパクト設計と通気孔付きメタルバックプレートによる高い剛性と汎用性)\n[加点: +2] (STORMFORCEファン2基とZero Frozrによる冷却性とアイドル時無音化の両立)\n[減点: -6] (調査時価格￥99,798は国内最安相場より割高であり、同価格帯でVRAM 16GBのRadeon RX 9060 XT 16GBが購入できるため価格対性能比が厳しい)\n[加点: +2] (大手メーカーMSIの国内正規流通品であり、補助電源8ピン×1・推奨電源600Wという既存環境への導入のしやすさ)\n[加点: +2] (DisplayPort 2.1b×3 / HDMI 2.1b×1の最新映像出力とDrMOS・追加ヒューズによる基板保護設計)\n[合計: 73]"
     },
     "technicalSpecs": {
+      "gpu": "NVIDIA GeForce RTX 5060 Ti",
+      "architecture": "NVIDIA Blackwell",
+      "cudaCores": "4608ユニット",
+      "clockSpeed": "Boost: 2602 MHz / Extreme Performance: 2617 MHz (MSI Center使用時)",
+      "vram": "8GB GDDR7",
+      "memorySpeed": "28 Gbps",
+      "memoryBus": "128-bit",
+      "busInterface": "PCI Express Gen 5 x16 (使用はx8)",
+      "powerConsumption": "180W",
+      "recommendedPsu": "600W",
+      "powerConnector": "8-pin × 1",
+      "displayOutputs": [
+        "DisplayPort 2.1b × 3",
+        "HDMI 2.1b × 1 (4画面出力対応)"
+      ],
+      "cooler": "STORMFORCEファン × 2 (デュアルファン)",
       "dimensions": {
         "height": "41mm",
-        "width": "127mm",
-        "depth": "227mm"
+        "width": "126mm",
+        "depth": "227mm",
+        "weight": "573g"
       },
       "weight": "573g",
-      "architecture": "NVIDIA Blackwell",
-      "vram": "8GB",
-      "cooler": "STORMFORCEファン 2基",
       "color": "ブラック",
       "other": [
+        "モデル番号: G506T-8V2CP / V536-001R (VD9140)",
         "AI活用 DLSS 4対応",
-        "0dBテクノロジー(低温時ファン停止機能)",
-        "通気孔付きメタルバックプレート搭載"
+        "Zero Frozr (低温時ファン完全停止機能)",
+        "通気孔付き補強用メタルバックプレート搭載",
+        "DrMOS・追加ヒューズによる基板保護設計",
+        "※RGB LEDライティング非搭載"
       ]
-    },
-    "investigatedPrice": "￥98,500"
+    }
   }
 }
