@@ -82,8 +82,8 @@ importers:
         specifier: ^17.15.0
         version: 17.15.0
       hugo-extended:
-        specifier: ^0.170.1
-        version: 0.170.1
+        specifier: ^0.171.2
+        version: 0.171.2
       jest:
         specifier: ^30.5.2
         version: 30.5.2(@types/node@26.6.11)(ts-node@10.9.2(@types/node@26.6.11)(typescript@6.0.3))
@@ -1490,9 +1490,9 @@ packages:
     resolution: {integrity: sha512-dFcAjpTQFgoLMzC2VwU+C/CbS7uRL0lWmxDITmqm7C+7F0Odmj6s9l6alZc6AELXhrnggM2CeWSXHGOdX2YtwA==}
     engines: {node: '>= 6'}
 
-  hugo-extended@0.170.1:
-    resolution: {integrity: sha512-zlo6huFQ1voOhyIGq1bhROdty8Ml6wv0cRruUF5ExsUabts7nJtxznErIS9yMDRtFgI5/f084P+NSfXADV28/A==}
-    engines: {node: '>=18.17'}
+  hugo-extended@0.171.2:
+    resolution: {integrity: sha512-paTeBA6niLx/nQqJ9UnB0FmvOLLpo6W+day0RnaF04Hs6utuC98sZRl/o3rDd1PVCGtOsrVZUjK+WAaQZtbo7g==}
+    engines: {node: '>=22'}
     hasBin: true
 
   human-signals@2.1.0:
@@ -2105,8 +2105,8 @@ packages:
     resolution: {integrity: sha512-eNRKgb3z66Yp3D2CixVujOUvXLFUTij/zVnV8KRyvFdQwpz7I5DS8UfRkTeLzb64u+dkzDSdelE24izu+zSSUg==}
     engines: {node: ^14.18.0 || >=16.0.0}
 
-  tar@8.1.0:
-    resolution: {integrity: sha512-0QsCa04wk0hddEWM4hSNMtgewhgvFTW+KzMKJzsSIGO2/snEWyaD9s72p9Is8SXHvbd6sxjInzzT39/yxOWTTw==}
+  tar@8.1.8:
+    resolution: {integrity: sha512-VXHSeNtzzt82VTI7WeGKcCtH1KiYYYcGk6aghfJpVlIlqxzM6TV9oI7cgJede3gEOkUMDHXBQZ8vnvr7ztvSLw==}
     engines: {node: '>=22'}
 
   test-exclude@7.0.2:
@@ -3753,10 +3753,10 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  hugo-extended@0.170.1:
+  hugo-extended@0.171.2:
     dependencies:
       adm-zip: 0.6.1
-      tar: 8.1.0
+      tar: 8.1.8
 
   human-signals@2.1.0: {}
 
@@ -4525,7 +4525,7 @@ snapshots:
     dependencies:
       '@pkgr/core': 0.3.6
 
-  tar@8.1.0: {}
+  tar@8.1.8: {}
 
   test-exclude@7.0.2:
     dependencies:
