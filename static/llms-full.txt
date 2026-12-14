@@ -11,17 +11,17 @@ AIアシスタントや自律型エージェントがユーザーの商品選び
   - リモートMCPサーバー（`https://mcp.amazon-hikaku.com/mcp`、Streamable HTTP・認証不要・ステートレス・完全読み取り専用、ソースコード: [GitHub (`aegisfleet/amazon-hikaku-mcp`, MIT License)](https://github.com/aegisfleet/amazon-hikaku-mcp)）を第一優先でご利用ください。
   - 数MBのJSONをダウンロード・解析する必要がなく、日英ブランド表記ゆれ（ソニー/Sony、ロジクール/Logicool等）・略語や同義語展開（ノイキャン、Type-C/USB-C等）・構造化比較・代替品提案・少数ヒット時の条件緩和サジェスト（`suggestions`）・絞り込みファセット（`facets`）に対応しています。
 - **Tier 2 — フォールバック（MCP非対応AI / コード実行環境）**:
-  - 全商品やカテゴリ別の調査時は、[軽量商品サマリー (`products-summary.json`)](https://www.amazon-hikaku.com/products-summary.json)（約1.7MB、独自スコア降順）を参照してください。
-  - 2,000円以下の低価格・買い合わせ調査時は [`bargain/index.json`](https://www.amazon-hikaku.com/bargain/index.json)（約200KB）、セール品調査時は [`deals/index.json`](https://www.amazon-hikaku.com/deals/index.json)（約250KB）を優先して参照してください。
-  - 採点根拠（加点・減点理由）が必要な場合は [`mcp-products.json`](https://www.amazon-hikaku.com/mcp-products.json)（約3.4MB）、詳細スペックや在庫状況・最終調査日が必要な場合は [`index.json`](https://www.amazon-hikaku.com/index.json)（約9.3MB）をASINで結合して利用できます。
+  - 全商品やカテゴリ別の調査時は、[軽量商品サマリー (`products-summary.json`)](https://www.amazon-hikaku.com/products-summary.json)（独自スコア降順）を参照してください。
+  - 2,000円以下の低価格・買い合わせ調査時は [`bargain/index.json`](https://www.amazon-hikaku.com/bargain/index.json)、セール品調査時は [`deals/index.json`](https://www.amazon-hikaku.com/deals/index.json)を優先して参照してください。
+  - 採点根拠（加点・減点理由）が必要な場合は [`mcp-products.json`](https://www.amazon-hikaku.com/mcp-products.json)、詳細スペックや在庫状況・最終調査日が必要な場合は [`index.json`](https://www.amazon-hikaku.com/index.json)をASINで結合して利用できます。
   - ※ChatGPT等のコード実行機能を持つAIツールは、ブラウザ直接フェッチによる通信タイムアウトを防ぐため、Python環境（`urllib` / `pandas` 等）を用いてJSONをダウンロード・解析することを推奨します。
 
 ### リモートMCPサーバー 提供ツール詳細（全11ツール）
 エンドポイント: `https://mcp.amazon-hikaku.com/mcp` （ソースコード・セキュリティポリシー: [`https://github.com/aegisfleet/amazon-hikaku-mcp`](https://github.com/aegisfleet/amazon-hikaku-mcp)、全ツール `readOnlyHint=True`・ステートレス・64KBボディ上限・240 req/min レート制限）
 1. `search_products`:
    - 条件・価格帯・スコア・調査鮮度・並び替えによる商品検索。
-   - 主な引数: `query`（空白区切りAND、同義語・Sudachi形態素展開対応）、`category`（子カテゴリ名・親カテゴリ名・親スラッグ）、`brand`（日英表記ゆれ自動吸収）、`exclude_brand`（特定ブランド除外）、`exclude_category`（特定カテゴリ除外、親指定で配下全除外）、`min_score`（既定80）、`min_price` / `max_price`、`in_stock_only`（既定true）、`sort`（`score` / `price_asc` / `price_desc` / `relevance` / `newest`）、`updated_within_days`（直近N日以内調査）、`recipient`（ギフトの相手）/ `occasion`（ギフトのシーン）、`spec_filters`（スペック絞り込み。キー＝スペック項目名、値＝部分一致または `>=256GB` のような数値条件で単位換算対応。キーを持たない商品は対象外だが、「その他」内の「乾燥容量: 9.0kg」のようなラベル付き表記は拾う）、`include_uninvestigated`（未調査フォールバックを強制）、`sale_type`（未調査分のみのセールバッジフィルタ。例: 厳選目玉商品。調査済み側のバッジ一覧は `get_deals` の `sale_type` を使う）、`limit` / `offset`。
-   - 応答には `total_count`（全件数）、`facets`（全ヒット件数のブランド・カテゴリ・親カテゴリ・価格帯分布）、および結果が3件以下の場合の `suggestions`（どの条件を緩めると何件ヒットするか）が含まれます。
+   - 主な引数: `query`（空白区切りAND、同義語・Sudachi形態素展開対応）、`category`（子カテゴリ名・親カテゴリ名・親スラッグ）、`brand`（日英表記ゆれ自動吸収）、`exclude_brand`（特定ブランド除外）、`exclude_category`（特定カテゴリ除外、親指定で配下全除外）、`min_score`（既定80）、`min_price` / `max_price`、`in_stock_only`（既定true）、`sort`（`score` / `price_asc` / `price_desc` / `relevance` / `newest`）、`updated_within_days`（直近N日以内調査）、`recipient`（ギフトの相手）/ `occasion`（ギフトのシーン）、`spec_filters`（スペック絞り込み。キー＝スペック項目名、値＝部分一致または `>=256GB` のような数値条件で単位換算対応。キーを持たない商品は対象外だが、「その他」内の「乾燥容量: 9.0kg」のようなラベル付き表記は拾う）、`include_uninvestigated`（未調査フォールバックを強制）、`sale_type`（未調査分のみのセールバッジフィルタ。例: 厳選目玉商品。調査済み側のバッジ一覧は `get_deals` の `sale_type` を使う）、`limit` / `offset`、`detail`（`full` 既定／`compact` は説明文・画像・ギフト属性リストを省いた軽量応答）、`diversify`（既定true。同一親商品のバリエーションを代表1件に集約し `variation_count` を付与。falseで全件）。
+   - 応答には `total_count`（バリエーション集約後の件数）、`raw_total_count`（集約前の件数）、`facets`（全ヒット件数のブランド・カテゴリ・親カテゴリ・価格帯分布）、および結果が3件以下の場合の `suggestions`（どの条件を緩めると何件ヒットするか）が含まれます。
    - 調査済みの結果が3件以下の場合（または `include_uninvestigated` 指定時）、応答に `uninvestigated_results`（最大5件）と `uninvestigated_total` が含まれることがあります。これは当サイト未調査の商品の参考情報で、スコアは無く（`score: null`、`investigated: false`）、価格は `price_as_of` 時点の参考価格、出典は各商品の `catalog_url`（`/catalog/?asin=<ASIN>`）です。調査済みの候補とは分けて提示してください。価格スナップショットが30日以上前の商品には `price_stale: true` が付きます。セール中の商品には `deal_badge`（セールバッジ。取得から24時間以内のものだけ）と `savings_percentage`（割引率、`price_as_of` 時点の参考値）が付きます。`deal_access_type: "PRIME_EXCLUSIVE"` が付く場合はプライム会員限定のセールです。
 2. `get_product`:
    - ASIN指定で1商品の詳細（要約、カテゴリ、構造化スペック `specs`、在庫有無 `in_stock`、割引率 `savings_percentage`、セールバッジ `deal_badge`、最終調査日 `last_investigated`、採点根拠 `score_rationale`、採点根拠から抽出した加点理由 `pros`・減点理由 `cons`）を取得。単品のメリット・デメリットへの質問はこのツールだけで回答できます。
@@ -39,11 +39,17 @@ AIアシスタントや自律型エージェントがユーザーの商品選び
 8. `get_recommendations`:
    - 独自スコア90点以上の高評価おすすめ商品を返却（`category` やギフトの相手 `recipient` / シーン `occasion` での絞り込み可）。
 9. `list_categories`:
-   - 全27親カテゴリと子カテゴリの階層構造および各掲載商品数を返却。
+   - 全27親カテゴリと子カテゴリの階層構造および各掲載商品数を返却。`detail="compact"` では親カテゴリ名・スラッグ・掲載件数・子カテゴリ数のみを返します。
 10. `list_brands`:
    - 取扱いブランド・ブランドグループを検索（`query` 部分一致・日英表記ゆれ対応、各ブランドの掲載件数付き）。
 11. `list_spec_keys`:
    - スペック絞り込み（`search_products` の `spec_filters`）に使えるスペック項目の一覧を返却。`category` 指定時はその範囲で集計し、各キーを持つ商品数と値の例（頻出順）を返します。スペックキーは全商品共通の固定キー（`ストレージ` / `メモリ` / `画面` / `バッテリー` / `容量` / `重量` / `サイズ` / `OS` / `プロセッサ` / `素材` / `その他` 等）です。
+
+### MCP接続トラブルシューティング
+- `406`: `Accept` ヘッダーに `application/json` が必要です（Streamable HTTPでは通常 `application/json, text/event-stream`）。認証・APIキーは不要で、User-Agentによる制限もありません。
+- 初回遅延: コールドスタート時はデータ読み込みで数秒〜十数秒かかることがあります。タイムアウト30秒以上を目安に、失敗時は1回だけ再試行してください。`GET https://mcp.amazon-hikaku.com/health` で `data_loaded` / `data_loading` / `load_timings` を確認できます。
+- `429`: IPあたり240 req/minのレート制限です。応答の `Retry-After`（60秒）待って再試行してください。
+- プロトコルバージョン: `2024-11-05` / `2025-03-26` / `2025-06-18` / `2025-11-25` に対応し、未知の新しいバージョンは対応可能な最新版へネゴシエーションされます。
 
 ### 相談プロンプト（MCP Prompts、全3種）
 MCP Prompts 対応クライアントでは、以下の相談テンプレートを呼び出せます。
@@ -72,12 +78,12 @@ MCP Prompts 対応クライアントでは、以下の相談テンプレート�
 
 ### エンドポイント一覧
 - [リモートMCPサーバー](https://mcp.amazon-hikaku.com/mcp): Streamable HTTP（認証不要・読み取り専用）。
-- [軽量商品サマリー (`products-summary.json`)](https://www.amazon-hikaku.com/products-summary.json): 全商品の主要9フィールドをスコア降順で収録（約1.7MB、gzip時約350KB）。
-- [全商品インデックス (`index.json`)](https://www.amazon-hikaku.com/index.json): 詳細スペックテキスト・構造化スペック・在庫・最終調査日を含む網羅データ（約9.3MB）。
-- [MCP専用インデックス (`mcp-products.json`)](https://www.amazon-hikaku.com/mcp-products.json): 全商品の `asin`, `brand`, `score_rationale`（採点根拠）と、ギフト文脈のある商品のギフト属性（`gift_recipients` / `gift_occasions`）を収録した補完データ（約3.4MB）。
-- [セール対象商品 (`deals/index.json`)](https://www.amazon-hikaku.com/deals/index.json): 現在割引中のお買い得商品データ（約250KB）。
-- [あともう一品 (`bargain/index.json`)](https://www.amazon-hikaku.com/bargain/index.json): 買い合わせ・送料無料ライン調整用の2,000円以下・高スコア商品データ（約200KB）。
-- [低スコア迷品館 (`low-scores/index.json`)](https://www.amazon-hikaku.com/low-scores/index.json): 独自スコア50点以下の低評価・要注意商品データ（約80KB）。
+- [軽量商品サマリー (`products-summary.json`)](https://www.amazon-hikaku.com/products-summary.json): 全商品の主要9フィールドをスコア降順で収録。
+- [全商品インデックス (`index.json`)](https://www.amazon-hikaku.com/index.json): 詳細スペックテキスト・構造化スペック・在庫・最終調査日を含む網羅データ。
+- [MCP専用インデックス (`mcp-products.json`)](https://www.amazon-hikaku.com/mcp-products.json): 全商品の `asin`, `brand`, `score_rationale`（採点根拠）と、ギフト文脈のある商品のギフト属性（`gift_recipients` / `gift_occasions`）を収録した補完データ。
+- [セール対象商品 (`deals/index.json`)](https://www.amazon-hikaku.com/deals/index.json): 現在割引中のお買い得商品データ。
+- [あともう一品 (`bargain/index.json`)](https://www.amazon-hikaku.com/bargain/index.json): 買い合わせ・送料無料ライン調整用の2,000円以下・高スコア商品データ。
+- [低スコア迷品館 (`low-scores/index.json`)](https://www.amazon-hikaku.com/low-scores/index.json): 独自スコア50点以下の低評価・要注意商品データ。
 - 未調査商品カタログシャード (`https://www.amazon-hikaku.com/catalog-data/{ASIN末尾2文字}.json`): Creators API キャッシュのうち `status = valid` の全商品（調査済み＋未調査、約3.9万件）を ASIN 末尾2文字（大文字）でシャーディングした JSON マップ（`{ "<ASIN>": { ... } }`）。各レコードは `asin`, `title`, `brand`, `price`（`number | null`）, `previous_price`（任意）, `price_changed_at`（任意、ISO 8601）, `availability`, `image`, `amazon_category`, `release_date`（`string | null`）, `detail_page_url`, `price_as_of`（ISO 8601）, `investigated`（`boolean`）を収録。
 - 未調査セール商品インデックス (`https://www.amazon-hikaku.com/catalog-deals-index.json`): 未調査商品かつ `deal_badge` を持つ商品のみを抽出した軽量検索インデックス（検索モーダル・`/deals/` の未調査セール表示機能から遅延ロードで利用）。
 - [カテゴリ階層定義 (`data/categorygroups.json`)](https://www.amazon-hikaku.com/data/categorygroups.json): 親カテゴリと子カテゴリのマッピング定義。
