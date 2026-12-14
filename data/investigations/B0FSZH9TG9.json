@@ -2,117 +2,162 @@
   "analysis": {
     "productName": "MOONDROP SPACE TRAVEL 2 ULTRA",
     "parentAsin": "B0FSZH9TG9",
-    "productDescription": "水月雨が手掛ける、特許取得済みの13mmリング型片面駆動平面磁界ドライバーを搭載したハイレゾ対応(LDAC)の高音質ワイヤレスノイズキャンセリングイヤホン。",
+    "productDescription": "水月雨（MOONDROP）が手掛ける、13mmリング型片面駆動平面磁界ドライバーとLDACコーデックを搭載した5,000円台の完全ワイヤレスノイズキャンセリングイヤホン。",
     "productUsage": [
-      "高音質な音楽鑑賞",
-      "通話やリモート会議",
-      "遅延を抑えたゲームプレイ"
+      "LDAC対応機器での高解像度な音楽鑑賞",
+      "マルチポイントを活用したスマホ・PC間のシームレスな切り替えと通話",
+      "55ms低遅延モードを利用したモバイルゲーム・動画視聴"
     ],
     "positivePoints": [
-      "13mmの平面磁界ドライバーによる低歪みでワイドレンジなHiFi音質",
-      "LDACコーデックに対応し、最大24bit/96kHzのハイレゾ音源を楽しめる",
-      "ハードウェアレベルのAI ENCによる効果的なノイズキャンセリングとクリアな通話",
-      "通信遅延55msのゲームモードを搭載",
-      "MOONDROPアプリ連携で自動EQ機能など使い勝手が良い"
+      "13mmリング型片面駆動平面磁界ドライバー（N55ネオジウム磁石×2・CCAWボイスコイル）搭載により全帯域でTHD 0.05%未満の低歪みと高い解像度を実現",
+      "シリーズ初となるLDACコーデック（最大24bit/96kHz）およびBluetooth 6.0に対応",
+      "内蔵NPUコアを用いたAI ENC通話ノイズ低減と、タッチ4回操作で切り替えられる55ms低遅延ゲームモードを搭載",
+      "MOONDROP Linkアプリによるワンタッチ自動EQプロチューニングやオンラインインタラクティブDSPに対応",
+      "2台同時接続可能なマルチポイント機能と、浅型エルゴノミクス形状による軽快な装着感"
     ],
     "negativePoints": [
-      "再生時間が最大31時間（ケース込み）と競合に比べるとやや短め",
-      "ノイズキャンセリングがフィードフォワード方式のみのため、強烈な消音効果を求めるユーザーには物足りない可能性がある"
+      "充電ケースがフタのないオープン構造のため、ポケット内などでホコリが入りやすく携帯時の保護に配慮が必要",
+      "フィードフォワード方式のみのANCのため、ハイブリッドANC搭載機と比べると強固な遮音・消音性能は控えめ",
+      "AAC接続時は高域や女性ボーカルにやや硬さ・デジタル感が残る傾向があり、本領発揮にはLDAC環境やEQ調整が推奨される",
+      "再生時間は単体約7時間・ケース併用合計最大31時間（AAC時）であり、50時間超の長時間モデルと比べるとやや短め",
+      "専用アプリ（MOONDROP Link）の動作安定性やLDACとの機能併用制限に関して一部で課題が指摘されている"
     ],
     "useCases": [
-      "通勤・通学中での高音質な音楽リスニング",
-      "スマートフォンやPCでのゲームプレイ時の低遅延接続",
-      "静かな環境を構築しての集中作業"
+      "LDAC対応のAndroidスマートフォンやDAPを使った通勤・通学時の高音質リスニング",
+      "PC作業とスマートフォン着信を1台でこなすリモートワーク・通話",
+      "自宅やカフェで動画視聴・モバイルゲームを低遅延で楽しむシーン"
     ],
-    "userStories": [],
-    "userImpression": "5000円台という価格ながら平面磁界ドライバーとLDACを搭載しており、音質に対する評価が非常に高い。ノイズキャンセリングは音質を損なわないようチューニングされており、クリアなサウンド体験を重視するユーザーに適している。",
+    "userStories": [
+      {
+        "userType": "Androidスマートフォン／DAPユーザー（音質重視）",
+        "scenario": "5,000円台で平面磁界ドライバーとLDACを体験できるサブ機を探して購入",
+        "experience": "上位機種の夢回シリーズより手頃な価格で平面磁界ドライバーとLDACの両方を試せる点が購入の決め手になった。初期状態のAAC接続ではやや硬質な鳴り方に感じたが、MOONDROP LinkアプリでLDACを有効化すると全体の解像度と高域の伸びが明確に向上。ボーカルの透明感や音の分離感が際立ち、5,000円台のワイヤレスイヤホンとは思えないクリアな音楽体験が得られた。",
+        "supportingSourceIds": [
+          "src-3",
+          "src-4"
+        ],
+        "sentiment": "positive"
+      },
+      {
+        "userType": "iPhone／AAC環境中心のライトユーザー",
+        "scenario": "デザイン性とブランドへの期待から通常版ではなく上位のULTRAを選択",
+        "experience": "スケルトン調の見た目と上位モデルというスペックに惹かれて選んだ。耳への収まりが良く軽い装着感は快適だったが、AAC接続のままでは女性ボーカルがやや腰高で機械的に聞こえる場面があった。ノイズキャンセリングも電車の騒音を完全に遮断するほど強力ではないため、手軽に暖かみのある音を楽しみたい場合は通常版SPACE TRAVEL 2の方が扱いやすいと感じた。",
+        "supportingSourceIds": [
+          "src-3",
+          "src-4"
+        ],
+        "sentiment": "mixed"
+      },
+      {
+        "userType": "ゲーム・マルチポイント兼用のガジェットユーザー",
+        "scenario": "PCとスマホを同時接続しながら、隙間時間にゲームや動画も楽しむ用途",
+        "experience": "マルチポイントと55ms低遅延ゲームモードが5,000円台で揃っている点に魅力を感じて購入。イヤホン本体を4回タップするだけでゲームモードへ切り替えられ、動画やゲームの音ズレを抑えて快適にプレイできる。フタのないケースはイヤホンをサッと取り出せて便利な一方、カバンやポケットの中でホコリが付着しやすいため、小型ポーチに入れて持ち運ぶ工夫をしている。",
+        "supportingSourceIds": [
+          "src-1",
+          "src-3"
+        ],
+        "sentiment": "positive"
+      }
+    ],
+    "userImpression": "5,600円というエントリー価格帯でありながら13mm平面磁界ドライバーとLDACを搭載した圧倒的な音質特化機として、ポータブルオーディオファンから高く評価されている。特にLDAC環境では中高域のクリアさや解像度が際立つ一方、AAC接続時のやや硬質なサウンド傾向や、フタなしケースのホコリ対策、程よい効きにとどまるANC、専用アプリの挙動については割り切りや工夫が求められる。総合的には「強力なノイキャンや長時間バッテリーよりも、手頃な価格で平面磁界サウンドとLDACを楽しみたい人」にとって満足度が極めて高いモデルである。",
     "sources": [
       {
-        "id": "src-main",
+        "id": "src-1",
         "name": "Amazon商品ページ - 水月雨 MOONDROP SPACE TRAVEL 2 ULTRA",
         "url": "https://www.amazon.co.jp/dp/B0FSZH9TG9",
         "tier": "high",
         "evidenceType": "primary",
-        "publishedAt": "2026-06-15",
-        "author": "Amazon",
+        "publishedAt": "2026-12-14",
+        "author": "Amazon / Moondrop",
         "conflictOfInterest": "none",
-        "notes": "商品の公式スペックおよび特徴を抽出"
+        "notes": "販売価格（￥5,600）、型番MD-TWS-043、13mmリング型片面駆動平面磁界ドライバー、THD 0.05%未満、Bluetooth 6.0、LDAC対応、55msゲームモード、AI ENC、12ヶ月保証などの公式記載を確認"
+      },
+      {
+        "id": "src-2",
+        "name": "MOONDROP Official Website - SPACE TRAVEL 2 ULTRA",
+        "url": "https://moondroplab.com/en/products/space-travel-2-ultra",
+        "tier": "high",
+        "evidenceType": "primary",
+        "publishedAt": "2025-10-01",
+        "author": "MOONDROP",
+        "conflictOfInterest": "disclosed",
+        "notes": "公式スペック（バッテリー容量35mAh/380mAh、単体約7時間・ケース約24時間再生(AAC)、SBC/AAC/LDAC、A2DP/AVRCP/HFP/HSP、通信距離10m、入出力定格、MOONDROP Linkアプリ）を確認"
+      },
+      {
+        "id": "src-3",
+        "name": "ヲチモノ - 『水月雨 SPACE TRAVEL 2 ULTRA』レビューチェック",
+        "url": "https://watchmono.com/e/moondrop-speace-travel2-ultra-review-check",
+        "tier": "medium",
+        "evidenceType": "secondary",
+        "publishedAt": "2025-11-06",
+        "author": "ヲチモノ",
+        "conflictOfInterest": "none",
+        "notes": "2025年10月発売後のユーザー評価まとめ。中高域重視のクリアな音質、LDAC接続時の安定性と音質向上、装着感の改善、ANCは程よい効き、アプリの完成度への課題、フタなしケースの特徴を確認"
+      },
+      {
+        "id": "src-4",
+        "name": "FVO - MOONDROP SpaceTravel2 Ultra (Wireless) レビュー",
+        "url": "https://earphone.okaidoku-sale.com/2025/10/13/moondrop-spacetravel2-ultra-wireless/",
+        "tier": "medium",
+        "evidenceType": "secondary",
+        "publishedAt": "2025-10-13",
+        "author": "FVO",
+        "conflictOfInterest": "none",
+        "notes": "AACとLDACの比較検証および無印SPACE TRAVEL 2との比較。AAC時は女性ボーカルにやや硬さ・デジタル感がある一方、LDAC接続で解像感と透明感が大きく向上する点を確認"
       }
     ],
     "claims": [
       {
-        "claim": "全帯域における全高調波歪み（THD）が0.05％未満",
+        "claim": "全帯域における全高調波歪み（THD）0.05%未満と平面磁界ドライバーによる高い解像度",
         "category": "quality",
         "confidence": "high",
         "supportingSourceIds": [
-          "src-main"
+          "src-1",
+          "src-3",
+          "src-4"
         ],
-        "crossChecked": false,
-        "notes": "商品詳細からの情報"
+        "crossChecked": true,
+        "notes": "メーカー公式スペックの低歪み特性に対し、外部レビューでも特にLDAC接続時の中高域のクリアさや解像度の高さとして裏付けられている"
       },
       {
-        "claim": "特許取得済みの13mmリング型片面駆動平面磁界ドライバー搭載",
-        "category": "quality",
-        "confidence": "high",
+        "claim": "フィードフォワード方式ANC（有効帯域36%向上）による快適なノイズ低減",
+        "category": "comparativeAdvantage",
+        "confidence": "medium",
         "supportingSourceIds": [
-          "src-main"
+          "src-1",
+          "src-3"
         ],
-        "crossChecked": false,
-        "notes": "商品詳細からの情報"
+        "crossChecked": true,
+        "notes": "メーカーは音質を損なわないノイズ低減を訴求しているが、実ユーザー評価では程よく効く実用レベルとの評価で強力な遮音性ではない"
       }
     ],
-    "lastInvestigated": "2026-06-15",
+    "lastInvestigated": "2026-12-14",
+    "investigatedPrice": "￥5,600",
     "competitiveAnalysis": [
       {
-        "name": "水月雨 SPACE TRAVEL 2",
+        "name": "水月雨 MOONDROP SPACE TRAVEL 2",
         "asin": "B0FL72QDM7",
-        "priceComparison": "対象商品より安価",
+        "priceComparison": "対象商品よりやや安価",
         "featureComparison": [
-          "共通点：Bluetooth 6.0、ノイズキャンセリング、マルチポイント接続、55ms低遅延ゲームモード",
-          "相違点：対象商品は13mm平面磁界ドライバーとLDACに対応し最大31時間再生だが、本競合は13mmダイナミックドライバーでLDAC非対応、最大39時間再生"
+          "共通点：Bluetooth 6.0、アクティブノイズキャンセリング、マルチポイント接続、55ms低遅延ゲームモード、フタなしスケルトンケース",
+          "相違点：対象商品は13mm平面磁界ドライバーとLDACに対応し合計最大31時間再生だが、本競合は13mmダイナミックドライバーでLDAC非対応、合計最大39時間再生"
         ],
         "differentiators": [
-          "MOONDROP SPACE TRAVEL 2 ULTRAの利点：平面磁界ドライバーとLDACによる圧倒的な高音質",
-          "水月雨 SPACE TRAVEL 2の利点：価格がより手頃で、バッテリー持続時間がやや長い"
+          "MOONDROP SPACE TRAVEL 2 ULTRAの利点：LDAC対応スマートフォンやDAPで、平面磁界ドライバーによる一段上の解像度とクリアな高域を味わいたいなら迷わずこちら",
+          "水月雨 MOONDROP SPACE TRAVEL 2の利点：主にiPhone（AAC環境）で使い、クセの少ない自然なボーカル表現とバッテリー持続時間の長さを重視するならこちら"
         ]
       },
       {
-        "name": "水月雨 Ultrasonic",
-        "asin": "B0DK2TZG99",
-        "priceComparison": "対象商品より高価",
+        "name": "水月雨 Moondrop 夢回 - Golden Ages 2",
+        "asin": "B0FQC222PR",
+        "priceComparison": "対象商品より大幅に高価",
         "featureComparison": [
-          "共通点：ノイズキャンセリング、LDAC対応、55ms低遅延ゲームモード",
-          "相違点：対象商品は平面磁界ドライバー搭載だが、本競合は1DD+1BAのハイブリッド構成でLE Audio (LC3)にも対応"
+          "共通点：水月雨の平面磁界ドライバー搭載モデル、Bluetooth 6.0、LDAC対応、専用アプリでのEQ調整",
+          "相違点：対象商品は5,000円台の普及モデルでフタなしケースだが、夢回 2は上位クラスの音響設計やより高度な機能・フタ付きケースを備えたフラッグシップ寄りモデル"
         ],
         "differentiators": [
-          "MOONDROP SPACE TRAVEL 2 ULTRAの利点：価格が大幅に安く、平面磁界ドライバー独自の音質が楽しめる",
-          "水月雨 Ultrasonicの利点：ハイブリッドドライバーによる高解像度サウンドとLC3コーデックによる低遅延・高音質対応"
-        ]
-      },
-      {
-        "name": "Anker Soundcore P31i",
-        "asin": "B0FNRS5WB2",
-        "priceComparison": "対象商品と同価格帯",
-        "featureComparison": [
-          "共通点：ノイズキャンセリング、マルチポイント接続対応",
-          "相違点：対象商品はLDAC対応と平面磁界ドライバー搭載だが、本競合は11mmダイナミックドライバーでLDAC非対応、最大50時間再生に対応"
-        ],
-        "differentiators": [
-          "MOONDROP SPACE TRAVEL 2 ULTRAの利点：LDAC対応と平面磁界ドライバーによる高音質な音楽体験",
-          "Anker Soundcore P31iの利点：最大50時間の長時間バッテリーとAnker独自技術の低音強化(BassUp)"
-        ]
-      },
-      {
-        "name": "EarFun Air Pro 3",
-        "asin": "B0C1Z5SGY3",
-        "priceComparison": "対象商品よりやや高価",
-        "featureComparison": [
-          "共通点：ノイズキャンセリング、マルチポイント接続、低遅延モード",
-          "相違点：対象商品はLDAC対応だが、本競合はaptX Adaptive対応で最大43dBの強力なノイズキャンセリングを備える"
-        ],
-        "differentiators": [
-          "MOONDROP SPACE TRAVEL 2 ULTRAの利点：平面磁界ドライバーによる解像度の高い音質とLDAC対応",
-          "EarFun Air Pro 3の利点：強力なノイズキャンセリング性能(-43dB)とaptX Adaptiveによる安定した接続"
+          "MOONDROP SPACE TRAVEL 2 ULTRAの利点：半額以下の予算で水月雨の平面磁界ドライバー＋LDACサウンドを手軽に体験したいならこちら",
+          "水月雨 Moondrop 夢回 - Golden Ages 2の利点：予算に余裕があり、より洗練された筐体・フタ付きケースや上位機種ならではの完成度を求めるならこちら"
         ]
       },
       {
@@ -120,61 +165,98 @@
         "asin": "B0FWC7ZSTK",
         "priceComparison": "対象商品より安価",
         "featureComparison": [
-          "共通点：ノイズキャンセリング、LDAC対応、マルチポイント接続",
-          "相違点：対象商品は平面磁界ドライバー搭載だが、本競合は12mmチタン複合ドライバー搭載で、最大-52dBの強力なANCと最大52時間再生を備える"
+          "共通点：Bluetooth 6.0、LDAC対応、マルチポイント接続、アクティブノイズキャンセリング搭載",
+          "相違点：対象商品は13mm平面磁界ドライバー搭載・合計最大31時間再生だが、C30は12mmチタン複合ダイナミックドライバーで最大-52dBのハイブリッドANC、IP54防塵防滴、最大52時間再生に対応"
         ],
         "differentiators": [
-          "MOONDROP SPACE TRAVEL 2 ULTRAの利点：水月雨独自のチューニングと平面磁界ドライバーによる繊細な音表現",
-          "SOUNDPEATS C30の利点：低価格ながら強力なANC性能(-52dB)と長時間バッテリー(52時間)"
+          "MOONDROP SPACE TRAVEL 2 ULTRAの利点：平面磁界ドライバー特有の繊細な表現力と水月雨独自のチューニング・デザインを重視するならこちら",
+          "SOUNDPEATS C30の利点：より低い予算で強力なハイブリッドANC（-52dB）、IP54防塵防滴、52時間のロングバッテリーを優先するならこちら"
         ]
       },
       {
-        "name": "SOUNDPEATS Air5 Pro",
-        "asin": "B0DWDWL25T",
-        "priceComparison": "対象商品よりやや高価",
+        "name": "TOZO NC9 Pro",
+        "asin": "B0HCNTKSDC",
+        "priceComparison": "対象商品とほぼ同価格帯",
         "featureComparison": [
-          "共通点：ノイズキャンセリング、LDAC対応、マルチポイント接続",
-          "相違点：対象商品は13mm平面磁界ドライバー搭載だが、本競合は10mm DD搭載でaptX Losslessにも対応し、ANC性能が最大-55dB"
+          "共通点：Bluetooth 6.0、LDAC対応、アクティブノイズキャンセリング、マルチポイント接続、アプリカスタムEQ対応",
+          "相違点：対象商品は平面磁界ドライバーと55ms低遅延モード・オープンケースを採用しているが、NC9 Proはダイナミックドライバーで45dBノイズ低減とフタ付き標準ケースを採用"
         ],
         "differentiators": [
-          "MOONDROP SPACE TRAVEL 2 ULTRAの利点：平面磁界ドライバーによる歪みの少ない自然な高音質",
-          "SOUNDPEATS Air5 Proの利点：aptX Lossless対応によるロスレス伝送と、強力なアダプティブANC(-55dB)"
+          "MOONDROP SPACE TRAVEL 2 ULTRAの利点：中高域の抜け感や解像度など、平面磁界ドライバーならではのオーディオ的魅力を優先するならこちら",
+          "TOZO NC9 Proの利点：全音域のバランス重視の聴きやすさと、45dBのノイキャン性能・フタ付きケースの扱いやすさを求めるならこちら"
+        ]
+      },
+      {
+        "name": "Anker Soundcore P31i",
+        "asin": "B0FNRS5WB2",
+        "priceComparison": "対象商品とほぼ同価格帯",
+        "featureComparison": [
+          "共通点：アクティブノイズキャンセリング、マルチポイント接続、専用アプリ対応",
+          "相違点：対象商品は13mm平面磁界ドライバーとLDAC対応に特化しているが、P31iはLDAC非対応ながら長時間バッテリーやBassUpによる迫力ある低音、フタ付きケースの汎用性を備える"
+        ],
+        "differentiators": [
+          "MOONDROP SPACE TRAVEL 2 ULTRAの利点：LDACによるハイレゾ級伝送と原音忠実寄りのクリアな音質を求めるならこちら",
+          "Anker Soundcore P31iの利点：迫力ある低音と長時間バッテリー、充実したサポートやフタ付きケースの実用性を重視するならこちら"
+        ]
+      },
+      {
+        "name": "Anker Soundcore P40i",
+        "asin": "B0CP4RQZ3L",
+        "priceComparison": "対象商品よりやや高価",
+        "featureComparison": [
+          "共通点：ノイズキャンセリング、マルチポイント接続、専用アプリでのEQ調整",
+          "相違点：対象商品はBluetooth 6.0・LDAC・平面磁界ドライバー搭載だが、P40iは11mmダイナミックドライバー（LDAC非対応）でウルトラノイズキャンセリング2.0やスマホスタンド機能付きケースを備える"
+        ],
+        "differentiators": [
+          "MOONDROP SPACE TRAVEL 2 ULTRAの利点：音質の解像度やLDAC対応を最優先しつつ、価格も抑えたいならこちら",
+          "Anker Soundcore P40iの利点：通勤電車での遮音性を重視し、長時間バッテリーやスタンド機能付きケースの利便性を求めるならこちら"
         ]
       }
     ],
     "recommendation": {
       "targetUsers": [
-        "手頃な価格でハイエンドクラスの高音質（平面磁界ドライバー・LDAC）を体験したいオーディオファン",
-        "音質とノイズキャンセリングのバランスを求めるユーザー",
-        "デザイン性や独自のチューニングを好む水月雨（Moondrop）ファン"
+        "5,000円台の予算で13mm平面磁界ドライバーとLDACの高解像度サウンドを体験したいAndroid／DAPユーザー（汎用的なダイナミック機より音質の繊細さを優先する人）",
+        "水月雨のクリアなチューニングや自動EQ機能を好むポータブルオーディオ愛好家",
+        "マルチポイント接続と55ms低遅延ゲームモードを手頃なサブ機で両立したい人"
       ],
       "pros": [
-        "5000円台という価格ながら13mm平面磁界ドライバーを搭載",
-        "ハイレゾ相当の音質を楽しめるLDACコーデックに対応",
-        "自動EQ機能やマルチポイント、低遅延モードなど実用的な機能が充実"
+        "5,600円という価格で平面磁界ドライバーとLDACを両立しており、対応機器と組み合わせることで価格帯を超えたクリアで情報量豊かな音楽鑑賞が楽しめる",
+        "MOONDROP Linkアプリの自動EQ機能により、難しい知識がなくてもワンタップで自分好みのサウンドに追い込める",
+        "Bluetooth 6.0・マルチポイント・55ms低遅延ゲームモードを備え、音楽からPC作業・ゲームまで幅広く対応できる"
       ],
       "cons": [
-        "バッテリー持続時間が最大31時間と、同価格帯の競合（50時間超え）に比べて短め",
-        "強力なノイズキャンセリングを重視するユーザーにはフィードフォワード方式のみのため物足りない可能性がある"
+        "充電ケースにフタがない構造のため、カバンやポケットに直接入れるとホコリが溜まりやすく、携帯時はポーチ等での保護を検討すべき",
+        "AAC接続中心のiPhoneユーザーはボーカルにやや硬さを感じる場合があるため、音質重視ならLDAC対応機器での運用か通常版SPACE TRAVEL 2も比較検討すること",
+        "ノイズキャンセリングは程よい効き具合であり、電車や騒音環境で完全な静寂を求める場合はハイブリッドANC搭載の競合機を確認すべき"
       ],
-      "score": 95,
-      "scoreRationale": "[基本点: 70]\n[加点: +8] (13mm平面磁界ドライバー搭載、LDAC対応、マルチポイント、低遅延モードなど性能・機能が極めて充実)\n[加点: +8] (5000円台で平面磁界ドライバーとLDACを両立しており、圧倒的なコストパフォーマンス)\n[加点: +2] (水月雨ブランドの洗練されたデザインと優れた音質チューニング)\n[加点: +2] (自動EQプロチューニングによる使いやすさと高い満足度)\n[加点: +5] (同価格帯で特許取得済みの平面磁界ドライバーを搭載する先進性と独自の強み)\n[合計: 95]"
+      "score": 84,
+      "scoreRationale": "[基本点: 70] (固定)\n[加点: +7] (13mm平面磁界ドライバー・LDAC対応・THD 0.05%未満の音質スペックに加え、Bluetooth 6.0やマルチポイント、55ms低遅延モードを備える)\n[減点: -3] (フィードフォワード方式のみのANC効果は控えめで、単体約7時間・合計最大31時間のバッテリーも競合比で短め)\n[加点: +8] (5,600円で平面磁界ドライバーとLDACを両立しており、競合機種と比較して高いコストパフォーマンス)\n[減点: -2] (フタのない充電ケースはホコリが入りやすく携帯時の保護性に欠ける)\n[加点: +2] (装着感の良さとLDAC接続時の高解像度サウンドに対するユーザーからの高評価)\n[減点: -2] (専用アプリの安定性への課題およびAAC接続時に硬質な音になりやすい点)\n[加点: +4] (エントリー価格帯に特許取得の平面磁界ドライバーと自動EQプロチューニングを落とし込んだ先進性)\n[合計: 84]"
     },
     "technicalSpecs": {
-      "connectivity": "Bluetooth 6.0",
-      "codec": "LDAC",
-      "driver": "13mmリング型片面駆動平面磁界ドライバー",
-      "batteryLife": "最大31時間",
-      "chargingPort": "USB Type-C",
+      "driver": "13mmリング型片面駆動平面磁界ドライバー (N55ネオジウム磁石×2 / CCAWボイスコイル)",
+      "battery": {
+        "capacity": "イヤホン 35mAh (3.7V) / 充電ケース 380mAh (3.7V)",
+        "playbackTime": "単体約7時間 / ケース併用最大24時間追加 (合計最大31時間・AAC時)",
+        "charging": "USB Type-C (入力 5V-1A / 出力 5V-0.25A)"
+      },
+      "connectivity": [
+        "Bluetooth 6.0",
+        "対応コーデック: SBC / AAC / LDAC (最大24bit/96kHz)",
+        "対応プロファイル: A2DP / AVRCP / HFP / HSP",
+        "マルチポイント接続対応",
+        "通信距離: 約10m (障害物のない環境)"
+      ],
       "color": "グレー",
-      "features": [
-        "アクティブノイズキャンセリング(フィードフォワード方式)",
-        "マルチポイント接続",
-        "55ms低遅延ゲームモード",
-        "AI ENC通話ノイズ低減",
-        "自動EQプロチューニング"
+      "other": [
+        "型番: MD-TWS-043",
+        "全高調波歪み (THD): 0.05%未満 (全帯域)",
+        "アクティブノイズキャンセリング (フィードフォワード方式)",
+        "AI ENC通話ノイズ低減 (内蔵NPUコア)",
+        "55ms低遅延ゲームモード (タッチセンサー4回タップ切替)",
+        "MOONDROP Linkアプリ対応 (自動EQプロチューニング / オンラインDSP)",
+        "フタなしオープン型充電ケース",
+        "12ヶ月メーカー保証"
       ]
-    },
-    "investigatedPrice": "￥5,600"
+    }
   }
 }
