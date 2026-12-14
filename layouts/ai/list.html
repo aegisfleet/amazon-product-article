@@ -377,12 +377,12 @@
         <details class="ai-tech-details" id="mcp-tools-list">
             <summary class="ai-tech-summary">
                 <span class="material-symbols-outlined ai-section-icon" aria-hidden="true">build</span>
-                <span>技術情報：搭載ツール（10種）・相談プロンプト（3種）・セキュリティ設計とソースコード</span>
+                <span>技術情報：搭載ツール（11種）・相談プロンプト（3種）・セキュリティ設計とソースコード</span>
                 <span class="ai-tech-summary-hint">普段はAIが自動選択するため意識不要です（クリックで詳細）</span>
             </summary>
 
             <p class="ai-section-desc" style="margin-bottom: var(--spacing-md);">
-                MCP サーバーには以下の10個のツールと3つの相談用テンプレート（MCP Prompts）が搭載されており、質問内容に応じて AI が自動的に呼び出します。
+                MCP サーバーには以下の11個のツールと3つの相談用テンプレート（MCP Prompts）が搭載されており、質問内容に応じて AI が自動的に呼び出します。
             </p>
 
             <div class="ai-endpoints-table-wrapper" style="margin-bottom: var(--spacing-lg);">
@@ -396,11 +396,15 @@
                     <tbody>
                         <tr>
                             <td><code>search_products</code></td>
-                            <td>キーワード／カテゴリ／ブランド／価格／スコア／調査鮮度で商品を検索（ブランド・カテゴリ除外も可）。ギフトの相手（<code>recipient</code>）・シーン（<code>occasion</code>）やスペック条件（<code>spec_filters</code>）での絞り込み、形態素解析による複合語・日英ブランド表記ゆれ（ソニー／Sony 等）・略語（ノイキャン、USB-C／Type-C 等）の自動吸収にも対応</td>
+                            <td>キーワード／カテゴリ／ブランド／価格／スコア／調査鮮度で商品を検索（ブランド・カテゴリ除外も可）。ギフトの相手（<code>recipient</code>）・シーン（<code>occasion</code>）やスペック条件（<code>spec_filters</code>）での絞り込み、形態素解析による複合語・日英ブランド表記ゆれ（ソニー／Sony 等）・略語（ノイキャン、USB-C／Type-C 等）の自動吸収にも対応。同一親商品のバリエーションは既定で代表1件に集約され、軽量応答（<code>detail="compact"</code>）も選べます</td>
                         </tr>
                         <tr>
                             <td><code>get_product</code></td>
                             <td>1商品の詳細（スペック、在庫、調査日、セールバッジ、スコアの採点根拠）</td>
+                        </tr>
+                        <tr>
+                            <td><code>get_price</code></td>
+                            <td>ASINまたはAmazon商品URLから価格を照会（未調査商品は取得時点つき参考価格）</td>
                         </tr>
                         <tr>
                             <td><code>compare_products</code></td>
@@ -412,7 +416,7 @@
                         </tr>
                         <tr>
                             <td><code>list_categories</code></td>
-                            <td>カテゴリ一覧（親→子の階層と件数）</td>
+                            <td>カテゴリ一覧（親→子の階層と件数。軽量応答 <code>detail="compact"</code> も可）</td>
                         </tr>
                         <tr>
                             <td><code>list_brands</code></td>

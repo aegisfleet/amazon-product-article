@@ -10,7 +10,7 @@
 
   引数: dict "pages" (対象ページの slice)
 */ -}}
-{{- $taxonomy := index site.Data "taxonomy-v2" -}}
+{{- $taxonomy := index hugo.Data "taxonomy-v2" -}}
 {{- $parentNamesBySlug := dict -}}
 {{- $parentNamesByChild := dict -}}
 {{- $parentNamesByChildSlug := dict -}}
