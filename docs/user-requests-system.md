@@ -7,7 +7,7 @@
 ## 1. システム概要と設計方針
 
 ### 1.1 概要
-訪問者がサイト上の「📝 調査リクエスト」ボタンからGoogleフォームを開き、記事化を希望するAmazon商品のURLを送信すると、システムが定期的（3時間に1回程度）にリクエストを自動収集し、最大3件ずつ商品調査および比較記事の作成・公開までを自律的に実行する。
+訪問者がサイト上の「📝 調査リクエスト」ボタンからGoogleフォームを開き、記事化を希望するAmazon商品のURLを送信すると、システムが定期的（8時間に1回程度・1日3回）にリクエストを自動収集し、最大9件ずつ商品調査および比較記事の作成・公開までを自律的に実行する。
 
 ### 1.2 設計方針
 - **完全匿名性の担保**:
@@ -15,7 +15,7 @@
 - **重複調査・無駄なAPI呼び出しの防止**:
   既にサイト上に記事（`data/investigations/<ASIN>.json`）が存在する商品や同一バッチ内での重複リクエストは自動検知してスキップし、スプレッドシート側を「完了」「重複リクエスト」に即時更新する。
 - **調査枠の確保（キャパシティ保証）**:
-  調査済みスキップが発生しても、未調査の新規対象商品が最大3件集まるまで探索を継続する。
+  調査済みスキップが発生しても、未調査の新規対象商品が最大9件集まるまで探索を継続する。
 - **障害耐性と自動リトライ**:
   Antigravity CLIによる調査・PR作成が失敗した場合、対象行のステータスは「処理中」のまま維持され、次回の定期実行時に自動的に再調査対象としてリトライされる。
 - **透明性の高いフィードバック（動的待ち件数・目安表示）**:
@@ -44,13 +44,13 @@ sequenceDiagram
     Form->>GAS: onFormSubmit トリガー発火
     GAS->>Form: 待機件数を集計し、完了画面メッセージを最新化
     
-    Note over GHA: 3時間に1回程度 定期起動
+    Note over GHA: 8時間に1回程度（1日3回）定期起動
     GHA->>CLI: pnpm run investigate:user-requests -- --fetch-requests
     CLI->>GAS: GET /exec?token=...&limit=50
     GAS->>GSS: 未完了行（未処理 / 処理中）を取得
     GAS-->>CLI: リクエスト一覧を返却
 
-    loop 未調査商品が最大3件集まるまで
+    loop 未調査商品が最大9件集まるまで
         CLI->>CLI: 短縮URL解決 & ASIN抽出
         alt 既にサイト上に記事が存在する
             CLI->>GAS: POST /exec (ステータスを「完了」に即時更新)
@@ -83,7 +83,7 @@ sequenceDiagram
 | **GAS Web API** | `gas/src/api.js` | GHAからのHTTPリクエスト（GET/POST）に応答し、セキュアにデータの抽出・更新を実施。 |
 | **調査ヘルパー** | `src/scripts/user-requests-helper.ts` | 短縮URL解決、ASIN抽出正規表現、既存調査チェック、GAS APIクライアント。 |
 | **調査連携 CLI** | `src/scripts/investigate-user-requests-cli.ts` | `--fetch-requests`（対象抽出・既存記事の即時完了更新）と `--update-status`（PR作成成功分の完了更新）のバッチ制御。 |
-| **GHA ワークフロー** | `.github/workflows/investigate-user-requests.yml` | 3時間に1回の定期実行パイプライン。調査からAntigravity CLI調査実行までを一括オーケストレーション。 |
+| **GHA ワークフロー** | `.github/workflows/investigate-user-requests.yml` | 8時間に1回（1日3回）の定期実行パイプライン。調査からAntigravity CLI調査実行までを一括オーケストレーション。 |
 | **サイトUI導線** | `layouts/index.html`<br>`layouts/_default/single.html`<br>`layouts/partials/header.html` | トップページ、商品個別ページ、ドロワーメニューに設置されたフォームへのリンクボタン。 |
 
 ---
@@ -207,5 +207,5 @@ Googleフォームの説明文やURLバリデーションルール（新しい�
 - **対処**: GASエディタの「プロジェクトの設定」>「スクリプト プロパティ」にある `API_TOKEN` の値とGitHub Secretsの値を一致させる。
 
 #### Q3. Antigravity CLI調査が失敗してリクエストが「処理中」のまま残っている
-- **自動復旧**: PR作成に失敗したASINは `completed-asins.txt` に記録されず「完了」へ更新されないため、次回の定期実行（3時間に1回程度）で自動的に再調査対象としてリトライされる。
+- **自動復旧**: PR作成に失敗したASINは `completed-asins.txt` に記録されず「完了」へ更新されないため、次回の定期実行（8時間に1回程度）で自動的に再調査対象としてリトライされる。
 - **手動復旧**: スプレッドシート上で該当行のステータス（C列）を `未処理` に手動変更すれば、次回の実行ですぐに再調査される。

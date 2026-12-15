@@ -2,20 +2,20 @@ name: User Requests Investigation
 
 on:
   schedule:
-    # 3時間ごと（1日8回）に定期実行（0:47, 3:47, 6:47, 9:47, 12:47, 15:47, 18:47, 21:47 UTC）
-    - cron: '47 */3 * * *'
+    # 8時間ごと（1日3回）に定期実行（02:47 / 10:47 / 18:47 JST = 17:47 / 01:47 / 09:47 UTC）
+    - cron: '47 1,9,17 * * *'
   workflow_dispatch:
     inputs:
       max_products:
         description: '調査する商品の件数'
         required: true
         type: choice
-        default: '3'
+        default: '9'
         options:
           - '1'
-          - '2'
           - '3'
           - '5'
+          - '9'
           - '10'
 
 permissions:
@@ -56,7 +56,7 @@ jobs:
       env:
         GAS_API_URL: ${{ secrets.GAS_API_URL }}
         GAS_API_TOKEN: ${{ secrets.GAS_API_TOKEN }}
-        MAX_INVESTIGATION_PRODUCTS: ${{ inputs.max_products || '3' }}
+        MAX_INVESTIGATION_PRODUCTS: ${{ inputs.max_products || '9' }}
       run: pnpm run investigate:user-requests -- --fetch-requests
 
     - name: Upload user requests session data
@@ -111,7 +111,7 @@ jobs:
       id: prompts
       if: steps.search.outputs.products-found == 'true'
       env:
-        MAX_INVESTIGATION_PRODUCTS: ${{ inputs.max_products || '3' }}
+        MAX_INVESTIGATION_PRODUCTS: ${{ inputs.max_products || '9' }}
       run: pnpm run investigate -- --no-shuffle
 
     - name: Upload investigation prompts

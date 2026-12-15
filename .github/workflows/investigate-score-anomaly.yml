@@ -2,7 +2,7 @@ name: Score Anomaly Investigation
 
 on:
   schedule:
-    # 毎日 04:23 JST (= 19:23 UTC) に実行し、最大3件のスコア異常商品を再調査
+    # 毎日 04:23 JST (= 19:23 UTC) に実行し、最大9件のスコア異常商品を再調査
     - cron: '23 19 * * *'
   workflow_dispatch:
 
@@ -51,7 +51,7 @@ jobs:
       id: find
       env:
         GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-        MAX_INVESTIGATION_PRODUCTS: '3'
+        MAX_INVESTIGATION_PRODUCTS: '9'
         SCORE_AUDIT_MAX_API_CALLS: '15'
         SCORE_AUDIT_DELAY_MS: '4500'
         SCORE_AUDIT_COOLDOWN_DAYS: '30'
@@ -102,7 +102,7 @@ jobs:
       id: prompts
       if: steps.search.outputs.products-found == 'true'
       env:
-        MAX_INVESTIGATION_PRODUCTS: '3'
+        MAX_INVESTIGATION_PRODUCTS: '9'
       run: pnpm run investigate:score-anomaly -- --investigate
 
     - name: Upload investigation prompts
