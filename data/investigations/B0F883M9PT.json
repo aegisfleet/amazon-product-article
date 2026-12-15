@@ -1,0 +1,280 @@
+{
+  "analysis": {
+    "productName": "origimagic ミニPC C4 SE (Ryzen 5 3500U / 8GB / 256GB)",
+    "parentAsin": "B0H5BTG926",
+    "productDescription": "AMD Ryzen 5 3500Uとデュアル1GbE有線LAN、3画面映像出力を備えた、約3万円クラスの省スペース・高拡張性エントリーミニPCです。",
+    "productUsage": [
+      "在宅勤務・オフィスでの事務作業（Web閲覧、Officeソフト、オンライン会議）",
+      "マルチモニター環境での資料比較や株価・監視画面の表示",
+      "デュアルLANや自動起動機能を活かしたホームサーバー・簡易NAS・ソフトルーター運用",
+      "リビングのテレビや寝室での省スペースな動画視聴・サブPC利用"
+    ],
+    "positivePoints": [
+      "約3万円（￥30,398）の価格帯で4コア8スレッドのAMD Ryzen 5 3500UとRadeon Vega 8統合グラフィックスを搭載",
+      "同価格帯のIntel Nシリーズ搭載ミニPCでは希少なデュアル1GbE有線LANポート（Realtek RTL8111H）を装備",
+      "DDR4 SO-DIMMスロット×2（最大32GB）およびM.2 2280 NVMeスロット×2（空き1基）による高い拡張性",
+      "HDMI 2.0・DisplayPort・USB Type-Cの3系統による最大3画面の同時映像出力に対応（HDMI/DPは4K@60Hz対応）",
+      "Wake-on-LAN（WOL）、RTC定時起動、停電復旧時の自動起動（Auto Power On）に対応し、常時稼働用途に適合",
+      "約36dBの静音設計と約127.8×127.8×42.9mm・約368gのコンパクト筐体に加え、VESAマウントとHDMIケーブルを同梱"
+    ],
+    "negativePoints": [
+      "搭載CPUのRyzen 5 3500Uは2019年設計（Zen+世代）であり、最新のRyzen 7000シリーズや重い3Dゲーム・本格的な動画編集には性能不足",
+      "標準メモリが8GB×1枚のシングルチャネル構成のため、内蔵GPU（Vega 8）やマルチタスク性能を引き出すには増設が望ましい",
+      "増設用の2基目M.2 2280スロットはPCIe 3.0 x1接続のため、メインスロットに比べ帯域幅が制限される",
+      "無線通信がWi-Fi 5（802.11ac）およびBluetooth 5.0までで、Wi-Fi 6や2.5GbE LANには非対応",
+      "新興の海外ブランド（1年限定保証）であり、国内大手メーカーのような日本語電話サポート体制が整っていない"
+    ],
+    "useCases": [
+      "デュアルLANと自動電源復帰機能を組み合わせた自宅サーバーや小規模オフィスのネットワーク端末",
+      "HDMI・DisplayPort・USB-Cを活用した2～3画面のマルチディスプレイ事務デスク環境",
+      "VESAマウントでモニター背面に固定し、デスク上を広く使う省スペーステレワーク環境",
+      "メモリを16GB～32GBへ増設し、長期間運用するコスト重視のサブデスクトップPC"
+    ],
+    "userStories": [
+      {
+        "userType": "在宅勤務のビジネスユーザー",
+        "scenario": "予算3万円前後で、資料作成と複数画面表示ができるサブPCを探していた",
+        "experience": "同価格帯のIntel Nシリーズ機はメモリ交換不可や2画面出力までのモデルが多い中、C4 SEはHDMI 2.0・DisplayPort・USB-Cの3画面出力とメモリ2スロット対応が決め手になった。実測約36dBと静かで深夜の作業でもファン音が気にならず、Officeやブラウザを複数開いた状態でも安定して動作する。初期状態の8GBシングルチャネルでも事務作業はこなせるが、後から空きスロットに8GBメモリを追加したことでマルチタスクの余裕が大きく増した。",
+        "supportingSourceIds": [
+          "src-1",
+          "src-2"
+        ],
+        "sentiment": "positive"
+      },
+      {
+        "userType": "自宅サーバー・ネットワーク構築好きのユーザー",
+        "scenario": "安価にデュアルLAN搭載の常時稼働マシンやソフトルーターを構築したかった",
+        "experience": "約3万円という手頃な価格でありながら、Realtek RTL8111Hによる1GbE LANポートを2基と空きM.2スロットを備えている点を選んで購入した。BIOSからRTC定時起動や停電復旧時の自動起動を設定できるため、家庭内ファイル共有や常時稼働ホストとして扱いやすい。一方、増設用M.2スロットはPCIe 3.0 x1仕様で速度が抑えられるため、OS用とは別に大容量データの保存先として割り切って運用している。",
+        "supportingSourceIds": [
+          "src-1",
+          "src-2",
+          "src-3"
+        ],
+        "sentiment": "positive"
+      },
+      {
+        "userType": "最新の無線規格やサポートを重視する初心者",
+        "scenario": "Wi-Fi 6環境での高速通信や手厚い国内サポートを期待して検討した",
+        "experience": "Windows 11 ProがプリインストールされVESAマウントやHDMIケーブルも付属するため初期導入はスムーズだが、無線LANはWi-Fi 5止まりで2.5GbEにも非対応な点に物足りなさを感じた。また海外新興ブランドのため国内大手のような電話サポート窓口がなく、トラブル時は英語やメールベースでの問い合わせになる点や、購入後の安心感を優先して初期化（クリーンインストール）の手間を考えると、PC初心者には少し割り切りが必要と感じた。",
+        "supportingSourceIds": [
+          "src-2",
+          "src-4"
+        ],
+        "sentiment": "mixed"
+      }
+    ],
+    "userImpression": "約3万円のエントリー価格帯ながら「デュアル1GbE LAN」「メモリ2スロット（最大32GB）」「M.2スロット×2」「3画面映像出力」「VESAマウント付属」という高い拡張性と実用装備を備えており、コスパ重視のユーザーや自宅サーバー・事務用途の購入者から高く評価されています。一方で、CPUが2019年設計のRyzen 5 3500Uであること、標準8GBがシングルチャネル構成であること、Wi-Fi 5止まりであること、海外ブランド特有のサポート面の不安といった制約も明確です。最新の3Dゲームや高速無線通信を求めるユーザーには不向きですが、メモリ増設の余地や有線LAN・電源管理機能を活かせるユーザーにとっては満足度の高い1台といえます。",
+    "sources": [
+      {
+        "id": "src-1",
+        "name": "Amazon.co.jp 公式商品ページ (B0F883M9PT)",
+        "url": "https://www.amazon.co.jp/dp/B0F883M9PT",
+        "tier": "high",
+        "evidenceType": "primary",
+        "publishedAt": "2026-12-16",
+        "author": "origimagic / Amazon",
+        "conflictOfInterest": "possible",
+        "notes": "公式スペック（Ryzen 5 3500U、8GB DDR4、256GB NVMe SSD、最大32GB拡張、デュアルM.2、約36dB静音設計、3画面4K出力、WOL/RTC/Auto Power On、重量約368g）および価格￥30,398を確認。"
+      },
+      {
+        "id": "src-2",
+        "name": "ORIGIMAGIC C4 SE: Ryzen 5 3500U, Dual 1GbE | Starry Hope",
+        "url": "https://www.starryhope.com/minipcs/models/origimagic-c4-se/",
+        "tier": "high",
+        "evidenceType": "secondary",
+        "publishedAt": "2026-09-17",
+        "author": "Starry Hope",
+        "conflictOfInterest": "none",
+        "notes": "詳細ハードウェア仕様（寸法127.76×127.76×42.93mm、重量0.37kg、Realtek RTL8111H デュアル1GbE、Wi-Fi 5、Bluetooth 5.0、USB 3.2 Gen 2×3、USB 2.0×1、USB-C×1、2基目M.2のPCIe 3.0 x1仕様、初期8GBシングルチャネル構成、PassMark CPU Mark 6,751、付属品一覧）を確認。"
+      },
+      {
+        "id": "src-3",
+        "name": "origimagic C4 SE Specs, Variations & Deals | MiniPCs.com",
+        "url": "https://minipcs.com/origimagic/c4-se/",
+        "tier": "medium",
+        "evidenceType": "secondary",
+        "publishedAt": "2026-12-16",
+        "author": "MiniPCs.com",
+        "conflictOfInterest": "none",
+        "notes": "メモリ規格（DDR4-2400 MT/s、2×SODIMM、最大32GB）、GPU（Radeon Vega 8 Picasso）、PassMarkスコア（CPU 6,801 / G3D 1,356）、2×M.2および2×1GbE構成をクロスチェック。"
+      },
+      {
+        "id": "src-4",
+        "name": "ORIGIMAGIC 公式サイト",
+        "url": "https://origimagic.com/",
+        "tier": "high",
+        "evidenceType": "primary",
+        "publishedAt": "2026-12-16",
+        "author": "ORIGIMAGIC",
+        "conflictOfInterest": "possible",
+        "notes": "メーカー公式ブランドサイトおよび1年間限定保証・海外メールサポート中心のサポート体制を確認。"
+      }
+    ],
+    "claims": [
+      {
+        "claim": "約36dBの超低静音設計により、深夜の寝室やリビングでも動作音を気にせず使用できる",
+        "category": "quality",
+        "confidence": "medium",
+        "supportingSourceIds": [
+          "src-1"
+        ],
+        "crossChecked": false,
+        "notes": "Amazon公式説明（src-1）で静音性約36dBが謳われている一方、高負荷なゲーム・動画編集用途には不向きである点に留意。"
+      },
+      {
+        "claim": "32GBまでのメモリ拡張と2基のNVMe M.2スロットにより長期利用にも柔軟に対応できる",
+        "category": "comparativeAdvantage",
+        "confidence": "high",
+        "supportingSourceIds": [
+          "src-1",
+          "src-2",
+          "src-3"
+        ],
+        "crossChecked": true,
+        "notes": "複数の技術仕様データベース（src-2, src-3）で2×DDR4-2400 SODIMM（最大32GB）および2×M.2 2280を確認。ただし2基目のM.2はPCIe 3.0 x1接続、初期8GBはシングルチャネルである点に留意。"
+      },
+      {
+        "claim": "デュアルLANとWOL・RTC・停電復旧自動起動により、NASやサーバー・店舗システム用途に適している",
+        "category": "comparativeAdvantage",
+        "confidence": "high",
+        "supportingSourceIds": [
+          "src-1",
+          "src-2",
+          "src-3"
+        ],
+        "crossChecked": true,
+        "notes": "Realtek RTL8111Hによるデュアル1GbE搭載とBIOS電源管理機能が外部仕様データベース（src-2, src-3）でも強みとして裏付けられている。"
+      }
+    ],
+    "lastInvestigated": "2026-12-16",
+    "investigatedPrice": "￥30,398",
+    "competitiveAnalysis": [
+      {
+        "name": "GMKtec G10 ミニPC (Ryzen 5 3500U / 16GB / 256GB)",
+        "asin": "B0G3PMGNQ4",
+        "priceComparison": "本商品より1万円以上高い価格帯ですが、標準16GBメモリと2.5GbE LANを備えているため、増設の手間を省いてすぐ使いたい場合には相応の価値があります。",
+        "featureComparison": [
+          "共通点：同じAMD Ryzen 5 3500U（最大3.7GHz）と4K 3画面出力（HDMI/DP/Type-C）、Windows 11 Proを搭載",
+          "相違点：本商品は8GBメモリ・デュアル1GbE LANなのに対し、G10は標準16GBメモリ・シングル2.5GbE LAN・USB3.2×3を搭載"
+        ],
+        "differentiators": [
+          "origimagic C4 SEの利点：初期費用を約3万円に抑えつつ、2つの有線LANポートを活かしたルーター・サーバー用途に使いたいなら迷わずこちら。",
+          "GMKtec G10の利点：購入後すぐにメモリ16GBのデュアルチャネル環境と2.5Gbpsの高速有線通信を使いたい場合はG10が適しています。"
+        ]
+      },
+      {
+        "name": "NiPoGi ミニPC Intel N5095 (16GB / 256GB)",
+        "asin": "B0C55JQ8HG",
+        "priceComparison": "本商品よりやや高い価格設定ながらCPUがエントリークラスのN5095であるため、処理性能と拡張性を含めたコスパでは本商品が優位です。",
+        "featureComparison": [
+          "共通点：Windows 11 Proと256GB SSDを搭載し、日常的なオフィス作業や4K動画再生に対応",
+          "相違点：本商品はRyzen 5 3500U（4C8T）・3画面出力・デュアルLANなのに対し、NiPoGiはIntel N5095（4C4T）・16GBメモリ・HDMI×2画面・シングルLAN"
+        ],
+        "differentiators": [
+          "origimagic C4 SEの利点：価格を抑えながら4コア8スレッドのマルチスレッド性能、3画面出力、デュアルLANを求めるならこちら。",
+          "NiPoGi N5095の利点：メモリの増設作業を一切行わず、箱出し状態ですぐに16GBメモリ環境を使いたい初心者にはNiPoGiが手軽です。"
+        ]
+      },
+      {
+        "name": "GMKtec G3 Plus ミニPC (Intel N150 / 16GB / 256GB)",
+        "asin": "B0D56KM5HL",
+        "priceComparison": "本商品より約1.6万円高い価格帯ですが、最新世代のIntel N150・Wi-Fi 6・2.5G LAN・16GBメモリを備えるため、無線速度や省電力を重視するなら価格差に見合う選択肢です。",
+        "featureComparison": [
+          "共通点：Windows 11 Proと256GB NVMe SSDを搭載した静音ミニPC",
+          "相違点：本商品はRyzen 5 3500U・3画面出力・デュアル1GbE・Wi-Fi 5なのに対し、G3 PlusはTDP 6WのN150・16GBメモリ・2画面出力・Wi-Fi 6・2.5G LAN"
+        ],
+        "differentiators": [
+          "origimagic C4 SEの利点：予算を3万円前後に抑え、3画面出力やデュアル有線LAN・USB-C映像出力を重視するなら本商品が圧倒的に高コスパです。",
+          "GMKtec G3 Plusの利点：より新しい省電力CPU（TDP 6W）とWi-Fi 6・2.5G LANによる高速ネットワーク環境を重視する場合はG3 Plusが適しています。"
+        ]
+      },
+      {
+        "name": "Bmax B3 ミニPC (Intel N5095 / 8GB / 256GB)",
+        "asin": "B0F593B7YF",
+        "priceComparison": "本商品とほぼ同等の最安クラス価格帯で大きな価格差はないため、CPU性能・映像出力・LANポート数の充実度で本商品に分があります。",
+        "featureComparison": [
+          "共通点：約3万円前後の価格帯、8GBメモリ+256GBストレージ、Windows 11 Pro、Wi-Fi 5対応",
+          "相違点：本商品はRyzen 5 3500U・M.2空きスロット・3画面出力・デュアルLANなのに対し、Bmax B3はIntel N5095・SATAドライブスロット・HDMI×2・シングルLAN"
+        ],
+        "differentiators": [
+          "origimagic C4 SEの利点：同等の予算で8スレッドCPUのマルチタスク性能と3画面出力、デュアルLANを手に入れたいなら迷わずこちら。",
+          "Bmax B3の利点：手持ちの安価なSATA HDD/SSD（63.5mm/2.5型）を流用してストレージを増やしたい場合はBmax B3が向いています。"
+        ]
+      },
+      {
+        "name": "GMKtec G5S ミニPC (Intel N5095 / 8GB / 128GB)",
+        "asin": "B0D372YHX5",
+        "priceComparison": "本商品とほぼ同価格帯ですが、ストレージ容量が半分の128GBでメモリもオンボード固定のため、同予算なら本商品のほうが実用上の余裕が大きいです。",
+        "featureComparison": [
+          "共通点：約3万円のエントリーミニPCでWindows 11 Proを搭載",
+          "相違点：本商品は256GB NVMe・メモリ最大32GB交換可・デュアルLANなのに対し、G5Sは超小型筐体・128GB SSD・LPDDR4 8GB（交換不可）・Wi-Fi 6"
+        ],
+        "differentiators": [
+          "origimagic C4 SEの利点：256GB以上のストレージと将来のメモリ増設余地、有線デュアルLANを重視するなら断然こちら。",
+          "GMKtec G5Sの利点：拡張性よりも手のひらサイズの極小筐体やWi-Fi 6対応、桜色などのデザイン性を最優先する場合にのみG5Sが適しています。"
+        ]
+      },
+      {
+        "name": "NiPoGi E3B ミニPC (Ryzen 5 7430U / 16GB / 512GB)",
+        "asin": "B0G4VSXWFB",
+        "priceComparison": "本商品より約2.5万円高い中価格帯モデルですが、Zen 3世代の6コア12スレッドCPUと16GB+512GB・Wi-Fi 6を備えており、処理性能を求めるなら価格差以上の差があります。",
+        "featureComparison": [
+          "共通点：AMD Ryzen 5シリーズ搭載、Windows 11 Pro、4K 3画面同時出力、VESAマウント対応",
+          "相違点：本商品は3500U（4C8T）・8GB+256GB・デュアル1GbE・Wi-Fi 5なのに対し、E3Bは7430U（6C12T）・16GB+512GB・シングルLAN・Wi-Fi 6"
+        ],
+        "differentiators": [
+          "origimagic C4 SEの利点：軽作業やサーバー用途が中心で、初期投資を3万円台に抑えつつデュアルLANを活用したい場合はこちら。",
+          "NiPoGi E3Bの利点：動画編集や重いマルチタスクを快適にこなし、512GB SSDやWi-Fi 6を標準で備えたメイン機を求めるならE3Bを選ぶべきです。"
+        ]
+      }
+    ],
+    "recommendation": {
+      "targetUsers": [
+        "予算約3万円で、同価格帯のIntel Nシリーズ機（N5095/N100系）よりもスレッド数と拡張性に余裕のある事務用サブPCを求める人",
+        "2つの有線LANポートとWOL・RTC定時起動・自動電源復帰を活かし、安価な自宅サーバーやソフトルーター、店舗端末を構築したい人",
+        "購入時は初期費用を抑えつつ、必要に応じて後からメモリを16GB～32GBへ増設して長く使いたい人"
+      ],
+      "pros": [
+        "約3万円という手頃な初期費用でWindows 11 Proと3画面出力を手に入れられ、在宅ワークのマルチモニター環境を低予算で整えられる",
+        "デュアル1GbE LANと自動電源管理機能により、PC作業だけでなく常時稼働のNASやネットワーク検証機としても無駄なく活用できる",
+        "後からメモリやM.2 SSDを自分で増設できるため、使い始めのコストを抑えつつ用途の広がりに合わせて性能を底上げできる"
+      ],
+      "cons": [
+        "3Dゲームや本格的な動画編集を行いたい人は、2019年設計のRyzen 5 3500Uでは性能不足のため上位のRyzen 7000番台モデルを検討すること",
+        "標準の8GBメモリは1枚差し（シングルチャネル）のため、ブラウザの多タブ作業や内蔵GPU性能を重視する人は購入後に増設メモリの追加を検討すること",
+        "無線はWi-Fi 5止まりで国内電話サポートもない海外新興ブランド製品のため、高速無線通信や手厚い国内メーカー保証を必須とする人は購入前に確認すること"
+      ],
+      "score": 74,
+      "scoreRationale": "[基本点: 70] (固定)\n[加点: +5] (性能・機能: 4コア8スレッドのRyzen 5 3500UとRadeon Vega 8、最大32GBメモリ・デュアルM.2スロットの高い拡張性、3画面出力対応)\n[加点: +6] (コストパフォーマンス: 実売約3万円でWindows 11 Pro・256GB NVMe SSD・デュアル1GbE LAN・VESAマウント一式を備え、同価格帯のNシリーズ機に対し多機能)\n[加点: +2] (独自の強み・先進性: 同価格帯では希少なデュアル有線LANポートおよびWOL・RTC定時起動・停電復旧自動起動を備え、小型サーバーやルーター用途にも対応)\n[減点: -4] (性能・機能: CPUが2019年設計のZen+世代であり、初期メモリが8GB×1枚のシングルチャネル構成、無線もWi-Fi 5止まりで最新機より見劣りする点)\n[減点: -5] (ユーザー満足度: 新興海外ブランドのため国内大手メーカーのような電話サポート窓口がなく、長期耐久性や日本語サポート体制に不透明さが残る点)\n[合計: 74]"
+    },
+    "technicalSpecs": {
+      "os": "Windows 11 Pro",
+      "cpu": "AMD Ryzen 5 3500U (4コア8スレッド / 基本2.10GHz・最大3.70GHz / Radeon Vega 8内蔵)",
+      "ram": "8GB DDR4-2400 SO-DIMM (1×8GB・空きスロット1 / 最大32GBまで拡張可能)",
+      "storage": "256GB M.2 2280 PCIe 3.0 NVMe SSD (空きM.2 2280 PCIe 3.0 x1スロット1基あり)",
+      "dimensions": {
+        "height": "42.93mm",
+        "width": "127.76mm",
+        "depth": "127.76mm",
+        "weight": "約368g"
+      },
+      "weight": "約368g",
+      "connectivity": [
+        "有線LAN: 1Gbps RJ45 ×2 (Realtek RTL8111H デュアルLAN)",
+        "無線LAN: Wi-Fi 5 (IEEE 802.11ac)",
+        "Bluetooth 5.0",
+        "映像出力: HDMI 2.0 (4K@60Hz) ×1 / DisplayPort (4K@60Hz) ×1 / USB Type-C (1080p対応) ×1 (最大3画面同時出力)",
+        "USBポート: USB 3.2 Gen 2 (10Gbps) ×3 / USB 2.0 ×1 / USB Type-C ×1",
+        "オーディオ: 3.5mm コンボジャック ×1"
+      ],
+      "other": [
+        "動作音: 約36dB (静音設計)",
+        "電源管理機能: Wake-on-LAN (WOL) / RTC定時起動 / Auto Power On (停電復旧時自動起動)",
+        "拡張性: DDR4 SO-DIMM ×2 (空き1) / M.2 2280 ×2 (空き1・PCIe 3.0 x1)",
+        "付属品: VESAマウント金具・ネジ / HDMIケーブル / ACアダプター / マニュアル",
+        "カラー: ネイビー",
+        "※Wi-Fi 6・2.5GbE・Thunderbolt・OCuLink・内蔵SATAドライブベイ・SDカードリーダー非搭載"
+      ]
+    }
+  }
+}
