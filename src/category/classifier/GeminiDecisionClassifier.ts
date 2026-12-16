@@ -4,7 +4,12 @@ import * as path from 'node:path';
 import { Logger } from '../../utils/Logger';
 import type { ParentCategoryDef, TaxonomyV2 } from '../taxonomy/types';
 import { GeminiDecisionClient } from './GeminiDecisionClient';
-import type { ClassificationResult, DecisionChoiceAnswer, ProductClassificationInput } from './types';
+import {
+  type ClassificationResult,
+  type DecisionChoiceAnswer,
+  GEMINI_DECISION_MODEL,
+  type ProductClassificationInput,
+} from './types';
 
 export interface ClassifierOptions {
   apiKey?: string;
@@ -153,7 +158,7 @@ export class GeminiDecisionClassifier {
     }
 
     const stage1Res = await this.client.decide({
-      model: 'gemini-decision-1',
+      model: GEMINI_DECISION_MODEL,
       input: inputText,
       questions: {
         parent_category: {
@@ -202,7 +207,7 @@ export class GeminiDecisionClassifier {
     }
 
     const stage2Res = await this.client.decide({
-      model: 'gemini-decision-1',
+      model: GEMINI_DECISION_MODEL,
       input: inputText,
       questions: {
         child_category: {
@@ -299,7 +304,7 @@ export class GeminiDecisionClassifier {
           ...(parentRunnerUp ? { parentRunnerUp } : {}),
           needsReview: true,
           inputHash,
-          source: 'gemini-decision-1',
+          source: GEMINI_DECISION_MODEL,
           classifiedAt: now,
         };
       }
@@ -329,7 +334,7 @@ export class GeminiDecisionClassifier {
         ...(childRunnerUp ? { childRunnerUp } : {}),
         needsReview,
         inputHash,
-        source: 'gemini-decision-1',
+        source: GEMINI_DECISION_MODEL,
         classifiedAt: now,
       };
     } catch (error) {
