@@ -3,7 +3,7 @@ import * as fs from 'node:fs';
 import * as path from 'node:path';
 import { CreatorsAPICache } from '../../api/CreatorsAPICache';
 import type { GeminiDecisionClient } from '../../category/classifier/GeminiDecisionClient';
-import type { ChoiceQuestion, DecisionChoiceAnswer } from '../../category/classifier/types';
+import { type ChoiceQuestion, type DecisionChoiceAnswer, GEMINI_DECISION_MODEL } from '../../category/classifier/types';
 import { Logger } from '../../utils/Logger';
 
 export type ScoreAuditChoice = 'appropriate' | 'overrated' | 'underrated' | 'rationale_mismatch';
@@ -548,7 +548,7 @@ export class ScoreAnomalyAuditor {
       try {
         apiCallsMade++;
         const response = await this.decisionClient.decide({
-          model: 'gemini-decision-2',
+          model: GEMINI_DECISION_MODEL,
           input: buildAuditInputText(candidate.input),
           questions: {
             score_validity: SCORE_AUDIT_QUESTION,

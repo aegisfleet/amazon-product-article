@@ -1,5 +1,6 @@
 import * as dotenv from 'dotenv';
 import { GeminiDecisionClient } from '../../category/classifier/GeminiDecisionClient';
+import { GEMINI_DECISION_MODEL } from '../../category/classifier/types';
 
 // .env を明示的に読み込む
 dotenv.config();
@@ -44,7 +45,7 @@ async function verify(): Promise<void> {
   console.log(` Gemini Decision 2 (Decisions API) 疎通検証`);
   console.log(`======================================================`);
   console.log('使用APIキー: 設定確認済み');
-  console.log(`対象モデル: gemini-decision-2`);
+  console.log(`対象モデル: ${GEMINI_DECISION_MODEL}`);
   console.log(`エンドポイント: https://generativelanguage.googleapis.com/v1beta/decisions\n`);
 
   console.log('テスト判定リクエストを送信中...');
@@ -59,7 +60,7 @@ async function verify(): Promise<void> {
 
   try {
     const response = await client.decide({
-      model: 'gemini-decision-2',
+      model: GEMINI_DECISION_MODEL,
       input: testInput,
       questions: {
         parent_category: {

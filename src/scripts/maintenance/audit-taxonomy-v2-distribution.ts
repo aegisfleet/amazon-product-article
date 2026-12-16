@@ -1,6 +1,7 @@
 import * as fs from 'node:fs';
 import * as path from 'node:path';
 import matter from '@11ty/gray-matter';
+import { GEMINI_DECISION_SOURCES } from '../../category/classifier/types';
 import {
   loadProductCategories,
   type ProductCategoryMap,
@@ -213,7 +214,8 @@ function collectZzGroups(store: ProductCategoryMap): ZzBreakdownReport {
       continue;
     }
 
-    const isDecisionSource = source === 'gemini-decision-1' || source === 'gemini-decision-2';
+    const isDecisionSource =
+      typeof source === 'string' && (GEMINI_DECISION_SOURCES as readonly string[]).includes(source);
 
     if (isDecisionSource && childConf < 0.7) {
       groupBTotal++;
