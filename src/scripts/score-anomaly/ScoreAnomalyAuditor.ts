@@ -106,6 +106,7 @@ export const SCORE_AUDIT_QUESTION: ChoiceQuestion = {
   },
 };
 
+export const SCORE_AUDIT_CACHE_VERSION = 2;
 const SPECULATIVE_REGEX = /推測|予想|思われる|だろう/;
 const PRICE_NUMBER_REGEX = /[^\d.]/g;
 const MS_PER_DAY = 24 * 60 * 60 * 1000;
@@ -288,17 +289,23 @@ export class ScoreAuditCache {
 
   private load(): ScoreAuditCacheData {
     if (!fs.existsSync(this.filePath)) {
-      return { version: 1, entries: {} };
+      return { version: SCORE_AUDIT_CACHE_VERSION, entries: {} };
     }
     try {
       const parsed = JSON.parse(fs.readFileSync(this.filePath, 'utf8')) as Partial<ScoreAuditCacheData>;
-      if (parsed && typeof parsed === 'object' && parsed.entries && typeof parsed.entries === 'object') {
-        return { version: parsed.version ?? 1, entries: parsed.entries };
+      if (
+        parsed &&
+        typeof parsed === 'object' &&
+        parsed.version === SCORE_AUDIT_CACHE_VERSION &&
+        parsed.entries &&
+        typeof parsed.entries === 'object'
+      ) {
+        return { version: SCORE_AUDIT_CACHE_VERSION, entries: parsed.entries };
       }
     } catch {
       // 破損時は新規キャッシュとして扱う
     }
-    return { version: 1, entries: {} };
+    return { version: SCORE_AUDIT_CACHE_VERSION, entries: {} };
   }
 
   public get(asin: string): ScoreAuditCacheEntry | undefined {
@@ -412,9 +419,6 @@ export class ScoreAnomalyAuditor {
     anomalyConfidenceThreshold: number,
     appropriateMaxProb: number,
   ): boolean {
-    if (typeof entry.isAnomaly === 'boolean') {
-      return entry.isAnomaly;
-    }
     const byChoice = entry.choice !== 'appropriate' && entry.confidence >= anomalyConfidenceThreshold;
     const byLowAppropriate = entry.appropriateProb < appropriateMaxProb;
     return byChoice || byLowAppropriate;
