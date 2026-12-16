@@ -84,8 +84,10 @@ describe('ScoreAnomalyAuditor', () => {
     });
 
     it('flags low evidence or speculative high score products', () => {
-      const lowEvidence = evaluatePreFilter(makeInput({ score: 78, sourcesCount: 1 }));
+      const lowEvidence = evaluatePreFilter(makeInput({ score: 92, sourcesCount: 1 }));
       expect(lowEvidence?.reasons).toContain('low_evidence_high_score(sources=1)');
+
+      expect(evaluatePreFilter(makeInput({ score: 85, sourcesCount: 1 }))).toBeNull();
 
       const speculative = evaluatePreFilter(
         makeInput({ score: 80, sourcesCount: 2, userStoriesText: '（推測）使いやすいと思われる' }),
@@ -131,10 +133,17 @@ describe('ScoreAnomalyAuditor', () => {
     it('flags low appropriate probability even if top choice is appropriate', () => {
       const res = isScoreAnomaly({
         choice: 'appropriate',
-        confidence: 0.42,
-        probabilities: { appropriate: 0.42, overrated: 0.35, rationale_mismatch: 0.23 },
+        confidence: 0.3,
+        probabilities: { appropriate: 0.3, overrated: 0.35, rationale_mismatch: 0.35 },
       });
       expect(res?.isAnomaly).toBe(true);
+
+      const borderline = isScoreAnomaly({
+        choice: 'appropriate',
+        confidence: 0.48,
+        probabilities: { appropriate: 0.48, overrated: 0.3, rationale_mismatch: 0.22 },
+      });
+      expect(borderline?.isAnomaly).toBe(false);
     });
   });
 

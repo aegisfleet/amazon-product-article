@@ -89,17 +89,17 @@ export const SCORE_AUDIT_QUESTION: ChoiceQuestion = {
     'あなたはAmazon商品の品質評価スコア（0〜100点、基本点70点基準）の監査官である。',
     '入力された商品情報、出典数、長所・短所、ユーザー評価、および採点根拠（scoreRationale）を読み、設定されている「現在のスコア」が妥当か、それとも異常に高い／低いかを判定せよ。',
     '【判定基準の目安】',
-    '- 80〜89点: 優秀（明確な強みがあり、重大な欠点が少ない）',
+    '- 80〜89点: 優秀（明確な強み、受賞歴や定番評価などの客観的実績があり、重大な欠点が少ない）',
     '- 90〜100点: 最高峰（定番・圧倒的高評価・重大な欠点がほぼない）',
     '- 70〜79点: 良好（標準〜やや良い。長所と短所が相応にある）',
     '- 50〜69点: 普通〜やや注意（気になる欠点や評価の割れがある）',
     '- 49点以下: 要注意（深刻な欠陥、低評価多数、信頼性懸念など明確な問題がある）',
-    '- 出典（sources）が1件以下、または「推測」「予想」「だろう」など実レビュー裏付けのない推測表現が中心にもかかわらず高スコア（80点以上）が付いている場合は過剰評価（overrated）とみなす。',
+    '- 出典（sources）が1件のみであっても、公式情報・受賞歴・明確な仕様など客観的根拠が伴っていれば直ちに過剰評価とはみなさない。一方、客観的根拠が乏しく「推測」「予想」「だろう」など実レビュー裏付けのない推測表現が中心にもかかわらず高スコア（80点以上）が付いている場合は過剰評価（overrated）とみなす。',
   ].join('\n'),
   criteria: {
-    appropriate: '現在のスコアが、長所・短所・出典数・ユーザー評価・採点根拠の内容と概ね整合しており妥当である。',
+    appropriate: '現在のスコアが、長所・短所・客観的根拠・ユーザー評価・採点根拠の内容と概ね整合しており妥当である。',
     overrated:
-      '出典や実レビューの裏付けが乏しい、または重大な欠点・信頼性リスクがあるにもかかわらず、現在のスコアが甘く高すぎる。',
+      '客観的根拠や実レビューの裏付けが乏しく推測中心である、または重大な欠点・信頼性リスクがあるにもかかわらず、現在のスコアが甘く高すぎる。',
     underrated:
       '明確な長所や高い評価があるにもかかわらず、些細な欠点や過度な減点によって現在のスコアが厳しく低すぎる。',
     rationale_mismatch: '記述されている採点根拠・長所短所のトーンと、実際のスコア数値が明らかに矛盾・乖離している。',
@@ -172,7 +172,7 @@ export function evaluatePreFilter(input: ScoreAuditInput): PreFilterMatch | null
     priority += input.score <= 45 ? 40 : 30;
   }
 
-  if (input.score >= 75 && input.sourcesCount <= 1) {
+  if (input.score >= 92 && input.sourcesCount <= 1) {
     reasons.push(`low_evidence_high_score(sources=${input.sourcesCount})`);
     priority += 35;
   }
@@ -256,7 +256,7 @@ export interface ScoreVerdict {
 export function isScoreAnomaly(
   answer: DecisionChoiceAnswer | undefined,
   anomalyConfidenceThreshold = 0.55,
-  appropriateMaxProb = 0.5,
+  appropriateMaxProb = 0.35,
 ): ScoreVerdict | null {
   if (!answer?.choice) {
     return null;
@@ -433,7 +433,7 @@ export class ScoreAnomalyAuditor {
     const cooldownDays = options.cooldownDays ?? 30;
     const cacheTtlDays = options.cacheTtlDays ?? 60;
     const anomalyConfidenceThreshold = options.anomalyConfidenceThreshold ?? 0.55;
-    const appropriateMaxProb = options.appropriateMaxProb ?? 0.5;
+    const appropriateMaxProb = options.appropriateMaxProb ?? 0.35;
     const dryRun = options.dryRun ?? false;
     const now = options.now ?? new Date();
     const sleepFn = options.sleepFn ?? defaultSleep;
@@ -544,7 +544,7 @@ export class ScoreAnomalyAuditor {
       try {
         apiCallsMade++;
         const response = await this.decisionClient.decide({
-          model: 'gemini-decision-1',
+          model: 'gemini-decision-2',
           input: buildAuditInputText(candidate.input),
           questions: {
             score_validity: SCORE_AUDIT_QUESTION,

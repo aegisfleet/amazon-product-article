@@ -1,7 +1,7 @@
 #!/usr/bin/env ts-node
 /**
  * Investigate Score Anomaly CLI
- * Gemini Decision 1 を用いてスコアが異常に高い／低い商品を検出し、再調査プロンプトを生成する。
+ * Gemini Decision 2 を用いてスコアが異常に高い／低い商品を検出し、再調査プロンプトを生成する。
  *
  * モード:
  *   1. デフォルト (--find-asins): 事前トリアージ + Decision 1 で異常ASINを抽出し GITHUB_OUTPUT に出力

@@ -47,7 +47,7 @@ jobs:
         restore-keys: |
           score-audit-cache-
 
-    - name: Find score anomaly candidates with Gemini Decision 1
+    - name: Find score anomaly candidates with Gemini Decision 2
       id: find
       env:
         GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}

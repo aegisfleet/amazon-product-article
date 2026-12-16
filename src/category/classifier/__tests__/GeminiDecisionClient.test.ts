@@ -56,7 +56,7 @@ describe('GeminiDecisionClient', () => {
     expect(mockPost).toHaveBeenCalledWith(
       '/decisions',
       expect.objectContaining({
-        model: 'gemini-decision-1',
+        model: 'gemini-decision-2',
         input: 'Dell 27インチ 4Kモニター',
       }),
     );

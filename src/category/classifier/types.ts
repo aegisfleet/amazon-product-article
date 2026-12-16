@@ -55,6 +55,6 @@ export interface ClassificationResult {
   childRunnerUp?: { slug: string; probability: number } | undefined;
   needsReview: boolean;
   inputHash: string;
-  source: 'gemini-decision-1' | 'fallback-map';
+  source: 'gemini-decision-1' | 'gemini-decision-2' | 'fallback-map';
   classifiedAt: string;
 }

@@ -153,7 +153,7 @@ export class GeminiDecisionClassifier {
     }
 
     const stage1Res = await this.client.decide({
-      model: 'gemini-decision-1',
+      model: 'gemini-decision-2',
       input: inputText,
       questions: {
         parent_category: {
@@ -202,7 +202,7 @@ export class GeminiDecisionClassifier {
     }
 
     const stage2Res = await this.client.decide({
-      model: 'gemini-decision-1',
+      model: 'gemini-decision-2',
       input: inputText,
       questions: {
         child_category: {
@@ -299,7 +299,7 @@ export class GeminiDecisionClassifier {
           ...(parentRunnerUp ? { parentRunnerUp } : {}),
           needsReview: true,
           inputHash,
-          source: 'gemini-decision-1',
+          source: 'gemini-decision-2',
           classifiedAt: now,
         };
       }
@@ -329,7 +329,7 @@ export class GeminiDecisionClassifier {
         ...(childRunnerUp ? { childRunnerUp } : {}),
         needsReview,
         inputHash,
-        source: 'gemini-decision-1',
+        source: 'gemini-decision-2',
         classifiedAt: now,
       };
     } catch (error) {

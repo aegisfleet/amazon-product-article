@@ -26,7 +26,7 @@ export class GeminiDecisionClient {
     }
     this.apiKey = options.apiKey.trim();
     this.baseUrl = options.baseUrl || 'https://generativelanguage.googleapis.com/v1beta';
-    this.model = options.model || 'gemini-decision-1';
+    this.model = options.model || 'gemini-decision-2';
     this.maxRetries = options.maxRetries ?? 5;
     this.initialDelayMs = options.initialDelayMs ?? 1000;
 

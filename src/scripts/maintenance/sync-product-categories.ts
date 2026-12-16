@@ -36,7 +36,7 @@ function ensureString(val: unknown, fallback = ''): string {
 function parseClassification(raw: RawClassification | undefined): StoredProductCategory['classification'] {
   if (!raw) return undefined;
   return {
-    source: ensureString(raw.source, 'gemini-decision-1'),
+    source: ensureString(raw.source, 'gemini-decision-2'),
     parent_confidence: typeof raw.parent_confidence === 'number' ? raw.parent_confidence : 1.0,
     child_confidence: typeof raw.child_confidence === 'number' ? raw.child_confidence : 1.0,
     classified_at: ensureString(raw.classified_at, new Date().toISOString()),

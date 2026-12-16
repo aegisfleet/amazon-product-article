@@ -27,7 +27,7 @@ function sanitizeLog(input: unknown): string {
 
 /**
  * Gemini API Key Verification Script
- * Validates the registered GEMINI_API_KEY with Gemini Decision 1 (Decisions API)
+ * Validates the registered GEMINI_API_KEY with Gemini Decision 2 (Decisions API)
  */
 
 async function verify(): Promise<void> {
@@ -41,10 +41,10 @@ async function verify(): Promise<void> {
   }
 
   console.log(`\n======================================================`);
-  console.log(` Gemini Decision 1 (Decisions API) 疎通検証`);
+  console.log(` Gemini Decision 2 (Decisions API) 疎通検証`);
   console.log(`======================================================`);
   console.log('使用APIキー: 設定確認済み');
-  console.log(`対象モデル: gemini-decision-1`);
+  console.log(`対象モデル: gemini-decision-2`);
   console.log(`エンドポイント: https://generativelanguage.googleapis.com/v1beta/decisions\n`);
 
   console.log('テスト判定リクエストを送信中...');
@@ -59,7 +59,7 @@ async function verify(): Promise<void> {
 
   try {
     const response = await client.decide({
-      model: 'gemini-decision-1',
+      model: 'gemini-decision-2',
       input: testInput,
       questions: {
         parent_category: {
@@ -96,7 +96,7 @@ async function verify(): Promise<void> {
       }
     }
     console.log(`------------------------------------------------------\n`);
-    console.log('Gemini Decision 1 は正常に稼働しており、カテゴリ再設計の検証を進める準備が整いました。\n');
+    console.log('Gemini Decision 2 は正常に稼働しており、カテゴリ再設計の検証を進める準備が整いました。\n');
   } catch (error) {
     const elapsedMs = Date.now() - startTime;
     const errorMessage = sanitizeLog(error);
