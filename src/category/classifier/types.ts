@@ -1,6 +1,19 @@
 /**
- * Types for Gemini Decisions API and Category Classification
+ * Types and model constants for Gemini Decisions API and Category Classification
  */
+
+/**
+ * 現行の Gemini Decisions API デフォルトモデル識別子。
+ * モデル世代を更新する際はこの定数を変更する。
+ */
+export const GEMINI_DECISION_MODEL = 'gemini-decision-2' as const;
+
+/**
+ * 過去の分類キャッシュとの後方互換性を含めた有効な Decisions API ソース識別子一覧。
+ */
+export const GEMINI_DECISION_SOURCES = ['gemini-decision-1', 'gemini-decision-2'] as const;
+
+export type GeminiDecisionSource = (typeof GEMINI_DECISION_SOURCES)[number];
 
 export interface ChoiceQuestion {
   type: 'choice';
@@ -55,6 +68,6 @@ export interface ClassificationResult {
   childRunnerUp?: { slug: string; probability: number } | undefined;
   needsReview: boolean;
   inputHash: string;
-  source: 'gemini-decision-1' | 'fallback-map';
+  source: GeminiDecisionSource | 'fallback-map';
   classifiedAt: string;
 }

@@ -1,6 +1,6 @@
 import { GeminiDecisionClassifier } from '../GeminiDecisionClassifier';
 import { GeminiDecisionClient } from '../GeminiDecisionClient';
-import type { DecisionRequest, DecisionResponse } from '../types';
+import { type DecisionRequest, type DecisionResponse, GEMINI_DECISION_MODEL } from '../types';
 
 jest.mock('../GeminiDecisionClient');
 const MockedClient = GeminiDecisionClient as jest.MockedClass<typeof GeminiDecisionClient>;
@@ -55,7 +55,7 @@ describe('GeminiDecisionClassifier', () => {
     expect(result.parentConfidence).toBe(0.95);
     expect(result.childConfidence).toBe(0.92);
     expect(result.needsReview).toBe(false);
-    expect(result.source).toBe('gemini-decision-1');
+    expect(result.source).toBe(GEMINI_DECISION_MODEL);
   });
 
   test('should set needsReview: true when confidence is below fallback threshold and route child to zz-other', async () => {
@@ -128,7 +128,7 @@ describe('GeminiDecisionClassifier', () => {
     expect(result.parentSlug).toBe('pc-workstation');
     expect(result.childSlug).toBe('monitors');
     expect(result.needsReview).toBe(true);
-    expect(result.source).toBe('gemini-decision-1');
+    expect(result.source).toBe(GEMINI_DECISION_MODEL);
   });
 
   test('should fallback to legacy map when API throws error', async () => {
@@ -264,7 +264,7 @@ describe('GeminiDecisionClassifier', () => {
     );
 
     expect(mockDecide).toHaveBeenCalledTimes(2);
-    expect(result.source).toBe('gemini-decision-1');
+    expect(result.source).toBe(GEMINI_DECISION_MODEL);
     expect(result.parentSlug).toBe('smartphone-accessories');
     expect(result.childSlug).toBe('power-banks');
     expect(result.needsReview).toBe(true);
@@ -299,7 +299,7 @@ describe('GeminiDecisionClassifier', () => {
     );
 
     expect(mockDecide).toHaveBeenCalledTimes(2);
-    expect(result.source).toBe('gemini-decision-1');
+    expect(result.source).toBe(GEMINI_DECISION_MODEL);
     expect(result.parentSlug).toBe('smartphone-accessories');
     expect(result.childSlug).toBe('power-banks');
   });

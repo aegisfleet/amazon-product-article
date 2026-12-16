@@ -22,7 +22,7 @@ function updateEnvFile(apiKey: string): void {
     newContent = content.replace(geminiRegex, `GEMINI_API_KEY=${apiKey}`);
   } else {
     const trailingNewline = content.endsWith('\n') || content.length === 0 ? '' : '\n';
-    newContent = `${content}${trailingNewline}\n# Gemini API Configuration (Decisions API: gemini-decision-1)\nGEMINI_API_KEY=${apiKey}\n`;
+    newContent = `${content}${trailingNewline}\n# Gemini API Configuration (Decisions API: gemini-decision-2)\nGEMINI_API_KEY=${apiKey}\n`;
   }
 
   fs.writeFileSync(envPath, newContent, 'utf8');

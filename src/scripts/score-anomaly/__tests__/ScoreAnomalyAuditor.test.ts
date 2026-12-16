@@ -84,8 +84,10 @@ describe('ScoreAnomalyAuditor', () => {
     });
 
     it('flags low evidence or speculative high score products', () => {
-      const lowEvidence = evaluatePreFilter(makeInput({ score: 78, sourcesCount: 1 }));
+      const lowEvidence = evaluatePreFilter(makeInput({ score: 92, sourcesCount: 1 }));
       expect(lowEvidence?.reasons).toContain('low_evidence_high_score(sources=1)');
+
+      expect(evaluatePreFilter(makeInput({ score: 85, sourcesCount: 1 }))).toBeNull();
 
       const speculative = evaluatePreFilter(
         makeInput({ score: 80, sourcesCount: 2, userStoriesText: '（推測）使いやすいと思われる' }),
@@ -131,10 +133,17 @@ describe('ScoreAnomalyAuditor', () => {
     it('flags low appropriate probability even if top choice is appropriate', () => {
       const res = isScoreAnomaly({
         choice: 'appropriate',
-        confidence: 0.42,
-        probabilities: { appropriate: 0.42, overrated: 0.35, rationale_mismatch: 0.23 },
+        confidence: 0.3,
+        probabilities: { appropriate: 0.3, overrated: 0.35, rationale_mismatch: 0.35 },
       });
       expect(res?.isAnomaly).toBe(true);
+
+      const borderline = isScoreAnomaly({
+        choice: 'appropriate',
+        confidence: 0.48,
+        probabilities: { appropriate: 0.48, overrated: 0.3, rationale_mismatch: 0.22 },
+      });
+      expect(borderline?.isAnomaly).toBe(false);
     });
   });
 
@@ -289,6 +298,72 @@ describe('ScoreAnomalyAuditor', () => {
       expect(result.findings[0]?.asin).toBe('B000PEND01');
       expect(result.findings[0]?.fromCache).toBe(true);
       expect(auditCache.get('B000MISS01')).toBeUndefined();
+    });
+
+    it('re-evaluates cached probabilities against current thresholds and invalidates old cache versions', async () => {
+      const cachePath = path.join(tempDir, 'score-audit-cache.json');
+      const now = new Date('2026-12-06T00:00:00Z');
+
+      // 1. 保存済みisAnomaly=trueでも、現在の閾値(appropriateMaxProb=0.35)で再判定されれば除外される
+      const itemBorderline = makeInput({ asin: 'B000THRE01', score: 95 });
+      const auditCache = new ScoreAuditCache(cachePath);
+      auditCache.set(itemBorderline.asin, {
+        inputHash: calculateScoreAuditHash(itemBorderline),
+        choice: 'appropriate',
+        confidence: 0.48,
+        appropriateProb: 0.48,
+        isAnomaly: true,
+        auditedAt: '2026-12-05T00:00:00Z',
+      });
+
+      const decideMock = jest.fn<Promise<DecisionResponse>, [DecisionRequest]>().mockResolvedValue({
+        answers: {
+          score_validity: {
+            choice: 'appropriate',
+            confidence: 0.9,
+            probabilities: { appropriate: 0.9 },
+          },
+        },
+      });
+
+      const auditor = new ScoreAnomalyAuditor({
+        decisionClient: { decide: decideMock },
+        auditCache,
+      });
+
+      const res1 = await auditor.auditCandidates([itemBorderline], {
+        maxFindings: 3,
+        maxApiCalls: 5,
+        delayMs: 0,
+        appropriateMaxProb: 0.35,
+        now,
+      });
+
+      expect(res1.skippedByCache).toBe(1);
+      expect(res1.findings).toHaveLength(0);
+      expect(res1.apiCallsMade).toBe(0);
+
+      // 2. 旧バージョン(version: 1)キャッシュはロード時に失効して再判定される
+      fs.writeFileSync(
+        cachePath,
+        JSON.stringify({
+          version: 1,
+          entries: {
+            [itemBorderline.asin]: {
+              inputHash: calculateScoreAuditHash(itemBorderline),
+              choice: 'overrated',
+              confidence: 0.95,
+              appropriateProb: 0.02,
+              isAnomaly: true,
+              auditedAt: '2026-12-05T00:00:00Z',
+            },
+          },
+        }),
+        'utf8',
+      );
+
+      const reloadedCache = new ScoreAuditCache(cachePath);
+      expect(reloadedCache.get(itemBorderline.asin)).toBeUndefined();
     });
 
     it('respects maxApiCalls limit', async () => {

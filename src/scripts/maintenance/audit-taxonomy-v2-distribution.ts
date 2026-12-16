@@ -1,6 +1,7 @@
 import * as fs from 'node:fs';
 import * as path from 'node:path';
 import matter from '@11ty/gray-matter';
+import { GEMINI_DECISION_SOURCES } from '../../category/classifier/types';
 import {
   loadProductCategories,
   type ProductCategoryMap,
@@ -213,7 +214,10 @@ function collectZzGroups(store: ProductCategoryMap): ZzBreakdownReport {
       continue;
     }
 
-    if (source === 'gemini-decision-1' && childConf < 0.7) {
+    const isDecisionSource =
+      typeof source === 'string' && (GEMINI_DECISION_SOURCES as readonly string[]).includes(source);
+
+    if (isDecisionSource && childConf < 0.7) {
       groupBTotal++;
       incrementRecord(groupBByParent, parent);
       const runnerUp = item.classification?.child_runner_up?.slug;
@@ -223,7 +227,7 @@ function collectZzGroups(store: ProductCategoryMap): ZzBreakdownReport {
       continue;
     }
 
-    if (source === 'gemini-decision-1' && childConf >= 0.7) {
+    if (isDecisionSource && childConf >= 0.7) {
       groupCTotal++;
       incrementRecord(groupCByParent, parent);
       const amazonCat = item.amazon_category?.trim() || '(未設定)';
@@ -406,8 +410,8 @@ function printParentAndChildSummary(report: AuditReportJson): void {
   console.log('------------------------------------------------------');
   console.log(`zz-* 合計: ${zzGroups.totalZz} 件`);
   console.log(`- 群A (fallback-map):                     ${zzGroups.groupA.total} 件`);
-  console.log(`- 群B (gemini-decision-1, conf < 0.70):   ${zzGroups.groupB.total} 件`);
-  console.log(`- 群C (gemini-decision-1, conf >= 0.70):  ${zzGroups.groupC.total} 件`);
+  console.log(`- 群B (gemini-decision-1/2, conf < 0.70):  ${zzGroups.groupB.total} 件`);
+  console.log(`- 群C (gemini-decision-1/2, conf >= 0.70): ${zzGroups.groupC.total} 件`);
   if (zzGroups.otherSource > 0) {
     console.log(`- その他ソース:                           ${zzGroups.otherSource} 件`);
   }

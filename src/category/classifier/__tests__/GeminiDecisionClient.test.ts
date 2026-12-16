@@ -1,5 +1,6 @@
 import axios from 'axios';
 import { GeminiDecisionClient } from '../GeminiDecisionClient';
+import { GEMINI_DECISION_MODEL } from '../types';
 
 jest.mock('axios');
 const mockedAxios = axios as jest.Mocked<typeof axios>;
@@ -56,7 +57,7 @@ describe('GeminiDecisionClient', () => {
     expect(mockPost).toHaveBeenCalledWith(
       '/decisions',
       expect.objectContaining({
-        model: 'gemini-decision-1',
+        model: GEMINI_DECISION_MODEL,
         input: 'Dell 27インチ 4Kモニター',
       }),
     );

@@ -1,7 +1,7 @@
 import * as crypto from 'node:crypto';
 import axios, { type AxiosError, type AxiosInstance } from 'axios';
 import { Logger } from '../../utils/Logger';
-import type { DecisionRequest, DecisionResponse } from './types';
+import { type DecisionRequest, type DecisionResponse, GEMINI_DECISION_MODEL } from './types';
 
 export interface GeminiDecisionClientOptions {
   apiKey: string;
@@ -26,7 +26,7 @@ export class GeminiDecisionClient {
     }
     this.apiKey = options.apiKey.trim();
     this.baseUrl = options.baseUrl || 'https://generativelanguage.googleapis.com/v1beta';
-    this.model = options.model || 'gemini-decision-1';
+    this.model = options.model || GEMINI_DECISION_MODEL;
     this.maxRetries = options.maxRetries ?? 5;
     this.initialDelayMs = options.initialDelayMs ?? 1000;
 
