@@ -280,7 +280,7 @@ export function isScoreAnomaly(
 
 export class ScoreAuditCache {
   private readonly filePath: string;
-  private data: ScoreAuditCacheData;
+  private readonly data: ScoreAuditCacheData;
 
   constructor(filePath: string = path.resolve(process.cwd(), 'data/score-audit-cache.json')) {
     this.filePath = filePath;
@@ -313,7 +313,7 @@ export class ScoreAuditCache {
 
   public isFresh(asin: string, inputHash: string, cacheTtlDays: number, now: Date): boolean {
     const entry = this.data.entries[asin];
-    if (!entry || entry.inputHash !== inputHash) {
+    if (entry?.inputHash !== inputHash) {
       return false;
     }
     const auditedMs = Date.parse(entry.auditedAt);
@@ -330,6 +330,58 @@ export class ScoreAuditCache {
     }
     fs.writeFileSync(this.filePath, JSON.stringify(this.data, null, 2), 'utf8');
   }
+}
+
+function asStringArray(value: unknown): string[] {
+  return Array.isArray(value) ? value.map((v) => asString(v)) : [];
+}
+
+function extractUserStoriesText(storiesRaw: unknown): string {
+  if (!Array.isArray(storiesRaw)) return '';
+  return storiesRaw
+    .map((s) => (typeof s === 'object' && s !== null ? asString((s as Record<string, unknown>).experience) : ''))
+    .filter(Boolean)
+    .join('\n');
+}
+
+function parseInvestigationFile(filePath: string, asin: string, paapiCache: CreatorsAPICache): ScoreAuditInput | null {
+  try {
+    const raw = JSON.parse(fs.readFileSync(filePath, 'utf8')) as { analysis?: Record<string, unknown> };
+    const a = raw?.analysis;
+    if (!a || typeof a !== 'object') return null;
+
+    const rec = a.recommendation as Record<string, unknown> | undefined;
+    const score = rec?.score;
+    if (typeof score !== 'number' || Number.isNaN(score)) return null;
+
+    const cached = paapiCache.get(asin, { ignoreExpiration: true });
+    return {
+      asin,
+      productName: asString(a.productName, asin),
+      score,
+      scoreRationale: asString(rec?.scoreRationale),
+      positivePoints: asStringArray(a.positivePoints),
+      negativePoints: asStringArray(a.negativePoints),
+      cons: asStringArray(rec?.cons),
+      userImpression: asString(a.userImpression),
+      userStoriesText: extractUserStoriesText(a.userStories),
+      sourcesCount: Array.isArray(a.sources) ? a.sources.length : 0,
+      lastInvestigated: typeof a.lastInvestigated === 'string' ? a.lastInvestigated : undefined,
+      investigatedPrice: parsePriceNumber(a.investigatedPrice),
+      currentPrice: cached?.price?.amount,
+      currentPriceFormatted: cached?.price?.formatted,
+      savingsPercentage: cached?.savingsPercentage,
+    };
+  } catch {
+    return null;
+  }
+}
+
+interface PreparedCandidate {
+  input: ScoreAuditInput;
+  match: PreFilterMatch;
+  inputHash: string;
+  prevAuditedAt: number;
 }
 
 export class ScoreAnomalyAuditor {
@@ -357,45 +409,13 @@ export class ScoreAnomalyAuditor {
     const inputs: ScoreAuditInput[] = [];
 
     for (const file of files) {
-      const asin = file.replace(/\.json$/, '');
-      try {
-        const raw = JSON.parse(fs.readFileSync(path.join(investigationsDir, file), 'utf8')) as {
-          analysis?: Record<string, unknown>;
-        };
-        const a = raw?.analysis;
-        if (!a || typeof a !== 'object') continue;
-
-        const rec = a.recommendation as Record<string, unknown> | undefined;
-        const score = rec?.score;
-        if (typeof score !== 'number' || Number.isNaN(score)) continue;
-
-        const stories = Array.isArray(a.userStories) ? a.userStories : [];
-        const userStoriesText = stories
-          .map((s) => (typeof s === 'object' && s !== null ? asString((s as Record<string, unknown>).experience) : ''))
-          .filter(Boolean)
-          .join('\n');
-
-        const cached = paapiCache.get(asin, { ignoreExpiration: true });
-
-        inputs.push({
-          asin,
-          productName: asString(a.productName, asin),
-          score,
-          scoreRationale: asString(rec?.scoreRationale),
-          positivePoints: Array.isArray(a.positivePoints) ? a.positivePoints.map((v) => asString(v)) : [],
-          negativePoints: Array.isArray(a.negativePoints) ? a.negativePoints.map((v) => asString(v)) : [],
-          cons: Array.isArray(rec?.cons) ? rec.cons.map((v) => asString(v)) : [],
-          userImpression: asString(a.userImpression),
-          userStoriesText,
-          sourcesCount: Array.isArray(a.sources) ? a.sources.length : 0,
-          lastInvestigated: typeof a.lastInvestigated === 'string' ? a.lastInvestigated : undefined,
-          investigatedPrice: parsePriceNumber(a.investigatedPrice),
-          currentPrice: cached?.price?.amount,
-          currentPriceFormatted: cached?.price?.formatted,
-          savingsPercentage: cached?.savingsPercentage,
-        });
-      } catch {
-        // 破損JSONはスキップ
+      const parsed = parseInvestigationFile(
+        path.join(investigationsDir, file),
+        file.replace(/\.json$/, ''),
+        paapiCache,
+      );
+      if (parsed) {
+        inputs.push(parsed);
       }
     }
 
@@ -419,49 +439,42 @@ export class ScoreAnomalyAuditor {
     return byChoice || byLowAppropriate;
   }
 
-  /**
-   * 事前トリアージ → クールダウン・キャッシュ分離判定 → Gemini Decision 1 による順次監査を実行する。
-   * - 妥当とキャッシュされた商品はスキップ
-   * - 異常とキャッシュされた未完了商品（inputHash未変化かつクールダウン外）はAPIを再消費せず再出力
-   * - 無償APIキーのレート制限を考慮し、直列・インターバル待機・API上限・早期終了を備える
-   */
-  public async auditCandidates(inputs: ScoreAuditInput[], options: AuditRunOptions = {}): Promise<AuditRunResult> {
-    const maxFindings = options.maxFindings ?? 3;
-    const maxApiCalls = options.maxApiCalls ?? 15;
-    const delayMs = options.delayMs ?? 4500;
-    const cooldownDays = options.cooldownDays ?? 30;
-    const cacheTtlDays = options.cacheTtlDays ?? 60;
-    const anomalyConfidenceThreshold = options.anomalyConfidenceThreshold ?? 0.55;
-    const appropriateMaxProb = options.appropriateMaxProb ?? 0.35;
-    const dryRun = options.dryRun ?? false;
-    const now = options.now ?? new Date();
-    const sleepFn = options.sleepFn ?? defaultSleep;
-
+  private prepareCandidates(
+    inputs: ScoreAuditInput[],
+    config: {
+      cooldownDays: number;
+      cacheTtlDays: number;
+      anomalyConfidenceThreshold: number;
+      appropriateMaxProb: number;
+      now: Date;
+    },
+  ): {
+    skippedByCooldown: number;
+    skippedByCache: number;
+    pendingCachedAnomalies: ScoreAnomalyFinding[];
+    preFilteredAll: PreparedCandidate[];
+  } {
     let skippedByCooldown = 0;
     let skippedByCache = 0;
-    let reusedAnomalyFromCache = 0;
-
     const pendingCachedAnomalies: ScoreAnomalyFinding[] = [];
-    const preFilteredAll: Array<{
-      input: ScoreAuditInput;
-      match: PreFilterMatch;
-      inputHash: string;
-      prevAuditedAt: number;
-    }> = [];
+    const preFilteredAll: PreparedCandidate[] = [];
 
     for (const input of inputs) {
       const match = evaluatePreFilter(input);
       if (!match) continue;
 
-      if (this.isInCooldown(input.lastInvestigated, cooldownDays, now)) {
+      if (this.isInCooldown(input.lastInvestigated, config.cooldownDays, config.now)) {
         skippedByCooldown++;
         continue;
       }
 
       const inputHash = calculateScoreAuditHash(input);
-      if (this.auditCache.isFresh(input.asin, inputHash, cacheTtlDays, now)) {
+      if (this.auditCache.isFresh(input.asin, inputHash, config.cacheTtlDays, config.now)) {
         const cachedEntry = this.auditCache.get(input.asin);
-        if (cachedEntry && this.isCachedEntryAnomaly(cachedEntry, anomalyConfidenceThreshold, appropriateMaxProb)) {
+        if (
+          cachedEntry &&
+          this.isCachedEntryAnomaly(cachedEntry, config.anomalyConfidenceThreshold, config.appropriateMaxProb)
+        ) {
           pendingCachedAnomalies.push({
             asin: input.asin,
             productName: input.productName,
@@ -485,17 +498,88 @@ export class ScoreAnomalyAuditor {
     }
 
     pendingCachedAnomalies.sort((a, b) => b.confidence - a.confidence || b.priority - a.priority);
-
-    // 優先度が高いもの → 未監査・古いものを先頭に並べる
     preFilteredAll.sort((a, b) => {
-      if (b.match.priority !== a.match.priority) {
-        return b.match.priority - a.match.priority;
-      }
-      if (a.prevAuditedAt !== b.prevAuditedAt) {
-        return a.prevAuditedAt - b.prevAuditedAt;
-      }
+      if (b.match.priority !== a.match.priority) return b.match.priority - a.match.priority;
+      if (a.prevAuditedAt !== b.prevAuditedAt) return a.prevAuditedAt - b.prevAuditedAt;
       return a.input.asin.localeCompare(b.input.asin);
     });
+
+    return { skippedByCooldown, skippedByCache, pendingCachedAnomalies, preFilteredAll };
+  }
+
+  private async evaluateCandidateWithApi(
+    candidate: PreparedCandidate,
+    config: { anomalyConfidenceThreshold: number; appropriateMaxProb: number; now: Date },
+  ): Promise<{ finding: ScoreAnomalyFinding | null; missingAnswer: boolean; cacheUpdated: boolean }> {
+    if (!this.decisionClient) {
+      return { finding: null, missingAnswer: false, cacheUpdated: false };
+    }
+
+    const response = await this.decisionClient.decide({
+      model: GEMINI_DECISION_MODEL,
+      input: buildAuditInputText(candidate.input),
+      questions: { score_validity: SCORE_AUDIT_QUESTION },
+    });
+
+    const verdict = isScoreAnomaly(
+      response.answers?.score_validity,
+      config.anomalyConfidenceThreshold,
+      config.appropriateMaxProb,
+    );
+
+    if (!verdict) {
+      this.logger.warn(`Missing 'score_validity' answer for ${candidate.input.asin}; skipping cache and anomaly flag.`);
+      return { finding: null, missingAnswer: true, cacheUpdated: false };
+    }
+
+    this.auditCache.set(candidate.input.asin, {
+      inputHash: candidate.inputHash,
+      choice: verdict.choice,
+      confidence: verdict.confidence,
+      appropriateProb: verdict.appropriateProb,
+      isAnomaly: verdict.isAnomaly,
+      auditedAt: config.now.toISOString(),
+    });
+
+    const finding: ScoreAnomalyFinding | null = verdict.isAnomaly
+      ? {
+          asin: candidate.input.asin,
+          productName: candidate.input.productName,
+          score: candidate.input.score,
+          choice: verdict.choice,
+          confidence: verdict.confidence,
+          appropriateProb: verdict.appropriateProb,
+          preFilterReasons: candidate.match.reasons,
+          priority: candidate.match.priority,
+          fromCache: false,
+        }
+      : null;
+
+    return { finding, missingAnswer: false, cacheUpdated: true };
+  }
+
+  /**
+   * 事前トリアージ → クールダウン・キャッシュ分離判定 → Gemini Decision 2 による順次監査を実行する。
+   * - 妥当とキャッシュされた商品はスキップ
+   * - 異常とキャッシュされた未完了商品（inputHash未変化かつクールダウン外）はAPIを再消費せず再出力
+   * - 無償APIキーのレート制限を考慮し、直列・インターバル待機・API上限・早期終了を備える
+   */
+  public async auditCandidates(inputs: ScoreAuditInput[], options: AuditRunOptions = {}): Promise<AuditRunResult> {
+    const maxFindings = options.maxFindings ?? 3;
+    const maxApiCalls = options.maxApiCalls ?? 15;
+    const delayMs = options.delayMs ?? 4500;
+    const cooldownDays = options.cooldownDays ?? 30;
+    const cacheTtlDays = options.cacheTtlDays ?? 60;
+    const anomalyConfidenceThreshold = options.anomalyConfidenceThreshold ?? 0.55;
+    const appropriateMaxProb = options.appropriateMaxProb ?? 0.35;
+    const dryRun = options.dryRun ?? false;
+    const now = options.now ?? new Date();
+    const sleepFn = options.sleepFn ?? defaultSleep;
+
+    const { skippedByCooldown, skippedByCache, pendingCachedAnomalies, preFilteredAll } = this.prepareCandidates(
+      inputs,
+      { cooldownDays, cacheTtlDays, anomalyConfidenceThreshold, appropriateMaxProb, now },
+    );
 
     const preFilteredCandidates = preFilteredAll.map(({ input, match }) => ({ input, match }));
 
@@ -514,25 +598,15 @@ export class ScoreAnomalyAuditor {
       };
     }
 
-    const findings: ScoreAnomalyFinding[] = [];
-    for (const cachedAnomaly of pendingCachedAnomalies) {
-      if (findings.length >= maxFindings) break;
-      findings.push(cachedAnomaly);
-      reusedAnomalyFromCache++;
-    }
-
+    const findings = pendingCachedAnomalies.slice(0, maxFindings);
+    const reusedAnomalyFromCache = findings.length;
     let apiCallsMade = 0;
     let cacheUpdated = false;
     let abortedByApiError = false;
     const missingAnswerAsins: string[] = [];
 
     for (const candidate of preFilteredAll) {
-      if (findings.length >= maxFindings) {
-        this.logger.info(`Reached maxFindings (${maxFindings}). Stopping audit early.`);
-        break;
-      }
-      if (apiCallsMade >= maxApiCalls) {
-        this.logger.info(`Reached maxApiCalls (${maxApiCalls}). Stopping audit to stay within API quota.`);
+      if (findings.length >= maxFindings || apiCallsMade >= maxApiCalls) {
         break;
       }
 
@@ -542,51 +616,14 @@ export class ScoreAnomalyAuditor {
 
       try {
         apiCallsMade++;
-        const response = await this.decisionClient.decide({
-          model: GEMINI_DECISION_MODEL,
-          input: buildAuditInputText(candidate.input),
-          questions: {
-            score_validity: SCORE_AUDIT_QUESTION,
-          },
-        });
-
-        const verdict = isScoreAnomaly(
-          response.answers?.score_validity,
+        const res = await this.evaluateCandidateWithApi(candidate, {
           anomalyConfidenceThreshold,
           appropriateMaxProb,
-        );
-
-        if (!verdict) {
-          missingAnswerAsins.push(candidate.input.asin);
-          this.logger.warn(
-            `Missing 'score_validity' answer for ${candidate.input.asin}; skipping cache and anomaly flag.`,
-          );
-          continue;
-        }
-
-        this.auditCache.set(candidate.input.asin, {
-          inputHash: candidate.inputHash,
-          choice: verdict.choice,
-          confidence: verdict.confidence,
-          appropriateProb: verdict.appropriateProb,
-          isAnomaly: verdict.isAnomaly,
-          auditedAt: now.toISOString(),
+          now,
         });
-        cacheUpdated = true;
-
-        if (verdict.isAnomaly) {
-          findings.push({
-            asin: candidate.input.asin,
-            productName: candidate.input.productName,
-            score: candidate.input.score,
-            choice: verdict.choice,
-            confidence: verdict.confidence,
-            appropriateProb: verdict.appropriateProb,
-            preFilterReasons: candidate.match.reasons,
-            priority: candidate.match.priority,
-            fromCache: false,
-          });
-        }
+        if (res.missingAnswer) missingAnswerAsins.push(candidate.input.asin);
+        if (res.cacheUpdated) cacheUpdated = true;
+        if (res.finding) findings.push(res.finding);
       } catch (error) {
         abortedByApiError = true;
         this.logger.warn(
