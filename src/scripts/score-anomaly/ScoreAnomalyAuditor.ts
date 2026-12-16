@@ -292,15 +292,10 @@ export class ScoreAuditCache {
       return { version: SCORE_AUDIT_CACHE_VERSION, entries: {} };
     }
     try {
-      const parsed = JSON.parse(fs.readFileSync(this.filePath, 'utf8')) as Partial<ScoreAuditCacheData>;
-      if (
-        parsed &&
-        typeof parsed === 'object' &&
-        parsed.version === SCORE_AUDIT_CACHE_VERSION &&
-        parsed.entries &&
-        typeof parsed.entries === 'object'
-      ) {
-        return { version: SCORE_AUDIT_CACHE_VERSION, entries: parsed.entries };
+      const parsed = JSON.parse(fs.readFileSync(this.filePath, 'utf8')) as Partial<ScoreAuditCacheData> | null;
+      const entries = parsed?.entries;
+      if (parsed?.version === SCORE_AUDIT_CACHE_VERSION && entries !== null && typeof entries === 'object') {
+        return { version: SCORE_AUDIT_CACHE_VERSION, entries };
       }
     } catch {
       // 破損時は新規キャッシュとして扱う
