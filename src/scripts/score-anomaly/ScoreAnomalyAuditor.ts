@@ -558,6 +558,61 @@ export class ScoreAnomalyAuditor {
     return { finding, missingAnswer: false, cacheUpdated: true };
   }
 
+  private async runApiAuditLoop(
+    preFilteredAll: PreparedCandidate[],
+    findings: ScoreAnomalyFinding[],
+    config: {
+      maxFindings: number;
+      maxApiCalls: number;
+      delayMs: number;
+      anomalyConfidenceThreshold: number;
+      appropriateMaxProb: number;
+      now: Date;
+      sleepFn: (ms: number) => Promise<void>;
+    },
+  ): Promise<{
+    apiCallsMade: number;
+    cacheUpdated: boolean;
+    abortedByApiError: boolean;
+    missingAnswerAsins: string[];
+  }> {
+    let apiCallsMade = 0;
+    let cacheUpdated = false;
+    let abortedByApiError = false;
+    const missingAnswerAsins: string[] = [];
+
+    for (const candidate of preFilteredAll) {
+      if (findings.length >= config.maxFindings || apiCallsMade >= config.maxApiCalls) {
+        break;
+      }
+      if (apiCallsMade > 0 && config.delayMs > 0) {
+        await config.sleepFn(config.delayMs);
+      }
+
+      try {
+        apiCallsMade++;
+        const res = await this.evaluateCandidateWithApi(candidate, {
+          anomalyConfidenceThreshold: config.anomalyConfidenceThreshold,
+          appropriateMaxProb: config.appropriateMaxProb,
+          now: config.now,
+        });
+        if (res.missingAnswer) missingAnswerAsins.push(candidate.input.asin);
+        if (res.cacheUpdated) cacheUpdated = true;
+        if (res.finding) findings.push(res.finding);
+      } catch (error) {
+        abortedByApiError = true;
+        this.logger.warn(
+          `Stopping audit gracefully due to Decisions API error after ${apiCallsMade} calls: ${
+            error instanceof Error ? error.message : String(error)
+          }`,
+        );
+        break;
+      }
+    }
+
+    return { apiCallsMade, cacheUpdated, abortedByApiError, missingAnswerAsins };
+  }
+
   /**
    * 事前トリアージ → クールダウン・キャッシュ分離判定 → Gemini Decision 2 による順次監査を実行する。
    * - 妥当とキャッシュされた商品はスキップ
@@ -600,40 +655,12 @@ export class ScoreAnomalyAuditor {
 
     const findings = pendingCachedAnomalies.slice(0, maxFindings);
     const reusedAnomalyFromCache = findings.length;
-    let apiCallsMade = 0;
-    let cacheUpdated = false;
-    let abortedByApiError = false;
-    const missingAnswerAsins: string[] = [];
 
-    for (const candidate of preFilteredAll) {
-      if (findings.length >= maxFindings || apiCallsMade >= maxApiCalls) {
-        break;
-      }
-
-      if (apiCallsMade > 0 && delayMs > 0) {
-        await sleepFn(delayMs);
-      }
-
-      try {
-        apiCallsMade++;
-        const res = await this.evaluateCandidateWithApi(candidate, {
-          anomalyConfidenceThreshold,
-          appropriateMaxProb,
-          now,
-        });
-        if (res.missingAnswer) missingAnswerAsins.push(candidate.input.asin);
-        if (res.cacheUpdated) cacheUpdated = true;
-        if (res.finding) findings.push(res.finding);
-      } catch (error) {
-        abortedByApiError = true;
-        this.logger.warn(
-          `Stopping audit gracefully due to Decisions API error after ${apiCallsMade} calls: ${
-            error instanceof Error ? error.message : String(error)
-          }`,
-        );
-        break;
-      }
-    }
+    const { apiCallsMade, cacheUpdated, abortedByApiError, missingAnswerAsins } = await this.runApiAuditLoop(
+      preFilteredAll,
+      findings,
+      { maxFindings, maxApiCalls, delayMs, anomalyConfidenceThreshold, appropriateMaxProb, now, sleepFn },
+    );
 
     if (cacheUpdated) {
       this.auditCache.save();
