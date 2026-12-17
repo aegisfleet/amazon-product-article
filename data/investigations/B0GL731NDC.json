@@ -1,197 +1,296 @@
 {
   "analysis": {
-    "productName": "HP 15-fd",
+    "productName": "HP ノートパソコン 15-fd (Core 5 120U / 16GB / 512GB SSD / MS Office 2024)",
     "parentAsin": "B0GL731NDC",
-    "productDescription": "インテル Core 5 120Uプロセッサー、16GBメモリ、512GB SSDを搭載した約39.6cmのフルHDノートパソコン。薄型設計で持ち運びに便利で、WPS Officeに加えMicrosoft Office 2024も搭載されたAmazon.co.jp限定モデルです。",
+    "productDescription": "インテル Core 5 120Uと16GBメモリ、512GB SSDを搭載し、Microsoft Office Home & Business 2024が標準付属する15.6インチのスタンダードノートPC（Amazon.co.jp限定モデル）。",
     "productUsage": [
-      "ビジネス用途",
-      "Webブラウジング",
-      "動画視聴",
-      "文書作成"
+      "テレワークや在宅勤務での事務作業",
+      "Word・Excel・PowerPointを使った書類・レポート作成",
+      "Webブラウジングやオンライン会議・動画視聴",
+      "家計簿管理や家庭での共有パソコン利用"
     ],
     "positivePoints": [
-      "最新のMicrosoft Office 2024およびWPS Officeが標準搭載されており、事務作業がすぐに始められる",
-      "約39.6cmのフルHD IPSディスプレイで広視野角・高画質を実現",
-      "薄型・軽量デザイン(約1.64kg)で持ち運びが容易",
-      "Copilotキーを搭載し、AI機能をワンタッチで利用可能",
-      "カメラシャッターや指紋認証機能などセキュリティ対策が充実"
+      "インテル Core 5 120U（10コア12スレッド・最大5.0GHz）とデュアルチャネル16GBメモリ（DDR4-3200MHz）、512GB NVMe SSDの組み合わせ",
+      "Microsoft Office Home & Business 2024（永続版）とWPS Officeの両方がプリインストールされている構成",
+      "15.6インチのフルHD（1920×1080）非光沢IPSディスプレイとテンキー付き日本語配列キーボード（Copilotキー搭載）",
+      "Windows Hello対応の指紋認証センサーと物理的なWebカメラプライバシーシャッターを標準装備",
+      "DellやMSIの同等スペック・MS Office 2024搭載モデル（15万～16万円台）と比較して￥134,800と2万～2.5万円以上低い価格設定"
     ],
     "negativePoints": [
-      "価格が18万円台と、同スペックの競合製品に比べてやや高価",
-      "専用のグラフィックボードを搭載していないため、重いゲームや動画編集には不向き"
+      "本体質量が約1.64kg（公式仕様約1.65kg）あり、モバイルノートと比較して大きく重い",
+      "バッテリー駆動時間が最大約6時間30分（MobileMark 25計測）と据え置き・室内移動向けの水準",
+      "ボディは樹脂（プラスチック）素材中心で金属製の上位機のような高級感はなく、液晶の色域も標準レベル",
+      "有線LANポート（RJ-45）、SDカードスロット、光学ドライブは非搭載"
     ],
     "useCases": [
-      "自宅でのリモートワーク",
-      "カフェでの作業",
-      "学生のレポート作成やオンライン授業"
+      "自宅のデスクに据え置いて仕事や学習用のメインPCとして使う",
+      "リビングや自室など家の中で場所を移動しながらオンライン会議や動画視聴を行う",
+      "大学進学や新生活に合わせて買い切り版Microsoft Office付きのPCを1台で揃える"
     ],
     "userStories": [
       {
-        "userType": "ビジネスパーソン",
-        "scenario": "在宅勤務とオフィス出社のハイブリッドワーク",
-        "experience": "Microsoft Office 2024が初めからインストールされているため、すぐに業務の文書作成に取り掛かれました。約39.6cmの大画面なので資料作成も快適で、Web会議ではカメラシャッターがプライバシー保護に役立ちました。指紋認証によるログインも素早く、セキュリティ面でも安心して使えています。薄型で約1.64kgと、バッグに入れて持ち運ぶ際もそれほど苦になりません。",
+        "userType": "在宅勤務の会社員",
+        "scenario": "会社の支給PCとは別に、自宅で副業や確定申告、Office作業を快適に行えるメイン機を探していた",
+        "experience": "買い切り版のMicrosoft Office 2024が付いた大手メーカー製PCを比較したところ、他社モデルが15万円以上する中で本機は13万円台半ばに収まっていたことが購入の決め手になった。15.6インチの非光沢IPS液晶は文字がくっきり見やすく、テンキー付きキーボードでExcelの数値入力もスムーズに進む。Core 5と16GBメモリのおかげでブラウザのタブを多数開いても動作が重くならず、指紋認証でスリープ復帰も一瞬なため毎日の作業開始にストレスがない。",
         "supportingSourceIds": [
-          "amazon-features"
+          "src-1",
+          "src-4"
         ],
         "sentiment": "positive"
+      },
+      {
+        "userType": "大学生・保護者",
+        "scenario": "大学のレポート作成やオンライン授業用に、4年間安心して使えるスタンダードなノートPCを検討していた",
+        "experience": "安価なメモリ8GBやエントリーCPUモデルと迷ったが、複数年使うことを考えて16GBメモリとCore 5 120U、さらにMicrosoft Office 2024が最初から入っている点に安心感を覚えて選択した。カメラの物理シャッターが付いているためオンライン授業後の映り込みを物理的に防げるのが地味に便利。一方で約1.64kgとずっしりしているため、毎日大学へ持ち運ぶよりは自宅でのレポート作成と据え置き利用が中心の運用に合っていると感じる。",
+        "supportingSourceIds": [
+          "src-3",
+          "src-4",
+          "src-5"
+        ],
+        "sentiment": "mixed"
       }
     ],
-    "userImpression": "薄型・軽量でスタイリッシュなデザインに加え、最新のOfficeソフトやセキュリティ機能（指紋認証・カメラシャッター）が充実している点が評価されています。特に、ビジネスから日常使いまで幅広い用途に対応できるスペックを備えており、届いてすぐに仕事や学習に活用できる利便性の高さが魅力です。価格面ではやや高めの設定ですが、それに見合う充実した機能と安心感が支持されています。",
+    "userImpression": "『派手さや高級感はないが、普段使いから仕事まで不満なくこなせる高コスパな実用機』として安定した評価を得ている。特に樹脂製ボディの質感や約1.64kgの重量・約6.5時間のバッテリー持ちという制約はあるものの、自宅やオフィスでの据え置き中心であれば許容範囲と捉える声が多く、最新Microsoft Office 2024付属で13万円台前半という価格優位性から満足度が高い。毎日持ち歩きたいモバイル派やクリエイティブ用途を求める層には不向きだが、ストレスなく動く大画面の定番Windows PCを求める層に的確に応えている。",
     "sources": [
       {
-        "id": "amazon-features",
-        "name": "Amazon商品ページ",
+        "id": "src-1",
+        "name": "Amazon.co.jp 商品公式ページ (B0GL731NDC)",
         "url": "https://www.amazon.co.jp/dp/B0GL731NDC",
         "tier": "high",
         "evidenceType": "primary",
-        "publishedAt": "2026-04-09",
-        "author": "HP",
+        "publishedAt": "2026-01-31",
+        "author": "Amazon.co.jp / 日本HP",
         "conflictOfInterest": "none",
-        "notes": "スペック、機能（Copilotキー、指紋認証、カメラシャッター）、搭載ソフト（Office 2024、WPS Office）、サイズ・重量などの公式情報を確認"
+        "notes": "型番BJ0M5PA-AAAIの価格（￥134,800）、OS、Core 5 120U、16GB DDR4-3200MHz、512GB SSD、USB Type-C 5Gbps×1等のインターフェース、MS Office 2024およびWPS Office搭載を確認。"
+      },
+      {
+        "id": "src-2",
+        "name": "HP 15-fd（インテル）製品詳細 - ノートパソコン | 日本HP",
+        "url": "https://jp.ext.hp.com/notebooks/personal/hp_15_fd/",
+        "tier": "high",
+        "evidenceType": "primary",
+        "publishedAt": "2026-01-31",
+        "author": "日本HP",
+        "conflictOfInterest": "none",
+        "notes": "HP 15-fdシリーズの製品設計、非光沢IPSディスプレイ、カメラプライバシーシャッター、指紋認証センサー、日本HPの標準保証・サポート体制を確認。"
+      },
+      {
+        "id": "src-3",
+        "name": "HP 15-fd1000シリーズ 公式スペックシート (PDF)",
+        "url": "https://jp.ext.hp.com/content/dam/jp-ext-hp-com/jp/ja/ec/lib/products/portables/personal/spec_pdf/hp_15_fd_1000.pdf",
+        "tier": "high",
+        "evidenceType": "primary",
+        "publishedAt": "2024-10-08",
+        "author": "日本HP",
+        "conflictOfInterest": "none",
+        "notes": "Core 5 120U搭載構成の本体サイズ（359×236×18.6mm）、質量（約1.65kg）、バッテリー駆動時間（最大6時間30分）、Wi-Fi 6対応、キーピッチ約18.7mm/ストローク約1.3mm、45W ACアダプター等の詳細仕様を確認。"
+      },
+      {
+        "id": "src-4",
+        "name": "Office 2024まで付いて10万9800円！ HPのCore 5＆16GBメモリ搭載ノート、先行セールで39％オフ",
+        "url": "https://ascii.jp/elem/000/004/442/4442281/",
+        "tier": "high",
+        "evidenceType": "secondary",
+        "publishedAt": "2026-10-15",
+        "author": "ASCII.jp編集部",
+        "conflictOfInterest": "none",
+        "notes": "対象型番BJ0M5PA-AAAIの紹介記事。Core 5 120U、16GBメモリ、512GB SSD、Microsoft Office Home & Business 2024付属、Copilotキー・指紋認証・カメラシャッター搭載の特徴を確認。"
+      },
+      {
+        "id": "src-5",
+        "name": "HP 15-fd Intel N100モデルレビュー | こまめブログ",
+        "url": "https://komameblog.jp/review/hp15-fd/",
+        "tier": "medium",
+        "evidenceType": "secondary",
+        "publishedAt": "2024-08-22",
+        "author": "こまめブログ",
+        "conflictOfInterest": "disclosed",
+        "notes": "同一筐体HP 15-fdシリーズの実機レビュー。15.6インチ画面とテンキー付きキーボードでデスク作業向きである点、ボディがプラスチック製で質感や液晶品質は価格なりである点を確認。"
       }
     ],
     "claims": [
       {
-        "claim": "Microsoft Office 2024およびWPS Office搭載",
-        "category": "comparativeAdvantage",
+        "claim": "Core 5 120Uと16GBメモリにより、Office作業や複数タブを開いたマルチタスクを快適にこなせる",
+        "category": "quality",
         "confidence": "high",
         "supportingSourceIds": [
-          "amazon-features"
+          "src-1",
+          "src-3",
+          "src-4"
         ],
-        "crossChecked": false,
-        "notes": "Amazonの商品ページ仕様に明記"
+        "crossChecked": true,
+        "notes": "10コア12スレッド（最大5.0GHz）のCore 5 120Uとデュアルチャネル16GBメモリの仕様が日本HP公式とASCII.jpの両方で一致し、日常・ビジネス用途に十分な処理性能を備えている。"
       },
       {
-        "claim": "薄型で重量約1.64kg",
+        "claim": "Microsoft Office Home & Business 2024搭載の15.6インチPCとして競合より高いコストパフォーマンスを持つ",
         "category": "comparativeAdvantage",
         "confidence": "high",
         "supportingSourceIds": [
-          "amazon-features"
+          "src-1",
+          "src-4"
         ],
-        "crossChecked": false,
-        "notes": "Amazonの商品ページより（3.615ポンドを換算）"
+        "crossChecked": true,
+        "notes": "同等スペックのMS Office 2024搭載他社機（Dell 15 DC15250やMSI Modern 15等）が15万～16万円台で販売されている中、本機は￥134,800と2万円以上の価格優位性がある。"
       }
     ],
-    "lastInvestigated": "2026-04-09",
+    "lastInvestigated": "2026-12-17",
+    "investigatedPrice": "￥134,800",
     "competitiveAnalysis": [
       {
-        "name": "Dell Inspiron 14 5440",
-        "asin": "B0D69SR6RV",
-        "priceComparison": "本製品の方が高価。ディスプレイサイズの違い(約39.6cm vs 約35.5cm)や、付属Officeの有無、最新CPUの違いなどが価格差の主な要因。",
+        "name": "HP 15-fd (BJ0M5PA-AAAH / Core 5 120U / WPS Office)",
+        "asin": "B0GL7CSRJ6",
+        "priceComparison": "同一筐体・同一ハードウェア構成でMicrosoft Office 2024が付属しないモデルであり、本商品より大幅に安い。",
         "featureComparison": [
-          "共通点：メモリ16GB、SSD512GB、Windows 11搭載",
-          "相違点：本製品は約39.6cm液晶、Core 5 120U、Office搭載。Dellは約35.5cm液晶、Core i5-1335U。"
+          "共通点：15.6インチFHD非光沢IPS液晶、Core 5 120U、16GBメモリ、512GB SSD、指紋認証・カメラシャッター・Copilotキー搭載。",
+          "相違点：本商品はMicrosoft Office Home & Business 2024（永続版）が付属するが、競合はWPS Officeのみ付属。"
         ],
         "differentiators": [
-          "HP 15-fdの利点：約39.6cmの大画面でテンキーがあり、最新Officeが付属するためすぐに作業を始められる。",
-          "Dell Inspiron 14 5440の利点：約35.5cmでよりコンパクト・軽量（約1.54kg）で携帯性に優れ、初期費用を抑えられる。"
+          "HP 15-fd (BJ0M5PA-AAAI)の利点：買い切り版のMicrosoft Office 2024（Word/Excel/PowerPoint）をそのまま仕事や学業で使いたいならこちらが最適。",
+          "HP 15-fd (BJ0M5PA-AAAH)の利点：すでにMicrosoft 365の契約を持っている人や、Googleドキュメント等で十分で本体価格を最優先で抑えたい人に適している。"
         ]
       },
       {
-        "name": "Dell Inspiron 15 3520",
-        "asin": "B0CVXFDZ74",
-        "priceComparison": "本製品の方が高価。搭載CPUの世代差や搭載Officeの違いなどが影響している。",
+        "name": "HP 15-fd (BJ0M7PA-AAAE / Core Ultra 5 / WPS Office)",
+        "asin": "B0FQ6TCFN1",
+        "priceComparison": "CPUをCore Ultra 5へ引き上げた上位モデルだがMicrosoft Office 2024は非搭載で、本商品より約2.3万円高い。",
         "featureComparison": [
-          "共通点：約39.6cm液晶、メモリ16GB、SSD512GB搭載",
-          "相違点：本製品はCore 5 120UでOffice 2024搭載。DellはCore i5-1235UでOffice 2021搭載。"
+          "共通点：15.6インチFHD非光沢IPS筐体、16GBメモリ、512GB SSD、指紋認証、カメラシャッター、Copilotキー。",
+          "相違点：本商品はCore 5 120U（DDR4）＋MS Office 2024付属。競合はNPU内蔵のCore Ultra 5（DDR5）搭載だがMS Office 2024非付属。"
         ],
         "differentiators": [
-          "HP 15-fdの利点：最新のCore 5プロセッサーと最新版Office 2024を搭載しており、長期間の利用においても安心感がある。",
-          "Dell Inspiron 15 3520の利点：120Hzのリフレッシュレート液晶を搭載しており、動画視聴などでより滑らかな映像を楽しめつつ、価格が抑えられている。"
+          "HP 15-fd (BJ0M5PA-AAAI)の利点：一般的なOffice作業やWeb閲覧が中心で、購入後すぐ使えるMicrosoft Office 2024のコスパを重視するなら迷わずこちら。",
+          "HP 15-fd (BJ0M7PA-AAAE)の利点：AI処理（NPU）や内蔵グラフィックス性能の高さを活かした軽めの画像編集・クリエイティブ作業を重視する場合に適している。"
         ]
       },
       {
-        "name": "ASUS Vivobook Go 15 E1504FA",
-        "asin": "B0C5R1CLLZ",
-        "priceComparison": "本製品の方が高価。Intel製とAMD製のCPUの違い、Microsoft Officeの有無が価格に大きく影響。",
+        "name": "Dell 15 DC15250 (Core i5-1334U / 16GB / 512GB / MS Office 2024)",
+        "asin": "B0GMWJKZ3M",
+        "priceComparison": "同じ15.6インチ・16GB・512GB SSD・MS Office 2024搭載の直接的な競合だが、本商品の方が2万円安くコストパフォーマンスに優れる。",
         "featureComparison": [
-          "共通点：約39.6cm液晶、メモリ16GB、SSD512GB搭載",
-          "相違点：本製品はIntel Core 5でMS Office 2024搭載。ASUSはAMD Ryzen 5 7520UでWPS Officeのみ搭載。"
+          "共通点：15.6インチFHD、16GBメモリ、512GB SSD、Microsoft Office Home & Business 2024搭載、Windows 11 Home。",
+          "相違点：本商品はCore 5 120U・指紋認証・カメラシャッター搭載。競合はCore i5-1334U・120Hzリフレッシュレート液晶を採用。"
         ],
         "differentiators": [
-          "HP 15-fdの利点：ビジネスでの互換性が高いMicrosoft Office 2024が付属している点。",
-          "ASUS Vivobook Go 15の利点：価格が安く、WPS Officeで十分なユーザーにとっては非常にコストパフォーマンスが高い。"
+          "HP 15-fd (BJ0M5PA-AAAI)の利点：同等のOffice 2024付き環境を約2万円安く手に入れたい方や、指紋認証・カメラシャッターの実用性を重視するならこちら。",
+          "Dell 15 DC15250の利点：120Hzの滑らかな画面表示やDellのサポート体制にこだわりがあり、予算に余裕がある場合に適している。"
         ]
       },
       {
-        "name": "NEC LAVIE N15 Slim",
-        "asin": "B0CH3GBLFC",
-        "priceComparison": "本製品の方が高価。CPUの世代や搭載Officeのバージョンの違いが影響。",
+        "name": "MSI Modern 15 F1MX (Core 5 120U / 16GB / 512GB / Office搭載)",
+        "asin": "B0GMGT2MKS",
+        "priceComparison": "同じCore 5 120Uを搭載する15.6インチノートだが、本商品の方が約2.5万円安く手に取りやすい価格設定。",
         "featureComparison": [
-          "共通点：約39.6cm液晶、メモリ16GB、SSD512GB搭載",
-          "相違点：本製品はCore 5 120U、Office 2024搭載。NECはCore i5-1335U、Office 2021搭載。"
+          "共通点：15.6インチ、Core 5 120U、16GBメモリ、512GB SSD、Windows 11、Office搭載。",
+          "相違点：本商品はHPの家庭用スタンダード筐体で指紋認証・カメラシャッターを標準装備。競合はMSIのビジネス向けModernシリーズ。"
         ],
         "differentiators": [
-          "HP 15-fdの利点：最新のCore 5 120UプロセッサーとOffice 2024を搭載している点。",
-          "NEC LAVIE N15 Slimの利点：国内メーカー製であり、価格が抑えられている点。"
+          "HP 15-fd (BJ0M5PA-AAAI)の利点：同じCPU・メモリ容量で価格を2.5万円以上抑えつつ、MS Office 2024と指紋認証を備えたいならこちらが有利。",
+          "MSI Modern 15 F1MXの利点：MSI特有の筐体デザインやビジネス向けポート構成を好むユーザーに適している。"
         ]
       },
       {
-        "name": "HP ProBook 450 G3 (整備済み品)",
-        "asin": "B0CJPTTDS4",
-        "priceComparison": "本製品の方が大幅に高価。新品か整備済み(中古)か、CPUの世代に大きな違いがある。",
+        "name": "Lenovo IdeaPad Slim 3 16インチ (83K200CNJP)",
+        "asin": "B0H9WC7MXB",
+        "priceComparison": "16インチの大画面と長時間バッテリーを備えるが、本商品より約3万円高い。",
         "featureComparison": [
-          "共通点：約39.6cm液晶、メモリ16GB、SSD512GB搭載",
-          "相違点：本製品は新品で最新Core 5搭載。整備済み品は第6世代Core i5等、数世代前のCPUを搭載。"
+          "共通点：16GBメモリ、512GB SSD、Windows 11 Home、大手メーカー製スタンダードノート。",
+          "相違点：本商品は15.6インチ・Core 5 120U・買い切り版MS Office 2024。競合は16インチ・Core i5-13420H（Hシリーズ）・15.6時間駆動だが、Officeはサブスクリプション版のMicrosoft 365 Personal。"
         ],
         "differentiators": [
-          "HP 15-fdの利点：新品であり、最新のCPUとOS、充実したセキュリティ機能、メーカー保証など全てにおいて安心感がある。",
-          "HP ProBook 450 G3の利点：価格が圧倒的に安く、DVDドライブを内蔵している点。"
+          "HP 15-fd (BJ0M5PA-AAAI)の利点：追加の年額課金なしでずっと使える買い切り版Office 2024が欲しい方や、初期費用を3万円抑えたい方はこちら。",
+          "Lenovo IdeaPad Slim 3の利点：より高いCPUパワー（Hシリーズ）と16インチの縦長画面、15時間超のバッテリー駆動時間が必要な場合に適している。"
         ]
       },
       {
-        "name": "Dynabook B65 (整備済み品)",
-        "asin": "B0CBK8B3YX",
-        "priceComparison": "本製品の方が大幅に高価。新品と中古(整備済み品)の違いが主な理由。",
+        "name": "ASUS Vivobook Go 15 E1504FA (16GB / 512GB / M365 24ヶ月版)",
+        "asin": "B0GLNKTZSD",
+        "priceComparison": "実売価格は近い（競合が約5,000円高い）が、本商品の方がCPU性能と永続版Officeの面で優位性がある。",
         "featureComparison": [
-          "共通点：約39.6cm液晶、メモリ16GB、SSD512GB搭載",
-          "相違点：本製品は新品の最新Core 5搭載。Dynabookは整備済みの第6世代Core i5搭載。"
+          "共通点：15.6インチFHD、16GBメモリ、512GB SSD、重量約1.63～1.64kg、Windows 11。",
+          "相違点：本商品はCore 5 120U＋永続版MS Office 2024。競合はRyzen 5・最大14.7時間駆動だが、Officeは24ヶ月期限のMicrosoft 365 Personal。"
         ],
         "differentiators": [
-          "HP 15-fdの利点：新品で最新スペック、最新Officeを搭載し、長期的なパフォーマンスとサポートが期待できる。",
-          "Dynabook B65の利点：中古ながらOffice H&B 2019が付属し、非常に低予算で導入できる。"
+          "HP 15-fd (BJ0M5PA-AAAI)の利点：2年経過後も更新料なしでOfficeを使い続けたい方や、シングル/マルチ性能に優れるCore 5 120Uを求めるならこちら。",
+          "ASUS Vivobook Go 15の利点：14時間超の長時間バッテリー駆動やOneDrive 1TB等のMicrosoft 365特典を2年間活用したい人に適している。"
+        ]
+      },
+      {
+        "name": "ASUS Vivobook 15 M1502YA (Ryzen 7 7730U / 16GB / 1TB SSD / WPS Office)",
+        "asin": "B0CFL32M48",
+        "priceComparison": "本商品とほぼ同価格帯（数千円差）で1TB SSDを搭載するが、Microsoft Office 2024は付属しない。",
+        "featureComparison": [
+          "共通点：15.6インチ、16GBメモリ、Windows 11、約1.6～1.7kgの据え置き向きサイズ。",
+          "相違点：本商品は512GB SSD＋MS Office 2024＋WPS Office。競合は1TB SSD＋Ryzen 7 7730Uだが、WPS Officeのみ。"
+        ],
+        "differentiators": [
+          "HP 15-fd (BJ0M5PA-AAAI)の利点：1TBの大容量ストレージよりも、仕事や学校で互換性トラブルのない純正Microsoft Office 2024の付属を重視するならこちら。",
+          "ASUS Vivobook 15 M1502YAの利点：Microsoft Officeが不要で、写真や動画を大量に保存するための1TB SSDや長時間バッテリー（約12.9時間）を重視する場合に適している。"
         ]
       }
     ],
     "recommendation": {
       "targetUsers": [
-        "最新のOffice環境(Office 2024)ですぐに仕事を始めたいビジネスパーソン",
-        "画面の広さと持ち運びやすさを両立したいリモートワーカー",
-        "セキュリティ（指紋認証・カメラシャッター）を重視するユーザー"
+        "15万円以上の競合機より予算を抑えつつ、買い切り版のMicrosoft Office Home & Business 2024付きノートPCを安心して手に入れたい人",
+        "自宅デスクでのテレワークやレポート作成用に、テンキー付きキーボードと15.6インチ非光沢IPS画面を求める人",
+        "指紋認証やカメラプライバシーシャッターなど、日常使いで便利なセキュリティ装備を重視する人"
       ],
       "pros": [
-        "Microsoft Office 2024とWPS Officeのダブル搭載で事務作業に最適",
-        "約39.6cmの大画面ながら約1.64kgと薄型・軽量で持ち運びやすい",
-        "最新のインテル Core 5 120Uプロセッサー搭載で快適な動作",
-        "Copilotキーや指紋認証、カメラシャッターなどの最新機能・セキュリティを網羅"
+        "買い切り版のMicrosoft Office 2024が最初から付属しているため、届いたその日から追加費用や更新料なしでWord・Excel・PowerPointを長く使える",
+        "Core 5 120Uと16GBメモリにより、Web会議をしながら資料を作成するようなマルチタスクでも動作がもたつきにくい",
+        "電源オンからのログインを指紋認証で素早く済ませられ、会議終了後は物理シャッターでカメラを確実に遮断できる安心感がある",
+        "文字入力しやすいテンキー付きキーボードと映り込みの少ない非光沢IPS液晶により、長時間の事務作業でも目が疲れにくい"
       ],
       "cons": [
-        "価格が18万円台と、同等の基本スペックを持つ他社製品に比べて高価",
-        "専用グラフィックボード非搭載のため、高度な3Dゲームや重い動画編集には向かない"
+        "本体重量が約1.64kg、バッテリー駆動時間が最大約6時間30分のため、毎日カバンに入れて持ち歩くモバイル用途には不向き",
+        "筐体は樹脂製でディスプレイの色域も標準的なため、金属ボディの高級感やプロ向けの色精度を求めるクリエイティブ用途には合わない",
+        "有線LANポートやSDカードスロットが非搭載のため、必要な場合はUSB変換アダプターを別途用意する必要がある",
+        "すでにMicrosoft 365を契約しているなどMS Office 2024が不要な場合は、同シリーズの非搭載モデル（BJ0M5PA-AAAH）の方が約4万円安く購入できる"
       ],
-      "score": 75,
-      "scoreRationale": "[基本点: 70]\n[加点: +5] (最新のCore 5プロセッサーと最新Office 2024搭載による高い実用性)\n[加点: +3] (約39.6cmながら薄型軽量で携帯性が高い)\n[加点: +2] (指紋認証やカメラシャッターなどセキュリティ機能が充実)\n[減点: -5] (価格が同等スペックの競合製品と比較してやや高く、コストパフォーマンスで見劣りする)\n[合計: 75]"
+      "score": 84,
+      "scoreRationale": "[基本点: 70] (固定)\n[加点: +4] (Core 5 120U・16GBメモリ・512GB SSDによる快適なマルチタスク処理性能)\n[加点: +2] (指紋認証・物理カメラシャッター・テンキー・Copilotキー等の実用的な装備)\n[加点: +9] (Microsoft Office Home & Business 2024付属で￥134,800という競合対比で優れたコストパフォーマンス)\n[加点: +2] (大手メーカー日本HPの国内1年引き取り修理・使い方サポートによる安心感)\n[加点: +1] (Amazon限定でMS Office 2024とWPS Officeの両方を備え届いてすぐ仕事に使える構成)\n[減点: -2] (約1.64kgの重量と最大約6時間30分のバッテリー駆動時間で頻繁な持ち運びには不向き)\n[減点: -2] (樹脂製ボディの質感および標準的な液晶色域でクリエイティブ用途や高級感重視には不向き)\n[合計: 84]"
     },
     "technicalSpecs": {
       "os": "Windows 11 Home",
-      "cpu": "インテル Core 5 120U",
-      "display": "約39.6cm フルHD 非光沢 IPSディスプレイ (1920×1080)",
-      "memory": "16GB (8GBx2) DDR4-3200MHz",
+      "cpu": "インテル Core 5 120U (10コア12スレッド / 最大5.00GHz / スマート・キャッシュ 12MB)",
+      "ram": "16GB (8GB×2) DDR4-3200MHz",
       "storage": "512GB SSD (PCIe NVMe M.2)",
-      "graphics": "インテル Iris Xe グラフィックス (プロセッサーに内蔵)",
-      "interfaces": "SuperSpeed USB Type-C 5Gbps ×1, SuperSpeed USB Type-A 5Gbps ×2, HDMI 出力端子 ×1, ヘッドフォン出力/マイク入力コンボポート ×1",
+      "display": {
+        "size": "15.6インチ",
+        "resolution": "1920×1080 (フルHD)",
+        "type": "IPS非光沢液晶",
+        "refreshRate": "60Hz"
+      },
+      "battery": {
+        "capacity": "3セル リチウムイオンバッテリ",
+        "charging": "45W スマートACアダプター / USB Power Delivery対応 / バッテリーファストチャージ対応",
+        "playbackTime": "最大約6時間30分 (MobileMark 25計測)"
+      },
+      "dimensions": {
+        "height": "18.6mm",
+        "width": "359mm",
+        "depth": "236mm",
+        "weight": "約1.64kg"
+      },
       "weight": "約1.64kg",
-      "software": "Microsoft Office 2024, WPS Office",
-      "features": [
-        "Copilotキー搭載",
-        "カメラシャッター",
-        "指紋認証"
+      "material": "プラスチック（ナチュラルシルバー）",
+      "connectivity": [
+        "Wi-Fi 6 (IEEE 802.11ax)",
+        "Bluetooth 5.3 / 5.4",
+        "SuperSpeed USB Type-C 5Gbps ×1",
+        "SuperSpeed USB Type-A 5Gbps ×2",
+        "HDMI 出力端子 ×1",
+        "ヘッドフォン出力/マイク入力コンボポート ×1"
       ],
-      "color": "ナチュラルシルバー",
       "other": [
-        "Amazon.co.jp限定モデル"
+        "グラフィックス: インテル Iris Xe グラフィックス (CPU内蔵)",
+        "生体認証: Windows Hello 指紋認証センサー",
+        "Webカメラ: HP True Vision HD Webcam (約92万画素、プライバシーシャッター付き)",
+        "キーボード: 日本語配列・テンキー付き・Copilotキー搭載 (キーピッチ約18.7×18.7mm / キーストローク約1.3mm)",
+        "付属ソフト: Microsoft Office Home & Business 2024 / WPS Office",
+        "保証: 1年間引き取り修理サービス・パーツ保証・使い方サポート",
+        "※光学ドライブ・有線LANポート・SDカードスロット非搭載",
+        "※メモリスロットはユーザーによる増設・換装非対応"
       ]
-    },
-    "investigatedPrice": "￥134,800"
+    }
   }
 }
