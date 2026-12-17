@@ -2,210 +2,283 @@
   "analysis": {
     "productName": "エレコム WEBカメラ UCAM-CF20FBBK",
     "parentAsin": "B08TG5SBH7",
-    "productDescription": "Windows Hello顔認証に対応した200万画素(Full HD 1080p)のウェブカメラです。かんたん設定で高速・快適なログインを実現し、テレワークのセキュリティ強化にも適しています。",
+    "productDescription": "Windows Helloの顔認証に対応した200万画素・フルHD（1080p/30fps）Webカメラ。USB接続するだけでデスクトップPCや外付けモニター環境にパスワード不要の生体認証ログインを手軽に追加できる国内メーカー製モデル。",
     "productUsage": [
-      "顔認証ログイン",
-      "テレワーク",
-      "ビデオ会議"
+      "デスクトップPCやクラムシェルモード運用ノートPCへのWindows Hello顔認証導入",
+      "Zoom・Microsoft Teams・Google Meetなどでのオンライン会議・ビデオ通話",
+      "パスキー認証やパスワードマネージャーのロック解除における生体認証"
     ],
     "positivePoints": [
-      "Windows Helloの顔認証に対応しており、パスワード入力なしで高速にログインできる",
-      "Full HD 1080p (200万画素) 対応で、オンライン会議等に十分な画質を提供",
-      "パソコンのUSBポートに接続するだけで使用できる一発接続タイプで設定が簡単"
+      "Windows Hello顔認証に対応しており、IR（赤外線）センサーを用いた高速な生体認証ログインが可能",
+      "Full HD（1920×1080）対応の200万画素CMOSセンサー（1/6型、F2.0、対角80度）と無指向性デジタルMEMSマイクを内蔵",
+      "約7,172円という価格帯はWindows Hello対応の国内大手メーカー製Webカメラの中で手頃であり、価格.com売れ筋ランキング1位・満足度4.19（50人）を記録",
+      "幅100.0mm×奥行64.0mm×高さ26.5mm、ケーブル込み約85gの小型軽量設計で、専用ドライバー不要のプラグアンドプレイに対応"
     ],
     "negativePoints": [
-      "4K画質には対応していない",
-      "プライバシーシャッターが付属していない",
-      "約2年で壊れるという複数の報告があり、耐久性に懸念がある"
+      "メーカー公式の対応OSがWindows 10までとなっており、Windows 11環境ではOSアップデートやセキュリティ設定の影響で顔認証が認識されなくなる事例が報告されている",
+      "レンズを物理的に覆うプライバシーシャッター（カバー）が非搭載",
+      "フォーカス方式が固定フォーカス（撮影距離30cm～無限遠）であり、オートフォーカス搭載機に比べると画質や接写性能が限定的",
+      "モニター上部に引っ掛けて乗せる構造かつ約85gと軽量なため、本体左側から出る1.5mケーブルの張力で角度がずれたり傾いたりしやすい"
     ],
     "useCases": [
-      "パスワードの入力が手間に感じる日常のPCロック解除",
-      "セキュリティを重視した顔認証ログイン",
-      "テレワークやオフィスでのオンライン会議"
+      "自宅やオフィスのデスクトップPCでのパスワードレスなサインイン",
+      "テレワーク時のWeb会議やオンライン商談",
+      "顔認証非対応の外付けモニターに接続したノートPCでの作業効率化"
     ],
     "userStories": [
       {
-        "userType": "デスクトップPCユーザー",
-        "scenario": "毎日のPC起動とログイン",
-        "experience": "顔認証目的で購入し、Windows Helloの快適さを実感している。しかし、購入から約2年で突然認識しなくなる故障を経験したという声が多く、利便性は高いものの耐久性には不安が残る。",
+        "userType": "デスクトップPCでテレワークを行う会社員",
+        "scenario": "顔認証非対応のデスクトップPCで、毎回のPIN・パスワード入力の手間を省くために導入",
+        "experience": "ロジクールなどの一般的なWebカメラと迷ったが、7,000円台でWindows Hello顔認証に対応している国内メーカー製品である点が決め手になり本機を購入した。\nUSBポートに挿すだけでドライバーのインストール作業もなく認識され、画面の前に座るだけで一瞬でロック解除できるようになった。\n本体が軽量でケーブルに引っ張られやすい点はモニター上部に軽く固定して対処しており、日々のログインストレスが解消されたことで非常に満足している。",
         "supportingSourceIds": [
-          "kakaku-reviews",
-          "amazon-features"
+          "src-1",
+          "src-3"
+        ],
+        "sentiment": "positive"
+      },
+      {
+        "userType": "デュアルモニター環境でオンライン会議を行うユーザー",
+        "scenario": "Windows 11環境で顔認証とWeb会議用の両方を1台でこなす目的で購入",
+        "experience": "薄型モニターの枠に乗せられるコンパクトさと、大手国内ブランドの安心感から選択した。\nTeamsやZoomでの会議画質は特別高精細ではないもののビジネス用途には必要十分で、内蔵マイクもクリアに声を拾ってくれる。\nただし物理的なプライバシーシャッターが付いていないため、使わない時の安心感のために市販のカメラカバーを別途貼り付けて運用している。",
+        "supportingSourceIds": [
+          "src-2",
+          "src-3"
         ],
         "sentiment": "mixed"
+      },
+      {
+        "userType": "Windows 11へ移行・アップデートしたPCユーザー",
+        "scenario": "Windows 11環境で長期間Windows Helloの顔認証を利用していたケース",
+        "experience": "安価にWindows Helloを導入できる数少ない製品として購入し、当初は快適に顔認証ログインができていた。\nしかしWindows 11のアップデートや設定変更のタイミングで突然顔認証デバイスとして認識されなくなり、通常のWebカメラとしては使えるものの本来の目的を果たせなくなった。\n設定の「サインインセキュリティの強化」をオフにすることで復旧するケースもあるが、公式対応OSがWindows 10止まりであるリスクを痛感した。",
+        "supportingSourceIds": [
+          "src-2",
+          "src-3"
+        ],
+        "sentiment": "negative"
       }
     ],
-    "userImpression": "Windows Helloによる顔認証ログインの快適さや、設定の簡単さは高く評価されている一方で、「約2年での故障」という耐久性の低さに対する懸念が多くのユーザーから指摘されている。顔認証デバイスとしてはコストパフォーマンスに優れるが、長期的な信頼性を重視する場合には注意が必要である。",
+    "userImpression": "多くの購入者が「Windows Helloによる顔認証ログインの快適さ」に高い価値を見出しており、価格.comでも満足度4.19という高評価を獲得している。一方で、画質が標準的（古いノートPC内蔵カメラ並み）である点や、モニター上での固定の甘さ、プライバシーシャッター非搭載といった弱点については「顔認証目的なら許容範囲」「両面テープや外付けカバーで工夫して解決できる」と割り切って満足するユーザーが多い。反対に、高画質配信を求める人や、Windows 11のアップデート環境で安定動作を保証してほしい人が購入すると後悔しやすい傾向がある。",
     "sources": [
       {
-        "id": "amazon-features",
-        "name": "Amazon.co.jp 商品ページ 仕様・特徴",
+        "id": "src-1",
+        "name": "価格.com - エレコム UCAM-CF20FBBK [ブラック] 製品情報",
+        "url": "https://kakaku.com/item/K0001336503/",
+        "tier": "high",
+        "evidenceType": "secondary",
+        "publishedAt": "2026-12-18",
+        "author": "価格.com",
+        "conflictOfInterest": "none",
+        "notes": "WEBカメラ売れ筋ランキング1位（932製品中）、最安価格7,172円、発売日2021年3月上旬を確認。"
+      },
+      {
+        "id": "src-2",
+        "name": "価格.com - エレコム UCAM-CF20FBBK [ブラック] スペック・仕様",
+        "url": "https://kakaku.com/item/K0001336503/spec/",
+        "tier": "high",
+        "evidenceType": "secondary",
+        "publishedAt": "2026-12-18",
+        "author": "価格.com",
+        "conflictOfInterest": "none",
+        "notes": "1080p/30fps、200万画素、対角80度、固定フォーカス、最短撮影距離30cm、プライバシーカバーなし、Windows Hello対応、無指向性マイクを確認。"
+      },
+      {
+        "id": "src-3",
+        "name": "価格.com - エレコム UCAM-CF20FBBK [ブラック] レビュー評価・評判",
+        "url": "https://review.kakaku.com/review/K0001336503/",
+        "tier": "high",
+        "evidenceType": "secondary",
+        "publishedAt": "2026-12-18",
+        "author": "価格.comユーザーレビュー",
+        "conflictOfInterest": "none",
+        "notes": "満足度4.19（50人）。Windows Helloの快適さ、画質は標準的、ケーブル重みで傾きやすい点、Windows 11環境での認証トラブルと対処法を確認。"
+      },
+      {
+        "id": "src-4",
+        "name": "Amazon.co.jp 商品公式情報 (B08TG5SBH7)",
         "url": "https://www.amazon.co.jp/dp/B08TG5SBH7",
         "tier": "high",
         "evidenceType": "primary",
-        "publishedAt": "2021-02-13",
-        "author": "エレコム(ELECOM)",
+        "publishedAt": "2026-12-18",
+        "author": "エレコム(ELECOM) / Amazon",
         "conflictOfInterest": "none",
-        "notes": "製品の特徴（Windows Hello対応、200万画素フルHD、一発接続など）を確認"
-      },
-      {
-        "id": "kakaku-reviews",
-        "name": "価格.com ユーザーレビュー",
-        "url": "https://review.kakaku.com/review/K0001336503/",
-        "tier": "medium",
-        "evidenceType": "secondary",
-        "publishedAt": "2023-01-01",
-        "author": "価格.com ユーザー",
-        "conflictOfInterest": "none",
-        "notes": "複数のユーザーから、約2年程度で故障する(認識しなくなる)という耐久性への指摘と、顔認証の快適さについての言及を確認"
+        "notes": "公式価格7,172円、Windows 10標準搭載のWindows Hello顔認証対応、Full HD 1080p 200万画素、一発接続タイプ、本体寸法・重量を確認。"
       }
     ],
     "claims": [
       {
-        "claim": "Windows Hello顔認証に対応し、高速・快適なログインを実現",
-        "category": "feature",
-        "confidence": "high",
-        "supportingSourceIds": [
-          "amazon-features",
-          "kakaku-reviews"
-        ],
-        "crossChecked": true,
-        "notes": "公式情報とユーザーレビューの両方で確認"
-      },
-      {
-        "claim": "使用から約2年程度で故障する事例が複数存在する",
-        "category": "durability",
+        "claim": "Windows Hello 顔認証に対応し、かんたん設定で高速・快適なログインを実現できる",
+        "category": "comparativeAdvantage",
         "confidence": "medium",
         "supportingSourceIds": [
-          "kakaku-reviews"
+          "src-3",
+          "src-4"
         ],
-        "crossChecked": false,
-        "notes": "価格.comのユーザーレビューにて複数の報告を確認"
+        "crossChecked": true,
+        "notes": "Windows 10や多くのWindows 11環境で高速な顔認証が機能することが確認されている一方、Windows 11のアップデート状況によっては設定変更や再認識が必要になる事例がユーザーレビューで報告されている。"
+      },
+      {
+        "claim": "Full HD 1080pに対応した200万画素センサーを搭載し、すみずみまで美しくきれいな映像を届ける",
+        "category": "quality",
+        "confidence": "medium",
+        "supportingSourceIds": [
+          "src-2",
+          "src-3",
+          "src-4"
+        ],
+        "crossChecked": true,
+        "notes": "仕様上1080p/30fpsに対応しWeb会議には十分な画質だが、固定フォーカスかつ1/6型センサーのためユーザーレビューでは「標準的・ノートPC内蔵並み」との評価にとどまる。"
+      },
+      {
+        "claim": "パソコンに接続するだけですぐに使える一発接続タイプである",
+        "category": "quality",
+        "confidence": "high",
+        "supportingSourceIds": [
+          "src-3",
+          "src-4"
+        ],
+        "crossChecked": true,
+        "notes": "専用ソフトウェアやドライバーの手動インストール不要でUSB接続直後から認識されることが公式情報および複数レビューで一致している。"
       }
     ],
-    "lastInvestigated": "2026-04-10",
+    "lastInvestigated": "2026-12-18",
+    "investigatedPrice": "￥7,172",
     "competitiveAnalysis": [
       {
-        "name": "Kaysuda USB顔認証カメラ",
-        "asin": "B07CVVWGHC",
-        "priceComparison": "対象商品とほぼ同等の価格帯",
+        "name": "Logicool Webカメラ C920n",
+        "asin": "B07QQR6G5N",
+        "priceComparison": "本製品よりやや安価だが、Windows Hello顔認証を搭載していない代わりにカメラとしての基本画質・オートフォーカス性能に特化した価格設定となっている。",
         "featureComparison": [
-          "共通点：Windows Hello顔認証対応、1080PフルHD解像度、マイク内蔵",
-          "相違点：Kaysuda製品はエントリーレベルとして赤外線カメラを強調しており、エレコム製品は国内メーカーの製品である"
+          "共通点：Full HD 1080p/30fps対応、USB Type-A接続、国内で広く流通する定番ブランドのWebカメラ",
+          "相違点：本製品はWindows Hello顔認証対応・固定フォーカス・モノラルマイク。C920nは顔認証非対応だがオートフォーカス・ステレオマイク・三脚対応クリップを搭載"
         ],
         "differentiators": [
-          "エレコム WEBカメラ UCAM-CF20FBBKの利点：国内大手周辺機器メーカーとしての知名度",
-          "Kaysuda USB顔認証カメラの利点：Windows Hello認証に特化したシンプルなデザイン"
+          "エレコム UCAM-CF20FBBKの利点：Web会議だけでなくPCのロック解除やパスキー認証を顔認証で自動化したいなら迷わずこちら",
+          "Logicool Webカメラ C920nの利点：顔認証は不要で、Web会議や配信での映像の鮮明さ・オートフォーカス・ステレオ音声を重視する人に適している"
         ]
       },
       {
-        "name": "Anker PowerConf C200",
-        "asin": "B09MHPFV4Q",
-        "priceComparison": "対象商品よりやや高い",
+        "name": "Logicool Webカメラ Brio 300 (C700OW)",
+        "asin": "B0BQYCQ37M",
+        "priceComparison": "本製品とほぼ同価格帯（やや安価）であり、顔認証機能の有無とモダンな付加機能（プライバシーシャッター・USB-C）のどちらを取るかというトレードオフになる。",
         "featureComparison": [
-          "共通点：マイク内蔵のPC用ウェブカメラ",
-          "相違点：Ankerは2K高画質、ノイズリダクション、オートフォーカス、物理プライバシーカバーを備えるが、Windows Hello顔認証には非対応"
+          "共通点：Full HD 1080p対応、マイク内蔵、固定フォーカス相当の手軽な会議用カメラ",
+          "相違点：本製品はWindows Hello対応・USB-A接続・シャッターなし。Brio 300は顔認証非対応だが物理プライバシーシャッター・自動光補正(RightLight2)・USB-C接続を採用"
         ],
         "differentiators": [
-          "エレコム WEBカメラ UCAM-CF20FBBKの利点：Windows Hello顔認証によるログインが可能である点",
-          "Anker PowerConf C200の利点：2Kの高画質と物理プライバシーカバー、ノイズリダクションなど機能が豊富"
+          "エレコム UCAM-CF20FBBKの利点：USB-Aポートに接続してWindows Hello生体認証を手軽に導入したいデスクトップPCユーザーに最適",
+          "Logicool Webカメラ Brio 300の利点：Macや最新ノートPCへUSB-Cでスマートに接続し、物理シャッターや自動光補正による見栄えの良さを求める人向け"
         ]
       },
       {
-        "name": "TOALLIN 1080P ウェブカメラ",
+        "name": "Logicool Webカメラ Brio C1000s",
+        "asin": "B09RSV8T2F",
+        "priceComparison": "本製品の2.5倍以上の高価格帯モデルであり、4K/60fpsやHDRといったハイエンド仕様を含めて予算を投じられるかどうかの違いがある。",
+        "featureComparison": [
+          "共通点：Windows Hello顔認証に対応した大手メーカー製の外付けWebカメラ",
+          "相違点：本製品は1080p/30fps・固定フォーカス・シャッターなし。Brio C1000sは4K/60fps対応・オートフォーカス・HDR・着脱式プライバシーシェードを搭載"
+        ],
+        "differentiators": [
+          "エレコム UCAM-CF20FBBKの利点：4K画質までは不要で、コストを半額以下に抑えつつWindows Hello顔認証だけを実用的に導入したい人に最適",
+          "Logicool Webカメラ Brio C1000sの利点：Windows Hello顔認証に加えて、配信や重要な商談でも通用する最高峰の4K画質とHDR補正を求めるプロフェッショナル向け"
+        ]
+      },
+      {
+        "name": "エレコム WEBカメラ UCAM-C820ABBK",
+        "asin": "B08LN1LZX1",
+        "priceComparison": "同じエレコム製で本製品より大幅に安価であり、顔認証機能を省くことでオートフォーカスやプライバシーシャッターを備えながらコストを抑えている。",
+        "featureComparison": [
+          "共通点：エレコム製、Full HD 1080p/30fps、200万画素、ケーブル長1.5m、ブラックカラー",
+          "相違点：本製品はWindows Hello対応。UCAM-C820ABBKは顔認証非対応だがオートフォーカス・プライバシーシャッター・1/4インチ三脚穴を搭載"
+        ],
+        "differentiators": [
+          "エレコム UCAM-CF20FBBKの利点：パスワード入力の手間をなくすWindows Hello生体認証の利便性を最優先する場合に選ぶべきモデル",
+          "エレコム WEBカメラ UCAM-C820ABBKの利点：国内メーカー製の安心感を保ちつつ、顔認証なしで予算を抑えてオートフォーカスやシャッターが欲しい人に最適"
+        ]
+      },
+      {
+        "name": "TOALLIN 1080P ウェブカメラ Windows Hello対応",
         "asin": "B0BPLFCNF6",
-        "priceComparison": "対象商品よりやや高い",
+        "priceComparison": "本製品よりやや安価で同等の顔認証機能を備えており、価格とプライバシーカバーの有無か、国内大手メーカーの信頼性かの選択となる。",
         "featureComparison": [
-          "共通点：Windows Hello顔認証対応、1080P解像度、マイク内蔵",
-          "相違点：TOALLINは物理プライバシーカバーが付属している"
+          "共通点：Full HD 1080p対応、Windows Hello顔認証対応、マイク内蔵、USB接続",
+          "相違点：本製品は国内大手エレコム製でシャッターなし。TOALLINは新興ブランドだが物理プライバシーカバーと広角レンズを備える"
         ],
         "differentiators": [
-          "エレコム WEBカメラ UCAM-CF20FBBKの利点：国内有名メーカーの製品という点",
-          "TOALLIN 1080P ウェブカメラの利点：物理的なプライバシーカバーが付属している点"
+          "エレコム UCAM-CF20FBBKの利点：法人導入や国内サポートの安心感、価格.com等での豊富な国内ユーザー実績を重視するならこちら",
+          "TOALLIN 1080P ウェブカメラの利点：少しでも購入費用を抑えつつ、物理プライバシーカバーも最初から付いている製品を求める場合に適している"
+        ]
+      },
+      {
+        "name": "SynthMeet 2K Windows Hello ウェブカメラ",
+        "asin": "B0FSKDTVVG",
+        "priceComparison": "本製品より安価でありながら2K解像度やカバー付きという高スペックを謳うが、新興ブランドゆえの長期信頼性や国内サポート体制に差がある。",
+        "featureComparison": [
+          "共通点：Windows Hello顔認証対応、マイク内蔵、USB接続",
+          "相違点：本製品は1080p・対角80度・シャッターなし。SynthMeetは2K解像度・84°広視野角・スライドプライバシーカバー・ノイズ低減マイクを謳う"
+        ],
+        "differentiators": [
+          "エレコム UCAM-CF20FBBKの利点：国内大手メーカー製品の信頼性と、多くの日本人ユーザーによるトラブルシューティング情報の豊富さを求める人に最適",
+          "SynthMeet 2K Windows Hello ウェブカメラの利点：スペック上の解像度（2K）やプライバシーカバーの有無、初期費用の安さを重視する人向け"
         ]
       },
       {
         "name": "NexiGo HelloCam",
         "asin": "B0BJDVKJB9",
-        "priceComparison": "対象商品の2.5倍以上の価格",
+        "priceComparison": "本製品より約3割ほど高価な価格設定となっており、自動電子シャッターなどの付加価値に追加コストを払えるかが分かれ目となる。",
         "featureComparison": [
-          "共通点：Windows Hello顔認証対応、1080P解像度、マイク内蔵",
-          "相違点：NexiGoは自動電子シャッターやフェイシャルエンハンスメントなどの高度な機能を備える"
+          "共通点：Full HD 1080p対応、Windows Hello顔認証対応、マイク内蔵",
+          "相違点：本製品はシャッターなしで軽量85g。NexiGo HelloCamは未使用時に自動で閉じる自動電子シャッター機能を搭載"
         ],
         "differentiators": [
-          "エレコム WEBカメラ UCAM-CF20FBBKの利点：コストパフォーマンスに優れており、手頃な価格で顔認証を導入できる",
-          "NexiGo HelloCamの利点：自動電子シャッターによる高いプライバシー保護性能"
-        ]
-      },
-      {
-        "name": "2K Windows Hello ウェブカメラ (ノーブランド)",
-        "asin": "B0FSKDTVVG",
-        "priceComparison": "対象商品よりやや安い",
-        "featureComparison": [
-          "共通点：Windows Hello顔認証対応",
-          "相違点：こちらは2K解像度とプライバシーカバーを備えるが、ノーブランド製品"
-        ],
-        "differentiators": [
-          "エレコム WEBカメラ UCAM-CF20FBBKの利点：国内メーカー製品ならではの品質への期待",
-          "2K Windows Hello ウェブカメラ (ノーブランド)の利点：より安価でありながら2K解像度とプライバシーカバーを備える点"
-        ]
-      },
-      {
-        "name": "Logitech BRIO 4K",
-        "asin": "B0FB9GMSKJ",
-        "priceComparison": "対象商品の約4倍の価格",
-        "featureComparison": [
-          "共通点：Windows Hello顔認証対応",
-          "相違点：Logitech BRIOは4K解像度、HDR対応のハイエンドモデル"
-        ],
-        "differentiators": [
-          "エレコム WEBカメラ UCAM-CF20FBBKの利点：手頃な価格で顔認証機能とフルHD画質を得られるコストパフォーマンス",
-          "Logitech BRIO 4Kの利点：プロ仕様の4K高画質と高度な映像補正機能"
+          "エレコム UCAM-CF20FBBKの利点：7,000円前後の予算に収めながら、シンプルな構造で手軽にWindows Hello顔認証を導入したい人に最適",
+          "NexiGo HelloCamの利点：予算に余裕があり、カメラのオン/オフに連動する自動プライバシー保護機能に魅力を感じるユーザー向け"
         ]
       }
     ],
     "recommendation": {
       "targetUsers": [
-        "Windows PCで顔認証ログイン（Windows Hello）を利用したい方",
-        "パスワード入力を省いて利便性を向上させたい方",
-        "国内メーカーのウェブカメラを手頃な価格で導入したい方"
+        "デスクトップPCや外付けモニター環境で、Logicool Brio（約2万円）ほど予算をかけずにWindows Hello顔認証を手軽に導入したい人",
+        "海外の新興ブランドよりも、国内大手メーカー（エレコム）の製品安心感と豊富な日本語レビュー実績を重視する人",
+        "Web会議の画質はビジネス用途の標準レベルで十分なので、日々のパスワード・PIN入力の手間をなくしたい人"
       ],
       "pros": [
-        "Windows Hello対応で瞬時にログイン可能",
-        "フルHD(1080p)のオンライン会議に適した画質",
-        "接続するだけで使える手軽さ"
+        "PCの前に座るだけで瞬時にログインできるため、スリープ復帰やパスキー入力のストレスから解放される",
+        "2万円前後する大手メーカーの顔認証対応ハイエンド機と比べ、約7,172円という現実的な投資で生体認証環境が手に入る",
+        "専用ソフトのインストール不要でUSBに挿すだけですぐに使え、小型軽量なためモニター上部に置いても視界や作業の邪魔にならない"
       ],
       "cons": [
-        "約2年での故障報告があり耐久性に懸念",
-        "物理的なプライバシーシャッターが付属しない"
+        "メーカー公式の対応OSはWindows 10までとなっているため、Windows 11環境での利用時はOSアップデート等で顔認証が不安定になるリスクを理解した上で購入すること",
+        "物理的なプライバシーシャッターが付いていないため、レンズの常時露出が気になる場合は市販のカメラカバーを併用する必要がある",
+        "クリップで強く挟み込むタイプではなく軽量ゆえにケーブルに引っ張られやすいため、モニター形状によってはテープ等で軽く固定する工夫が必要になる場合がある",
+        "固定フォーカスで画質は標準的なため、高画質なライブ配信や動画撮影を目的とする場合はLogicool C920nや上位モデルを検討すること"
       ],
-      "score": 67,
-      "scoreRationale": "[基本点: 70]\n[加点: +5] (性能・機能: Windows Hello対応による高い利便性)\n[加点: +2] (コストパフォーマンス: 国内メーカー製品として比較的手頃な価格)\n[減点: -10] (ユーザー満足度: 約2年程度で故障するという複数の報告による耐久性の懸念)\n[合計: 67]"
+      "score": 80,
+      "scoreRationale": "[基本点: 70]\n[加点: +6] (Windows Hello顔認証対応によりパスワード不要の高速ログインを実現できる高い実用性)\n[加点: +5] (Windows Hello対応の国内大手メーカー製Webカメラとして約7,172円という手の届きやすい価格設定)\n[加点: +3] (価格.com売れ筋ランキング1位・満足度4.19と高い市場評価および国内ブランドの安心感)\n[加点: +3] (ドライバー不要のプラグアンドプレイ対応と約85gの小型軽量設計による導入の手軽さ)\n[減点: -3] (公式対応OSがWindows 10止まりで、Windows 11環境ではアップデート等により顔認証が動作しなくなる報告がある点)\n[減点: -2] (物理プライバシーシャッター非搭載および固定フォーカス仕様による画質・セキュリティ面の割り切り)\n[減点: -2] (軽量かつ左出しケーブルの張力によりモニター上での設置安定性・角度固定にやや難がある点)\n[合計: 80]"
     },
     "technicalSpecs": {
+      "os": "Windows 10（※Windows 11はメーカー公式仕様表上は未記載だが動作実績あり）",
       "camera": {
-        "main": "200万画素 (フルHD 1920×1080@30fps)"
+        "main": "200万画素 1/6型CMOSセンサー (F2.0 / 対角80度 / 固定フォーカス / 最大1920×1080 30fps)"
       },
       "dimensions": {
-        "height": "39.0mm",
+        "height": "26.5mm",
         "width": "100.0mm",
-        "depth": "65.0mm",
-        "weight": "85g"
+        "depth": "64.0mm",
+        "weight": "85g (ケーブル含む)"
       },
       "weight": "85g",
-      "material": "ABS樹脂",
-      "origin": "中国 (ELECOM)",
       "connectivity": [
-        "USB Type-A (USB 2.0 / ケーブル長 1.5m)"
+        "USB 2.0 (Type-Aオス)",
+        "ケーブル長: 約1.5m"
       ],
       "other": [
-        "Windows Hello 顔認証対応 (パスワード不要で瞬時ログイン)",
-        "生体認証用IR (赤外線) カメラ + フルHDカラーカメラのデュアル構造",
-        "高音質デジタルマイク内蔵",
-        "視野角: 対角80°",
-        "プライバシーシャッター搭載"
+        "生体認証: Windows Hello 顔認証対応",
+        "内蔵マイク: デジタルシリコンMEMS方式 (無指向性・モノラル)",
+        "撮影距離: 30cm～無限遠",
+        "静止画記録画素数: 最大約800万画素 (ソフトウェア処理)",
+        "スタンド: ノートPC/デスクトップモニター/平面設置対応マルチスタンド (上下角度調整)",
+        "※物理プライバシーシャッター非搭載"
       ]
-    },
-    "investigatedPrice": "￥7,172"
+    }
   }
 }
