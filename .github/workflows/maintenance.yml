@@ -2,7 +2,7 @@ name: Daily Maintenance
 
 on:
   schedule:
-    # 1日3回（05:17 / 13:17 / 21:17 JST = 20:17 / 04:17 / 12:17 UTC）に9件ずつ実行
+    # 1日3回（05:17 / 13:17 / 21:17 JST = 20:17 / 04:17 / 12:17 UTC）に6件ずつ実行
     - cron: '17 4,12,20 * * *'
   workflow_dispatch:
 
@@ -41,7 +41,7 @@ jobs:
     - name: Find oldest product
       id: find-oldest
       run: |
-        OLD_ASIN=$(pnpm exec ts-node src/scripts/maintenance-find-oldest.ts --count 9)
+        OLD_ASIN=$(pnpm exec ts-node src/scripts/maintenance-find-oldest.ts --count 6)
         echo "Found oldest ASIN: $OLD_ASIN"
         echo "asin=$OLD_ASIN" >> $GITHUB_OUTPUT
 
@@ -60,7 +60,7 @@ jobs:
       id: prompts
       if: steps.search.outputs.products-found == 'true'
       env:
-        MAX_INVESTIGATION_PRODUCTS: '9'
+        MAX_INVESTIGATION_PRODUCTS: '6'
       run: pnpm run investigate -- --no-shuffle
 
     - name: Upload investigation prompts

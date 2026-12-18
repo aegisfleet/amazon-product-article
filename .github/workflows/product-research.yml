@@ -2,7 +2,7 @@ name: Product Research Pipeline
 
 on:
   schedule:
-    # 1日1回（09:17 JST = 00:17 UTC）に9件ずつ実行
+    # 1日1回（09:17 JST = 00:17 UTC）に6件ずつ実行
     - cron: '17 0 * * *'
   workflow_dispatch:
     inputs:
@@ -127,7 +127,7 @@ jobs:
       id: prompts
       if: steps.search.outputs.products-found == 'true'
       env:
-        MAX_INVESTIGATION_PRODUCTS: '9'
+        MAX_INVESTIGATION_PRODUCTS: '6'
       run: pnpm run investigate
 
     - name: Upload investigation prompts
