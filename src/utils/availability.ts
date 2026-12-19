@@ -29,7 +29,37 @@ export const OUT_OF_STOCK_PAGE_PATTERNS = [
 
 const PRIMARY_AVAILABILITY_BLOCK_REGEX =
   /<div\b[^>]*\bid=["'](?:availability|outOfStock|availabilityInsideBuyBox_feature_div)["'][^>]*>[\s\S]*?<\/div>/gi;
-const SCRIPT_OR_STYLE_REGEX = /<(script|style)\b[^>]*>[\s\S]*?<\/\1>/gi;
+
+/**
+ * 指定タグ（script / style 等）のブロックを線形走査で除外する
+ */
+function stripTagBlocks(html: string, tagName: string): string {
+  const lower = html.toLowerCase();
+  const openToken = `<${tagName}`;
+  const closeToken = `</${tagName}`;
+  let result = '';
+  let cursor = 0;
+
+  while (cursor < html.length) {
+    const start = lower.indexOf(openToken, cursor);
+    if (start === -1) {
+      result += html.slice(cursor);
+      break;
+    }
+    result += html.slice(cursor, start);
+    const closeStart = lower.indexOf(closeToken, start + openToken.length);
+    if (closeStart === -1) {
+      break;
+    }
+    const closeEnd = lower.indexOf('>', closeStart + closeToken.length);
+    if (closeEnd === -1) {
+      break;
+    }
+    cursor = closeEnd + 1;
+  }
+
+  return result;
+}
 
 /**
  * availability 文字列が在庫切れ・購入不可を示すかどうかを判定する
@@ -53,6 +83,6 @@ export function isAvailableInStock(availability?: string, inStock?: boolean): bo
  */
 export function isOutOfStockPageBody(body: string): boolean {
   const primaryBlocks = body.match(PRIMARY_AVAILABILITY_BLOCK_REGEX);
-  const targetText = primaryBlocks ? primaryBlocks.join('\n') : body.replace(SCRIPT_OR_STYLE_REGEX, '');
+  const targetText = primaryBlocks ? primaryBlocks.join('\n') : stripTagBlocks(stripTagBlocks(body, 'script'), 'style');
   return OUT_OF_STOCK_PAGE_PATTERNS.some((pattern) => targetText.includes(pattern));
 }
