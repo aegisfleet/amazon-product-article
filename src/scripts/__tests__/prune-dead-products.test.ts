@@ -211,6 +211,45 @@ describe('prune-dead-products 参照整合性チェック', () => {
       );
 
       expect(isLongOutOfStockEntry('B0LEGACY01', undefined, cutoff, articlesDir, investDir)).toBe(true);
+
+      // 「この商品は現在お取り扱いできません。」がFrontmatterやキャッシュにある場合も長期在庫切れ対象になる
+      fs.writeFileSync(
+        path.join(articlesDir, 'B0UNAVAIL1.md'),
+        '---\ntitle: "取扱不可テスト"\navailability: "この商品は現在お取り扱いできません。"\n---\n本文',
+      );
+      fs.writeFileSync(
+        path.join(investDir, 'B0UNAVAIL1.json'),
+        JSON.stringify({ analysis: { lastInvestigated: oldDateIso } }),
+      );
+      expect(isLongOutOfStockEntry('B0UNAVAIL1', undefined, cutoff, articlesDir, investDir)).toBe(true);
+
+      fs.writeFileSync(
+        path.join(investDir, 'B0UNAVAIL2.json'),
+        JSON.stringify({ analysis: { lastInvestigated: oldDateIso } }),
+      );
+      expect(
+        isLongOutOfStockEntry(
+          'B0UNAVAIL2',
+          {
+            status: 'valid',
+            timestamp: now,
+            data: {
+              asin: 'B0UNAVAIL2',
+              title: '取扱不可商品',
+              category: 'その他',
+              price: { amount: 1500, currency: 'JPY', formatted: '￥1,500' },
+              images: { primary: '', thumbnails: [] },
+              specifications: {},
+              features: [],
+              rating: { average: 0, count: 0 },
+              availability: 'この商品は現在お取り扱いできません。',
+            },
+          },
+          cutoff,
+          articlesDir,
+          investDir,
+        ),
+      ).toBe(true);
     });
 
     it('collectTargetAsins は scope=stale で permanent_invalid と長期在庫切れ候補の両方を抽出する', () => {

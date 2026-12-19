@@ -1,6 +1,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import type { ProductDetail } from '../types/Product';
+import { isOutOfStockAvailability } from '../utils/availability';
 import { Logger } from '../utils/Logger';
 
 export interface CacheEntry {
@@ -391,13 +392,7 @@ export class CreatorsAPICache {
    */
   public static isOutOfStockData(data: ProductDetail | null | undefined): boolean {
     if (!data?.price || data.price.amount === 0) return true;
-    const avail = data.availability || '';
-    return (
-      avail.includes('在庫切れ') ||
-      avail.includes('Currently unavailable') ||
-      avail.includes('Out of Stock') ||
-      avail.includes('一時的に在庫切れ')
-    );
+    return isOutOfStockAvailability(data.availability);
   }
 
   /**

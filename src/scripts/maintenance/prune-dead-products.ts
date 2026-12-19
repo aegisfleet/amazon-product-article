@@ -27,6 +27,7 @@ import fs from 'node:fs';
 import https from 'node:https';
 import path from 'node:path';
 import { type CacheEntry, CreatorsAPICache } from '../../api/CreatorsAPICache';
+import { isOutOfStockAvailability, isOutOfStockPageBody } from '../../utils/availability';
 import { enhanceCategories } from '../enhance-categories';
 
 export interface CheckResult {
@@ -164,15 +165,16 @@ function loadCache(): Record<string, any> {
   }
 }
 
+const FRONTMATTER_AVAILABILITY_REGEX = /^availability:\s*["']?([^"'\r\n]+)["']?/m;
+
 // 記事Frontmatterの在庫切れ判定ヘルパー
 function checkArticleOutOfStock(articlePath: string): boolean {
   if (!fs.existsSync(articlePath)) return false;
   try {
     const head = fs.readFileSync(articlePath, 'utf8').slice(0, 1500);
-    return (
-      /^in_stock:\s*false\b/m.test(head) ||
-      /^availability:\s*["']?(?:在庫切れ|Currently unavailable|Out of Stock|一時的に在庫切れ)/m.test(head)
-    );
+    if (/^in_stock:\s*false\b/m.test(head)) return true;
+    const availMatch = FRONTMATTER_AVAILABILITY_REGEX.exec(head);
+    return Boolean(availMatch?.[1] && isOutOfStockAvailability(availMatch[1].trim()));
   } catch {
     return false;
   }
@@ -334,11 +336,7 @@ function checkAmazonUrl(
             body.includes('ご指定のページが見つかりませんでした') ||
             body.includes('お探しのページが見つかりませんでした');
 
-          const isOutOfStockOnPage =
-            body.includes('現在在庫切れです') ||
-            body.includes('一時的に在庫切れ') ||
-            body.includes('Currently unavailable') ||
-            body.includes('Out of Stock');
+          const isOutOfStockOnPage = isOutOfStockPageBody(body);
 
           let isDead = false;
           let reason: '404' | 'stale_out_of_stock' | undefined;

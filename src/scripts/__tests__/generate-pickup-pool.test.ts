@@ -50,6 +50,9 @@ describe('generate-pickup-pool', () => {
       expect(isAvailableInStock('現在在庫切れです。')).toBe(false);
       expect(isAvailableInStock('在庫切れ')).toBe(false);
       expect(isAvailableInStock('一時的に在庫切れ')).toBe(false);
+      expect(isAvailableInStock('この商品は現在お取り扱いできません。')).toBe(false);
+      expect(isAvailableInStock('この本は現在お取り扱いできません。')).toBe(false);
+      expect(isAvailableInStock('再入荷見込みが立っていないため、現在ご注文を承っておりません。')).toBe(false);
       expect(isAvailableInStock('Currently unavailable')).toBe(false);
       expect(isAvailableInStock('Out of Stock')).toBe(false);
       expect(isAvailableInStock('在庫あり。', false)).toBe(false);

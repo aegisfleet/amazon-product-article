@@ -355,6 +355,24 @@ describe('CreatorsAPICache', () => {
     expect(
       CreatorsAPICache.isOutOfStockData({
         ...mockProduct,
+        availability: 'この商品は現在お取り扱いできません。',
+      }),
+    ).toBe(true);
+    expect(
+      CreatorsAPICache.isOutOfStockData({
+        ...mockProduct,
+        availability: 'この本は現在お取り扱いできません。',
+      }),
+    ).toBe(true);
+    expect(
+      CreatorsAPICache.isOutOfStockData({
+        ...mockProduct,
+        availability: '再入荷見込みが立っていないため、現在ご注文を承っておりません。',
+      }),
+    ).toBe(true);
+    expect(
+      CreatorsAPICache.isOutOfStockData({
+        ...mockProduct,
         availability: 'Currently unavailable.',
       }),
     ).toBe(true);
