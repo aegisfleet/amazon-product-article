@@ -276,6 +276,31 @@ describe('ArticleGenerator', () => {
       expect(result.sections).toHaveLength(6);
     });
 
+    it.each([
+      [
+        'Amazon直販',
+        { sellerName: 'Amazon.co.jp', isAmazonDirect: true, priceUpdatedAt: '2026-12-19T10:00:00+09:00' },
+        '| 販売元 | Amazon.co.jp（Amazon直販）（2026-12-19時点） |',
+      ],
+      [
+        'メーカー公式ストア等の名前あり非直販',
+        { sellerName: 'メーカー公式ストア', isAmazonDirect: false, priceUpdatedAt: '2026-12-19T10:00:00+09:00' },
+        '| 販売元 | メーカー公式ストア（2026-12-19時点） |',
+      ],
+      [
+        '販売元不明',
+        { priceUpdatedAt: '2026-12-19T10:00:00+09:00' },
+        '| 販売元 | 不明（2026-12-19時点の情報では未取得） |',
+      ],
+    ])('商品詳細表に販売元行を出す: %s', async (_label, sellerFields, expectedRow) => {
+      const result = await generator.generateArticle(
+        { ...mockProduct, ...sellerFields },
+        mockInvestigation,
+        mockReviewAnalysis,
+      );
+      expect(result.content).toContain(expectedRow);
+    });
+
     it('should fallback to 評価保留 when confidence is not calculable', async () => {
       const pendingReviewAnalysis = {
         ...mockReviewAnalysis,

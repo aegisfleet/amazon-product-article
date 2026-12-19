@@ -524,6 +524,9 @@ export class ArticleGenerator {
       infoRows.push(`| 在庫状況 | ${this.escapeHtml(productDetail.availability)} |`);
     }
 
+    // 販売元（価格と同一出品の merchantInfo。不明時は公式と誤認させないよう明示）
+    infoRows.push(`| 販売元 | ${this.formatSellerLabel(product)} |`);
+
     // EAN/ISBN/UPC
     if (productDetail.externalIds?.ean) {
       infoRows.push(`| EAN | ${productDetail.externalIds.ean} |`);
@@ -560,6 +563,21 @@ ${infoRows.join('\n')}
       wordCount: this.calculateWordCount(content),
       requiredElements: ['商品詳細表', '購入リンク'],
     };
+  }
+
+  /**
+   * 商品詳細表の販売元セル表示。ヒーロー表示と同じ規則:
+   * 直販判定のみある旧データは Amazon.co.jp と確定し、名前が無ければ不明と明示する。
+   */
+  private formatSellerLabel(product: Product): string {
+    const sellerName = product.sellerName || (product.isAmazonDirect ? 'Amazon.co.jp' : undefined);
+    const asOf = product.priceUpdatedAt?.slice(0, 10);
+    const asOfSuffix = asOf ? `（${asOf}時点）` : '';
+    if (!sellerName) {
+      return `不明${asOf ? `（${asOf}時点の情報では未取得）` : ''}`;
+    }
+    const directSuffix = product.isAmazonDirect ? '（Amazon直販）' : '';
+    return `${this.escapeHtml(sellerName.replaceAll('|', '｜'))}${directSuffix}${asOfSuffix}`;
   }
 
   /**
