@@ -70,15 +70,7 @@ function mapCatalogRecordToDealProduct(rec) {
   const price = priceRaw > 0 ? `￥${priceRaw.toLocaleString('ja-JP')}` : '';
   const asin = String(rec.asin || '').toUpperCase();
   const avail = rec.availability || '';
-  const inStock =
-    typeof isAvailableInStock === 'function'
-      ? isAvailableInStock(avail)
-      : !avail.includes('在庫切れ') &&
-        !avail.includes('取り扱いできません') &&
-        !avail.includes('ご注文を承っておりません') &&
-        !avail.includes('ご購入いただけません') &&
-        !avail.includes('Currently unavailable') &&
-        !avail.includes('Out of Stock');
+  const inStock = typeof isAvailableInStock === 'function' ? isAvailableInStock(avail) : true;
   return {
     title: rec.title || asin,
     url: `/catalog/?asin=${encodeURIComponent(asin)}`,

@@ -165,7 +165,7 @@ function loadCache(): Record<string, any> {
   }
 }
 
-const FRONTMATTER_AVAILABILITY_REGEX = /^availability:\s*["']?([^"'\r\n]+)["']?/m;
+const FRONTMATTER_AVAILABILITY_REGEX = /^availability:[ \t]*["']?([^"'\r\n]+)["']?/m;
 
 // 記事Frontmatterの在庫切れ判定ヘルパー
 function checkArticleOutOfStock(articlePath: string): boolean {
@@ -224,7 +224,14 @@ export function isLongOutOfStockEntry(
     return false;
   }
 
-  // 調査データの lastInvestigated またはキャッシュ timestamp が閾値日数以前か確認
+  // 有効な既存キャッシュに outOfStockSince が未設定の場合は、
+  // 旧版で在庫切れ対象外だった文言が最近購入不可になった商品を誤削除しないよう、
+  // 古い lastInvestigated ではなくキャッシュ観測時刻 (timestamp) を基準にする
+  if (entry?.status === 'valid' && typeof entry.timestamp === 'number') {
+    return entry.timestamp <= staleCutoffMs;
+  }
+
+  // キャッシュ未登録または invalid / permanent_invalid の場合は最終調査日またはキャッシュ時刻で判定
   const investigatedTime = getLastInvestigatedTime(path.join(investigationsDir, `${asin}.json`));
   if (investigatedTime !== undefined && investigatedTime <= staleCutoffMs) {
     return true;

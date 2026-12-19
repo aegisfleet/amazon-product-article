@@ -15,18 +15,21 @@ export const OUT_OF_STOCK_AVAILABILITY_PATTERNS = [
 ] as const;
 
 /**
- * Amazon 商品ページHTML本文全体に対する在庫切れ（購入不可）判定パターン。
- * 関連商品カルーセルやUI文言への誤爆を避けるため、商品本体のステータス文言に限定する。
+ * Amazon 商品ページHTMLに対する在庫切れ（購入不可）判定パターン。
+ * CIランナーの地域差で誤爆し得る地域制限文言は含めず、在庫切れ・取扱不可ステータスに限定する。
  */
 export const OUT_OF_STOCK_PAGE_PATTERNS = [
   '現在在庫切れです',
   '一時的に在庫切れ',
   '現在お取り扱いできません',
   '現在ご注文を承っておりません',
-  'お住まいの国ではご購入いただけません',
   'Currently unavailable',
   'Out of Stock',
 ] as const;
+
+const PRIMARY_AVAILABILITY_BLOCK_REGEX =
+  /<div\b[^>]*\bid=["'](?:availability|outOfStock|availabilityInsideBuyBox_feature_div)["'][^>]*>[\s\S]*?<\/div>/gi;
+const SCRIPT_OR_STYLE_REGEX = /<(script|style)\b[^>]*>[\s\S]*?<\/\1>/gi;
 
 /**
  * availability 文字列が在庫切れ・購入不可を示すかどうかを判定する
@@ -45,8 +48,11 @@ export function isAvailableInStock(availability?: string, inStock?: boolean): bo
 }
 
 /**
- * Amazon 商品ページのHTML本文から在庫切れ・購入不可状態かどうかを判定する
+ * Amazon 商品ページのHTML本文から主商品が在庫切れ・購入不可状態かどうかを判定する。
+ * 主商品の在庫表示ブロックが存在する場合はその領域のみを検査し、関連商品や script 内への誤爆を防ぐ。
  */
 export function isOutOfStockPageBody(body: string): boolean {
-  return OUT_OF_STOCK_PAGE_PATTERNS.some((pattern) => body.includes(pattern));
+  const primaryBlocks = body.match(PRIMARY_AVAILABILITY_BLOCK_REGEX);
+  const targetText = primaryBlocks ? primaryBlocks.join('\n') : body.replace(SCRIPT_OR_STYLE_REGEX, '');
+  return OUT_OF_STOCK_PAGE_PATTERNS.some((pattern) => targetText.includes(pattern));
 }

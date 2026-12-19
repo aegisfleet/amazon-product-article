@@ -223,6 +223,30 @@ describe('prune-dead-products 参照整合性チェック', () => {
       );
       expect(isLongOutOfStockEntry('B0UNAVAIL1', undefined, cutoff, articlesDir, investDir)).toBe(true);
 
+      // availability が空値のときに次行の文字列を誤読しないこと
+      fs.writeFileSync(
+        path.join(articlesDir, 'B0EMPTYAV1.md'),
+        '---\navailability:\ntitle: "在庫切れ対策ガイド"\n---\n本文',
+      );
+      fs.writeFileSync(
+        path.join(investDir, 'B0EMPTYAV1.json'),
+        JSON.stringify({ analysis: { lastInvestigated: oldDateIso } }),
+      );
+      expect(isLongOutOfStockEntry('B0EMPTYAV1', undefined, cutoff, articlesDir, investDir)).toBe(false);
+
+      // outOfStockSince 未設定の有効キャッシュが直近観測(timestamp=now)の場合、
+      // lastInvestigated が古くても即座に長期在庫切れ扱いしないこと
+      const unavailableProduct = {
+        asin: 'B0UNAVAIL2',
+        title: '取扱不可商品',
+        category: 'その他',
+        price: { amount: 1500, currency: 'JPY', formatted: '￥1,500' },
+        images: { primary: '', thumbnails: [] },
+        specifications: {},
+        features: [],
+        rating: { average: 0, count: 0 },
+        availability: 'この商品は現在お取り扱いできません。',
+      };
       fs.writeFileSync(
         path.join(investDir, 'B0UNAVAIL2.json'),
         JSON.stringify({ analysis: { lastInvestigated: oldDateIso } }),
@@ -233,17 +257,22 @@ describe('prune-dead-products 参照整合性チェック', () => {
           {
             status: 'valid',
             timestamp: now,
-            data: {
-              asin: 'B0UNAVAIL2',
-              title: '取扱不可商品',
-              category: 'その他',
-              price: { amount: 1500, currency: 'JPY', formatted: '￥1,500' },
-              images: { primary: '', thumbnails: [] },
-              specifications: {},
-              features: [],
-              rating: { average: 0, count: 0 },
-              availability: 'この商品は現在お取り扱いできません。',
-            },
+            data: unavailableProduct,
+          },
+          cutoff,
+          articlesDir,
+          investDir,
+        ),
+      ).toBe(false);
+
+      // 同じ有効キャッシュでも観測時刻(timestamp)自体が閾値以前なら長期在庫切れ対象になること
+      expect(
+        isLongOutOfStockEntry(
+          'B0UNAVAIL2',
+          {
+            status: 'valid',
+            timestamp: now - 100 * DAY_MS,
+            data: unavailableProduct,
           },
           cutoff,
           articlesDir,

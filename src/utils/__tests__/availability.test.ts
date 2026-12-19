@@ -48,15 +48,37 @@ describe('availability utilities', () => {
 
   describe('isOutOfStockPageBody', () => {
     it('detects out-of-stock and unavailable phrases on Amazon product pages', () => {
-      expect(isOutOfStockPageBody('<div>現在在庫切れです。</div>')).toBe(true);
-      expect(isOutOfStockPageBody('<div>一時的に在庫切れ</div>')).toBe(true);
-      expect(isOutOfStockPageBody('<div>この商品は現在お取り扱いできません。</div>')).toBe(true);
+      expect(isOutOfStockPageBody('<div id="availability"><span>現在在庫切れです。</span></div>')).toBe(true);
+      expect(isOutOfStockPageBody('<div id="availability"><span>一時的に在庫切れ</span></div>')).toBe(true);
+      expect(isOutOfStockPageBody('<div id="outOfStock"><span>この商品は現在お取り扱いできません。</span></div>')).toBe(
+        true,
+      );
       expect(isOutOfStockPageBody('<div>この本は現在お取り扱いできません。</div>')).toBe(true);
       expect(isOutOfStockPageBody('<div>再入荷見込みが立っていないため、現在ご注文を承っておりません。</div>')).toBe(
         true,
       );
       expect(isOutOfStockPageBody('<div>Currently unavailable.</div>')).toBe(true);
       expect(isOutOfStockPageBody('<div>Out of Stock</div>')).toBe(true);
+    });
+
+    it('ignores unavailable text outside primary availability blocks or inside script tags', () => {
+      const inStockWithRelatedOutOfStock = `
+        <div id="availability"><span>在庫あり。</span></div>
+        <div id="related-items"><span>この商品は現在お取り扱いできません。</span></div>
+        <script>var msg = "現在お取り扱いできません";</script>
+      `;
+      expect(isOutOfStockPageBody(inStockWithRelatedOutOfStock)).toBe(false);
+      expect(isOutOfStockPageBody('<script>var msg = "現在お取り扱いできません";</script><div>在庫あり。</div>')).toBe(
+        false,
+      );
+    });
+
+    it('does not treat region-restriction text as a deletion trigger on page body', () => {
+      expect(
+        isOutOfStockPageBody(
+          '<div id="availability">このタイトルのこのエディションは、お住まいの国ではご購入いただけません。</div>',
+        ),
+      ).toBe(false);
     });
 
     it('returns false for normal in-stock product page body', () => {
