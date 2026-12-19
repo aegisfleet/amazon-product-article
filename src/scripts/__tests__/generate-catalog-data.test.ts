@@ -75,6 +75,38 @@ describe('generateCatalogData', () => {
       });
     });
 
+    it('販売元名と直販判定・取得時点をレコードに含めること', () => {
+      const base = {
+        status: 'valid',
+        timestamp: 1795657280855,
+        data: { title: 't', price: { amount: 100 } },
+      };
+      const direct = convertCacheEntryToCatalogRecord(
+        'B006MB9700',
+        { ...base, data: { ...base.data, sellerName: 'Amazon.co.jp', isAmazonDirect: true } },
+        false,
+      );
+      expect(direct?.seller_name).toBe('Amazon.co.jp');
+      expect(direct?.is_amazon_direct).toBe(true);
+      expect(direct?.seller_as_of).toBe(new Date(1795657280855).toISOString());
+
+      const maker = convertCacheEntryToCatalogRecord(
+        'B006MB9700',
+        { ...base, data: { ...base.data, sellerName: 'メーカー日本法人', isAmazonDirect: false } },
+        false,
+      );
+      expect(maker?.seller_name).toBe('メーカー日本法人');
+      expect(maker?.is_amazon_direct).toBe(false);
+
+      const legacyFalse = convertCacheEntryToCatalogRecord(
+        'B006MB9700',
+        { ...base, data: { ...base.data, isAmazonDirect: false } },
+        false,
+      );
+      expect(legacyFalse?.seller_name).toBeUndefined();
+      expect(legacyFalse?.is_amazon_direct).toBe(false);
+    });
+
     it('status が valid でないエントリは null を返すこと', () => {
       expect(
         convertCacheEntryToCatalogRecord(

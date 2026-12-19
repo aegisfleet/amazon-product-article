@@ -25,6 +25,16 @@ export interface McpProductItem {
   // ギフト文脈が検出された商品にのみ付与する（キー自体が「ギフト候補」の印）。
   gift_recipients?: string[];
   gift_occasions?: string[];
+  // 販売元（価格と同一出品の merchantInfo、キャッシュ由来）。未取得時はキーなし＝不明。
+  seller_name?: string;
+  is_amazon_direct?: boolean;
+  seller_as_of?: string;
+}
+
+export interface SellerInfo {
+  seller_name?: string;
+  is_amazon_direct?: boolean;
+  seller_as_of?: string;
 }
 
 export interface GenerateMcpProductsOptions {
@@ -49,8 +59,11 @@ interface InvestigationJson {
 
 interface CacheShard {
   [asin: string]: {
+    timestamp?: unknown;
     data?: {
       brand?: unknown;
+      sellerName?: unknown;
+      isAmazonDirect?: unknown;
     };
   };
 }
@@ -173,12 +186,20 @@ export function extractGiftAttributes(investigation: InvestigationJson): GiftAtt
   };
 }
 
-export function buildMcpProductItem(asin: string, investigation: InvestigationJson, brand: string): McpProductItem {
+export function buildMcpProductItem(
+  asin: string,
+  investigation: InvestigationJson,
+  brand: string,
+  seller?: SellerInfo,
+): McpProductItem {
   const item: McpProductItem = {
     asin: asin.toUpperCase(),
     brand,
     score_rationale: extractScoreRationale(investigation),
   };
+  if (seller?.seller_name) item.seller_name = seller.seller_name;
+  if (typeof seller?.is_amazon_direct === 'boolean') item.is_amazon_direct = seller.is_amazon_direct;
+  if (seller?.seller_as_of) item.seller_as_of = seller.seller_as_of;
   const gift = extractGiftAttributes(investigation);
   if (gift) {
     item.gift_recipients = gift.gift_recipients;
@@ -201,10 +222,18 @@ export async function mapInChunks<T, R>(items: T[], chunkSize: number, fn: (item
 }
 
 export async function loadBrandMap(cacheDir: string): Promise<Map<string, string>> {
+  const { brands } = await loadCacheMaps(cacheDir);
+  return brands;
+}
+
+export async function loadCacheMaps(
+  cacheDir: string,
+): Promise<{ brands: Map<string, string>; sellers: Map<string, SellerInfo> }> {
   const brands = new Map<string, string>();
+  const sellers = new Map<string, SellerInfo>();
   if (!fs.existsSync(cacheDir)) {
     logger.warn(`PAAPI cache directory not found: ${cacheDir}`);
-    return brands;
+    return { brands, sellers };
   }
 
   const shardFiles = (await fs.promises.readdir(cacheDir)).filter((file) => file.endsWith('.json'));
@@ -216,12 +245,35 @@ export async function loadBrandMap(cacheDir: string): Promise<Map<string, string
         if (typeof brand === 'string' && brand.trim()) {
           brands.set(asin.toUpperCase(), brand.trim());
         }
+        const sellerName = typeof entry?.data?.sellerName === 'string' ? entry.data.sellerName.trim() : '';
+        const sellerAsOf =
+          typeof entry?.timestamp === 'number' && entry.timestamp > 0
+            ? new Date(entry.timestamp).toISOString()
+            : undefined;
+        if (sellerName) {
+          sellers.set(asin.toUpperCase(), {
+            seller_name: sellerName,
+            is_amazon_direct: sellerName === 'Amazon.co.jp',
+            ...(sellerAsOf ? { seller_as_of: sellerAsOf } : {}),
+          });
+        } else if (entry?.data?.isAmazonDirect === true) {
+          sellers.set(asin.toUpperCase(), {
+            seller_name: 'Amazon.co.jp',
+            is_amazon_direct: true,
+            ...(sellerAsOf ? { seller_as_of: sellerAsOf } : {}),
+          });
+        } else if (entry?.data?.isAmazonDirect === false) {
+          sellers.set(asin.toUpperCase(), {
+            is_amazon_direct: false,
+            ...(sellerAsOf ? { seller_as_of: sellerAsOf } : {}),
+          });
+        }
       }
     } catch {
       logger.warn(`Failed to parse PAAPI cache shard: ${file}`);
     }
   });
-  return brands;
+  return { brands, sellers };
 }
 
 export async function generateMcpProducts(options: GenerateMcpProductsOptions = {}): Promise<McpProductItem[]> {
@@ -234,7 +286,7 @@ export async function generateMcpProducts(options: GenerateMcpProductsOptions = 
     return [];
   }
 
-  const brands = await loadBrandMap(cacheDir);
+  const { brands, sellers } = await loadCacheMaps(cacheDir);
 
   const files = (await fs.promises.readdir(investigationsDir)).filter((file) => ASIN_FILENAME_REGEX.test(file));
 
@@ -245,7 +297,12 @@ export async function generateMcpProducts(options: GenerateMcpProductsOptions = 
       const investigation = JSON.parse(
         await fs.promises.readFile(path.join(investigationsDir, file), 'utf-8'),
       ) as InvestigationJson;
-      return buildMcpProductItem(asin, investigation, brands.get(asin.toUpperCase()) ?? '');
+      return buildMcpProductItem(
+        asin,
+        investigation,
+        brands.get(asin.toUpperCase()) ?? '',
+        sellers.get(asin.toUpperCase()),
+      );
     } catch {
       logger.warn(`Failed to parse investigation file: ${file}`);
       return null;

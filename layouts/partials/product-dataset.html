@@ -85,7 +85,9 @@
   "image" (cond (and .Params.images (gt (len .Params.images) 0)) (index .Params.images 0) "")
   "affiliateUrl" (.Params.affiliate_url | default "")
   "lastInvestigated" $lastInvestigated
-  "isAmazonDirect" (.Params.is_amazon_direct | default false)
+  "sellerName" (.Params.seller_name | default (cond (.Params.is_amazon_direct | default false) "Amazon.co.jp" ""))
+  "isAmazonDirect" (cond (isset .Params "is_amazon_direct") .Params.is_amazon_direct nil)
+  "sellerAsOf" (.Params.seller_as_of | default (.Params.price_updated_at | default ""))
   "isAmazonHaul" (.Params.is_amazon_haul | default false)
   "loyaltyPoints" (.Params.loyalty_points | default 0)
   "pointsRate" $pointsRate

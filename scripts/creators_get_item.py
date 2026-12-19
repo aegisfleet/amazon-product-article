@@ -102,6 +102,9 @@ if __name__ == '__main__':
 
             title = item_info.get('title', {}).get('displayValue', '')
             is_amazon_direct = merchant_name == 'Amazon.co.jp'
+            if merchant_name:
+                data["sellerName"] = merchant_name
+                data["isAmazonDirect"] = is_amazon_direct
 
             is_furusato_merchant = (
                 not is_amazon_direct and (
