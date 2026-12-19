@@ -28,7 +28,7 @@
 {{- if eq $explicitInStock false -}}
   {{- $inStock = false -}}
 {{- else if $availability -}}
-  {{- if or (in $availability "在庫切れ") (in $availability "Currently unavailable") (in $availability "Out of Stock") -}}
+  {{- if or (in $availability "在庫切れ") (in $availability "取り扱いできません") (in $availability "ご注文を承っておりません") (in $availability "ご購入いただけません") (in $availability "Currently unavailable") (in $availability "Out of Stock") -}}
     {{- $inStock = false -}}
   {{- end -}}
 {{- end -}}

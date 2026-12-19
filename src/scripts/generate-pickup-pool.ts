@@ -8,6 +8,7 @@
 import * as fs from 'node:fs';
 import * as path from 'node:path';
 import * as yaml from 'js-yaml';
+import { isAvailableInStock } from '../utils/availability';
 import { Logger } from '../utils/Logger';
 
 const logger = Logger.getInstance();
@@ -72,12 +73,7 @@ interface ArticleFrontMatter {
   in_stock?: boolean;
 }
 
-export function isAvailableInStock(availability?: string, inStock?: boolean): boolean {
-  if (inStock === false) return false;
-  if (!availability) return true;
-  const outOfStockPatterns = ['在庫切れ', '現在在庫切れ', '一時的に在庫切れ', 'Out of Stock', 'Currently unavailable'];
-  return !outOfStockPatterns.some((pattern) => availability.includes(pattern));
-}
+export { isAvailableInStock };
 
 export function parseFrontMatter(content: string): ArticleFrontMatter | null {
   const match = FRONT_MATTER_REGEX.exec(content);

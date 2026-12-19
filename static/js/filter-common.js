@@ -127,8 +127,9 @@ function isAvailableInStock(availability, inStock) {
   if (!availability) return true;
   const outOfStockPatterns = [
     '在庫切れ',
-    '現在在庫切れ',
-    '一時的に在庫切れ',
+    '取り扱いできません',
+    'ご注文を承っておりません',
+    'ご購入いただけません',
     'Out of Stock',
     'Currently unavailable',
   ];

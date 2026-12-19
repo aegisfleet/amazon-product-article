@@ -70,7 +70,7 @@ function mapCatalogRecordToDealProduct(rec) {
   const price = priceRaw > 0 ? `￥${priceRaw.toLocaleString('ja-JP')}` : '';
   const asin = String(rec.asin || '').toUpperCase();
   const avail = rec.availability || '';
-  const inStock = !avail.includes('在庫切れ') && !avail.includes('取り扱いできません');
+  const inStock = typeof isAvailableInStock === 'function' ? isAvailableInStock(avail) : true;
   return {
     title: rec.title || asin,
     url: `/catalog/?asin=${encodeURIComponent(asin)}`,
