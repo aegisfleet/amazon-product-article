@@ -42,6 +42,12 @@ export interface CatalogProductRecord {
   deal_access_type?: string;
   /** Creators API が返した割引率（%）。取得時点の情報。 */
   savings_percentage?: number;
+  /** 販売元名（価格と同一出品の merchantInfo）。未取得時はキーなし＝不明。 */
+  seller_name?: string;
+  /** Amazon.co.jp 直販か。販売元不明時はキーなし。メーカー公式ストアは false。 */
+  is_amazon_direct?: boolean;
+  /** 販売元情報の取得時点（キャッシュ取得日時 ISO）。 */
+  seller_as_of?: string;
 }
 
 export interface PaapiCacheEntry {
@@ -67,6 +73,8 @@ export interface PaapiCacheEntry {
     dealBadge?: unknown;
     dealAccessType?: unknown;
     savingsPercentage?: unknown;
+    sellerName?: unknown;
+    isAmazonDirect?: unknown;
   };
 }
 
@@ -90,6 +98,9 @@ export interface CatalogIndexRecord {
   deal_badge?: string;
   deal_access_type?: string;
   savings_percentage?: number;
+  seller_name?: string;
+  is_amazon_direct?: boolean;
+  seller_as_of?: string;
 }
 
 export function toCatalogIndexRecord(record: CatalogProductRecord): CatalogIndexRecord {
@@ -118,6 +129,15 @@ export function toCatalogIndexRecord(record: CatalogProductRecord): CatalogIndex
   }
   if (typeof record.savings_percentage === 'number') {
     indexRecord.savings_percentage = record.savings_percentage;
+  }
+  if (record.seller_name) {
+    indexRecord.seller_name = record.seller_name;
+  }
+  if (typeof record.is_amazon_direct === 'boolean') {
+    indexRecord.is_amazon_direct = record.is_amazon_direct;
+  }
+  if (record.seller_as_of) {
+    indexRecord.seller_as_of = record.seller_as_of;
   }
   return indexRecord;
 }
@@ -218,6 +238,24 @@ export function convertCacheEntryToCatalogRecord(
     data.savingsPercentage > 0
   ) {
     record.savings_percentage = data.savingsPercentage;
+  }
+
+  // 販売元: 旧キャッシュには sellerName が無いが isAmazonDirect だけある。
+  // 直販 true なら販売元名は Amazon.co.jp と確定できる。false は名前不明のまま
+  // is_amazon_direct: false だけを出す（公式と誤認させない）。
+  const sellerName = toTrimmedString(data.sellerName);
+  const sellerAsOf = toIsoStringOrNull(entry.timestamp) ?? priceAsOf;
+  if (sellerName) {
+    record.seller_name = sellerName;
+    record.is_amazon_direct = sellerName === 'Amazon.co.jp';
+    record.seller_as_of = sellerAsOf;
+  } else if (data.isAmazonDirect === true) {
+    record.seller_name = 'Amazon.co.jp';
+    record.is_amazon_direct = true;
+    record.seller_as_of = sellerAsOf;
+  } else if (data.isAmazonDirect === false) {
+    record.is_amazon_direct = false;
+    record.seller_as_of = sellerAsOf;
   }
 
   return record;

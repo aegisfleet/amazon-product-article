@@ -211,6 +211,7 @@ export class ArticleGenerator {
       featured: this.shouldBeFeatured(product, investigation),
       mobileOptimized: true,
       seoKeywords,
+      seller_name: product.sellerName,
       is_amazon_direct: product.isAmazonDirect,
       is_amazon_haul: product.isAmazonHaul,
       is_furusato: product.isFurusato,
@@ -244,6 +245,8 @@ export class ArticleGenerator {
     }
     if (product.priceUpdatedAt) {
       metadata.priceUpdatedAt = product.priceUpdatedAt;
+      // 販売元は価格と同じキャッシュ取得で得た情報なので、取得時点も同じ
+      if (product.sellerName) metadata.seller_as_of = product.priceUpdatedAt;
     }
     if (images.length > 0) {
       metadata.images = images;
@@ -1484,6 +1487,8 @@ ${recommendationMessage}
 
   private addMetricsMetadata(lines: string[], metadata: ArticleMetadata): void {
     if (metadata.score) lines.push(`score: ${metadata.score}`);
+    if (metadata.seller_name) lines.push(`seller_name: "${this.escapeForFrontMatter(metadata.seller_name)}"`);
+    if (metadata.seller_as_of) lines.push(`seller_as_of: "${this.escapeForFrontMatter(metadata.seller_as_of)}"`);
     if (metadata.is_amazon_direct !== undefined) lines.push(`is_amazon_direct: ${metadata.is_amazon_direct}`);
     if (metadata.is_amazon_haul !== undefined) lines.push(`is_amazon_haul: ${metadata.is_amazon_haul}`);
     if (metadata.is_furusato !== undefined) lines.push(`is_furusato: ${metadata.is_furusato}`);

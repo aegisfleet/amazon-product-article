@@ -230,6 +230,15 @@
                 <span class="material-symbols-outlined icon-freshness" aria-hidden="true">schedule</span>
                 <span>{{- with .Params.price_updated_at -}}{{ time . | dateFormat "2006年01月02日 15:04" }}時点のAmazon価格・セール情報（リアルタイムの在庫・クーポンはAmazonでご確認ください）{{- else -}}{{- with .Params.last_investigated -}}{{ time . | dateFormat "2006年01月02日" }}{{- else -}}{{ .Lastmod.Format "2006年01月02日" }}{{- end -}}時点の参考価格（最新のセール・在庫・クーポンはAmazonでご確認ください）{{- end -}}</span>
             </div>
+            <div class="hero-seller-note">
+                {{- $sellerName := .Params.seller_name | default (cond (.Params.is_amazon_direct | default false) "Amazon.co.jp" "") -}}
+                {{- $sellerAsOf := .Params.seller_as_of | default .Params.price_updated_at -}}
+                {{- if $sellerName -}}
+                <span>販売元：{{ $sellerName }}{{ if .Params.is_amazon_direct }}（Amazon直販）{{ end }}{{ with $sellerAsOf }}（{{ time . | dateFormat "2006-01-02" }}時点）{{ end }}</span>
+                {{- else -}}
+                <span>販売元：不明{{ with $sellerAsOf }}（{{ time . | dateFormat "2006-01-02" }}時点の情報では未取得）{{ end }}</span>
+                {{- end -}}
+            </div>
         </div>
     </div>
 

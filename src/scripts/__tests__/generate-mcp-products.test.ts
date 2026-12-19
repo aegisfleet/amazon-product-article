@@ -55,6 +55,17 @@ describe('generateMcpProducts', () => {
         score_rationale: '根拠テキスト',
       });
     });
+
+    it('販売元情報を含めること', () => {
+      const item = buildMcpProductItem('b07dy4xynd', { analysis: {} }, 'BRAND', {
+        seller_name: 'Amazon.co.jp',
+        is_amazon_direct: true,
+        seller_as_of: '2026-12-19T00:00:00.000Z',
+      });
+      expect(item.seller_name).toBe('Amazon.co.jp');
+      expect(item.is_amazon_direct).toBe(true);
+      expect(item.seller_as_of).toBe('2026-12-19T00:00:00.000Z');
+    });
   });
 
   describe('extractGiftAttributes', () => {
