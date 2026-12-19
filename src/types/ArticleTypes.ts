@@ -43,6 +43,8 @@ export interface ArticleMetadata {
   priceUpdatedAt?: string | undefined; // キャッシュ取得日時（価格・セール情報の最終更新日時）
   images?: string[] | undefined; // Product image URLs for Hugo front matter
   affiliate_url?: string | undefined; // Affiliate link for the hero button
+  seller_name?: string | undefined; // 販売元名（価格と同一出品の merchantInfo）
+  seller_as_of?: string | undefined; // 販売元情報の取得時点（キャッシュ取得日時）
   is_amazon_direct?: boolean | undefined;
   is_amazon_haul?: boolean | undefined;
   is_furusato?: boolean | undefined;

@@ -34,7 +34,8 @@ export interface Product {
     count: number;
   };
 
-  isAmazonDirect?: boolean | undefined;
+  sellerName?: string | undefined; // 販売元名（offersV2.listings[0].merchantInfo.name、価格と同一出品）
+  isAmazonDirect?: boolean | undefined; // sellerName === 'Amazon.co.jp' のときのみ true、不明時は undefined
   isAmazonHaul?: boolean | undefined;
   isFurusato?: boolean | undefined;
   municipality?: string | undefined;

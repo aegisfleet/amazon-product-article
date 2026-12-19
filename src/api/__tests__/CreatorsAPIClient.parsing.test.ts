@@ -388,6 +388,19 @@ describe('CreatorsAPIClient Parsing Tests', () => {
       };
       const product = (client as any).parseProduct(mockItem as CreatorsAPIItem);
       expect(product.availability).toBeUndefined();
+      expect(product.sellerName).toBe('Amazon.co.jp');
+      expect(product.isAmazonDirect).toBe(true);
+    });
+
+    it('should keep seller unknown when merchantInfo is missing', () => {
+      const mockItem: any = {
+        asin: 'B0NOSELLER1',
+        itemInfo: { title: { displayValue: 'No Seller Product' } },
+        offersV2: { listings: [{ price: { money: { amount: 100, currency: 'JPY' } } }] },
+      };
+      const product = (client as any).parseProduct(mockItem as CreatorsAPIItem);
+      expect(product.sellerName).toBeUndefined();
+      expect(product.isAmazonDirect).toBeUndefined();
     });
   });
 });
