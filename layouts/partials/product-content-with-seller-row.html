@@ -1,0 +1,24 @@
+{{- /* 商品詳細表への販売元行の注入。
+     既存記事の表は生成時に焼き込まれ販売元行が無いため、frontmatter の
+     seller_name / is_amazon_direct / seller_as_of から描画時に1行差し込む。
+     生成側 (ArticleGenerator) が行を持つ新規記事では二重化しないよう素通しする。
+     差し込み位置は在庫状況行の直後、無ければ現在価格行の直後。 */ -}}
+{{- $content := .Content -}}
+{{- if not (in $content ">販売元</td>") -}}
+{{- $sellerName := .Params.seller_name | default (cond (.Params.is_amazon_direct | default false) "Amazon.co.jp" "") -}}
+{{- $sellerAsOf := .Params.seller_as_of | default .Params.price_updated_at -}}
+{{- $sellerValue := "" -}}
+{{- if $sellerName -}}
+{{- $sellerValue = printf "%s%s%s" $sellerName (cond (.Params.is_amazon_direct | default false) "（Amazon直販）" "") (cond (ne $sellerAsOf nil) (printf "（%s時点）" (time $sellerAsOf | dateFormat "2006-01-02")) "") -}}
+{{- else -}}
+{{- $sellerValue = printf "不明%s" (cond (ne $sellerAsOf nil) (printf "（%s時点の情報では未取得）" (time $sellerAsOf | dateFormat "2006-01-02")) "") -}}
+{{- end -}}
+{{- /* replaceRE の置換文字列では $ がグループ参照になるため $$ に逃がす */ -}}
+{{- $row := replace (printf "<tr><td style=\"text-align: left\">販売元</td><td style=\"text-align: left\">%s</td></tr>" ($sellerValue | htmlEscape)) "$" "$$" -}}
+{{- if in $content ">在庫状況</td>" -}}
+{{- $content = replaceRE `(?s)(<tr>\s*<td[^>]*>在庫状況</td>.*?</tr>)` (printf "${1}%s" $row) $content -}}
+{{- else if in $content ">現在価格</td>" -}}
+{{- $content = replaceRE `(?s)(<tr>\s*<td[^>]*>現在価格</td>.*?</tr>)` (printf "${1}%s" $row) $content -}}
+{{- end -}}
+{{- end -}}
+{{- $content | safeHTML -}}
