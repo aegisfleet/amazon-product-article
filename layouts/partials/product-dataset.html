@@ -88,6 +88,7 @@
   "sellerName" (.Params.seller_name | default (cond (.Params.is_amazon_direct | default false) "Amazon.co.jp" ""))
   "isAmazonDirect" (cond (isset .Params "is_amazon_direct") .Params.is_amazon_direct nil)
   "sellerAsOf" (.Params.seller_as_of | default (.Params.price_updated_at | default ""))
+  "hasListing" (cond (isset .Params "has_listing") .Params.has_listing nil)
   "isAmazonHaul" (.Params.is_amazon_haul | default false)
   "loyaltyPoints" (.Params.loyalty_points | default 0)
   "pointsRate" $pointsRate
