@@ -1,169 +1,262 @@
 {
   "analysis": {
-    "productName": "CIO NovaPort TRIOⅡ 65W",
-    "parentAsin": "B0D8SD6PZY",
-    "productDescription": "67W出力対応の超小型3ポート急速充電器。独自のNovaIntelligence技術で接続端末に合わせて電力を自動調整します。",
+    "productName": "CIO NovaPort TRIOⅡ 65W 2C1A PD急速充電器 (ブラック)",
+    "parentAsin": "B0HNC5L2HF",
+    "productDescription": "CIO製の3ポート（USB-C×2・USB-A×1）搭載・単ポート最大67W出力対応の超小型GaN急速充電器（型番：CIO-G67W2C1A-N2）。従来モデルから体積比で約11%小型化した約54×40×30mm・約109gのボディに、自動電力配分機能「NovaIntelligence」や温度管理機能「NovaSafety 2.0」を備える。",
     "productUsage": [
-      "ノートパソコン、スマートフォン、タブレットへの充電",
-      "旅行や出張での持ち運び充電器として"
+      "ノートPC（MacBookやWindows PC等）の単ポート急速充電",
+      "スマートフォン（iPhone・Android・Galaxy等）およびタブレット（iPad等）の急速充電",
+      "外出・出張・旅行時の複数デバイス（最大3台）同時充電",
+      "USB-A端子を要するワイヤレスイヤホン・スマートウォッチ等の充電"
     ],
     "positivePoints": [
-      "GaNチップ搭載により世界最小級のコンパクトなサイズを実現（約5.4×4.0×3.0cm、約109g）",
-      "単ポート最大67W、複数ポート使用時でも合計最大65Wの出力が可能",
-      "接続機器に合わせて電力を自動最適化するNovaIntelligence機能",
-      "発熱を抑制し安全性を高めたNovaSafety2.0と瞬断抑制技術の搭載",
-      "折りたたみ式プラグで携帯性に優れ、傷がつきにくいシボ加工の表面仕上げ"
+      "単ポート最大67W出力（USB-C1/C2）と5AのPPS出力に対応し、ノートPCやGalaxy S24 Ultraの超急速充電2.0（最大45W）までカバーする出力性能",
+      "従来モデル比で体積約11%減となる約54×40×30mm・約109gの超小型・軽量設計（同クラスのAnker Prime 67W 約144gやAnker PowerPort III 65W Pod 約130gより軽量）",
+      "折りたたみ式プラグ採用に加え、一眼レフカメラのボディのような防傷シボ加工を外装に採用",
+      "GaNチップを2基搭載した独自技術「NovaEngine」および常時温度監視・自動電力調整を行う「NovaSafety 2.0」を搭載",
+      "接続機器に応じてUSB-C間の電力を自動最適配分する「NovaIntelligence」を搭載",
+      "日本メーカー（株式会社CIO）による動作検品・保証サポート体制が明記されている"
     ],
     "negativePoints": [
-      "3台同時充電時は、USB-C2とUSB-Aの合計出力が最大15Wに制限される",
-      "瞬断抑制機能はUSB-Aポート使用時には機能しない"
+      "実売価格￥6,589は、同クラスのUGREEN Nexode 65W（￥2,979）やエレコム EC-AC10367BK（￥3,490）、Anker Nano 70W（￥5,290）と比較して高価格帯",
+      "USB-C2とUSB-Aの2ポート同時使用時は合計最大15W（5V/3A）に制限され、両ポートで急速充電できない仕様",
+      "3ポート同時使用時の合計最大出力は60W（C1最大45W＋C2/A合計15W）となり、単ポート利用時の最大67Wより低下する",
+      "USB-Aポートは最大18W出力で、競合のAnker Nano 70W（USB-A最大33W）やUGREEN Nexode 65W（USB-A最大22.5W）より低い",
+      "充電ケーブルは別売りのため、最大出力を引き出すにはPD対応ケーブル（67W/5A対応等）の別途用意が必要",
+      "Amazon商品タイトルは「65W」表記である一方、単ポート最大出力仕様は「67W」と表記差があり紛らわしい（2C同時充電時は最大65W）"
     ],
     "useCases": [
-      "カフェや出張先でノートPCとスマホを同時に充電する",
-      "荷物を減らしたい旅行時に家族のデバイスをまとめて充電する"
+      "カフェや出張先でノートPCとスマートフォン、USB-A機器を1台の充電器でまとめて充電する場面",
+      "ガジェットポーチの容量・重量を抑えたい通勤・旅行・ノマドワーク",
+      "コンセントの間隔が狭い壁面や電源タップで他プラグと干渉せずに充電する場面"
     ],
     "userStories": [
       {
-        "userType": "ノマドワーカー",
-        "scenario": "外出先のカフェで仕事をする",
-        "experience": "MacBook AirとiPhoneを同時に充電していますが、充電器自体が非常にコンパクトでコンセント周りで他の機器と干渉しません。以前は複数ポートを使うと電力の振り分けに気を使っていましたが、NovaIntelligenceのおかげで適当に挿しても最適な速度で充電され、ストレスがなくなりました。シボ加工も高級感があり、ポーチの中で擦れても傷が気になりません。",
-        "supportingSourceIds": ["src-amazon"],
+        "userType": "出張・外出が多いノートPCユーザー",
+        "scenario": "MacBookとスマートフォン、ワイヤレスイヤホンをまとめて持ち運ぶ移動シーン",
+        "experience": "従来モデルからさらに小さくなった約54×40×30mm・約109gのコンパクトさに加え、傷がつきにくいシボ加工が施されているため、ガジェットポーチに無造作に入れても安心感がある点を選定理由として評価されている。14インチMacBook Proクラスの充電も単ポート最大67Wで賄え、USB-A機器も同時に繋げる汎用性が外出時の荷物削減に直結している。",
+        "supportingSourceIds": ["src-2", "src-3", "src-4"],
         "sentiment": "positive"
+      },
+      {
+        "userType": "複数デバイスを同時充電するガジェットユーザー",
+        "scenario": "USB-C×2とUSB-A×1を併用して急速充電するシーン",
+        "experience": "自動電力振り分け機能「NovaIntelligence」によりポートごとの出力配分を強く意識せずに使える点が評価される一方、この機能はUSB-C同士の接続時が中心でUSB-Aは適用外となる点には注意が必要と指摘されている。USB-C2＋USB-Aの組み合わせでは合計最大15Wに制限されるため、ノートPCなど高出力機器を併用する際はUSB-C1ポートを使う運用で快適さを維持している。",
+        "supportingSourceIds": ["src-1", "src-2", "src-4"],
+        "sentiment": "mixed"
       }
     ],
-    "userImpression": "コンパクトさと高出力の両立が高く評価されています。特に、ポートを気にせず自動で電力配分してくれるNovaIntelligenceの利便性が、複数デバイスを持ち歩くユーザーにとって大きな魅力となっています。3ポート同時利用時の出力制限やUSB-Aポートの瞬断については仕様上の制約があるものの、全体的な取り回しの良さとデザイン性で高い満足度を得ています。",
+    "userImpression": "同出力帯（65W～67W・3ポート）の中でも頭一つ抜けた小型・軽量ボディと、傷に強いシボ加工・日本メーカーの安心感が強く支持されている。一方で、価格が6,000円台半ばと競合（UGREENやエレコムの3,000円前後、Ankerの5,000円台モデル）より高価な点や、USB-C2＋USB-A同時使用時の15W制限については購入前の理解が求められている。価格の安さやUSB-Aの最大出力を最優先するユーザーには競合が向くが、『ポーチに収まる最小・最軽量の67W 2C1A充電器』を求めるユーザーにとっては非常に満足度の高い定番モデルと評価できる。",
     "sources": [
       {
-        "id": "src-amazon",
-        "name": "Amazon 公式商品ページ",
-        "url": "https://www.amazon.co.jp/dp/B0D53VJJ7F",
+        "id": "src-1",
+        "name": "CIO NovaPort TRIOⅡ 67W 2C1A 公式製品ページ",
+        "url": "https://connectinternationalone.co.jp/cioproduct/adapter/novaport/cio-g67w2c1a-n2/",
         "tier": "high",
         "evidenceType": "primary",
-        "publishedAt": "2026-10-13",
-        "author": "CIO",
+        "publishedAt": "2024-07-01",
+        "author": "株式会社CIO",
         "conflictOfInterest": "disclosed",
-        "notes": "製品の特徴、仕様、寸法、機能詳細を確認"
+        "notes": "型番CIO-G67W2C1A-N2の公式仕様を確認。サイズ約54×40×30mm、重量約109g、単ポートUSB-C最大67W（PPS 3.3-11V=5A）、USB-A最大18W、複数ポート出力配分、NovaIntelligence、NovaEngine、NovaSafety 2.0、シボ加工について確認。"
+      },
+      {
+        "id": "src-2",
+        "name": "CIO NovaPort TRIOⅡ 67W 2C1A 公式取扱説明書 (PDF)",
+        "url": "https://connectinternationalone.co.jp/wp/wp-content/uploads/2024/06/240411_NovaPortTRIO2_G67W2C1A_UM_ol.pdf",
+        "tier": "high",
+        "evidenceType": "primary",
+        "publishedAt": "2024-06-01",
+        "author": "株式会社CIO",
+        "conflictOfInterest": "disclosed",
+        "notes": "メーカー公式取扱説明書PDFの公開と型番CIO-G67W2C1A-N2の一致を確認。各ポートの組み合わせ時の出力制御（USB-C1+C2=最大65W、C1+A=最大63W、C2+A=合計15W、3ポート=合計最大60W）の裏付け。"
+      },
+      {
+        "id": "src-3",
+        "name": "PC Watch: CIO、従来モデルから約11%小型化した3ポート67W USB充電器",
+        "url": "https://pc.watch.impress.co.jp/docs/news/1604508.html",
+        "tier": "high",
+        "evidenceType": "secondary",
+        "publishedAt": "2024-07-01",
+        "author": "PC Watch (宇都宮 充)",
+        "conflictOfInterest": "none",
+        "notes": "従来モデル比で体積約11%小型化、本体サイズ約54×40×30mm、重量約109g、実売価格6,589円（2C1Aモデル）および6,688円（3Cモデル）であることを独立ソースで確認。"
+      },
+      {
+        "id": "src-4",
+        "name": "マクリン: NovaPort TRIOⅡ（3C / 2C1A）をレビュー！",
+        "url": "https://makuring.jp/novaport-trio2/",
+        "tier": "medium",
+        "evidenceType": "secondary",
+        "publishedAt": "2024-07-01",
+        "author": "マクリン",
+        "conflictOfInterest": "disclosed",
+        "notes": "CIOからの製品提供レビュー（利益相反明記）。実機サイズ・重量（約109g）、シボ加工の質感、14インチMacBook Pro充電対応、およびUSB-A使用時の出力制限（NovaIntelligence適用外・C2+A=合計15W）に関する注意点を抽出。"
+      },
+      {
+        "id": "src-5",
+        "name": "価格.com: CIO NovaPort TRIO II CIO-G67W2C1A-N2-BK [ブラック]",
+        "url": "https://kakaku.com/item/K0001636532/",
+        "tier": "high",
+        "evidenceType": "secondary",
+        "publishedAt": "2024-07-01",
+        "author": "価格.com",
+        "conflictOfInterest": "none",
+        "notes": "型番CIO-G67W2C1A-N2-BKの価格比較ページ掲載および市場での製品位置づけを確認。"
       }
     ],
     "claims": [
       {
-        "claim": "接続された端末に合わせて電力を自動で調整する",
+        "claim": "従来モデルから体積比で約11%小型化した、同クラス世界最小級のサイズを実現",
         "category": "comparativeAdvantage",
         "confidence": "high",
-        "supportingSourceIds": ["src-amazon"],
+        "supportingSourceIds": ["src-1", "src-3", "src-4"],
         "crossChecked": true,
-        "notes": "メーカー公式のNovaIntelligence機能として明記。"
+        "notes": "CIO公式仕様およびPC Watch報道・マクリンの実機レビューで約54×40×30mm・約109gを確認。Anker Prime 67W（約144g）やAnker PowerPort III 65W Pod（約130g）、UGREEN Nexode 65W 2C1A（約115～130g）より軽量で体積面でも極めてコンパクト。"
       },
       {
-        "claim": "世界最小級のコンパクトさ",
-        "category": "comparativeAdvantage",
+        "claim": "NovaIntelligenceにより接続機器に合わせて電力を自動で最適配分できる",
+        "category": "quality",
         "confidence": "high",
-        "supportingSourceIds": ["src-amazon"],
+        "supportingSourceIds": ["src-1", "src-2", "src-4"],
         "crossChecked": true,
-        "notes": "サイズ(5.4×4×3cm)と出力(65W級/3ポート)から同等品の中で極めて小さい部類に入る"
+        "notes": "公式取扱説明書および外部レビューで動作を確認。ただし最適配分の対象はUSB-Cポート同士であり、USB-C2とUSB-Aの同時使用時は合計15Wに固定される制約がある。"
+      },
+      {
+        "claim": "NovaEngine（デュアルGaNチップ）とNovaSafety 2.0により発熱抑制と安全性を向上",
+        "category": "safety",
+        "confidence": "medium",
+        "supportingSourceIds": ["src-1", "src-2"],
+        "crossChecked": true,
+        "notes": "メーカー公式情報および取扱説明書に記載された保護仕様。常時温度監視と高負荷時の電力制御が実装されているが、第三者機関による長期耐久試験データまでは未確認。"
       }
     ],
-    "lastInvestigated": "2026-10-13",
-    "investigatedPrice": "￥3,980",
+    "lastInvestigated": "2026-12-21",
+    "investigatedPrice": "￥6,589",
     "competitiveAnalysis": [
       {
-        "name": "UGREEN Nexode 65W Type-C 2C1A (B091BGMKYS)",
-        "asin": "B091BGMKYS",
-        "priceComparison": "UGREENは約3,000円で安価。価格重視ならUGREENだが、CIOは独自機能の電力自動振り分けとコンパクトさで勝る。",
+        "name": "Anker Prime Wall Charger (67W, 3 ports, GaN) ブラック",
+        "asin": "B0C5CBV6L3",
+        "priceComparison": "対象商品より高価。Anker上位ラインとしてのブランド信頼性やUSB-A最大22.5W・3ポート合計最大64.5Wの出力余裕がある一方、重量差（約35g重い）を踏まえると携帯性重視なら対象商品に価格・軽さ双方の優位性がある。",
         "featureComparison": [
-          "共通点：65W出力、3ポート(2C1A)搭載、折りたたみプラグ",
-          "相違点：CIOは電力の自動振り分け機能(NovaIntelligence)と瞬断抑制機能を搭載し、表面にシボ加工がある。UGREENは一般的なポートごとの出力制限がある。"
+          "共通点：USB-C×2・USB-A×1の3ポート構成、単ポート最大67W出力、5A PPS対応、折りたたみ式プラグ搭載。",
+          "相違点：対象商品は約54×40×30mm・約109gと軽量かつシボ加工で傷に強い。Anker Primeは約50×40×39mm・約144gで厚みがあり重いが、USB-A最大22.5W・3ポート合計最大64.5Wと同時出力の余裕が大きい。"
         ],
         "differentiators": [
-          "CIO NovaPort TRIOⅡ 65Wの利点：ポートを気にせず機器を繋いでも自動で最適な出力に調整してほしい人、少しでもコンパクトなサイズを重視する人に最適。",
-          "UGREEN Nexode 65W Type-C 2C1A (B091BGMKYS)の利点：自動振り分け機能にこだわらず、65W 3ポート充電器をより安価に手に入れたい人に適している。"
+          "CIO NovaPort TRIOⅡ 65W 2C1Aの利点：価格を抑えつつ約35g軽いコンパクトさと傷に強い外装を両立しており、毎日の持ち運び負担を最小化したいなら迷わずこちら。",
+          "Anker Prime Wall Charger (67W, 3 ports, GaN)の利点：3ポート同時充電時の合計出力（64.5W）やUSB-Aの最大出力（22.5W）、Anker最上位シリーズの信頼性を優先するならこちら。"
         ]
       },
       {
-        "name": "Anker Nano Charger (70W, 3 Ports) (B0F99FCSX7)",
+        "name": "Anker Nano Charger (70W, 3 Ports) ブラック",
         "asin": "B0F99FCSX7",
-        "priceComparison": "価格は同等(約4,000円)。Ankerは最大出力がわずかに高く(70W)、CIOはポートごとの電力自動調整機能が強み。",
+        "priceComparison": "対象商品より安価でコストパフォーマンスに優れる。実売価格・最大出力（70W）・USB-A出力（33W）でAnkerが優位であり、対象商品を選ぶには約11gの軽さやサイズ・シボ加工・日本メーカーサポートへの納得感が必要。",
         "featureComparison": [
-          "共通点：3ポート(2C1A)搭載、非常にコンパクト、折りたたみプラグ",
-          "相違点：Ankerは最大70W出力でブランドの信頼性が高い。CIOは電力の自動振り分け機能(NovaIntelligence)と瞬断抑制機能が特徴。"
+          "共通点：USB-C×2・USB-A×1の3ポート構成、GaN採用のコンパクト設計、ノートPC～スマホまで対応。",
+          "相違点：対象商品は約54×40×30mm・約109gで単ポート最大67W・USB-A最大18W。Anker Nanoは約53×43×32mm・約120gで単ポート最大70W・USB-A最大33W・複数ポート最大67.5Wと出力面で上回る。"
         ],
         "differentiators": [
-          "CIO NovaPort TRIOⅡ 65Wの利点：どのポートにどのデバイスを繋げばいいか悩むのが面倒で、自動で最適化してほしい人におすすめ。",
-          "Anker Nano Charger (70W, 3 Ports) (B0F99FCSX7)の利点：充電器のブランド力と信頼性を重視し、少しでも大きい最大出力(70W)が欲しい人向け。"
+          "CIO NovaPort TRIOⅡ 65W 2C1Aの利点：少しでも軽量・スリムなサイズ感と傷の目立ちにくいシボ加工、国内メーカーCIOのサポート体制を重視するならこちら。",
+          "Anker Nano Charger (70W, 3 Ports)の利点：価格を抑えながら単ポート70W・USB-A最大33Wという高い出力性能とコスパを得たいなら迷わずこちら。"
         ]
       },
       {
-        "name": "UGREEN NexodePro 65W 薄型 (B0CD1NVW7R)",
-        "asin": "B0CD1NVW7R",
-        "priceComparison": "UGREEN薄型モデルは約4,700円で高価。薄さを求めるならUGREEN、サイコロ型のコンパクトさと安さならCIO。",
+        "name": "Anker PowerPort III 3-Port 65W Pod ブラック",
+        "asin": "B09CH44769",
+        "priceComparison": "対象商品より安価。ただし発売時期が古い分ボディが大きく重いため、携帯性や最新設計（PPS 5A対応・シボ加工）に価値を見出すなら対象商品の価格差は十分正当化できる。",
         "featureComparison": [
-          "共通点：65W出力、3ポート(2C1A)搭載",
-          "相違点：UGREENは15mmの超薄型設計が特徴。CIOは電力の自動振り分けとサイコロ型のコンパクトなデザイン。"
+          "共通点：USB-C×2・USB-A×1の3ポート構成、65WクラスのノートPC向け急速充電器、折りたたみ式プラグ採用。",
+          "相違点：対象商品は約54×40×30mm・約109gと小型軽量でPPS 5A（Galaxy 45W充電）に対応。Anker PowerPort IIIは約66×38×29mm・約130gと長く重く、USB-Aは最大22.5W。"
         ],
         "differentiators": [
-          "CIO NovaPort TRIOⅡ 65Wの利点：コンセント周りでの干渉の少なさや、電力の自動振り分け機能を重視し、コスパ良く買いたい人向け。",
-          "UGREEN NexodePro 65W 薄型 (B0CD1NVW7R)の利点：ポーチの隙間やポケットに収納しやすく、薄型(フリスクサイズ)であることに価値を感じる人向け。"
+          "CIO NovaPort TRIOⅡ 65W 2C1Aの利点：ポーチへの収まりの良さ（全長が約12mm短い）と軽さ、Galaxyの45W超急速充電2.0対応を求めるなら迷わずこちら。",
+          "Anker PowerPort III 3-Port 65W Podの利点：少し大きく重くても構わず、定番ロングセラーの安心感と価格の安さを優先するならこちら。"
         ]
       },
       {
-        "name": "エレコム 65W 充電器 ケーブル一体型 (B0CWFQMLRT)",
-        "asin": "B0CWFQMLRT",
-        "priceComparison": "エレコムは約3,300円でケーブル一体型。取り回しと汎用性ではケーブル分離型のCIOが上。",
+        "name": "UGREEN Nexode 急速充電器 65W 2C1A ホワイト",
+        "asin": "B0C3B132D3",
+        "priceComparison": "対象商品より大幅に安価。純粋な価格対性能比ではUGREENが圧倒的に優秀であり、対象商品はサイズ・重量・シボ加工・国内メーカーサポートのプレミアムに納得できる人向け。",
         "featureComparison": [
-          "共通点：65W出力対応、折りたたみプラグ",
-          "相違点：エレコムは2mのType-Cケーブルが一体化しており、ポートの自由度がない。CIOは3ポート(2C1A)で様々なケーブルや機器に対応可能。"
+          "共通点：USB-C×2・USB-A×1の3ポート構成、GaN採用の65Wクラス急速充電器、折りたたみ式プラグ搭載。",
+          "相違点：対象商品は約54×40×30mm・約109gで単ポート67W。UGREEN Nexodeは約67.4×40×31mm・約115～130gと縦長で重めだが、USB-Aは最大22.5W出力。"
         ],
         "differentiators": [
-          "CIO NovaPort TRIOⅡ 65Wの利点：複数の異なる機器(スマホ、PC、イヤホン等)を1つの充電器で同時に充電したい人に必須。",
-          "エレコム 65W 充電器 ケーブル一体型 (B0CWFQMLRT)の利点：ノートPC等特定の機器しか充電せず、ケーブルを忘れるのを防ぎたい、かつ安く買いたい人向け。"
+          "CIO NovaPort TRIOⅡ 65W 2C1Aの利点：体積の小ささ、軽さ、傷に強い外装、国内メーカーの保証・検品体制に投資したいならこちら。",
+          "UGREEN Nexode 急速充電器 65W 2C1Aの利点：半額以下に近い実売価格で信頼できるメーカーの65W 3ポート充電器を手に入れたいなら迷わずこちら。"
         ]
       },
       {
-        "name": "CIO NovaPort SLIM DUOII 65W2C 薄型 (B0H329XGNF)",
-        "asin": "B0H329XGNF",
-        "priceComparison": "薄型モデルは約5,200円で高価。ポート数とコスパを重視するなら本製品(TRIOⅡ)が有利。",
+        "name": "エレコム 充電器 合計65W 3ポート (2C1A) ブラック EC-AC10367BK",
+        "asin": "B0F43M6SBB",
+        "priceComparison": "対象商品より大幅に安価。同じ日本メーカー製かつ重量も同等でコスパ面はエレコムが優位。ただし対象商品の方がPPS 5A対応やシボ加工・NovaIntelligence等の付加機能で差別化されている。",
         "featureComparison": [
-          "共通点：65W出力、NovaIntelligence(自動振り分け)、シボ加工",
-          "相違点：SLIM DUOIIは2ポート(2C)で厚み14mmの薄型設計。本製品は3ポート(2C1A)でサイコロ型。"
+          "共通点：日本メーカー製、USB-C×2・USB-A×1の3ポート構成、単ポート最大67W出力、90度スイング式プラグ、約105～109gの軽量設計。",
+          "相違点：対象商品は約54×40×30mmでPPS 5A・NovaIntelligence・シボ加工を搭載。エレコムは約56.5×38×31.5mm・約105gとわずかに軽く、複数ポート合計最大65Wに対応。"
         ],
         "differentiators": [
-          "CIO NovaPort TRIOⅡ 65Wの利点：少しでも安く購入したい、かつUSB-Aポートが必要で3台同時充電を想定している人に最適。",
-          "CIO NovaPort SLIM DUOII 65W2C 薄型 (B0H329XGNF)の利点：USB-Aが不要で、とにかく薄くて持ち運びやすい(ポーチやポケットに入れやすい)充電器が欲しい人向け。"
+          "CIO NovaPort TRIOⅡ 65W 2C1Aの利点：NovaIntelligenceによる自動最適配分やGalaxy 45W対応、傷に強いシボ加工と一回り小さい体積を求めるならこちら。",
+          "エレコム EC-AC10367BKの利点：国内メーカーの安心感と軽さ（約105g）を確保しつつ、実売価格を約半分近くに抑えたいなら迷わずこちら。"
         ]
       },
       {
-        "name": "エレコム 65W 充電器 Type-C ケーブル付属 (B0GMGDB2Z4)",
-        "asin": "B0GMGDB2Z4",
-        "priceComparison": "エレコムは約2,500円で安価。単一ポートで十分ならエレコム、複数ポートや独自機能が必要ならCIO。",
+        "name": "CIO NovaPort TRIOⅡ 65W 3C ブラック",
+        "asin": "B0D53Z4WX3",
+        "priceComparison": "同シリーズの兄弟モデルで、対象商品よりわずかに高価。サイズ・出力・機能面が近いため、純粋に『USB-Aポートが必要かどうか』で選んで問題ない。",
         "featureComparison": [
-          "共通点：最大65W出力",
-          "相違点：エレコムは単ポート(1C)でケーブル付属。CIOは3ポート(2C1A)搭載でケーブルは付属しない。"
+          "共通点：同じ約54×40×30mmの超小型ボディ、単ポート最大67W・PPS 5A対応、NovaIntelligence・NovaEngine・NovaSafety 2.0、シボ加工。",
+          "相違点：対象商品は2C1A構成（約109g）でUSB-A機器をそのまま接続可能。3Cモデル（約113g）は全ポートがUSB-Cで、将来的な拡張性と3ポート接続時の柔軟性が高い。"
         ],
         "differentiators": [
-          "CIO NovaPort TRIOⅡ 65Wの利点：スマホやPCなど複数のデバイスを同時に充電したい人向け。",
-          "エレコム 65W 充電器 Type-C ケーブル付属 (B0GMGDB2Z4)の利点：単一機器の充電しかせず、ケーブル付きで安価な65W充電器を手に入れたい人向け。"
+          "CIO NovaPort TRIOⅡ 65W 2C1Aの利点：まだUSB-Aケーブルや周辺機器を手持ちで使っており、変換なしで1台にまとめたいなら迷わずこちら。",
+          "CIO NovaPort TRIOⅡ 65W 3Cの利点：手持ちケーブルをすべてUSB-Cに統一済みで、全ポート最大67W対応の自由度を活かしたいならこちら。"
+        ]
+      },
+      {
+        "name": "UGREEN Nexode 急速充電器 65W 3C ブラック",
+        "asin": "B0CYZJCJV1",
+        "priceComparison": "対象商品より大幅に安価。コスト重視でUSB-Cケーブルのみを使う環境ならUGREEN 3Cが有力な選択肢となる。",
+        "featureComparison": [
+          "共通点：3ポート搭載の65WクラスGaN急速充電器、折りたたみ式プラグ、PD/PPS対応。",
+          "相違点：対象商品は2C1A構成で世界最小級のコンパクトボディ・シボ加工・国内メーカーサポートが特長。UGREENは全3ポートUSB-C構成でコスパに優れる。"
+        ],
+        "differentiators": [
+          "CIO NovaPort TRIOⅡ 65W 2C1Aの利点：USB-A機器の併用と極限の小型・軽量設計、防傷シボ加工を優先するならこちら。",
+          "UGREEN Nexode 急速充電器 65W 3Cの利点：USB-C機器のみを低予算でまとめて急速充電したいなら迷わずこちら。"
         ]
       }
     ],
     "recommendation": {
       "targetUsers": [
-        "ノートパソコンとスマートフォンを同時に充電する機会が多いノマドワーカーや学生",
-        "ポートの出力制限を気にせず、直感的にケーブルを繋ぎたい人（NovaIntelligenceの恩恵）",
-        "ポーチに入れても邪魔にならない、傷が目立ちにくいコンパクトな充電器を探している人"
+        "価格の安さ（エレコムやUGREEN等）よりも、ガジェットポーチ内でかさばらない世界最小級サイズと約109gの軽さを最優先する出張・ノマドワーカー",
+        "USB-C機器（MacBookやスマホ）に加えて既存のUSB-Aケーブルも1台でまとめて充電したいユーザー（3C版より2C1Aが適する人）",
+        "Galaxy S24 Ultra等のPPS 5A（45W超急速充電2.0）対応スマートフォンを小型充電器でフル速充電したい人",
+        "カバンの中での擦り傷を防げるシボ加工や、日本メーカー（株式会社CIO）の検品・保証サポートに価値を感じる人"
       ],
       "pros": [
-        "NovaIntelligence搭載により、ポートの出力上限を気にして挿し直す手間から解放され、直感的にデバイスを充電できる",
-        "世界最小級のコンパクトさと傷に強いシボ加工で、持ち運びの際にも気を使わずガシガシ使える",
-        "単ポートで最大67W、複数ポートでも65Wという高出力により、ノートPCとスマホの同時充電が快適に行える"
+        "約54×40×30mm・約109gの超小型ボディと折りたたみプラグで、ポーチの隙間にもスッと収まり持ち運びのストレスを大幅に減らせる",
+        "単ポート最大67W・PPS 5A対応により、ノートPCから対応Androidスマホの45W超急速充電までこれ1台で完結する",
+        "一眼レフのような防傷シボ加工により、他のガジェットとまとめて入れても外観を綺麗なまま保ちやすい",
+        "デュアルGaNの「NovaEngine」と常時温度監視「NovaSafety 2.0」に加え、国内メーカーの保証対応があるため毎日安心して使える"
       ],
       "cons": [
-        "3台同時充電を行う場合、USB-C2とUSB-Aの合計出力が最大15Wに制限されるため、3台とも急速充電したいユーザーには向かない",
-        "瞬断抑制機能はUSB-Aポート使用時には機能しないため、古い機器等をUSB-Aで充電する際は一時的な給電停止が起きることに留意すること"
+        "同クラスのエレコムやUGREENの半額近い価格帯モデルと比べ割高なため、携帯性やデザインにこだわらない人は競合モデルの購入を推奨",
+        "USB-C2とUSB-Aを同時に使うと合計最大15Wに制限されるため、複数機器を同時急速充電したい人は必ずUSB-C1を使う運用を確認すること",
+        "USB-Aポートの最大出力は18Wであり、USB-A経由でより高出力（22.5W～33W）を求めるユーザーはAnker Nano 70W等を検討すること",
+        "充電ケーブルは同梱されないため、未所有の場合は67W/5A対応のPDケーブルを別途用意してから使用すること"
       ],
-      "score": 88,
-      "scoreRationale": "[基本点: 70]\n[加点: +8] (NovaIntelligenceによる電力自動最適化や瞬断抑制など、独自の優れた利便性)\n[加点: +6] (3ポート65Wクラスとして世界最小級のサイズと高いビルドクオリティ)\n[加点: +5] (実売約4,000円で性能と独自機能のバランスが良くコストパフォーマンスに優れる)\n[減点: -1] (3ポート同時使用時のUSB-C2とUSB-Aの合計15W制限)\n[合計: 88]"
+      "score": 79,
+      "scoreRationale": "[基本点: 70] (固定)\n[加点: +4] (単ポート最大67W出力とPPS 5A対応によりノートPCからGalaxyの45W超急速充電まで幅広く対応)\n[加点: +3] (USB-C×2・USB-A×1の3ポートで最大60W同時充電に対応し1台で複数機器を集約可能)\n[減点: -3] (USB-C2+USB-A同時使用時は合計最大15Wに制限され3ポート合計も60Wに低下する点)\n[減点: -5] (実売価格6,589円は同クラスのUGREEN・エレコム・Anker Nano等と比べて割高感がある)\n[加点: +4] (約54×40×30mm・約109gの超小型軽量ボディと折りたたみプラグ・防傷シボ加工による高い携帯性と質感)\n[加点: +2] (日本メーカーである株式会社CIOによる正規販売・動作検品・保証サポート体制の安心感)\n[加点: +4] (デュアルGaNのNovaEngine・NovaSafety 2.0・NovaIntelligenceによる高度な電力制御と安全性)\n[合計: 79]"
     },
     "technicalSpecs": {
+      "model": "CIO-G67W2C1A-N2",
+      "color": "ブラック",
+      "ports": "USB-C×2、USB-A×1（計3ポート）",
+      "input": "AC 100-240V 50/60Hz 1.6A",
+      "output": {
+        "singlePort": "USB-C1/C2: 最大67W (5V=3A / 9V=3A / 12V=3A / 15V=3A / 20V=3.35A、PPS 3.3-11V=5A) / USB-A: 最大18W (5V=3A / 9V=2A / 12V=1.5A)",
+        "dualPort": "C1+C2: 合計最大65W (45W+20W / 30W+30W等) / C1+A: 合計最大63W (45W+18W) / C2+A: 合計最大15W (5V=3A)",
+        "triplePort": "C1+(C2+A): 合計最大60W (45W+合計15W)"
+      },
       "dimensions": {
         "height": "54mm",
         "width": "40mm",
@@ -171,20 +264,21 @@
         "weight": "109g"
       },
       "weight": "109g",
-      "material": "プラスチック (表面シボ加工)",
+      "plugType": "折りたたみ式（90°スイングプラグ）",
+      "material": "防傷シボ加工外装",
       "connectivity": [
-        "USB-C × 2",
-        "USB-A × 1"
+        "USB PD 3.0",
+        "PPS (3.3-11V=5A)",
+        "QC4+",
+        "QC3.0"
       ],
       "other": [
-        "合計最大出力: 65W (C1+C2)",
-        "USB-C 単ポート最大出力: 67W",
-        "USB-C1+A 合計最大出力: 63W",
-        "3台同時充電時 (C1+C2+A) 最大出力: 60W (※C2+Aは合計最大15W)",
-        "NovaIntelligence搭載 (電力自動最適化)",
-        "NovaSafety2.0搭載 (温度管理保護)",
-        "瞬断抑制機能搭載 (※USB-A使用時を除く)",
-        "PPS対応 (5A出力対応, 最大45W)"
+        "NovaIntelligence（USB-C接続時の自動電力最適配分）",
+        "NovaEngine（デュアルGaNチップによる高効率化・発熱抑制）",
+        "NovaSafety 2.0（常時温度監視・自動電力調整）",
+        "※充電ケーブルは別売り",
+        "※USB-C2+USB-A同時使用時は合計最大15W制限",
+        "※Amazon商品タイトルは「65W」表記だが、メーカー公式の単ポート最大出力仕様は「67W」"
       ]
     }
   }
