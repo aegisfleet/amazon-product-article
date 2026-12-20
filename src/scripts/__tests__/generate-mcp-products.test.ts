@@ -6,6 +6,7 @@ import {
   extractGiftAttributes,
   extractScoreRationale,
   generateMcpProducts,
+  parseInvestigatedPrice,
 } from '../generate-mcp-products';
 
 describe('generateMcpProducts', () => {
@@ -65,6 +66,29 @@ describe('generateMcpProducts', () => {
       expect(item.seller_name).toBe('Amazon.co.jp');
       expect(item.is_amazon_direct).toBe(true);
       expect(item.seller_as_of).toBe('2026-12-19T00:00:00.000Z');
+    });
+  });
+
+  describe('parseInvestigatedPrice / 価格時点', () => {
+    it('調査時点価格の文字列を数値化できること（万・千対応）', () => {
+      expect(parseInvestigatedPrice('¥3,980')).toBe(3980);
+      expect(parseInvestigatedPrice('1.2万円')).toBe(12000);
+      expect(parseInvestigatedPrice('5千円')).toBe(5000);
+      expect(parseInvestigatedPrice('')).toBeNull();
+      expect(parseInvestigatedPrice(undefined)).toBeNull();
+    });
+
+    it('price_as_of と調査時点価格・調査日を含めること', () => {
+      const item = buildMcpProductItem(
+        'b07dy4xynd',
+        { analysis: { investigatedPrice: '¥3,980', lastInvestigated: '2026-12-01' } },
+        'BRAND',
+        undefined,
+        '2026-12-20T01:00:00.000Z',
+      );
+      expect(item.price_as_of).toBe('2026-12-20T01:00:00.000Z');
+      expect(item.investigated_price).toBe(3980);
+      expect(item.investigated_price_as_of).toBe('2026-12-01');
     });
   });
 

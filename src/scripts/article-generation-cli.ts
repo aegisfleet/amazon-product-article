@@ -570,7 +570,9 @@ async function generateSingleArticle(
         cachedProduct.savingsPercentage = undefined;
         cachedProduct.dealAccessType = undefined;
       }
-      const cacheTimestamp = cache.getTimestamp(data.product.asin);
+      // 価格の時点は priceTimestamp 基準。価格欠落の再取得で旧価格を保持した
+      // 場合に、価格の鮮度が実際より新しく見えないようにする。
+      const cacheTimestamp = cache.getPriceTimestamp(data.product.asin);
       const priceUpdatedAt =
         cacheTimestamp !== undefined && cacheTimestamp > 0 ? formatTimestampJstIso(cacheTimestamp) : undefined;
       data.product = {

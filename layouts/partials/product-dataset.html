@@ -74,6 +74,8 @@
   "priceRaw" $priceRaw
   "investigatedPrice" (.Params.investigated_price | default "")
   "investigatedPriceRaw" $investigatedPriceRaw
+  "priceAsOf" (.Params.price_updated_at | default "")
+  "investigatedPriceAsOf" (.Params.last_investigated | default "")
   "asin" (.Params.asin | default "")
   "categoryParent" $categoryParent
   "category" $category
