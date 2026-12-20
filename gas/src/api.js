@@ -193,6 +193,48 @@ function updateConfirmationMessage() {
   }
 }
 
+const ASYNC_UPDATE_HANDLER = 'runScheduledConfirmationMessageUpdate';
+
+/**
+ * 指定ハンドラ名のプロジェクトトリガーをすべて削除する
+ */
+function deleteTriggersByHandler(handlerName) {
+  const triggers = ScriptApp.getProjectTriggers();
+  for (const trigger of triggers) {
+    if (trigger.getHandlerFunction() === handlerName) {
+      ScriptApp.deleteTrigger(trigger);
+    }
+  }
+}
+
+/**
+ * 時間主導ワンショットトリガーで実行される確認メッセージ更新ハンドラ
+ * （実行後に自身のトリガーを削除し、GASトリガー上限の枯渇を防ぐ）
+ */
+function runScheduledConfirmationMessageUpdate() {
+  try {
+    updateConfirmationMessage();
+  } finally {
+    deleteTriggersByHandler(ASYNC_UPDATE_HANDLER);
+  }
+}
+
+/**
+ * フォーム確認メッセージ更新を時間主導トリガーで非同期スケジュールする
+ * （doPost内で FormApp.openById を直接呼ぶと Web App タイムアウト(404)の原因になるため分離）
+ */
+function scheduleConfirmationMessageUpdate() {
+  try {
+    deleteTriggersByHandler(ASYNC_UPDATE_HANDLER);
+    ScriptApp.newTrigger(ASYNC_UPDATE_HANDLER)
+      .timeBased()
+      .after(5000)
+      .create();
+  } catch (error) {
+    Logger.log('Failed to schedule confirmation message update: ' + error);
+  }
+}
+
 /**
  * フォーム送信時トリガー用ハンドラ
  */
@@ -237,9 +279,11 @@ function doPost(e) {
 
     const updatedCount = applyRowUpdates(sheet, payload.updates, now);
 
-    // ※フォーム確認メッセージ更新（FormApp.openById）は処理が重くWeb Appタイムアウト（404）の原因となるため、
-    // フォーム送信時の onFormSubmit トリガー側で集計・更新を行う設計とする。
-    // updateConfirmationMessage();
+    // フォーム確認メッセージ更新（FormApp.openById）は処理が重くWeb Appタイムアウト（404）の原因となるため、
+    // ワンショットの時間主導トリガーで非同期に最新化する。
+    if (updatedCount > 0) {
+      scheduleConfirmationMessageUpdate();
+    }
 
     return createJsonResponse({
       success: true,
