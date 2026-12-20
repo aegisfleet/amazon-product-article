@@ -226,20 +226,25 @@
 
         <div class="hero-actions-main">
             {{- partial "product-shop-buttons.html" (dict "context" . "variant" "hero" "position" "hero") -}}
-            <div class="hero-price-freshness-note">
-                <span class="material-symbols-outlined icon-freshness" aria-hidden="true">schedule</span>
-                <span>{{- with .Params.price_updated_at -}}{{ time . | dateFormat "2006年01月02日 15:04" }}時点のAmazon価格・セール情報（リアルタイムの在庫・クーポンはAmazonでご確認ください）{{- else -}}{{- with .Params.last_investigated -}}{{ time . | dateFormat "2006年01月02日" }}{{- else -}}{{ .Lastmod.Format "2006年01月02日" }}{{- end -}}時点の参考価格（最新のセール・在庫・クーポンはAmazonでご確認ください）{{- end -}}</span>
-            </div>
-            <div class="hero-seller-note">
-                {{- $sellerName := .Params.seller_name | default (cond (.Params.is_amazon_direct | default false) "Amazon.co.jp" "") -}}
-                {{- $sellerAsOf := .Params.seller_as_of | default .Params.price_updated_at -}}
-                {{- if $sellerName -}}
-                <span>販売元：{{ $sellerName }}{{ if .Params.is_amazon_direct }}（Amazon直販）{{ end }}{{ with $sellerAsOf }}（{{ time . | dateFormat "2006-01-02" }}時点）{{ end }}</span>
-                {{- else if or (and (isset .Params "has_listing") (eq .Params.has_listing false)) (and (not (isset .Params "has_listing")) (not (isset .Params "is_amazon_direct")) (or (in (.Params.availability | default "") "在庫切れ") (in (.Params.availability | default "") "取り扱いできません") (in (.Params.availability | default "") "ご注文を承っておりません") (in (.Params.availability | default "") "ご購入いただけません"))) -}}
-                <span>販売元：出品なし{{ with $sellerAsOf }}（{{ time . | dateFormat "2006-01-02" }}時点）{{ end }}</span>
-                {{- else -}}
-                <span>販売元：不明{{ with $sellerAsOf }}（{{ time . | dateFormat "2006-01-02" }}時点の情報では未取得）{{ end }}</span>
-                {{- end -}}
+            <div class="hero-meta-box">
+                <div class="hero-seller-note">
+                    {{- $sellerName := .Params.seller_name | default (cond (.Params.is_amazon_direct | default false) "Amazon.co.jp" "") -}}
+                    {{- $sellerAsOf := .Params.seller_as_of | default .Params.price_updated_at -}}
+                    {{- if $sellerName -}}
+                    <span class="material-symbols-outlined icon-seller{{ if .Params.is_amazon_direct }} is-direct{{ end }}" aria-hidden="true">storefront</span>
+                    <span>販売元: <strong class="hero-seller-name">{{ $sellerName }}</strong>{{ if .Params.is_amazon_direct }}<span class="hero-seller-direct-pill">直販</span>{{ end }}{{ with $sellerAsOf }}<span class="hero-meta-date">・{{ time . | dateFormat "2006/01/02" }}確認</span>{{ end }}</span>
+                    {{- else if or (and (isset .Params "has_listing") (eq .Params.has_listing false)) (and (not (isset .Params "has_listing")) (not (isset .Params "is_amazon_direct")) (or (in (.Params.availability | default "") "在庫切れ") (in (.Params.availability | default "") "取り扱いできません") (in (.Params.availability | default "") "ご注文を承っておりません") (in (.Params.availability | default "") "ご購入いただけません"))) -}}
+                    <span class="material-symbols-outlined icon-seller is-muted" aria-hidden="true">storefront</span>
+                    <span>販売元: <span class="hero-seller-status-muted">出品なし</span>{{ with $sellerAsOf }}<span class="hero-meta-date">・{{ time . | dateFormat "2006/01/02" }}確認</span>{{ end }}</span>
+                    {{- else -}}
+                    <span class="material-symbols-outlined icon-seller is-muted" aria-hidden="true">storefront</span>
+                    <span>販売元: <span class="hero-seller-status-muted">不明</span>{{ with $sellerAsOf }}<span class="hero-meta-date">・{{ time . | dateFormat "2006/01/02" }}時点の情報では未取得</span>{{ end }}</span>
+                    {{- end -}}
+                </div>
+                <div class="hero-price-freshness-note">
+                    <span class="material-symbols-outlined icon-freshness" aria-hidden="true">schedule</span>
+                    <span>{{- with .Params.price_updated_at -}}{{ time . | dateFormat "2006年01月02日 15:04" }}時点のAmazon価格・セール情報（リアルタイムの在庫・クーポンはAmazonでご確認ください）{{- else -}}{{- with .Params.last_investigated -}}{{ time . | dateFormat "2006年01月02日" }}{{- else -}}{{ .Lastmod.Format "2006年01月02日" }}{{- end -}}時点の参考価格（最新のセール・在庫・クーポンはAmazonでご確認ください）{{- end -}}</span>
+                </div>
             </div>
         </div>
     </div>
