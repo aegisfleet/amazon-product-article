@@ -67,6 +67,7 @@ sequenceDiagram
         AGY->>GHA: 調査結果JSON作成 & PR作成 (成功ASINをcompleted-asins.txtに記録)
         GHA->>CLI: pnpm run investigate:user-requests -- --update-status
         CLI->>GAS: POST /exec (PR作成成功分をステータス「完了」に更新)
+        GAS-->>Form: ワンショットの時間主導トリガーで完了画面メッセージを非同期最新化
         Note over GHA: 以降 pr-auto-merge.yml → deploy-articles.yml で記事生成・公開
     end
 ```
