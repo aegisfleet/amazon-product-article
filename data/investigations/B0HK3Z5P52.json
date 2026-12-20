@@ -1,0 +1,298 @@
+{
+  "analysis": {
+    "productName": "Elgato Wave Go",
+    "parentAsin": "B0HQNVD21Y",
+    "productDescription": "クリップ留めとスマートハンドルによるハンドヘルド（手持ち）の2WAYで使える、USB-C接続専用の超軽量ワイヤレスマイクシステム。約7gの送信機と充電機能を兼ねたスマートハンドルにより最大約48時間駆動し、iPhone・Android・PC・MacでのVlog撮影や配信、インタビューを手軽にこなせます。",
+    "productUsage": [
+      "スマートフォンでのVlog撮影・屋外ロケ収録",
+      "街頭インタビュー・イベントリポート（ハンドヘルド運用）",
+      "PC・Macでのオンライン会議・音声通話・ポッドキャスト収録",
+      "ライブ配信（IRL配信・デスク外配信）"
+    ],
+    "positivePoints": [
+      "クリップ留め（ピンマイク）と付属スマートハンドル装着のハンドヘルド（手持ち）を数秒で切り替えられる2WAY設計",
+      "装着スタイルに応じて自動最適化されるEQ ShiftおよびAuto Gain（自動ゲイン調整）を搭載し、ワンボタン操作で即座に録音開始できる",
+      "送信機（TX）単体約7g（20×29×12mm）、レシーバー（RX）約7gの超軽量・小型サイズ",
+      "48kHz / 24-bitサンプリング、周波数特性60Hz～20kHz、最大SPL 115dB、LC3コーデック（遅延24ms以下）の仕様",
+      "送信機単体で約8時間、充電機能を統合したスマートハンドル（900mAh）併用で最大約48時間駆動し、10分充電で約1時間使用できる急速充電に対応",
+      "無料アプリ「Wave Go」でのゲイン・ノイズサプレッション調整およびデスクトップ用「Wave Link」連携、別売り送信機の追加ペアリングに対応"
+    ],
+    "negativePoints": [
+      "USB-Cレシーバー専用設計であり、3.5mm TRS/TRRS端子やLightning端子へのネイティブ接続は非対応",
+      "標準パッケージは送信機1台（1TX）構成であり、2人同時収録には別売りの追加トランスミッター購入が必要",
+      "ワイヤレス通信距離は約30mと、長距離伝送（100m～300m）に対応する競合モデルより控えめ",
+      "カメラ本体やPCなど複雑な手動音響設定を求める用途に対して、本体物理操作はワンボタンのシンプル設計に絞られている"
+    ],
+    "useCases": [
+      "シャツの襟元にマグネットで目立たず留めて行うハンズフリーのVlog・解説動画撮影",
+      "スマートハンドルに差し込んで即座にマイクを向け合う街頭・展示会インタビュー",
+      "USB-Cポートに挿すだけのiPhone 15以降やAndroidスマホによる外出先ライブ配信",
+      "Wave Linkと組み合わせた自宅・外出先の軽量ポッドキャスト収録やリモート会議"
+    ],
+    "userStories": [
+      {
+        "userType": "スマホメインのVlog制作者・屋外クリエイター",
+        "scenario": "外出先での自撮りVlogと、途中で共演者・店員に話を聞くシーンが混在する撮影",
+        "experience": "ピンマイクと手持ちマイクを別々に持ち歩く手間をなくしたくて本製品を選択した。普段はわずか7gの送信機をTシャツに留めても生地が垂れにくく目立たないが、話を聞きたい場面ではスマートハンドルに差し込むだけで数秒のうちにインタビューマイクへ切り替えられる。しかも装着状態に応じてEQが自動調整されるため、撮影後にモードごとの音色差を編集で追い込む手間が減った。一方でレシーバーはUSB-C専用なので、ミラーレスカメラでも使い回したい場合は別のシステムを検討する必要がある。",
+        "supportingSourceIds": [
+          "src-1",
+          "src-2",
+          "src-3"
+        ],
+        "sentiment": "positive"
+      },
+      {
+        "userType": "インタビュー・イベントレポートを行う動画担当者",
+        "scenario": "長時間の展示会取材で充電環境が限られる中での連続収録",
+        "experience": "他社の充電ケース付き2TXモデルとも迷ったが、マイクを手持ちする時間が多い現場ではスマートハンドル自体が充電器を兼ねている本構造が決め手になった。送信機単体で約8時間、ハンドル併用で最大約48時間使えるため移動中のバッテリー切れの不安が少なく、万一のときも10分充電で約1時間分回復できる。ただし標準構成は送信機1台のみなので、2人が同時に話す対談形式を多用するなら追加送信機のコストを見込む必要がある。",
+        "supportingSourceIds": [
+          "src-1",
+          "src-2"
+        ],
+        "sentiment": "mixed"
+      },
+      {
+        "userType": "Elgato製品をデスクで愛用する配信者・ポッドキャスター",
+        "scenario": "外出先のスマホ配信とPCデスクでの通話・収録を1つのマイクで兼用",
+        "experience": "既にWave Linkで音声環境を整えており、モバイル用途でも同じエコシステムで扱える点が選定理由だった。iPhoneやPCのUSB-Cポートにレシーバーを挿せばすぐ認識され、細かいメニュー操作なしで録り始められる手軽さは抜群である。デスクトップではWave Link連携で音作りもできるが、マイクから30m以上離れる大規模な屋外撮影や、マニュアルで物理ダイヤルを操作したい用途には向かないため、あくまで近距離・モバイル中心の運用が合っている。",
+        "supportingSourceIds": [
+          "src-1",
+          "src-2",
+          "src-3"
+        ],
+        "sentiment": "positive"
+      }
+    ],
+    "userImpression": "ピンマイクとハンドヘルドを1台でシームレスに切り替えられる独自のモジュラー構造と、約7gの軽さ・最大48時間のスタミナ・挿すだけで整う自動処理（Auto Gain / EQ Shift）が高く評価されるモバイル特化機である。一方で「USB-C専用」「標準1TX構成」「通信距離約30m」という明確な割り切りがあるため、ミラーレスカメラ兼用や2人同時収録を最優先するユーザーからは割高感や制約が指摘されやすい。総じて、スマホやPCを中心に1人でVlog・インタビュー・配信を軽快にこなしたいクリエイターが買って満足しやすく、本格的なカメラワークや対談収録を安く揃えたい層は競合の2TXモデルを選ぶべき製品像が浮かび上がる。",
+    "sources": [
+      {
+        "id": "src-1",
+        "name": "Amazon.co.jp 商品ページ (Elgato Wave Go / B0HK3Z5P52)",
+        "url": "https://www.amazon.co.jp/dp/B0HK3Z5P52",
+        "tier": "high",
+        "evidenceType": "primary",
+        "publishedAt": "2026-11-06",
+        "author": "Elgato / Amazon.co.jp",
+        "conflictOfInterest": "disclosed",
+        "notes": "Creators API経由で価格（￥17,980）、型番（20MAP9901）、メーカー（Corsair）、直販情報、公式特徴（2WAY、約7g、単体8時間/最大48時間、10分充電で約1時間、Wave Link連携、追加送信機ペアリング対応）を確認。"
+      },
+      {
+        "id": "src-2",
+        "name": "Elgato 公式製品ページ（日本） - Wave Go",
+        "url": "https://www.elgato.com/jp/ja/p/wave-go",
+        "tier": "high",
+        "evidenceType": "primary",
+        "publishedAt": "2026-10-13",
+        "author": "Elgato (Corsair)",
+        "conflictOfInterest": "disclosed",
+        "notes": "HTTP 200で実在・Wave Go一致を確認。クリップオン/ハンドヘルドの2WAY構造、Smart Handle、EQ Shift、Auto Gain、USB-C接続仕様、Wave GoアプリおよびWave Link対応を確認。"
+      },
+      {
+        "id": "src-3",
+        "name": "Elgato 公式製品ページ（グローバル） - Wave Go",
+        "url": "https://www.elgato.com/us/en/p/wave-go",
+        "tier": "high",
+        "evidenceType": "primary",
+        "publishedAt": "2026-10-13",
+        "author": "Elgato (Corsair)",
+        "conflictOfInterest": "disclosed",
+        "notes": "HTTP 200で実在・Wave Go一致を確認。技術仕様（6mmコンデンサー、無指向性、60Hz～20kHz、48kHz/24-bit、115dB SPL、SNR 70/68dB(A)、LC3コーデック、遅延24ms以下、約30m伝送、TX 80mAh/Handle 900mAh、各寸法・重量）を照合。"
+      }
+    ],
+    "claims": [
+      {
+        "claim": "クリップ留めとハンドヘルドを切り替えても本体内処理により音質が最適化される（EQ Shift / Auto Gain）",
+        "category": "quality",
+        "confidence": "high",
+        "supportingSourceIds": [
+          "src-1",
+          "src-2",
+          "src-3"
+        ],
+        "crossChecked": true,
+        "notes": "Elgato日本・グローバル公式およびAmazon公式特徴で一致。ハンドヘルド時70dB(A)、クリップオン時68dB(A)とスタイル別のSNR仕様も開示されている。"
+      },
+      {
+        "claim": "スマートハンドル併用で最大約48時間駆動し、10分充電で約1時間録音できる",
+        "category": "durability",
+        "confidence": "high",
+        "supportingSourceIds": [
+          "src-1",
+          "src-2",
+          "src-3"
+        ],
+        "crossChecked": true,
+        "notes": "TX 80mAh（単体約8時間）に対しスマートハンドル900mAh（充電回数約5～6回分）というバッテリー容量から物理的にも整合性がある。"
+      },
+      {
+        "claim": "1つのシステムでピンマイクと手持ちマイクの両方を追加機材なしで運用できる",
+        "category": "comparativeAdvantage",
+        "confidence": "high",
+        "supportingSourceIds": [
+          "src-1",
+          "src-2"
+        ],
+        "crossChecked": true,
+        "notes": "多くの競合は別売のハンドヘルドアダプターが必要だが、Wave Goは充電機能統合のスマートハンドルを標準同梱しており明確な差別化要因となっている。"
+      }
+    ],
+    "lastInvestigated": "2026-12-20",
+    "investigatedPrice": "￥17,980",
+    "competitiveAnalysis": [
+      {
+        "name": "DJI Mic Mini（2 TX + 1 RX + 充電ケース）",
+        "asin": "B0DDL8WGH5",
+        "priceComparison": "Elgato Wave Goより手頃な価格でありながら送信機2台と充電ケース・カメラ対応RXを同梱しており、純粋なコストパフォーマンスと複数人収録の汎用性では非常に高い価値を持つ。",
+        "featureComparison": [
+          "共通点：2.4GHzワイヤレス、超軽量トランスミッター、最大48時間クラスの長時間駆動、スマホ対応",
+          "相違点：Wave Goは1TX＋充電式スマートハンドルの2WAY・USB-C専用。DJI Mic Miniは2TX＋充電ケース構成でカメラ接続にも対応するがハンドヘルド化には別途アクセサリーが必要"
+        ],
+        "differentiators": [
+          "Elgato Wave Goの利点：クリップと手持ちインタビューマイクを1台で即座に切り替えたい、PC配信ソフトWave Linkと統合したいなら迷わずこちら",
+          "DJI Mic Miniの利点：1つのパッケージで2人対談収録やミラーレスカメラとの兼用を安く揃えたいならDJI Mic Miniが最適"
+        ]
+      },
+      {
+        "name": "RODE Wireless Micro USB-C ブラック",
+        "asin": "B0DFXQDTDT",
+        "priceComparison": "Elgato Wave Goとほぼ同価格帯のUSB-Cスマホ特化モデルであり、ハンドヘルド構造を取るか2TXの携帯充電ケースを取るかの明確な価値観の違いとなる。",
+        "featureComparison": [
+          "共通点：USB-Cスマホ向けプラグ＆プレイ、超小型設計、設定不要の手軽さ",
+          "相違点：Wave Goは1TX＋スマートハンドルによる2WAY運用とWave Link連携が強み。RODE Wireless Microは2TX＋ポケットサイズの充電ケース構成"
+        ],
+        "differentiators": [
+          "Elgato Wave Goの利点：手持ちインタビューの機会が多く、PCでの配信・通話まで同じブランドエコシステムで統一したいならこちら",
+          "RODE Wireless Microの利点：スマホだけで2人同時にすっきり収録し、極小の充電ケースで持ち歩きたいならRODEが適している"
+        ]
+      },
+      {
+        "name": "Hollyland LARK M2（2TX + 1 USB-C RX + 充電ケース）",
+        "asin": "B0CP7P4RRQ",
+        "priceComparison": "Elgato Wave Goより明確に安価で2TX＋充電ケースを備えており、価格対機能比を最重視するユーザーにとっては非常に強力な対抗馬となる。",
+        "featureComparison": [
+          "共通点：48kHz/24-bit高音質、超軽量マグネット装着（7g vs 9g）、USB-C直挿しレシーバー対応",
+          "相違点：Wave Goは充電式スマートハンドルで手持ちマイクに変形可能。LARK M2はボタン型2TXと充電ケースに特化し、ノイズキャンセリングボタンを搭載"
+        ],
+        "differentiators": [
+          "Elgato Wave Goの利点：追加アダプターなしでレポーター風のハンドマイク運用もしたい、Elgatoのアプリ体験を重視するならこちら",
+          "Hollyland LARK M2の利点：予算を抑えつつ48kHz/24-bitの2人用ワイヤレスマイクを確実に手に入れたいならLARK M2が有利"
+        ]
+      },
+      {
+        "name": "AnkerWork M650 Wireless Microphone (メタリックブラック)",
+        "asin": "B0BQTWPX4Q",
+        "priceComparison": "Elgato Wave Goより抑えた価格で2TX・タッチスクリーン充電ケース・内蔵ストレージまで備えており、機能数に対するコスパは高い。",
+        "featureComparison": [
+          "共通点：マグネット/クリップ装着のワイヤレスシステム、スマホ・PC対応",
+          "相違点：Wave Goは超小型7gとハンドル変形が売り。AnkerWork M650は送信機がやや大きい代わりに本体内バックアップ録音やカラー液晶ケースを備える"
+        ],
+        "differentiators": [
+          "Elgato Wave Goの利点：服につけても目立たない軽さと、手持ちインタビューへの素早い変形・シンプルな操作感を優先するならこちら",
+          "AnkerWork M650の利点：電波切れに備えた本体内蔵録音や、タッチパネルでの細かな現場確認を重視するならM650が適している"
+        ]
+      },
+      {
+        "name": "BOYA mini 2 ピンマイク",
+        "asin": "B0DPP9X3B3",
+        "priceComparison": "Elgato Wave Goの約半額クラスのエントリー価格であり、とにかく導入コストを抑えて超軽量スマホマイクを始めたい層に魅力的。",
+        "featureComparison": [
+          "共通点：超軽量クリップ式（5g vs 7g）、USB-Cスマホ向け、手軽な自動接続",
+          "相違点：Wave Goはスマートハンドルによる2WAY変形・EQ Shift・Wave Link連携など総合力で上回る。BOYA mini 2はAIノイズキャンセリングと圧倒的な低価格が強み"
+        ],
+        "differentiators": [
+          "Elgato Wave Goの利点：ビルドクオリティ、ブランドの信頼性、ハンドマイク運用やPC配信連携まで長く頼れる1台を選ぶならこちら",
+          "BOYA mini 2の利点：まずは出費を抑えてスマホでのショート動画・Vlog録音を試したいエントリー層にはBOYA mini 2が向いている"
+        ]
+      },
+      {
+        "name": "DJI Mic Mini（1 TX + 1 RX）",
+        "asin": "B0DDLCLFFX",
+        "priceComparison": "同じ1TX構成でありながらElgato Wave Goより大幅に安価だが、充電ケースやスマートハンドルは付属しないシンプル構成。",
+        "featureComparison": [
+          "共通点：1TX + 1RXのソロ収録向けワイヤレス基本構成、超軽量設計",
+          "相違点：Wave GoはUSB-C専用ながら充電機能付きハンドルで最大48時間駆動と2WAY変形を実現。DJI単体版は充電ケース非同梱ながらカメラ接続など拡張性が高い"
+        ],
+        "differentiators": [
+          "Elgato Wave Goの利点：追加の充電ケースやマイクハンドルを買い足さず、届いたその日から最大48時間の2WAY撮影を完結させたいならこちら",
+          "DJI Mic Mini（1TX）の利点：必要なときだけ最小限の予算でカメラ・スマホ兼用の無線ピンマイクを持ちたいならDJI単体版が経済的"
+        ]
+      },
+      {
+        "name": "Shure MoveMic One",
+        "asin": "B0CW25R86F",
+        "priceComparison": "Elgato Wave Goの2倍近い高価格帯のプロ向けモデルであり、音響ブランドの信頼性と堅牢性・防滴性能に対して高い対価を払う位置づけ。",
+        "featureComparison": [
+          "共通点：1TX構成のモバイル向け高音質ワイヤレスピンマイク",
+          "相違点：Wave Goは専用USB-Cレシーバーによる低遅延プラグ＆プレイと2WAYハンドル構造。MoveMic OneはBluetooth直接接続や専用アプリでのプロ仕様チューニングを特徴とする"
+        ],
+        "differentiators": [
+          "Elgato Wave Goの利点：価格を抑えつつ、ハンドマイク変形・挿すだけの簡単接続・PCのWave Link連携をバランスよく求めたいならこちら",
+          "Shure MoveMic Oneの利点：音響の伝統ブランドであるShureならではの音作りや、レシーバーレスでスマホに直結するモバイル収録を求めるプロ志向ならこちら"
+        ]
+      }
+    ],
+    "recommendation": {
+      "targetUsers": [
+        "ピンマイクと手持ちインタビューマイクの両方を1台で切り替えたいスマホVlog制作者・レポーター（別売ハンドル購入を嫌う人）",
+        "PC・Macでの配信・通話でWave Linkを活用しつつ、外出先のUSB-Cスマホ撮影も同じマイクで完結させたいクリエイター",
+        "細かいゲインやEQの知識がなく、挿して電源を入れるだけで安定した音声を得たい初心者～中級者"
+      ],
+      "pros": [
+        "クリップ留めからハンドル装着へ数秒で切り替えられ、街頭インタビューやVlogの撮影テンポが落ちない",
+        "約7gの軽さで薄手のシャツでも襟元が垂れにくく、長時間の撮影でも装着負担が少ない",
+        "ハンドル自体が最大約48時間分の充電器を兼ねるため、外出先でケースとハンドルを別々に持ち運ぶ荷物が減る",
+        "Auto GainとEQ Shiftが装着状態に合わせて自動で音を整えるため、録音失敗や編集時の補正作業を抑えられる",
+        "10分の充電で約1時間使えるため、収録直前のバッテリー切れでも短時間でリカバリーできる"
+      ],
+      "cons": [
+        "レシーバーがUSB-C専用のため、3.5mm端子のみの一眼カメラやLightning端子の旧iPhoneユーザーは直接接続できない点を確認すべき",
+        "標準では送信機が1台のみなので、2人対談や対話企画をメインにする人は競合の2TXモデルとの総額差を比較すること",
+        "通信距離は約30m仕様のため、広大な屋外でカメラと大きく離れて撮影する用途には不向き",
+        "本体操作がワンボタンに簡略化されているため、現場で物理ダイヤルを使って細かく音作りをしたいこだわり派は物足りない可能性がある"
+      ],
+      "score": 78,
+      "scoreRationale": "[基本点: 70] (固定)\n[加点: +4] (クリップ留めとハンドヘルドの2WAY変形およびEQ Shift・Auto Gainによる高い実用性)\n[加点: +3] (送信機約7gの軽量設計とハンドル併用最大約48時間駆動・急速充電の優れた携帯性)\n[加点: +2] (Corsair傘下Elgatoの洗練されたデザインとキャリングケース同梱のビルドクオリティ)\n[加点: +3] (配信機器分野で実績あるElgatoブランドの信頼性とWave Linkアプリ連携)\n[加点: +4] (スマートハンドルに充電機能とマイクホルダー機能を統合した独自のモジュラー構造)\n[減点: -4] (標準1TX構成のため、同価格帯やより安価な2TX同梱競合モデルと比べると2人収録時のコスパが割高)\n[減点: -3] (USB-Cレシーバー専用であり、3.5mm入力の一眼カメラやLightning端末に直接接続できない制限)\n[減点: -1] (ワイヤレス通信距離が約30mと、長距離伝送に対応する競合モデルより控えめ)\n[合計: 78] (最終的なスコア)"
+    },
+    "technicalSpecs": {
+      "model": "20MAP9901",
+      "capsule": "6mm エレクトレットコンデンサー",
+      "polarPattern": "無指向性 (オムニディレクショナル)",
+      "frequencyResponse": "60Hz～20kHz",
+      "sampleRate": "48kHz / 24-bit",
+      "maxSPL": "115dB SPL (1% THD @ 1kHz)",
+      "snr": "70dB(A) (ハンドヘルド) / 68dB(A) (クリップオン)",
+      "thd": "1%未満 (@ 1 Pa, 1kHz)",
+      "battery": {
+        "capacity": "80mAh (送信機) / 900mAh (スマートハンドル)",
+        "charging": "TX約1.5時間 / ハンドル約2.5時間 / 急速充電: 10分で約1時間使用 / チャージスルー 5V・1A (5W)",
+        "playbackTime": "送信機単体 約8時間 / スマートハンドル併用 最大約48時間"
+      },
+      "dimensions": {
+        "height": "29mm (TX) / 28mm (RX) / 180mm (ハンドル) / 60mm (ケース)",
+        "width": "20mm (TX) / 40mm (RX) / 直径26mm (ハンドル) / 205mm (ケース)",
+        "depth": "12mm (TX) / 9mm (RX) / 40mm (ケース)",
+        "weight": "7g (TX単体) / 10g (TX+マグネットプレート) / 11g (TX+マグネットクリップ) / 7g (RX) / 62g (スマートハンドル) / 195g (キャリングケース)"
+      },
+      "weight": "7g (送信機単体)",
+      "connectivity": [
+        "USB-C (レシーバー直結専用)",
+        "2.4GHz ワイヤレス (ISM帯 2402～2480MHz)",
+        "LC3コーデック",
+        "GFSK 2Mbps / 送信出力 13dBm",
+        "最大通信距離 約30m / レイテンシ 24ms以下"
+      ],
+      "compatibility": [
+        "iPhone 15以降 / USB-C搭載iPad (Wave Goアプリ: iOS/iPadOS 17以降)",
+        "Androidスマートフォン・タブレット (Wave Goアプリ: Android 8.0以降)",
+        "Windows 11 PC / macOS 15以降 (Wave Link任意対応)"
+      ],
+      "other": [
+        "2WAY構造: クリップオン (マグネット対応) & スマートハンドル装着ハンドヘルド",
+        "自動音質処理: Auto Gain (自動ゲイン調整) / EQ Shift (装着形態自動切替)",
+        "本体ボタンによるワンボタン操作・スマホ録画リモート操作対応",
+        "別売りの追加トランスミッターと同一レシーバーでペアリング可能",
+        "※Lightning端子および3.5mmアナログ入力は非対応"
+      ]
+    }
+  }
+}
