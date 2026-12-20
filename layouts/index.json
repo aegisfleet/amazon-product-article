@@ -43,6 +43,19 @@
       {{- $priceValue = $priceBase -}}
     {{- end -}}
   {{- end -}}
+  {{- $invPriceText := .Params.investigated_price | default "" | string -}}
+  {{- $invPriceNumericText := replaceRE "[^0-9.]" "" $invPriceText -}}
+  {{- $invPriceValue := 0 -}}
+  {{- if gt (len $invPriceNumericText) 0 -}}
+    {{- $invPriceBase := float $invPriceNumericText -}}
+    {{- if in $invPriceText "万" -}}
+      {{- $invPriceValue = mul $invPriceBase 10000 -}}
+    {{- else if in $invPriceText "千" -}}
+      {{- $invPriceValue = mul $invPriceBase 1000 -}}
+    {{- else -}}
+      {{- $invPriceValue = $invPriceBase -}}
+    {{- end -}}
+  {{- end -}}
   {{- $specsJson := partial "product-specs-json.html" .Params.specs -}}
   {{- $specsHtml := cond (not (not .Params.specs)) (partial "product-spec-tags.html" (dict "specs" .Params.specs "tagClass" "card-spec-tag")) "" -}}
   {{- $categoryUrl := "" -}}
@@ -79,7 +92,10 @@
       "image" $image
       "price" .Params.price
       "price_value" $priceValue
+      "price_as_of" (.Params.price_updated_at | default "")
       "investigated_price" (.Params.investigated_price | default "")
+      "investigated_price_value" $invPriceValue
+      "investigated_price_as_of" (.Params.last_investigated | default "")
       "score" .Params.score
       "last_investigated" .Params.last_investigated
       "specs" $spec_text

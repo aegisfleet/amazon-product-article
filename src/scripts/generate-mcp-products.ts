@@ -30,6 +30,12 @@ export interface McpProductItem {
   is_amazon_direct?: boolean;
   seller_as_of?: string;
   has_listing?: boolean;
+  // 最新価格の取得時点（キャッシュの priceTimestamp 基準。価格欠落の再取得で
+  // 旧価格を保持した場合は進まない）。販売元の有無によらず無条件に付ける。
+  price_as_of?: string;
+  // 調査（スコア確定）時点の価格（数値）と調査日。現在価格ではない。
+  investigated_price?: number;
+  investigated_price_as_of?: string;
 }
 
 export interface SellerInfo {
@@ -50,6 +56,8 @@ const ASIN_FILENAME_REGEX = /^([A-Z0-9]{10})\.json$/i;
 interface InvestigationJson {
   analysis?: {
     productName?: unknown;
+    investigatedPrice?: unknown;
+    lastInvestigated?: unknown;
     productUsage?: unknown;
     useCases?: unknown;
     userStories?: unknown;
@@ -62,6 +70,7 @@ interface InvestigationJson {
 interface CacheShard {
   [asin: string]: {
     timestamp?: unknown;
+    priceTimestamp?: unknown;
     data?: {
       brand?: unknown;
       sellerName?: unknown;
@@ -77,6 +86,19 @@ export function extractScoreRationale(investigation: InvestigationJson): string 
   if (typeof rationale !== 'string') return null;
   const trimmed = rationale.trim();
   return trimmed ? trimmed : null;
+}
+
+// 調査時点価格の文字列（"¥3,980" / "1.2万円" 等）を数値化する。
+// index.json 側のパース（万・千対応）と揃える。数値化できなければ null。
+export function parseInvestigatedPrice(value: unknown): number | null {
+  if (typeof value === 'number' && value > 0) return Math.round(value);
+  if (typeof value !== 'string') return null;
+  const numericText = value.replace(/[^0-9.]/g, '');
+  if (!numericText) return null;
+  const base = Number.parseFloat(numericText);
+  if (!Number.isFinite(base) || base <= 0) return null;
+  const multiplier = value.includes('万') ? 10000 : value.includes('千') ? 1000 : 1;
+  return Math.round(base * multiplier);
 }
 
 // ギフト属性の抽出。
@@ -195,6 +217,7 @@ export function buildMcpProductItem(
   investigation: InvestigationJson,
   brand: string,
   seller?: SellerInfo,
+  priceAsOf?: string,
 ): McpProductItem {
   const item: McpProductItem = {
     asin: asin.toUpperCase(),
@@ -205,6 +228,16 @@ export function buildMcpProductItem(
   if (typeof seller?.is_amazon_direct === 'boolean') item.is_amazon_direct = seller.is_amazon_direct;
   if (seller?.seller_as_of) item.seller_as_of = seller.seller_as_of;
   if (typeof seller?.has_listing === 'boolean') item.has_listing = seller.has_listing;
+  if (priceAsOf) item.price_as_of = priceAsOf;
+  const investigatedPrice = parseInvestigatedPrice(investigation.analysis?.investigatedPrice);
+  if (investigatedPrice !== null) {
+    item.investigated_price = investigatedPrice;
+    const investigatedAsOf =
+      typeof investigation.analysis?.lastInvestigated === 'string'
+        ? investigation.analysis.lastInvestigated.trim()
+        : '';
+    if (investigatedAsOf) item.investigated_price_as_of = investigatedAsOf;
+  }
   const gift = extractGiftAttributes(investigation);
   if (gift) {
     item.gift_recipients = gift.gift_recipients;
@@ -231,14 +264,17 @@ export async function loadBrandMap(cacheDir: string): Promise<Map<string, string
   return brands;
 }
 
-export async function loadCacheMaps(
-  cacheDir: string,
-): Promise<{ brands: Map<string, string>; sellers: Map<string, SellerInfo> }> {
+export async function loadCacheMaps(cacheDir: string): Promise<{
+  brands: Map<string, string>;
+  sellers: Map<string, SellerInfo>;
+  priceAsOf: Map<string, string>;
+}> {
   const brands = new Map<string, string>();
   const sellers = new Map<string, SellerInfo>();
+  const priceAsOf = new Map<string, string>();
   if (!fs.existsSync(cacheDir)) {
     logger.warn(`PAAPI cache directory not found: ${cacheDir}`);
-    return { brands, sellers };
+    return { brands, sellers, priceAsOf };
   }
 
   const shardFiles = (await fs.promises.readdir(cacheDir)).filter((file) => file.endsWith('.json'));
@@ -255,6 +291,15 @@ export async function loadCacheMaps(
           typeof entry?.timestamp === 'number' && entry.timestamp > 0
             ? new Date(entry.timestamp).toISOString()
             : undefined;
+        // 価格の時点は priceTimestamp 優先（価格欠落の再取得で旧価格を
+        // 保持した場合は進まない）。販売元の有無によらず無条件に記録する。
+        const priceTs =
+          typeof entry?.priceTimestamp === 'number' && entry.priceTimestamp > 0
+            ? entry.priceTimestamp
+            : entry?.timestamp;
+        if (typeof priceTs === 'number' && priceTs > 0) {
+          priceAsOf.set(asin.toUpperCase(), new Date(priceTs).toISOString());
+        }
         if (sellerName) {
           sellers.set(asin.toUpperCase(), {
             seller_name: sellerName,
@@ -292,7 +337,7 @@ export async function loadCacheMaps(
       logger.warn(`Failed to parse PAAPI cache shard: ${file}`);
     }
   });
-  return { brands, sellers };
+  return { brands, sellers, priceAsOf };
 }
 
 export async function generateMcpProducts(options: GenerateMcpProductsOptions = {}): Promise<McpProductItem[]> {
@@ -305,7 +350,7 @@ export async function generateMcpProducts(options: GenerateMcpProductsOptions = 
     return [];
   }
 
-  const { brands, sellers } = await loadCacheMaps(cacheDir);
+  const { brands, sellers, priceAsOf } = await loadCacheMaps(cacheDir);
 
   const files = (await fs.promises.readdir(investigationsDir)).filter((file) => ASIN_FILENAME_REGEX.test(file));
 
@@ -321,6 +366,7 @@ export async function generateMcpProducts(options: GenerateMcpProductsOptions = 
         investigation,
         brands.get(asin.toUpperCase()) ?? '',
         sellers.get(asin.toUpperCase()),
+        priceAsOf.get(asin.toUpperCase()),
       );
     } catch {
       logger.warn(`Failed to parse investigation file: ${file}`);
