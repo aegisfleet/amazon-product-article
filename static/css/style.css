@@ -13453,11 +13453,75 @@ legend.font-size-label {
   gap: 0.55rem;
 }
 
-.product-hero-info .hero-price-freshness-note {
-  margin-bottom: 0;
-  justify-content: center;
-  text-align: center;
+.product-hero-info .hero-meta-box {
+  background: var(--md-sys-color-surface-container-low, #f8fafc);
+  border: 1px solid var(--color-border, #e2e8f0);
+  border-radius: 10px;
+  padding: 0.55rem 0.75rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
   font-size: 0.75rem;
+  color: var(--color-text-muted, #64748b);
+  line-height: 1.45;
+}
+
+.product-hero-info .hero-seller-note,
+.product-hero-info .hero-meta-box .hero-price-freshness-note {
+  display: flex;
+  align-items: flex-start;
+  justify-content: flex-start;
+  gap: 0.375rem;
+  margin-bottom: 0;
+  text-align: left;
+  font-size: 0.75rem;
+  color: var(--color-text-muted, #64748b);
+  line-height: 1.45;
+}
+
+.product-hero-info .hero-seller-note .icon-seller {
+  font-size: 0.95rem;
+  flex-shrink: 0;
+  margin-top: 1px;
+  color: var(--color-primary, #0284c7);
+}
+
+.product-hero-info .hero-seller-note .icon-seller.is-muted {
+  color: var(--color-text-muted, #64748b);
+}
+
+.product-hero-info .hero-meta-box .hero-price-freshness-note .icon-freshness {
+  font-size: 0.95rem;
+  flex-shrink: 0;
+  margin-top: 1px;
+  color: var(--color-text-muted, #64748b);
+}
+
+.product-hero-info .hero-seller-note .hero-seller-name {
+  font-weight: 600;
+  color: var(--color-text-main, #1e293b);
+}
+
+.product-hero-info .hero-seller-note .hero-seller-status-muted {
+  font-weight: 500;
+  color: var(--color-text-muted, #64748b);
+}
+
+.product-hero-info .hero-seller-note .hero-seller-direct-pill {
+  display: inline-block;
+  margin-left: 0.35rem;
+  padding: 0 0.4rem;
+  font-size: 0.68rem;
+  font-weight: 600;
+  line-height: 1.5;
+  border-radius: 9999px;
+  background: var(--md-sys-color-primary-container, #eef2ff);
+  color: var(--md-sys-color-on-primary-container, #3730a3);
+  vertical-align: 1px;
+}
+
+.product-hero-info .hero-seller-note .hero-meta-date {
+  color: var(--color-text-muted, #64748b);
 }
 
 /* ヒーロー内「こんな方におすすめ / 購入時の注意点」 */
