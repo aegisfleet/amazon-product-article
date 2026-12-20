@@ -213,6 +213,7 @@ export class ArticleGenerator {
       seoKeywords,
       seller_name: product.sellerName,
       is_amazon_direct: product.isAmazonDirect,
+      has_listing: product.hasListing,
       is_amazon_haul: product.isAmazonHaul,
       is_furusato: product.isFurusato,
       municipality: product.municipality,
@@ -246,7 +247,7 @@ export class ArticleGenerator {
     if (product.priceUpdatedAt) {
       metadata.priceUpdatedAt = product.priceUpdatedAt;
       // 販売元は価格と同じキャッシュ取得で得た情報なので、取得時点も同じ
-      if (product.sellerName) metadata.seller_as_of = product.priceUpdatedAt;
+      if (product.sellerName || product.hasListing === false) metadata.seller_as_of = product.priceUpdatedAt;
     }
     if (images.length > 0) {
       metadata.images = images;
@@ -574,6 +575,19 @@ ${infoRows.join('\n')}
     const asOf = product.priceUpdatedAt?.slice(0, 10);
     const asOfSuffix = asOf ? `（${asOf}時点）` : '';
     if (!sellerName) {
+      // 出品なし（取得済みで listings なし）は未取得の不明と区別する。
+      // hasListing を持たない旧キャッシュは、直販判定も無く在庫切れ表示のものを
+      // 出品なしとみなす（判定 false の旧キャッシュは出品があったので不明のまま）。
+      const outOfStock =
+        /在庫切れ|取り扱いできません|ご注文を承っておりません|ご購入いただけません|Currently unavailable|Out of Stock/.test(
+          product.availability || '',
+        );
+      const noListing =
+        product.hasListing === false ||
+        (product.hasListing === undefined && product.isAmazonDirect === undefined && outOfStock);
+      if (noListing) {
+        return `出品なし${asOfSuffix}`;
+      }
       return `不明${asOf ? `（${asOf}時点の情報では未取得）` : ''}`;
     }
     const directSuffix = product.isAmazonDirect ? '（Amazon直販）' : '';
@@ -1508,6 +1522,7 @@ ${recommendationMessage}
     if (metadata.seller_name) lines.push(`seller_name: "${this.escapeForFrontMatter(metadata.seller_name)}"`);
     if (metadata.seller_as_of) lines.push(`seller_as_of: "${this.escapeForFrontMatter(metadata.seller_as_of)}"`);
     if (metadata.is_amazon_direct !== undefined) lines.push(`is_amazon_direct: ${metadata.is_amazon_direct}`);
+    if (metadata.has_listing !== undefined) lines.push(`has_listing: ${metadata.has_listing}`);
     if (metadata.is_amazon_haul !== undefined) lines.push(`is_amazon_haul: ${metadata.is_amazon_haul}`);
     if (metadata.is_furusato !== undefined) lines.push(`is_furusato: ${metadata.is_furusato}`);
     if (metadata.municipality) lines.push(`municipality: "${this.escapeForFrontMatter(metadata.municipality)}"`);

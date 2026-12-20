@@ -96,6 +96,7 @@
       "seller_name" (.Params.seller_name | default (cond (.Params.is_amazon_direct | default false) "Amazon.co.jp" ""))
       "is_amazon_direct" (cond (isset .Params "is_amazon_direct") .Params.is_amazon_direct nil)
       "seller_as_of" (.Params.seller_as_of | default (.Params.price_updated_at | default ""))
+      "has_listing" (cond (isset .Params "has_listing") .Params.has_listing nil)
     -}}
   {{- $.Scratch.Add "index" $dict -}}
 {{- end -}}

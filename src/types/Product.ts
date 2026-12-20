@@ -36,6 +36,7 @@ export interface Product {
 
   sellerName?: string | undefined; // 販売元名（offersV2.listings[0].merchantInfo.name、価格と同一出品）
   isAmazonDirect?: boolean | undefined; // sellerName === 'Amazon.co.jp' のときのみ true、不明時は undefined
+  hasListing?: boolean | undefined; // offersV2.listings が1件以上あったか。false は取得済みで出品なし（販売元不明とは区別）
   isAmazonHaul?: boolean | undefined;
   isFurusato?: boolean | undefined;
   municipality?: string | undefined;

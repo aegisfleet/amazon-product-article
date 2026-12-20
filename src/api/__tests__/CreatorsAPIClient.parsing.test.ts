@@ -401,6 +401,19 @@ describe('CreatorsAPIClient Parsing Tests', () => {
       const product = (client as any).parseProduct(mockItem as CreatorsAPIItem);
       expect(product.sellerName).toBeUndefined();
       expect(product.isAmazonDirect).toBeUndefined();
+      expect(product.hasListing).toBe(true);
+    });
+
+    it('should mark hasListing false when no listings are returned', () => {
+      const mockItem: any = {
+        asin: 'B0NOLISTING',
+        itemInfo: { title: { displayValue: 'No Listing Product' } },
+        offersV2: { listings: [] },
+      };
+      const product = (client as any).parseProduct(mockItem as CreatorsAPIItem);
+      expect(product.hasListing).toBe(false);
+      expect(product.sellerName).toBeUndefined();
+      expect(product.availability).toBe('現在在庫切れです。');
     });
   });
 });

@@ -48,6 +48,8 @@ export interface CatalogProductRecord {
   is_amazon_direct?: boolean;
   /** 販売元情報の取得時点（キャッシュ取得日時 ISO）。 */
   seller_as_of?: string;
+  /** false は取得時点で出品なし（販売元未取得とは区別）。 */
+  has_listing?: boolean;
 }
 
 export interface PaapiCacheEntry {
@@ -75,6 +77,7 @@ export interface PaapiCacheEntry {
     savingsPercentage?: unknown;
     sellerName?: unknown;
     isAmazonDirect?: unknown;
+    hasListing?: unknown;
   };
 }
 
@@ -101,6 +104,7 @@ export interface CatalogIndexRecord {
   seller_name?: string;
   is_amazon_direct?: boolean;
   seller_as_of?: string;
+  has_listing?: boolean;
 }
 
 export function toCatalogIndexRecord(record: CatalogProductRecord): CatalogIndexRecord {
@@ -138,6 +142,9 @@ export function toCatalogIndexRecord(record: CatalogProductRecord): CatalogIndex
   }
   if (record.seller_as_of) {
     indexRecord.seller_as_of = record.seller_as_of;
+  }
+  if (typeof record.has_listing === 'boolean') {
+    indexRecord.has_listing = record.has_listing;
   }
   return indexRecord;
 }
@@ -256,6 +263,17 @@ export function convertCacheEntryToCatalogRecord(
   } else if (data.isAmazonDirect === false) {
     record.is_amazon_direct = false;
     record.seller_as_of = sellerAsOf;
+  } else {
+    // 販売元名も直販判定も無い: 出品なし（取得済み）と未取得を区別する。
+    const availability = typeof data.availability === 'string' ? data.availability : '';
+    const noListing =
+      data.hasListing === false ||
+      (data.hasListing === undefined &&
+        /在庫切れ|取り扱いできません|ご注文を承っておりません|ご購入いただけません/.test(availability));
+    if (noListing) {
+      record.has_listing = false;
+      record.seller_as_of = sellerAsOf;
+    }
   }
 
   return record;

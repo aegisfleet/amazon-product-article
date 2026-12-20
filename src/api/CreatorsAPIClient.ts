@@ -766,6 +766,7 @@ export class CreatorsAPIClient {
       },
       availability,
       sellerName: merchantName || undefined,
+      hasListing: hasOffer,
       isAmazonDirect: merchantName ? merchantName === 'Amazon.co.jp' : undefined,
       isAmazonHaul: listing?.merchantInfo?.name === 'Haul Global',
       isFurusato: isFurusato ? true : undefined,

@@ -46,6 +46,7 @@ export interface ArticleMetadata {
   seller_name?: string | undefined; // 販売元名（価格と同一出品の merchantInfo）
   seller_as_of?: string | undefined; // 販売元情報の取得時点（キャッシュ取得日時）
   is_amazon_direct?: boolean | undefined;
+  has_listing?: boolean | undefined; // false は取得済みで出品なし
   is_amazon_haul?: boolean | undefined;
   is_furusato?: boolean | undefined;
   is_prime?: boolean | undefined;

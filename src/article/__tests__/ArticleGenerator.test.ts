@@ -292,6 +292,21 @@ describe('ArticleGenerator', () => {
         { priceUpdatedAt: '2026-12-19T10:00:00+09:00' },
         '| 販売元 | 不明（2026-12-19時点の情報では未取得） |',
       ],
+      [
+        '出品なし（取得済みでlistingsなし）',
+        { hasListing: false, availability: '現在在庫切れです。', priceUpdatedAt: '2026-12-20T10:00:00+09:00' },
+        '| 販売元 | 出品なし（2026-12-20時点） |',
+      ],
+      [
+        '出品なし（旧キャッシュ: 判定なし＋在庫切れ）',
+        { availability: '現在在庫切れです。', priceUpdatedAt: '2026-12-20T10:00:00+09:00' },
+        '| 販売元 | 出品なし（2026-12-20時点） |',
+      ],
+      [
+        '在庫ありで販売元だけ不明は不明のまま',
+        { hasListing: true, availability: '在庫あり。', priceUpdatedAt: '2026-12-20T10:00:00+09:00' },
+        '| 販売元 | 不明（2026-12-20時点の情報では未取得） |',
+      ],
     ])('商品詳細表に販売元行を出す: %s', async (_label, sellerFields, expectedRow) => {
       const result = await generator.generateArticle(
         { ...mockProduct, ...sellerFields },

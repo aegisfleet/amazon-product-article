@@ -29,12 +29,14 @@ export interface McpProductItem {
   seller_name?: string;
   is_amazon_direct?: boolean;
   seller_as_of?: string;
+  has_listing?: boolean;
 }
 
 export interface SellerInfo {
   seller_name?: string;
   is_amazon_direct?: boolean;
   seller_as_of?: string;
+  has_listing?: boolean;
 }
 
 export interface GenerateMcpProductsOptions {
@@ -64,6 +66,8 @@ interface CacheShard {
       brand?: unknown;
       sellerName?: unknown;
       isAmazonDirect?: unknown;
+      hasListing?: unknown;
+      availability?: unknown;
     };
   };
 }
@@ -200,6 +204,7 @@ export function buildMcpProductItem(
   if (seller?.seller_name) item.seller_name = seller.seller_name;
   if (typeof seller?.is_amazon_direct === 'boolean') item.is_amazon_direct = seller.is_amazon_direct;
   if (seller?.seller_as_of) item.seller_as_of = seller.seller_as_of;
+  if (typeof seller?.has_listing === 'boolean') item.has_listing = seller.has_listing;
   const gift = extractGiftAttributes(investigation);
   if (gift) {
     item.gift_recipients = gift.gift_recipients;
@@ -267,6 +272,20 @@ export async function loadCacheMaps(
             is_amazon_direct: false,
             ...(sellerAsOf ? { seller_as_of: sellerAsOf } : {}),
           });
+        } else {
+          // 販売元名も直販判定も無い: 出品なし（取得済み）と未取得を区別する。
+          // hasListing を持たない旧キャッシュは在庫切れ表示で出品なしとみなす。
+          const availability = typeof entry?.data?.availability === 'string' ? entry.data.availability : '';
+          const noListing =
+            entry?.data?.hasListing === false ||
+            (entry?.data?.hasListing === undefined &&
+              /在庫切れ|取り扱いできません|ご注文を承っておりません|ご購入いただけません/.test(availability));
+          if (noListing) {
+            sellers.set(asin.toUpperCase(), {
+              has_listing: false,
+              ...(sellerAsOf ? { seller_as_of: sellerAsOf } : {}),
+            });
+          }
         }
       }
     } catch {
