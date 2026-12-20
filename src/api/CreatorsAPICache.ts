@@ -299,6 +299,26 @@ export class CreatorsAPICache {
   }
 
   /**
+   * Get the timestamp when the cached price itself was fetched.
+   * Unlike getTimestamp (entry fetch time), this does not advance when a
+   * refetch returned no price and the old price was preserved, so it is
+   * the honest "price as of" for the stored price.
+   */
+  public getPriceTimestamp(asin: string): number | undefined {
+    const shardKey = CreatorsAPICache.getShardKey(asin);
+    this.ensureShardLoaded(shardKey);
+
+    const entry = this.cache[asin];
+    if (!entry) {
+      return undefined;
+    }
+    if (typeof entry.priceTimestamp === 'number' && entry.priceTimestamp > 0) {
+      return entry.priceTimestamp;
+    }
+    return typeof entry.timestamp === 'number' ? entry.timestamp : undefined;
+  }
+
+  /**
    * Check if ASIN is marked as invalid/not-found and is still within TTL
    */
   public isInvalid(asin: string): boolean {
@@ -486,6 +506,7 @@ export class CreatorsAPICache {
       data: this.sanitizePreservedData(existing?.data),
       timestamp: Date.now(),
       status: 'invalid',
+      ...(existing?.priceTimestamp !== undefined && { priceTimestamp: existing.priceTimestamp }),
       ...(existing?.previousPrice !== undefined && { previousPrice: existing.previousPrice }),
       ...(existing?.priceChangedAt !== undefined && { priceChangedAt: existing.priceChangedAt }),
       outOfStockSince,
@@ -514,6 +535,7 @@ export class CreatorsAPICache {
       data: this.sanitizePreservedData(existing?.data),
       timestamp: Date.now(),
       status: 'permanent_invalid',
+      ...(existing?.priceTimestamp !== undefined && { priceTimestamp: existing.priceTimestamp }),
       ...(existing?.previousPrice !== undefined && { previousPrice: existing.previousPrice }),
       ...(existing?.priceChangedAt !== undefined && { priceChangedAt: existing.priceChangedAt }),
       outOfStockSince,
