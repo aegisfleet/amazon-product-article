@@ -41,6 +41,19 @@
         return normalized;
     }
 
+    function resolveContextProductUrl(recentEvent, poolMatch) {
+        if (!recentEvent && !poolMatch) return null;
+        const rawUrl = recentEvent?.url || poolMatch?.url || '';
+        const rawAsin = String(recentEvent?.asin || poolMatch?.asin || '').trim();
+        if (rawUrl) {
+            return sanitizeUrl(normalizeProductUrl(rawUrl, rawAsin));
+        }
+        if (/^[A-Za-z0-9]{10}$/.test(rawAsin)) {
+            return sanitizeUrl(normalizeProductUrl(null, rawAsin));
+        }
+        return null;
+    }
+
     function getScoreClass(score) {
         if (score >= 80) return 'score-excellent';
         if (score >= 70) return 'score-good';
@@ -503,11 +516,17 @@
                 ? recentEvent.rawCategory
                 : (poolMatch?.category || recentEvent.rawGroup || '');
 
+            const detailHref = resolveContextProductUrl(recentEvent, poolMatch);
+
             contextBar.hidden = false;
             contextBar.textContent = '';
 
-            const leftGroup = document.createElement('div');
-            leftGroup.className = 'pickup-context-left';
+            const leftGroup = document.createElement(detailHref ? 'a' : 'div');
+            leftGroup.className = detailHref ? 'pickup-context-left pickup-context-link' : 'pickup-context-left';
+            if (detailHref) {
+                leftGroup.href = detailHref;
+                leftGroup.setAttribute('aria-label', `${displayTitle} の詳細ページを見る`);
+            }
 
             if (displayImage) {
                 const thumbWrap = document.createElement('div');
@@ -673,7 +692,8 @@
         extractStructuredSpecs,
         buildCategoryTabs,
         findTopScoreAsin,
-        normalizeProductUrl
+        normalizeProductUrl,
+        resolveContextProductUrl
     };
 
     if (typeof module !== 'undefined' && module.exports) {
