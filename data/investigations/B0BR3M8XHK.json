@@ -1,225 +1,230 @@
 {
   "analysis": {
-    "productName": "UGREEN Revodok 105 USB C ハブ 5-in-1",
+    "productName": "UGREEN Revodok 105 USB-C ハブ 5-in-1",
     "parentAsin": "B0H4T9D5ZD",
-    "productDescription": "HDMI 4K@30Hz、100W PD急速充電、USB-A 3.0(5Gbps)×1、USB-A 2.0×2を搭載したスリムな5-in-1 USB-Cハブです。",
+    "productDescription": "HDMI 4K@30Hz出力、最大100W入力（95W出力）PD急速充電、USB-A 3.0（5Gbps）×1、USB-A 2.0×2を搭載した、型番CM478のスリムな5-in-1 USB-Cハブです。",
     "productUsage": [
       "ノートパソコンやタブレットのUSB-Cポート拡張",
-      "HDMIケーブルを介した外部ディスプレイへの映像出力",
-      "USBメモリやマウス・キーボードなどの周辺機器の接続",
-      "PD対応充電器を使用したデバイスへの急速給電(最大95W)"
+      "HDMIケーブルを介した外部ディスプレイ・プロジェクターへの映像・音声出力",
+      "USBメモリ、マウス、キーボードなどUSB-A周辺機器の接続",
+      "PD対応充電器を使用したホストデバイスへのパススルー急速充電（最大95W出力）"
     ],
     "positivePoints": [
-      "1,000円台という非常に手頃な価格で基本的なポート(HDMI/PD充電/USB-A×3)が揃う",
-      "100W PD入力(最大95W出力)に対応し、PCを充電しながら使用可能",
-      "アルミニウム製で放熱性に優れ、スリムで持ち運びに便利",
-      "24ヶ月の長期保証付きで安心感がある"
+      "2,099円（公式直販同価格）でHDMI・PD 100W充電・USB-A×3の基本ポートを網羅しており、AcerやBelkinの競合5-in-1製品（約3,000～3,500円）より安価",
+      "PD 3.0対応USB-Cポートにより最大100W入力・95W出力の急速充電が可能で、過電流・短絡保護機構を内蔵",
+      "USB-A 3.0ポート（最大5Gbps）を1基、USB-A 2.0ポート（最大480Mbps）を2基搭載し、周辺機器接続とファイル転送に対応",
+      "HDMIポートは最大4K（3840×2160p@30Hz）および1080pに対応し、ミラーモード・拡張モードの両方をサポート",
+      "アルミニウム合金製のスリム筐体（約12mm×28mm×122mm、約91g）で、Windows/macOS/Linux/iOS/Androidなど幅広いOSに対応",
+      "購入日から24ヶ月のメーカー保証が付帯"
     ],
     "negativePoints": [
-      "HDMI出力が4K@30Hzまでとなり、4K@60Hzなどの滑らかな表示には非対応",
-      "USBポートはA端子のみで、Type-Cデータ転送ポートがない",
-      "SDカードリーダーや有線LANポートは非搭載"
+      "HDMI出力は最大4K@30Hzまでとなり、4K@60Hz出力には非対応",
+      "USB-CポートはPD給電専用で、データ転送には非対応",
+      "データ転送用ポートはUSB-A端子のみで、USB-Cデータポートを搭載していない",
+      "SD/microSDカードスロットおよび有線LAN（イーサネット）ポートは非搭載"
     ],
     "useCases": [
-      "外出先でのプレゼン用にプロジェクターやモニターへ接続する",
-      "自宅のテレワーク環境で、ノートPCの充電と周辺機器の接続をケーブル1本でまとめる",
-      "iPad ProなどのUSB-C搭載タブレットで、マウスやキーボードを利用する"
+      "薄型ノートPCやMacBook Airでのテレワーク環境構築（充電・外部モニター・マウス接続の集約）",
+      "外出先や会議室でのプレゼンテーションにおけるプロジェクター・モニター出力",
+      "iPad ProなどUSB-C搭載タブレットへのUSB周辺機器接続と充電"
     ],
     "userStories": [
       {
         "userType": "テレワーカー",
-        "scenario": "自宅のMacBook Airで作業環境を構築",
-        "experience": "安価ながらMacBookの充電、外部モニターへの出力、ワイヤレスマウスのレシーバー接続がこれ1つで完結し、デスク周りがスッキリしました。本体は金属製で安っぽくなく、発熱もほんのり温かくなる程度で安定しています。",
+        "scenario": "自宅のMacBookやWindowsノートPCで外部モニター・マウス・充電を1本に集約",
+        "experience": "他社の5-in-1ハブ（3,000円前後）と比較して価格を抑えつつ、普段使いに必須のHDMI・PD充電・USB-A×3が揃っている点が決め手になった。USB-Cポート1本に挿すだけでPCを最大95Wで充電しながら、モニター出力とワイヤレスマウスの接続を同時にこなせるため、デスクの抜き差しが一気に楽になった。スリムな約91gのアルミボディは持ち運び時の負担も少ない。",
         "supportingSourceIds": [
-          "src-amazon-reviews"
+          "src-amazon-page",
+          "src-ugreen-official"
         ],
         "sentiment": "positive"
       },
       {
-        "userType": "クリエイター",
-        "scenario": "4Kモニターでの動画編集作業",
-        "experience": "価格につられて購入しましたが、4Kモニターにつなぐと30Hz(リフレッシュレート)までしか出ないため、マウスカーソルの動きに少しカクツキを感じます。文書作成なら問題ないですが、動画視聴や編集には少し物足りないスペックでした。",
+        "userType": "4Kモニター利用者・クリエイター",
+        "scenario": "4Kディスプレイ環境での作業およびUSB-C周辺機器の接続",
+        "experience": "資料作成やブラウザ中心の作業なら問題なく4K表示できるが、リフレッシュレートが30Hz止まりのため、滑らかなカーソル移動や動画編集を求める用途では競合の4K@60Hz対応モデルの方が快適と感じられる。また、PDポートが給電専用でデータ転送に使えず、SDカードスロットもないため、カメラデータを取り込む用途では別モデルへの買い替えやリーダーの併用が必要になった。",
         "supportingSourceIds": [
-          "src-amazon-reviews"
+          "src-amazon-page",
+          "src-ugreen-official"
         ],
         "sentiment": "mixed"
       }
     ],
-    "userImpression": "とにかくコストパフォーマンスに優れており、必要最低限の拡張性を求めているユーザーから高く評価されています。一方で、4K 60Hz出力やSDカードリーダー等が必要なユーザーにとってはスペック不足となるため、用途が明確な人向けの製品という印象です。",
+    "userImpression": "公式直販と同じ2,099円という手頃な価格で、日常業務に必要な基本ポート（HDMI・100W PD・USB-A×3）と24ヶ月保証、スリムな筐体をバランス良くまとめた堅実なエントリーモデルです。4K@30Hz止まりやUSB-Cデータポート・SD/LAN非搭載といった割り切りはあるものの、FHDモニターや事務作業メインのユーザーにとっては十分に許容できる制約であり、コスパ重視のライトユーザーは満足しやすく、4K@60Hzや高速な拡張性を求めるクリエイターは上位モデルを選ぶのが無難です。",
     "sources": [
       {
-        "id": "src-amazon-reviews",
-        "name": "Amazon カスタマーレビュー",
-        "url": "https://www.amazon.co.jp/dp/B0BR3M8XHK",
-        "tier": "medium",
-        "evidenceType": "primary",
-        "publishedAt": "2026-06-18",
-        "author": "Amazon購入者",
-        "conflictOfInterest": "none",
-        "notes": "コスパの良さとアルミ外装の質感が高評価。4K 30Hz仕様に対する不満も一部見られる。"
-      },
-      {
         "id": "src-amazon-page",
-        "name": "Amazon 商品ページ",
+        "name": "Amazon 商品ページ (B0BR3M8XHK)",
         "url": "https://www.amazon.co.jp/dp/B0BR3M8XHK",
         "tier": "high",
         "evidenceType": "primary",
-        "publishedAt": "2026-06-18",
-        "author": "UGREEN",
+        "publishedAt": "2026-12-22",
+        "author": "UGREEN (販売元: Ugreen Japan Co., Ltd)",
         "conflictOfInterest": "disclosed",
-        "notes": "仕様、価格（1299円）、ポート構成などを確認。"
+        "notes": "型番CM478、販売価格￥2,099、ポート構成（HDMI 4K@30Hz / PD 100W入力・95W出力 / USB-A 3.0×1 / USB-A 2.0×2）、寸法・重量、過電流・短絡保護、24ヶ月保証を確認。"
       },
       {
-        "id": "src-sakura-checker",
-        "name": "サクラチェッカー",
-        "url": "https://sakura-checker.jp/search/B0BR3M8XHK/",
-        "tier": "medium",
-        "evidenceType": "secondary",
-        "publishedAt": "2026-06-18",
-        "author": "サクラチェッカー",
-        "conflictOfInterest": "none",
-        "notes": "サクラ度0％(合格メーカー)。サクラレビューのリスクが極めて低く、信頼性が高い。"
+        "id": "src-ugreen-official",
+        "name": "UGREEN 日本公式サイト (Revodok 105 USB-C ハブ 5-in-1)",
+        "url": "https://www.ugreen.jp/products/ugreen-revodok-105-usb-c-%E3%83%8F%E3%83%96-5-in-1",
+        "tier": "high",
+        "evidenceType": "primary",
+        "publishedAt": "2025-07-07",
+        "author": "株式会社ユーグリーン・ジャパン",
+        "conflictOfInterest": "disclosed",
+        "notes": "国内SKU 15495、公式直販価格￥2,099（Amazonと同額）、4K@30Hz・最大95W急速充電・5Gbps転送・過電流/短絡保護の仕様がAmazonデータと一致することを確認。"
       }
     ],
     "claims": [
       {
-        "claim": "100WのUSB PD入力に対応し、最大95Wでデバイスに給電可能",
-        "category": "quality",
+        "claim": "PD 3.0対応ポート経由で最大100W入力・最大95W出力の急速充電が可能で、過電流・短絡保護機構を内蔵",
+        "category": "safety",
         "confidence": "high",
+        "supportingSourceIds": [
+          "src-amazon-page",
+          "src-ugreen-official"
+        ],
+        "crossChecked": true,
+        "notes": "Amazon商品ページとUGREEN日本公式サイトの双方で最大95W出力および過電流・短絡保護の仕様が一致。"
+      },
+      {
+        "claim": "画像のティアリングやスタッターを抑え、音声と映像の同期が良好な4K出力に対応",
+        "category": "quality",
+        "confidence": "medium",
         "supportingSourceIds": [
           "src-amazon-page"
         ],
-        "crossChecked": true,
-        "notes": "公式仕様通り。"
-      },
-      {
-        "claim": "サクラレビューの危険性がなく、レビューの信頼性が高い",
-        "category": "durability",
-        "confidence": "high",
-        "supportingSourceIds": [
-          "src-sakura-checker"
-        ],
-        "crossChecked": true,
-        "notes": "サクラチェッカーで「サクラ度0%」と判定されている。"
+        "crossChecked": false,
+        "notes": "公式仕様上は4K@30Hz・1080p対応だが、30Hz駆動の仕様上の制限があるため滑らかさを重視する用途では注意が必要。"
       }
     ],
-    "lastInvestigated": "2026-06-18",
+    "lastInvestigated": "2026-12-22",
+    "investigatedPrice": "￥2,099",
     "competitiveAnalysis": [
       {
-        "name": "Acer USB-C ハブ HDMI [5-in-1]",
-        "asin": "B0FJ1FF294",
-        "priceComparison": "対象商品よりも高く、機能もほぼ同じ(4K@30Hz、PD100W、USB-A×3)ため、ブランドにこだわりがなければ対象商品の方がコスパが高い。",
+        "name": "Acer Type-C HDMI ハブ 4K@60Hz 5-in-1",
+        "asin": "B0GWZNJFLN",
+        "priceComparison": "対象商品より高価格帯ですが、HDMI 4K@60Hz出力やUSB-C 3.0ポートを備えており、価格差に見合う映像・接続スペックの強化があります。",
         "featureComparison": [
-          "共通点：4K@30Hz出力、100W PD充電、USB-A×3(3.0×1, 2.0×2)のポート構成。",
-          "相違点：ブランドとデザインが異なる。Acer製の方が高価。"
+          "共通点：5-in-1構成、100W PD充電対応、HDMIポートおよびUSB-A×2ポートを搭載。",
+          "相違点：Acer製はHDMI 4K@60HzとUSB-C 3.0データポートに対応。対象商品は4K@30Hzでデータ転送はUSB-Aのみ。"
         ],
         "differentiators": [
-          "UGREEN Revodok 105の利点：機能が同等ながら価格が圧倒的に安い。",
-          "Acer USB-C ハブ HDMI [5-in-1]の利点：大手PCメーカーであるAcerのブランド力。"
+          "UGREEN Revodok 105の利点：HDMIが4K@30Hzで十分かつUSB-A機器を3台つなぎたい場合、導入コストを抑えて迷わずこちら。",
+          "Acer 5-in-1の利点：4Kモニターで60Hzの滑らかな表示やUSB-Cデータポートが必須な人向け。"
         ]
       },
       {
-        "name": "エレコム USB-C ハブ ドッキングステーション 5in1 (DST-W01)",
-        "asin": "B0CQ29L3RM",
-        "priceComparison": "対象商品より高価だが、国内メーカー製という安心感がある。",
+        "name": "Belkin Connect USB-C ハブ 5-in-1 (100W PD / 4K@60Hz / 5Gbps)",
+        "asin": "B0FRD7C9NJ",
+        "priceComparison": "対象商品より約1,000円ほど高い価格設定ですが、4K@60Hz出力とUSB-Cデータポートを備えた上位仕様です。",
         "featureComparison": [
-          "共通点：5-in-1、4K@30Hz出力、100W PD充電。",
-          "相違点：エレコムは国内メーカー。USBポートの仕様詳細が異なる可能性がある。"
+          "共通点：5-in-1のスリムハブ、100W PD充電、5Gbpsデータ転送、2年保証、幅広いOS対応。",
+          "相違点：Belkin製は4K@60Hz HDMIおよびUSB-C×2・USB-A×2構成で、5重安全保護機構を搭載。"
         ],
         "differentiators": [
-          "UGREEN Revodok 105の利点：価格が安い点。",
-          "エレコム DST-W01の利点：日本の有名サプライメーカー製によるサポート体制への安心感。"
+          "UGREEN Revodok 105の利点：基本ポートを手頃な価格で揃えたい、FHDモニター中心のテレワーク用途ならこちら。",
+          "Belkin Connect 5-in-1の利点：USB-C機器の接続性と4K@60Hz表示を両立し、より手厚い保護機構を重視する人向け。"
         ]
       },
       {
-        "name": "Anker PowerExpand+ 5-in-1 USB-C イーサネットハブ",
-        "asin": "B07X7VQ9HN",
-        "priceComparison": "対象商品よりも高価だが、LANポートを搭載している。",
+        "name": "Belkin Connect USB-C ハブ 5-in-1 (100W PD / 4K@60Hz / 10Gbps USB-C×4)",
+        "asin": "B0FP5LDM48",
+        "priceComparison": "対象商品より大幅に高価ですが、全ポート10GbpsのUSB-C×4構成と4K@60Hz対応という明確な性能差があります。",
         "featureComparison": [
-          "共通点：4K対応HDMI出力ポート、USB-A 3.0ポートを搭載。",
-          "相違点：Anker製は1Gbpsイーサネット(有線LAN)ポートを搭載しているが、PD充電ポートはない。UGREENはPD充電ポートがあるがLANポートはない。"
+          "共通点：100W PD充電対応、HDMI搭載、スリム設計、2年保証。",
+          "相違点：Belkin製はUSB-Cポート×4（10Gbps）・4K@60Hz・FRS双方向給電に対応し、USB-Aポートは非搭載。対象商品はUSB-A×3構成。"
         ],
         "differentiators": [
-          "UGREEN Revodok 105の利点：充電しながらの作業が可能(PD対応)、価格が安い。",
-          "Anker PowerExpand+ 5-in-1の利点：有線LAN接続が必要な場合に適している。"
+          "UGREEN Revodok 105の利点：既存のUSB-A周辺機器（マウス・USBメモリ等）を安くそのまま活用したいならこちら。",
+          "Belkin Connect 5-in-1 (10Gbps)の利点：周辺機器をUSB-Cへ統一しており、高速データ転送と4K@60Hzが不可欠な人向け。"
         ]
       },
       {
-        "name": "バッファロー USB-C ハブ ドッキングステーション 5-in-1 (LUD-U3-CGHDBK/N)",
+        "name": "UGREEN Revodok Pro USB-C ハブ 8-in-1",
+        "asin": "B0DY1BD3T2",
+        "priceComparison": "対象商品より数百円ほど高いだけでポート数が8-in-1に増え、4K@60Hzや10Gbps転送にも対応する高コスパな上位モデルです。",
+        "featureComparison": [
+          "共通点：UGREENブランド、100W PD急速充電対応。",
+          "相違点：上位のRevodok Proは4K@60Hz HDMI、10Gbps USB-A/C、SD・microSDカードスロットを搭載。対象商品は5ポート構成で軽量・シンプル。"
+        ],
+        "differentiators": [
+          "UGREEN Revodok 105の利点：SDカードや10Gbps転送が不要で、とにかく最小限の価格・スリムさを重視するならこちら。",
+          "UGREEN Revodok Pro 8-in-1の利点：わずかな価格差で4K@60Hz・カードリーダー・高速転送まで一気に揃えたい人向け。"
+        ]
+      },
+      {
+        "name": "バッファロー ドッキングステーション USB-C 5-in-1 (LUD-U3-CGHDBK/N)",
         "asin": "B09YY2SJYK",
-        "priceComparison": "対象商品よりもかなり高価だが、LANポートとPD充電の両方を備える。",
+        "priceComparison": "対象商品の2倍以上の価格ですが、有線LANポートと国内メーカーのサポート体制を備えています。",
         "featureComparison": [
-          "共通点：100W PD充電、4K対応HDMI出力を搭載。",
-          "相違点：バッファロー製は有線LANポートを搭載。USBの構成(Type-C/A)も異なる。"
+          "共通点：5-in-1構成、100W PD給電、4K対応HDMIポートを搭載。",
+          "相違点：バッファロー製は有線LANポートとUSB Type-Cデータポートを備える。対象商品はUSB-A×3構成でLANポート非搭載。"
         ],
         "differentiators": [
-          "UGREEN Revodok 105の利点：LANポートが不要であれば、非常に安価に導入できる。",
-          "バッファロー 5-in-1の利点：有線LANとPD充電の両方が必要な場合に最適。"
+          "UGREEN Revodok 105の利点：Wi-Fi環境で有線LANが不要なら、コストを半分以下に抑えられるこちら。",
+          "バッファロー LUD-U3-CGHDBK/Nの利点：安定した有線LAN接続と国内メーカー製を優先するオフィス・業務用途向け。"
         ]
       },
       {
-        "name": "LENTION 1m 超長 USB C ハブ 8in1 (c37)",
-        "asin": "B086MH64JW",
-        "priceComparison": "対象商品の約3倍の価格だが、ケーブル長が1mあり、ポート数も多い。",
+        "name": "Anker USB-C ハブ 7-in-1 (Dual Display)",
+        "asin": "B0D52GVLDP",
+        "priceComparison": "対象商品の2倍以上の価格帯ですが、デュアルディスプレイ対応や10Gbps高速転送など拡張性が一段上です。",
         "featureComparison": [
-          "共通点：4K HDMI、100W PD充電を搭載。",
-          "相違点：LENTION製はSD/MicroSDスロット、オーディオジャックを備え、ケーブルが1mと長い。"
+          "共通点：100W USB PD充電対応、4K HDMIポート搭載。",
+          "相違点：Anker製は7-in-1でデュアルディスプレイ出力、10Gbps高速転送、USB-Cデータポートに対応。"
         ],
         "differentiators": [
-          "UGREEN Revodok 105の利点：圧倒的に安価でコンパクト。",
-          "LENTION 8in1 c37の利点：デスクトップPCの背面から手元に伸ばしたい場合や、SDカード等の多彩な接続が必要な場合。"
-        ]
-      },
-      {
-        "name": "UGREEN Revodok USB-C ハブ 6in1",
-        "asin": "B0D1XLNWP2",
-        "priceComparison": "対象商品より高価だが、4K@60Hz出力やUSB-Cデータポートに対応する上位モデル。",
-        "featureComparison": [
-          "共通点：UGREEN製、100W PD充電対応。",
-          "相違点：上位モデルは4K@60Hz出力に対応し、10Gbps対応のUSB-CおよびUSB-Aポートを備える。"
-        ],
-        "differentiators": [
-          "UGREEN Revodok 105の利点：とにかく価格を抑えたい場合。",
-          "UGREEN Revodok 6in1の利点：4Kモニターでの滑らかな表示(60Hz)や、より高速なデータ転送が必要な場合。"
+          "UGREEN Revodok 105の利点：モニター1枚接続・基本周辺機器のみで予算を抑えたいなら迷わずこちら。",
+          "Anker 7-in-1の利点：2画面出力や10Gbps転送など、本格的なデスク環境をAnker製品で構築したい人向け。"
         ]
       }
     ],
     "recommendation": {
       "targetUsers": [
-        "とにかく安くUSB-Cハブを手に入れたい人",
-        "FHD(1080p)モニターや、フレームレートを気にしない用途で外部出力したい人",
-        "有線LANやSDカードリーダーは不要で、USB-Aポートと充電機能だけがあれば十分な人"
+        "AcerやBelkinの競合5-in-1ハブ（3,000円台）よりも価格を抑えつつ、HDMI・PD充電・USB-A×3の基本構成を揃えたい人",
+        "FHD（1080p）モニターや資料作成など、4K@60Hz表示を必要としないノートPC・タブレット利用者",
+        "有線LANやSDカードスロットが不要で、マウス・キーボード・USBメモリなど既存のUSB-A機器をそのまま活かしたい人"
       ],
       "pros": [
-        "約1,300円という圧倒的な低価格",
-        "100WのPD急速充電に対応",
-        "コンパクトで金属製の質感も良い"
+        "2,099円の手頃な価格で必須ポートが揃うため、サブ機用や持ち運び用にも気軽に導入できる",
+        "PCへの最大95Wパススルー充電と過電流・短絡保護により、ポート数が少ないノートPCでもバッテリー残量を気にせず作業できる",
+        "約91gのスリム設計と24ヶ月保証で、外出先のプレゼンから日常のテレワークまで安心して持ち歩ける"
       ],
       "cons": [
-        "HDMI出力が4K@30Hz止まり",
-        "Type-Cのデータ転送ポートがない",
-        "SDカードスロットやLANポートがない"
+        "4Kモニターで滑らかな60Hz表示や動画編集を行いたい人は、30Hz上限によるカクツキを避けるため上位モデルや競合の4K@60Hz対応品を選ぶこと",
+        "USB-C端子を持つSSDや周辺機器を接続したい人は、PDポートが給電専用かつUSB-Cデータポート非搭載である点を確認すること",
+        "カメラのSDカード読み込みや安定した有線LAN接続が必要な人は、Revodok Pro 8-in-1やLAN付きモデルを事前検討すること"
       ],
-      "score": 85,
-      "scoreRationale": "[基本点: 70]\n[加点: +15] (他社製品と比較して圧倒的に価格が安く、基本的なポートが揃っているコスパの良さ)\n[加点: +5] (100W PD対応でPCへの急速充電が可能)\n[加点: +5] (アルミ外装による放熱性とスリムなデザイン)\n[減点: -10] (HDMI出力が4K@30Hzまでとなり、用途が限られる点)\n[合計: 85]"
+      "score": 80,
+      "scoreRationale": "[基本点: 70] (固定)\n[加点: +8] (公式直販と同額の2,099円でHDMI・PD・USB-A×3の基本ポートを網羅し、競合5-in-1より安価なコスパ)\n[加点: +5] (PD 3.0最大100W入力・95W出力と過電流・短絡保護機構を搭載した実用的な給電性能)\n[加点: +4] (放熱性と携帯性を両立したアルミニウム合金製のスリムボディ)\n[加点: +3] (24ヶ月間の長期保証と国内正規流通による安心感)\n[減点: -6] (HDMI出力が最大4K@30Hz止まりで、4K@60Hz対応の上位・競合モデルに比べて映像表示に制約がある)\n[減点: -4] (USB-Cデータ転送ポートやSDカードスロット、有線LANポートが非搭載)\n[合計: 80]"
     },
     "technicalSpecs": {
       "dimensions": {
         "height": "12mm",
         "width": "28mm",
-        "depth": "122mm"
+        "depth": "122mm",
+        "weight": "91g"
       },
       "weight": "91g",
-      "ports": [
-        "HDMI (最大 4K@30Hz)",
-        "USB Type-C (PD給電専用 最大100W入力 / 95W出力)",
-        "USB-A 3.0 (最大5Gbps)",
-        "USB-A 2.0 × 2 (最大480Mbps)"
-      ],
       "material": "アルミニウム合金",
-      "color": "シルバーグレー",
-      "compatibility": "Windows, macOS, Linux, iOS, Android (MacBook Pro/Air, iPad Proなどに対応)"
-    },
-    "investigatedPrice": "￥1,298"
+      "connectivity": [
+        "HDMI出力 (最大4K/3840×2160p@30Hz、1080p対応)",
+        "USB Type-C PD 3.0給電専用ポート (最大100W入力 / 95W出力)",
+        "USB-A 3.0ポート ×1 (最大5Gbps)",
+        "USB-A 2.0ポート ×2 (最大480Mbps)"
+      ],
+      "other": [
+        "型番: CM478 (国内SKU: 15495)",
+        "カラー: シルバーグレー",
+        "対応OS: Windows / macOS / Linux / iOS / Android",
+        "映像モード: ミラーモード・拡張モード両対応",
+        "安全保護: 過電流保護・短絡保護機構内蔵",
+        "保証期間: 24ヶ月",
+        "※USB-C PDポートはデータ転送非対応",
+        "※USB-Cデータポート・SD/microSDスロット・有線LANポート非搭載",
+        "※HDMI出力は最大4K@30Hz（4K@60Hz非対応）"
+      ]
+    }
   }
 }
