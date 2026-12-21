@@ -4932,6 +4932,38 @@ body.toc-modal-open {
   flex: 1 1 240px;
 }
 
+.pickup-context-link {
+  text-decoration: none;
+  color: inherit;
+  border-radius: 0.5rem;
+  cursor: pointer;
+  transition: opacity 0.15s ease;
+}
+
+.pickup-context-link:hover .pickup-context-title,
+.pickup-context-link:focus-visible .pickup-context-title {
+  color: #0369a1;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.pickup-context-link:focus-visible {
+  outline: 2px solid #06b6d4;
+  outline-offset: 2px;
+}
+
+[data-theme="dark"] .pickup-context-link:hover .pickup-context-title,
+[data-theme="dark"] .pickup-context-link:focus-visible .pickup-context-title {
+  color: #67e8f9;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .pickup-context-link:hover .pickup-context-title,
+  :root:not([data-theme="light"]) .pickup-context-link:focus-visible .pickup-context-title {
+    color: #67e8f9;
+  }
+}
+
 .pickup-context-thumb {
   width: 2.25rem;
   height: 2.25rem;

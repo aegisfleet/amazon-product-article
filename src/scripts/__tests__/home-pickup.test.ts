@@ -90,4 +90,27 @@ describe('home-pickup logic', () => {
       expect(topAsin).toBe('B02'); // 97点
     });
   });
+
+  describe('resolveContextProductUrl', () => {
+    it('poolMatch.url がある場合は正規化した商品詳細URLを返すこと', () => {
+      const url = HomePickup.resolveContextProductUrl(
+        { asin: 'B0DZ8LXH2K' },
+        { asin: 'B0DZ8LXH2K', url: '/articles/B0DZ8LXH2K/' },
+      );
+      expect(url).toBe('https://www.amazon-hikaku.com/b0dz8lxh2k/');
+    });
+
+    it('url がなくても10桁ASINから商品詳細URLを生成すること', () => {
+      const url = HomePickup.resolveContextProductUrl({ asin: 'B0DZ8LXH2K' }, undefined);
+      expect(url).toBe('https://www.amazon-hikaku.com/b0dz8lxh2k/');
+    });
+
+    it('危険なスキームや不正なASINの場合はnullを返すこと', () => {
+      expect(
+        HomePickup.resolveContextProductUrl({ url: 'javascript:alert(1)', asin: 'B0DZ8LXH2K' }, undefined),
+      ).toBeNull();
+      expect(HomePickup.resolveContextProductUrl({ asin: 'invalid-asin' }, undefined)).toBeNull();
+      expect(HomePickup.resolveContextProductUrl(null, null)).toBeNull();
+    });
+  });
 });
