@@ -1,186 +1,236 @@
 {
   "analysis": {
-    "productName": "エレコム Thunderbolt 4対応 14in1 ドッキングステーション DST-W13",
+    "productName": "エレコム ドッキングステーション DST-W13 (14in1 Thunderbolt 4対応)",
     "parentAsin": "B0DSZNL8D5",
-    "productDescription": "Thunderbolt 4ポートを含め全14ポートを搭載し、最大4画面の同時出力に対応する据え置き型ドッキングステーション。PD96WのPC給電や40Gbpsの高速転送もサポートします。",
+    "productDescription": "Intel Thunderbolt 4に対応し、最大40Gbpsの高速データ転送、PD最大96W給電、最大4画面同時出力を備えた14in1の据え置き型ドッキングステーション。",
     "productUsage": [
-      "ノートPCのポート不足を解消し、デスクトップ環境を構築する",
-      "複数の外部モニターを接続してマルチディスプレイ環境を作る",
-      "大容量の動画や画像データを高速で転送する"
+      "ノートパソコンへのケーブル1本接続によるマルチディスプレイ環境の構築",
+      "Thunderbolt 4 / USB 3.2 Gen2を活用した大容量動画・写真データの高速転送",
+      "PD最大96W給電によるノートパソコンの急速充電と周辺機器への一括接続",
+      "2.5Gbps有線LANやSD 4.0（UHS-II）スロットを用いたクリエイティブ作業・在宅勤務"
     ],
     "positivePoints": [
-      "Thunderbolt 4を含む14ポートの拡張性を備えている",
-      "HDMIやDisplayPortなどを組み合わせ、最大4画面の同時出力が可能（※4K/60Hz）",
-      "PC本体への最大96WのPower Delivery給電に対応",
-      "最大40Gbpsの高速データ転送（USB4 Version1）をサポート",
-      "国内メーカーによる、接続デバイス間の相性問題を抑える安定設計"
+      "Intel Thunderbolt 4を含む計14ポート（アップストリーム1、ダウンストリーム13）を1台に集約",
+      "Thunderbolt 4・HDMI・DisplayPort×2の計4ポートにより、単一最大8K/30Hz・2～4画面同時接続時最大4K/60Hzの出力に対応",
+      "PC接続側（アップストリーム）でPD最大96W、前面等のUSB-Cポート（USB 10Gbps）でPD30W出力に対応",
+      "2.5Gbps（2500BASE-T）対応の有線LANポートと、同時利用可能なSD 4.0（UHS-II）対応SD/microSDカードスロットを搭載",
+      "送受信信号の認証試験に基づく安定接続設計と、国内大手メーカー（エレコム）による1年保証"
     ],
     "negativePoints": [
-      "据え置き型のため、持ち運びには適していない",
-      "2〜4台のモニターを同時接続する場合、解像度やリフレッシュレートが最大4K/60Hzに制限される"
+      "付属のThunderbolt 4ケーブル長が約72cm（プラグ含まず）とやや短く、本体設置位置に制約がある",
+      "専用ACアダプター（最大入力150W）込みで約1.28kgの据え置き専用設計で、持ち運びには不向き",
+      "macOS（特にApple Silicon搭載機の標準モデル等）ではOS側の制約により外部マルチディスプレイ出力枚数が制限される",
+      "Amazon商品ページにおいて、仕様欄のカラーが「ネイビー」（正しくはシルバー）と誤登録されており、現在のBuyBox獲得はマーケットプレイス出品者（Amazon直販ではない）"
     ],
     "useCases": [
-      "在宅ワークでノートPCと複数の外部モニター、キーボード、マウスをケーブル1本で一括接続する",
-      "クリエイターが外付けSSDとThunderbolt 4接続し、大容量の動画データを高速に編集・転送する",
-      "オフィスと自宅で同じノートPCを使用し、デスクに戻った際の環境復帰をスムーズに行う"
+      "在宅ワークやオフィスの固定デスクで、ノートPCの着脱をケーブル1本で完結させたい環境",
+      "動画編集・写真現像でUHS-II高速カードリーダーと2.5Gbps有線LAN、複数4Kモニターを併用する制作環境",
+      "外出先から帰宅後、ACアダプターを出さずにノートPCを最大96Wで急速充電したい利用シーン"
     ],
     "userStories": [
       {
-        "userType": "在宅ワーカー",
-        "scenario": "自宅のデスク環境をマルチモニター化",
-        "experience": "これまでノートPCに複数のケーブルを繋いでいましたが、このドックのおかげでケーブル1本で3画面出力とPCへの給電が同時にできるようになりました。Thunderbolt 4対応でこの価格帯は非常にコスパが高く、国内メーカーの安心感も決め手でした。",
-        "supportingSourceIds": ["src-1"],
+        "userType": "マルチディスプレイ環境で働くビジネスユーザー",
+        "scenario": "自宅デスクでThunderbolt 4対応ノートPCにモニター複数台・有線LAN・USB機器を一括接続",
+        "experience": "安価なUSB-Cハブでは画面のちらつきやポート不足に悩んでいたが、本機は送受信信号の認証試験に基づく安定設計と14ポート構成を備え、Thunderbolt 4ケーブル1本の抜き差しで電源（PD96W）・映像・有線ネットワークをまとめて切り替えられる点が選定の決め手になる。",
+        "supportingSourceIds": [
+          "src-1",
+          "src-2"
+        ],
         "sentiment": "positive"
       },
       {
-        "userType": "映像クリエイター",
-        "scenario": "大容量データの転送と編集",
-        "experience": "40Gbpsの高速転送に対応しているため、外付けストレージからの動画データの読み込みが非常にスムーズです。ポート数も14と多く、周辺機器を全て繋いだままにできるのが便利です。ただ、据え置き用なので少しサイズが大きく、持ち歩きには向きません。",
-        "supportingSourceIds": ["src-1"],
-        "sentiment": "positive"
+        "userType": "写真・動画クリエイター",
+        "scenario": "SD/microSDカードからのデータ取り込みと外部モニター・NASへの高速アクセスを同時実行",
+        "experience": "別途カードリーダーや2.5Gbps LANアダプターを買い足さず、SD 4.0（UHS-II）対応の同時利用可能なスロットと2.5Gbps有線LANを内蔵している点が決め手。PD30WのUSB-Cポートでスマホやタブレットも同時充電でき、デスクの配線が大幅に整理される一方、付属ケーブル長が約72cmのためPCの設置位置は本体寄りに工夫する必要がある。",
+        "supportingSourceIds": [
+          "src-1",
+          "src-2"
+        ],
+        "sentiment": "mixed"
       }
     ],
-    "userImpression": "Thunderbolt 4対応の14in1ドックとしては破格とも言えるコストパフォーマンスが最大の魅力です。競合の同等スペック製品が3〜4万円台であるのに対し、2万円台半ばで購入できる点が高く評価されます。持ち運びには不向きな据え置き特化型ですが、ケーブル1本でマルチディスプレイ環境や給電、各種周辺機器の接続が完結するため、固定デスクで作業するユーザーの生産性を劇的に向上させます。解像度の制限は一部の超高解像度環境を求めるユーザーにはネックになりますが、一般的な4Kマルチモニター環境であれば十分に実用的です。",
+    "userImpression": "Thunderbolt 4フルスペック（40Gbps・最大96W PD給電・4画面同時出力）に加え、2.5Gbps有線LANやUHS-II対応カードスロットまで備えた『これ1台でデスクが完成する』実用性の高い据え置きドックと評価できる。一方、ケーブル長約72cmの制約やACアダプター込み約1.28kgのサイズ感、Mac側のマルチディスプレイ仕様制限といった注意点は存在するものの、固定デスク用途であれば十分に許容範囲であり、競合のハイエンド機より抑えられた実売価格（￥28,100）に満足しやすい。逆に、持ち運びを想定するユーザーや、ケーブル長・Amazon直販保証を最優先するユーザーには事前確認が推奨される。",
     "sources": [
       {
         "id": "src-1",
-        "name": "Amazon商品ページ",
+        "name": "Amazon.co.jp 商品ページ (B0DSZNL8D5)",
         "url": "https://www.amazon.co.jp/dp/B0DSZNL8D5",
         "tier": "high",
         "evidenceType": "primary",
         "publishedAt": "2025-02-14",
-        "author": "エレコム",
-        "conflictOfInterest": "none",
-        "notes": "商品の仕様、ポート構成、給電能力、解像度等の確認"
+        "author": "エレコム(ELECOM) / Amazon.co.jp",
+        "conflictOfInterest": "possible",
+        "notes": "商品名、価格（￥28,100、参考価格￥36,990、割引率24%）、14in1構成、Thunderbolt 4（40Gbps・PD96W・15W出力）、最大4画面同時出力（8K/30Hz・複数4K/60Hz）、寸法（225×85×22mm相当）、重量（約1.28kg相当）、出品者情報を確認。"
+      },
+      {
+        "id": "src-2",
+        "name": "エレコム公式製品ページ DST-W13",
+        "url": "https://www.elecom.co.jp/products/DST-W13.html",
+        "tier": "high",
+        "evidenceType": "primary",
+        "publishedAt": "2025-02-14",
+        "author": "エレコム株式会社",
+        "conflictOfInterest": "possible",
+        "notes": "外形寸法（約225×85×22mm）、付属Thunderbolt 4ケーブル長（約72cm・プラグ含まず）、専用ACアダプター（最大入力150W）、USB-C（10Gbps/PD30W）、SD 4.0（UHS-II）スロット、2.5Gbps有線LAN、1年保証、メーカー標準価格49,324円（税込）を確認。"
       }
     ],
     "claims": [
       {
-        "claim": "送受信信号の認証試験にもとづく計測のもと、パソコンとドッキングステーション間で通信するデータ品質を安定させる独自設計",
+        "claim": "送受信信号の認証試験にもとづく独自設計により、パソコンとドッキングステーション間の通信品質を安定させ相性問題を最小限に抑える",
         "category": "quality",
+        "confidence": "medium",
+        "supportingSourceIds": [
+          "src-1",
+          "src-2"
+        ],
+        "crossChecked": true,
+        "notes": "Amazon公式商品ページおよびエレコム公式製品ページで同様の設計方針を確認。ただし第三者メディアによる長期相性検証データは限定的。"
+      },
+      {
+        "claim": "Thunderbolt 4・HDMI・DisplayPort×2の計4ポートから最大4画面同時出力（単一8K/30Hz、2～4画面時最大4K/60Hz）が可能",
+        "category": "comparativeAdvantage",
         "confidence": "high",
-        "supportingSourceIds": ["src-1"],
-        "crossChecked": false,
-        "notes": "メーカー独自の品質基準による相性問題の低減を謳っている。実機での長期間検証は必要だが、国内メーカーならではのサポートと設計が期待できる。"
+        "supportingSourceIds": [
+          "src-1",
+          "src-2"
+        ],
+        "crossChecked": true,
+        "notes": "Amazon公式商品ページおよびエレコム公式スペックで一致。ただしmacOS等OS側のマルチディスプレイ制限により実環境で出力枚数が制限される場合がある。"
       }
     ],
-    "lastInvestigated": "2026-09-16",
-    "investigatedPrice": "￥24,800",
+    "lastInvestigated": "2026-12-23",
+    "investigatedPrice": "￥28,100",
     "competitiveAnalysis": [
       {
-        "name": "UGREEN Revodok Max 213",
-        "asin": "B0DQWJNJ21",
-        "priceComparison": "本商品より数千円高価。スペックとしては同じThunderbolt 4対応の13in1ドックであるが、本商品の方が価格が安くポート数も14と多いため、コストパフォーマンスでは本商品が優位。",
+        "name": "Anker 778 Thunderbolt ドッキングステーション (12-in-1, Thunderbolt 4)",
+        "asin": "B0BN1HMD38",
+        "priceComparison": "本製品とほぼ同価格帯の直接競合。12in1と14in1のポート数差およびSDスロット・2.5GbE LANの有無を考慮すると、本製品は十分なコスト競争力を持つ。",
         "featureComparison": [
-          "共通点：Thunderbolt 4対応、40Gbps高速転送、PCへの給電対応",
-          "相違点：本商品は14in1で国内メーカー製。UGREEN製は13in1で価格がやや高い。"
+          "共通点：Thunderbolt 4対応、最大40Gbps高速転送、最大4画面出力（8K/4K対応）、据え置き型",
+          "相違点：Anker 778は12in1・PD最大100W・1Gbps LANなのに対し、DST-W13は14in1・PD最大96W・2.5Gbps LAN・SD/microSD（UHS-II）スロットを搭載"
         ],
         "differentiators": [
-          "本商品の利点：国内メーカーの安心感と、Thunderbolt 4対応の多機能ドックとしてはトップクラスのコストパフォーマンスを求めるなら迷わずこちら。",
-          "UGREEN Revodok Max 213の利点：UGREENブランドのデザイン性や、特定のポート構成（SDカードリーダーの配置等）が自身の利用環境に合致する場合。"
+          "エレコム DST-W13の利点：2.5Gbps有線LANとSD/microSDカードスロットを標準搭載しているため、クリエイター用途や高速LAN環境なら迷わずこちら",
+          "Anker 778の利点：Ankerブランドのサポート体制やPD最大100W給電を重視し、カードスロットや2.5GbE LANが不要ならこちら"
         ]
       },
       {
-        "name": "UGREEN Maxidok",
-        "asin": "B0FRLVWT2D",
-        "priceComparison": "本商品とほぼ同価格帯だが、最新のThunderbolt 5に対応している点が大きな違い。将来性や帯域幅を重視する場合は強力な対抗馬となる。",
-        "featureComparison": [
-          "共通点：多ポート搭載のドッキングステーション",
-          "相違点：本商品はThunderbolt 4対応の14in1。対するUGREEN製はより高速なThunderbolt 5対応の10in1。"
-        ],
-        "differentiators": [
-          "本商品の利点：Thunderbolt 4で十分であり、HDMIやDisplayPortを含めた14個の豊富なポート数や4画面出力を重視する場合。",
-          "UGREEN Maxidokの利点：最新のThunderbolt 5環境を構築したい場合や、より広いデータ帯域幅を将来に向けて確保したい場合。"
-        ]
-      },
-      {
-        "name": "エレコム DST-W07",
+        "name": "エレコム DST-W07 (14in1 Thunderbolt 4対応 PD60W)",
         "asin": "B0D541FBZJ",
-        "priceComparison": "本商品より3,000円程度安い。同じエレコムの14in1のThunderbolt 4対応ドックだが、PD給電能力が60Wと低く、出力も3画面までとなる。",
+        "priceComparison": "同一メーカーの下位モデルで本製品より大幅に安価。給電出力やLAN速度、映像解像度の上限に明確な差があるため、ハイスペックPC用途では本製品に投資する価値が高い。",
         "featureComparison": [
-          "共通点：エレコム製のThunderbolt 4対応 14in1 ドック",
-          "相違点：本商品はPD96W給電・4画面出力対応。対してDST-W07はPD60W給電・3画面出力でマグネット付スタンドが付属する縦置き対応モデル。"
+          "共通点：エレコム製の14in1 Thunderbolt 4対応ドッキングステーション",
+          "相違点：DST-W07はPD最大60W・3画面出力・縦置きマグネット付スタンド付属なのに対し、DST-W13はPD最大96W・4画面同時出力・2.5Gbps LAN・PD30W USB-Cを搭載"
         ],
         "differentiators": [
-          "本商品の利点：ハイスペックなノートPCを使用していて60W以上の給電（PD96W）が必要な場合や、4画面出力が必要な場合。",
-          "エレコム DST-W07の利点：PCの要求電力が60W以下であり、縦置きでデスクの省スペース化を図りたい場合や、少しでも予算を抑えたい場合。"
-        ]
-      },
-      {
-        "name": "Anker Prime ドッキングステーション (14-in-1)",
-        "asin": "B0DTK6VPH2",
-        "priceComparison": "本商品より2倍以上高価（約5万円）。Thunderbolt 5に対応する最上位クラスの製品であり、価格帯とターゲットが異なる。",
-        "featureComparison": [
-          "共通点：14in1の豊富な拡張性、据え置き型",
-          "相違点：本商品はThunderbolt 4対応。Ankerは最新のThunderbolt 5に対応し、最大8K出力などスペックが底上げされているが非常に高価。"
-        ],
-        "differentiators": [
-          "本商品の利点：最新規格にこだわらず、Thunderbolt 4の実用十分な性能を半額以下の適正価格で手に入れたい場合。",
-          "Anker Prime ドッキングステーション (14-in-1)の利点：予算に糸目をつけず、AnkerのフラッグシップモデルとThunderbolt 5の最高峰の環境を構築したい場合。"
+          "エレコム DST-W13の利点：MacBook Proや高性能WindowsノートPCへ十分な電力（PD96W）を供給しつつ、4画面出力や高速転送を妥協したくないならこちら",
+          "エレコム DST-W07の利点：省電力なモバイルノートPC中心でコストを抑えつつ、縦置きスタンドでデスクスペースを節約したいならこちら"
         ]
       },
       {
         "name": "Belkin Thunderbolt 4 ドッキングステーション 5-in-1",
         "asin": "B0C6LRNCWM",
-        "priceComparison": "本商品より数千円高い。Belkinブランドで品質は高いが、ポート数が5in1と少なく、拡張性では本商品が大きく勝る。",
+        "priceComparison": "本製品より手頃な価格だがポート構成はシンプル。TB4ダウンストリームポートの数を重視するか、総合的なポート種別を重視するかで価値判断が分かれる。",
         "featureComparison": [
-          "共通点：Thunderbolt 4対応、PCへの最大96W給電対応",
-          "相違点：本商品はHDMIやUSB-Aを含む14in1。BelkinはThunderbolt 4ポートに特化した5in1ハブの形状。"
+          "共通点：Thunderbolt 4対応、最大40Gbps転送、最大96W PD給電、シングル8K/30Hz対応",
+          "相違点：Belkinは5in1（Thunderbolt 4×4、USB-A×1）で2年保証なのに対し、DST-W13は14in1でHDMI/DP/2.5GbE LAN/SD・microSD/音声端子まで統合"
         ],
         "differentiators": [
-          "本商品の利点：モニターや従来のUSB-A機器など、多彩な周辺機器をケーブル1本で一括接続したい場合。",
-          "Belkin Thunderbolt 4 ドッキングステーション 5-in-1の利点：Apple Storeでも取り扱われるBelkinの高いブランド信頼性や、Thunderbolt 4対応機器のみをシンプルに数珠繋ぎ（デイジーチェーン）したい場合。"
+          "エレコム DST-W13の利点：変換アダプターを介さずHDMI・DisplayPort・有線LAN・SDカードを直結したいなら迷わずこちら",
+          "Belkin 5-in-1の利点：Thunderbolt 4機器のデイジーチェーン接続を多用し、コンパクトさと2年保証を重視するならこちら"
         ]
       },
       {
-        "name": "UGREEN Revodok Pro 314",
-        "asin": "B0DYTVVLH4",
-        "priceComparison": "本商品の半額以下の価格帯（1万円台前半）。Thunderbolt 4には非対応の一般的なUSB-Cドックであるため、転送速度などで差がある。",
+        "name": "Anker Prime ドッキングステーション (14-in-1, Dual Display, 160W)",
+        "asin": "B0D31FK2W6",
+        "priceComparison": "本製品と同等～やや高めの価格帯。GaN電源内蔵のスマートさを取るか、Thunderbolt 4の高速帯域と2.5GbE/SDスロットを取るかが分かれ目。",
         "featureComparison": [
-          "共通点：多ポート搭載のUSB-Cドック",
-          "相違点：本商品は40GbpsのThunderbolt 4対応。UGREENは一般的なUSB-C接続（10Gbps以下）のモデル。"
+          "共通点：14ポート構成の据え置き型ドッキングステーションで、ノートPCへの高出力PD給電に対応",
+          "相違点：Anker Prime（160W）はACアダプター内蔵のGaN電源・PD100WだがUSB-C（最大10Gbps）接続・デュアル画面・1Gbps LANなのに対し、DST-W13はThunderbolt 4（40Gbps）・最大4画面・2.5Gbps LAN・UHS-II SD対応"
         ],
         "differentiators": [
-          "本商品の利点：大容量データの高速転送や、帯域幅を必要とする高解像度のマルチモニター環境など、Thunderbolt 4の真価を発揮する環境が必要な場合。",
-          "UGREEN Revodok Pro 314の利点：Thunderbolt 4までの転送速度は不要で、一般的なフルHD〜4K程度のマルチモニターとUSB機器接続ができれば良く、予算を1万円台に抑えたい場合。"
+          "エレコム DST-W13の利点：40Gbpsの高速データ転送と3～4画面出力、2.5Gbps LANが必要なプロ仕様環境ならこちら",
+          "Anker Prime 14-in-1 (160W)の利点：大型の外付けACアダプターを排除してデスク足元をすっきりさせたいデュアルモニター派ならこちら"
+        ]
+      },
+      {
+        "name": "Anker Prime ドッキングステーション (14-in-1, 8K, Thunderbolt 5)",
+        "asin": "B0DTK6VPH2",
+        "priceComparison": "次世代規格Thunderbolt 5搭載の上位モデルで、本製品より大幅に高価。TB5対応PCを持たない場合は本製品の方がコストパフォーマンスに優れる。",
+        "featureComparison": [
+          "共通点：14in1の多ポート構成で最大8K出力やSD/microSDスロット、音声ジャックを備えたハイエンドドック",
+          "相違点：Anker TB5モデルは最大120Gbps・PD140W・GaN電源内蔵・冷却機構付きなのに対し、DST-W13はThunderbolt 4（40Gbps）・PD96W・外付けACアダプター"
+        ],
+        "differentiators": [
+          "エレコム DST-W13の利点：Thunderbolt 4搭載PCで価格と性能のバランスを最重視し、予算を2万円台後半に抑えたいならこちら",
+          "Anker Prime TB5の利点：Thunderbolt 5対応PCを所有し、120Gbps転送やPD140W給電、電源内蔵の最新フラッグシップを求めるならこちら"
+        ]
+      },
+      {
+        "name": "UGREEN 10in1 Thunderbolt 5 ドッキングステーション",
+        "asin": "B0FRLVWT2D",
+        "priceComparison": "Thunderbolt 5採用のため本製品より大幅に高価。ポート数（14in1 vs 10in1）や価格差を考慮すると、一般的なTB4環境では本製品が優位。",
+        "featureComparison": [
+          "共通点：据え置き型で高速転送・マルチディスプレイ出力・SDカードスロットを搭載",
+          "相違点：UGREENは10in1・Thunderbolt 5（120Gbps）・PD110W・SD3.0なのに対し、DST-W13は14in1・Thunderbolt 4（40Gbps）・PD96W・2.5Gbps LAN・UHS-II SD対応"
+        ],
+        "differentiators": [
+          "エレコム DST-W13の利点：ポート数の豊富さ、UHS-II対応高速カードスロット、国内メーカーの安定設計と価格優位性を選ぶならこちら",
+          "UGREEN TB5 10in1の利点：将来のThunderbolt 5環境への先行投資と8K/60Hz出力を優先するならこちら"
         ]
       }
     ],
     "recommendation": {
       "targetUsers": [
-        "クリエイターや在宅ワーカーなど、豊富な周辺機器を接続した固定デスク環境を構築したい人",
-        "高価な競合他社のThunderbolt 4ドック（3〜5万円台）には手が出ないが、安定したTB4環境を安価に手に入れたい人"
+        "Thunderbolt 4搭載のWindowsノートPCやMacBook Proで、競合のAnker 778（SD非搭載・1GbE）より充実した2.5Gbps LANとUHS-IIカードスロットを2万円台後半で揃えたい人",
+        "変換アダプターを増やさず、Thunderbolt 4ケーブル1本で最大4画面出力とPD最大96W給電、USB周辺機器接続を固定デスクに統合したい在宅ワーカー・クリエイター"
       ],
       "pros": [
-        "ケーブル1本を繋ぐだけで、最大4画面の出力、大容量のPC充電（96W）、多数のUSB機器の接続が完了するため、デスク周りが驚くほどすっきりします。",
-        "同等スペックの他社製品が3万円を超える中で、2万円台半ばという価格設定は圧倒的にお得です。国内メーカーのサポートも受けられるため安心感があります。"
+        "外出先から戻ったらケーブル1本挿すだけで、ノートPCへのPD最大96W充電から複数4Kモニター・有線LAN・外付け機器まで一瞬で作業開始できる",
+        "2.5Gbps有線LANと同時利用可能なUHS-II対応SD/microSDスロットを内蔵しており、大容量の写真・動画取り込みやNAS転送の待ち時間を短縮できる",
+        "前面等のUSB-C（PD30W）ポートでスマホやタブレットも同時に急速充電でき、デスク上の充電器を削減して配線がすっきりする",
+        "国内大手メーカーの認証試験に基づく設計と1年保証により、安価なノーブランド品に比べてマルチモニター接続トラブルの不安を抑えられる"
       ],
       "cons": [
-        "本体サイズが大きく重量感もある据え置き専用設計のため、カフェや出張先などへの持ち運びを考えている人には不向きです。",
-        "4画面出力は可能ですが、接続台数が増えるとリフレッシュレートや解像度（最大4K/60Hz）に制限がかかるため、全てのモニターで4K/120Hz以上を出力したいような極端なハイエンド環境には対応できません。"
+        "付属Thunderbolt 4ケーブルが約72cm（プラグ含まず）と短めなため、モニターアーム裏や離れた位置に本体を置きたい場合は別途長めのケーブル用意を検討すること",
+        "専用ACアダプター込みで約1.28kgの据え置き専用サイズのため、出張やカフェ作業に持ち運ぶ用途の人はモバイル型ハブを選ぶこと",
+        "Macユーザー（特にApple Silicon標準チップ搭載機等）は、購入前に自身のPCモデルが何枚までの外部ディスプレイ拡張出力に対応しているか必ず確認すること",
+        "Amazon購入時はBuyBoxがサードパーティ出品者となっている場合や仕様欄にカラー誤表記（正しくはシルバー）があるため、販売元条件と返品保証を確認してから購入すること"
       ],
-      "score": 93,
-      "scoreRationale": "[基本点: 70]\n[加点: +8] (Thunderbolt 4対応、14ポートの拡張性、最大4画面出力、PD96W給電など非常に高いスペックと機能性)\n[加点: +12] (競合のTB4/14in1ドックが3万円〜5万円台である中、24,800円という価格設定はコストパフォーマンスが非常に高い)\n[加点: +3] (国内メーカーであるエレコムの安定接続設計と、サポート体制への期待)\n[合計: 93]"
+      "score": 83,
+      "scoreRationale": "[基本点: 70] (固定)\n[加点: +5] (Thunderbolt 4・最大40Gbps転送・PD最大96W給電・PD30W USB-Cを含む14in1の充実したポート構成)\n[加点: +3] (Thunderbolt 4・HDMI・DisplayPort×2による最大4画面同時出力・単一8K/30Hz対応)\n[減点: -2] (macOSなど接続PC側の仕様によりマルチディスプレイ拡張枚数に制限が生じる点)\n[加点: +4] (メーカー標準価格49,324円税込や競合TB4多ポートドック相場に対し、実売28,100円という高い価格対性能比)\n[加点: +2] (薄型約22mmでデスクに馴染みやすいスリムなシルバー筐体)\n[減点: -1] (付属ケーブル長約72cmの制約とACアダプター込み約1.28kgの据え置き専用サイズ)\n[加点: +2] (送受信信号の認証試験に基づく安定接続設計とエレコム国内1年保証)\n[減点: -2] (AmazonでのBuyBox獲得がマーケットプレイス出品者であり、仕様欄のカラー誤登録が見られる点)\n[加点: +2] (2.5Gbps有線LANおよびSD 4.0 UHS-II同時利用スロットの標準搭載)\n[合計: 83]"
     },
     "technicalSpecs": {
       "dimensions": {
         "height": "22mm",
         "width": "85mm",
-        "depth": "225mm"
+        "depth": "225mm",
+        "weight": "1280g (ACアダプター等含む目安)"
       },
+      "weight": "1280g (ACアダプター等含む目安)",
+      "material": "アルミニウム / 樹脂（カラー: シルバー）",
       "connectivity": [
-        "Thunderbolt 4 (PC接続用)",
-        "Thunderbolt 4 (ダウンストリーム, 15W給電 / 最大8K 30Hz出力対応)",
-        "USB 40Gbps (USB4 Version1) 互換",
-        "HDMI",
-        "DisplayPort ×2"
+        "Thunderbolt 4 (アップストリーム ×1 / 最大40Gbps / USB4 Version1対応 / PD最大96W給電)",
+        "Thunderbolt 4 (ダウンストリーム ×1 / 最大40Gbps / 最大15W(5V/3A)出力 / 最大8K/30Hz)",
+        "HDMI ×1 (最大8K/30Hz)",
+        "DisplayPort ×2 (最大8K/30Hz)",
+        "USB 3.2 Gen2 Type-C ×1 (10Gbps / PD最大30W出力)",
+        "USB 3.2 Gen2 Type-A ×2",
+        "USB 3.2 Gen1 Type-A ×2",
+        "有線LAN RJ-45 ×1 (2500BASE-T / 1000BASE-T / 100BASE-TX / 10BASE-T)",
+        "SDカードスロット ×1 (SD 4.0 / UHS-II対応 / SD・SDHC・SDXC)",
+        "microSDカードスロット ×1 (SD 4.0 / UHS-II対応 / microSD・microSDHC・microSDXC)",
+        "3.5mmステレオミニジャック ×1"
       ],
       "other": [
-        "PD96W PC本体給電対応",
-        "USB-C PD30W給電ポート搭載",
-        "最大4画面同時出力 (※2～4台接続時は最大4K/60Hz)",
-        "送受信信号の認証試験にもとづく安定設計",
-        "14in1 ポート構成"
+        "映像出力: 単一接続時最大8K/30Hz、2～4画面同時接続時最大4K(3840×2160)/60Hz",
+        "最大入力電力: 150W（専用ACアダプター付属）",
+        "付属Thunderbolt 4ケーブル長: 約72cm（プラグ含まず）",
+        "対応OS: Windows 11/10、macOS（Sonoma / Ventura / Monterey）、iPadOS（17 / 16）",
+        "SD/microSDカードスロット同時使用可能",
+        "保証期間: 1年間",
+        "発売日: 2025-02-14",
+        "※Amazon仕様欄にはカラー「ネイビー」と記載があるが、製品型番DST-W13の実際のカラーはシルバー"
       ]
     }
   }
