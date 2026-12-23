@@ -13,12 +13,12 @@
     .recommendations-container .competitor-card {
         display: flex;
         flex-direction: column;
-        gap: var(--spacing-md);
+        gap: 0.7rem;
         border: 1px solid var(--color-border);
         border-radius: var(--radius-xl, 16px);
         position: relative;
-        padding: var(--spacing-lg) 28px;
-        margin-top: 16px;
+        padding: 1.15rem 1.25rem 1rem;
+        margin-top: 10px;
         box-shadow: 0 4px 16px -4px rgba(0, 0, 0, 0.06);
         transition: border-color 0.2s ease, box-shadow 0.2s ease, transform 0.2s ease;
     }
@@ -34,28 +34,130 @@
         left: 16px;
         background: linear-gradient(135deg, #fbbf24 0%, #f59e0b 100%);
         color: #0f172a;
-        min-width: 32px;
-        height: 32px;
-        padding: 0 10px;
+        min-width: 28px;
+        height: 28px;
+        padding: 0 9px;
         display: inline-flex;
         justify-content: center;
         align-items: center;
         font-weight: 800;
-        font-size: 0.95rem;
+        font-size: 0.88rem;
         border-radius: 9999px;
         box-shadow: 0 4px 10px rgba(245, 158, 11, 0.35);
         z-index: 10;
     }
 
-    .recommendations-container .rec-why-box {
-        margin: var(--spacing-sm) 0 var(--spacing-md);
-        padding: var(--spacing-md);
-        background: var(--bg-competitor-preview);
-        border: 1px solid var(--color-border);
-        border-radius: var(--radius-md);
+    /* Compact Card Header: Thumbnail + Meta */
+    .rec-card-header {
+        display: flex;
+        gap: 0.9rem;
+        align-items: flex-start;
+        min-width: 0;
     }
 
-    .rec-pick-badge { display: inline-flex; align-items: center; gap: 0.2rem; padding: 2px 10px; border-radius: 999px; font-size: 0.8rem; font-weight: 700; border: 1px solid transparent; }
+    .rec-card-thumb {
+        flex-shrink: 0;
+        width: 104px;
+        height: 104px;
+        background-color: #ffffff;
+        border: 1px solid var(--color-border);
+        border-radius: var(--radius-md, 10px);
+        padding: 6px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        box-sizing: border-box;
+        overflow: hidden;
+    }
+
+    .rec-card-thumb a {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: 100%;
+        height: 100%;
+    }
+
+    .rec-card-thumb img {
+        max-width: 100%;
+        max-height: 100%;
+        object-fit: contain;
+    }
+
+    .rec-card-head-meta {
+        flex: 1 1 auto;
+        min-width: 0;
+        display: flex;
+        flex-direction: column;
+        gap: 0.3rem;
+    }
+
+    .rec-card-badges {
+        display: flex;
+        gap: 0.35rem;
+        flex-wrap: wrap;
+        align-items: center;
+    }
+
+    .rec-card-badges .card-tag {
+        margin-bottom: 0;
+        font-size: 0.74rem;
+        padding: 2px 8px;
+        text-decoration: none;
+    }
+
+    .rec-card-title {
+        margin: 0;
+        font-size: 1.05rem;
+        font-weight: 700;
+        line-height: 1.38;
+        overflow: hidden;
+        display: -webkit-box;
+        -webkit-line-clamp: 2;
+        line-clamp: 2;
+        -webkit-box-orient: vertical;
+        overflow-wrap: anywhere;
+    }
+
+    .rec-card-title a {
+        color: var(--color-primary);
+        text-decoration: none;
+    }
+
+    .rec-card-title a:hover {
+        text-decoration: underline;
+    }
+
+    .rec-card-price-row {
+        display: flex;
+        align-items: center;
+        flex-wrap: wrap;
+        gap: 0.45rem;
+        margin-top: 0.05rem;
+    }
+
+    .rec-card-price {
+        font-size: 1.3rem;
+        font-weight: 800;
+        color: var(--color-danger);
+        line-height: 1.15;
+    }
+
+    .rec-rank-reason {
+        display: inline-flex;
+        align-items: center;
+        gap: 3px;
+        font-size: 0.74rem;
+        font-weight: 600;
+        color: var(--color-text-secondary);
+        background: var(--color-bg-secondary);
+        border: 1px solid var(--color-border);
+        border-radius: 999px;
+        padding: 2px 8px;
+        max-width: 100%;
+    }
+
+    .rec-pick-badge { display: inline-flex; align-items: center; gap: 0.2rem; padding: 2px 8px; border-radius: 999px; font-size: 0.74rem; font-weight: 700; border: 1px solid transparent; }
     .rec-pick-badge.pick-gem { background: #ede9fe; color: #5b21b6; border-color: #c4b5fd; }
     .rec-pick-badge.pick-seasonal { background: #ecfdf5; color: #047857; border-color: #6ee7b7; }
     .rec-pick-badge.pick-niche { background: #fff7ed; color: #c2410c; border-color: #fdba74; }
@@ -64,19 +166,203 @@
     [data-theme="dark"] .rec-pick-badge.pick-seasonal { background: #064e3b; color: #a7f3d0; border-color: #047857; }
     [data-theme="dark"] .rec-pick-badge.pick-niche { background: #431407; color: #fed7aa; border-color: #c2410c; }
     [data-theme="dark"] .rec-pick-badge.pick-deal { background: #450a0a; color: #fecaca; border-color: #b91c1c; }
-    .rec-catchphrase { margin: 0 0 var(--spacing-sm); font-size: 1.15rem; font-weight: 700; line-height: 1.5; color: var(--color-primary, var(--color-text-main)); border-left: 4px solid var(--color-primary, #6366f1); padding-left: var(--spacing-sm); }
-    .keepa-details { margin: var(--spacing-xs) 0; max-width: 500px; }
-    .keepa-details summary { cursor: pointer; font-size: 0.85rem; color: var(--color-text-muted); padding: var(--spacing-xs) 0; }
-    .keepa-details[open] summary { margin-bottom: var(--spacing-xs); }
-    @media (max-width: 768px) {
-        .keepa-details { max-width: 100%; }
-        .rec-catchphrase { font-size: 1.05rem; }
+
+    .rec-catchphrase {
+        margin: 0;
+        font-size: 0.92rem;
+        font-weight: 600;
+        line-height: 1.45;
+        color: var(--color-text-main);
+        border-left: 3px solid var(--color-primary, #6366f1);
+        padding-left: 0.65rem;
+    }
+
+    .rec-highlights-chips {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.35rem;
+        list-style: none;
+        margin: 0;
+        padding: 0;
+    }
+
+    .rec-highlight-chip {
+        display: inline-flex;
+        align-items: center;
+        gap: 3px;
+        font-size: 0.76rem;
+        line-height: 1.3;
+        color: var(--color-text-secondary);
+        background: var(--color-bg-secondary);
+        border: 1px solid var(--color-border);
+        border-radius: 6px;
+        padding: 3px 8px;
+    }
+
+    .rec-highlight-chip .material-symbols-outlined {
+        font-size: 0.88rem;
+        color: var(--color-primary);
+        flex-shrink: 0;
+    }
+
+    /* Collapsible Details (選定理由 + 情報元 + Keepa) */
+    .rec-more-details {
+        border: 1px solid var(--color-border);
+        border-radius: var(--radius-md, 10px);
+        background: var(--bg-competitor-preview, var(--color-bg-secondary));
+        overflow: hidden;
+    }
+
+    .rec-more-details summary {
+        list-style: none;
+        cursor: pointer;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 0.5rem;
+        padding: 0.45rem 0.75rem;
+        font-size: 0.8rem;
+        font-weight: 600;
+        color: var(--color-text-secondary);
+        user-select: none;
+        transition: color 0.15s ease, background-color 0.15s ease;
+    }
+
+    .rec-more-details summary::-webkit-details-marker {
+        display: none;
+    }
+
+    .rec-more-details summary:hover {
+        color: var(--color-primary);
+    }
+
+    .rec-more-summary-label {
+        display: inline-flex;
+        align-items: center;
+        gap: 0.35rem;
+    }
+
+    .rec-more-chevron {
+        font-size: 1rem;
+        transition: transform 0.2s ease;
+    }
+
+    .rec-more-details[open] .rec-more-chevron {
+        transform: rotate(180deg);
+    }
+
+    .rec-more-body {
+        padding: 0.65rem 0.75rem 0.75rem;
+        border-top: 1px solid var(--color-border);
+        display: flex;
+        flex-direction: column;
+        gap: 0.55rem;
+    }
+
+    .rec-why-heading {
+        margin: 0;
+        color: var(--color-recommend-why-header);
+        font-size: 0.85rem;
+        font-weight: 700;
+        display: flex;
+        align-items: center;
+        gap: 0.25rem;
+    }
+
+    .rec-why-text {
+        margin: 0;
+        font-size: 0.85rem;
+        line-height: 1.55;
+        color: var(--color-text-main);
+    }
+
+    .rec-reason-text {
+        margin: 0;
+        font-size: 0.84rem;
+        line-height: 1.55;
+        color: var(--color-text-secondary);
+    }
+
+    .rec-source-line {
+        font-size: 0.78rem;
+        color: var(--color-text-muted);
+        display: flex;
+        align-items: center;
+        flex-wrap: wrap;
+        gap: 0.25rem;
+    }
+
+    .keepa-details { margin: 0; max-width: 100%; }
+    .keepa-details summary { cursor: pointer; font-size: 0.78rem; color: var(--color-text-muted); padding: 0.15rem 0; }
+    .keepa-details[open] summary { margin-bottom: 0.35rem; }
+
+    /* Collapsible Policy Card */
+    .rec-policy-details {
+        background: var(--color-bg-secondary);
+        border: 1px solid var(--color-border);
+        border-radius: var(--radius-md);
+        margin-bottom: var(--spacing-sm);
+    }
+
+    .rec-policy-details summary {
+        list-style: none;
+        cursor: pointer;
+        display: flex;
+        align-items: center;
+        gap: 0.5rem;
+        padding: 0.55rem 1rem;
+        font-size: 0.88rem;
+        font-weight: 600;
+        color: var(--color-text-secondary);
+        user-select: none;
+    }
+
+    .rec-policy-details summary::-webkit-details-marker {
+        display: none;
+    }
+
+    .rec-policy-details summary:hover {
+        color: var(--color-text-main);
+    }
+
+    .rec-policy-details .rec-policy-chevron {
+        margin-left: auto;
+        font-size: 1.1rem;
+        transition: transform 0.2s ease;
+    }
+
+    .rec-policy-details[open] .rec-policy-chevron {
+        transform: rotate(180deg);
+    }
+
+    .rec-policy-body {
+        padding: 0.75rem 1rem 0.9rem;
+        border-top: 1px solid var(--color-border);
+        font-size: 0.85rem;
+        line-height: 1.55;
+        color: var(--color-text-secondary);
     }
 
     @media (max-width: 768px) {
         .recommendations-container .competitor-card {
-            padding-left: var(--spacing-md);
-            padding-right: var(--spacing-md);
+            padding: 1rem 0.95rem 0.9rem;
+        }
+
+        .rec-card-thumb {
+            width: 84px;
+            height: 84px;
+        }
+
+        .rec-card-title {
+            font-size: 0.98rem;
+        }
+
+        .rec-card-price {
+            font-size: 1.18rem;
+        }
+
+        .rec-catchphrase {
+            font-size: 0.88rem;
         }
 
         .pros-card h2 {
@@ -251,7 +537,7 @@
         flex: 1;
         min-width: 0;
         width: 100%;
-        min-height: 44px;
+        min-height: 38px;
         padding: 0.6rem 0.5rem;
         font-size: 0.88rem;
         font-weight: 700;
@@ -293,7 +579,7 @@
         justify-content: center;
         gap: 4px;
         width: 100%;
-        min-height: 44px;
+        min-height: 38px;
         padding: 0.6rem 0.5rem;
         font-size: 0.88rem;
         font-weight: 700;
@@ -863,38 +1149,36 @@
             日々のトレンド、実用性、およびカテゴリ分散を考慮し、AIが総合評価した本日のおすすめセレクションです。
         </p>
 
-    <!-- Selection Policy / Legend Section -->
-    <div class="policy-card"
-        style="background: var(--color-bg-secondary); border: 1px solid var(--color-border); border-radius: var(--radius-md); padding: var(--md-sys-spacing-4); margin-bottom: var(--md-sys-spacing-8); font-size: var(--md-sys-typescale-body-medium-size); line-height: var(--md-sys-typescale-body-medium-line-height);">
-        <h3
-            style="margin-top: 0; margin-bottom: var(--md-sys-spacing-1); color: var(--color-text-main); font-size: var(--md-sys-typescale-title-medium-size); line-height: var(--md-sys-typescale-title-medium-line-height); display: flex; align-items: center; gap: var(--md-sys-spacing-2);">
-            <span class="material-symbols-outlined" aria-hidden="true">info</span> AI厳選10選 選定ポリシーと評価について
-        </h3>
-        <p style="margin-bottom: var(--spacing-sm); color: var(--color-text-secondary);">
-            「AI厳選10選」は、検証スコアの高い名品の再発見、季節・生活シーンへの適合、課題解決型のユニークな商品、そして実質的な値下げの4つの枠をバランスよく組み合わせ、AIが総合的に判断して選定しています。
-        </p>
-        <div style="display: flex; gap: var(--spacing-md); flex-wrap: wrap; margin-top: var(--spacing-sm);">
-            <div style="flex: 1; min-width: 250px;">
-                <strong><span class="material-symbols-outlined" aria-hidden="true" style="font-size:1.1rem; vertical-align:sub;">bar_chart</span> 選定基準（重視度）：</strong>
-                <ul
-                    style="margin: var(--spacing-xs) 0 0; padding-left: 1.2rem; color: var(--color-text-secondary); list-style-type: disc;">
-                    <li style="margin-bottom: 0.25rem;"><strong>品質・発見:</strong> ★★★★★ (検証スコアの高い名品を重視)</li>
-                    <li style="margin-bottom: 0.25rem;"><strong>季節性・生活シーン:</strong> ★★★★☆</li>
-                    <li style="margin-bottom: 0.25rem;"><strong>カテゴリ分散:</strong> ★★★★☆ (ジャンル重複を回避)</li>
-                    <li style="margin-bottom: 0.25rem;"><strong>実質値下げ:</strong> ★★★☆☆ (セールは厳選した少数のみ)</li>
-                </ul>
-            </div>
-            <div style="flex: 1; min-width: 250px;">
-                <strong><span class="material-symbols-outlined" aria-hidden="true" style="font-size:1.1rem; vertical-align:sub;">warning</span> スコアと順位の違い：</strong>
-                <ul
-                    style="margin: var(--spacing-xs) 0 0; padding-left: 1.2rem; color: var(--color-text-secondary); list-style-type: disc;">
-                    <li style="margin-bottom: 0.25rem;"><strong>おすすめ順位 (1〜10位):</strong> 「今この商品を選ぶ価値」の大きさを示します。</li>
-                    <li style="margin-bottom: 0.25rem;"><strong>商品評価スコア:</strong>
-                        サイト内の詳細レビューに基づいた、商品の恒久的な品質・満足度評価です。</li>
-                </ul>
+    <!-- Selection Policy / Legend Section (Collapsible) -->
+    <details class="rec-policy-details">
+        <summary>
+            <span class="material-symbols-outlined" aria-hidden="true" style="font-size: 1.05rem;">info</span>
+            <span>AI厳選10選 選定ポリシーと評価の見方</span>
+            <span class="material-symbols-outlined rec-policy-chevron" aria-hidden="true">expand_more</span>
+        </summary>
+        <div class="rec-policy-body">
+            <p style="margin: 0 0 0.5rem;">
+                検証スコアの高い名品、季節・生活シーンへの適合、課題解決型のユニークな商品、実質的な値下げの4枠をバランスよく組み合わせ、AIが総合的に選定しています。
+            </p>
+            <div style="display: flex; gap: var(--spacing-md); flex-wrap: wrap;">
+                <div style="flex: 1; min-width: 220px;">
+                    <strong>選定基準（重視度）：</strong>
+                    <ul style="margin: 0.25rem 0 0; padding-left: 1.2rem; list-style-type: disc;">
+                        <li><strong>品質・発見:</strong> ★★★★★（高スコア名品を重視）</li>
+                        <li><strong>季節性・生活シーン / カテゴリ分散:</strong> ★★★★☆</li>
+                        <li><strong>実質値下げ:</strong> ★★★☆☆（厳選した少数のみ）</li>
+                    </ul>
+                </div>
+                <div style="flex: 1; min-width: 220px;">
+                    <strong>スコアと順位の違い：</strong>
+                    <ul style="margin: 0.25rem 0 0; padding-left: 1.2rem; list-style-type: disc;">
+                        <li><strong>おすすめ順位 (1〜10位):</strong> 「今この商品を選ぶ価値」の大きさ</li>
+                        <li><strong>商品評価スコア:</strong> サイト内詳細レビューに基づく恒久的な品質評価</li>
+                    </ul>
+                </div>
             </div>
         </div>
-    </div>
+    </details>
 
     <!-- 比較サマリーテーブル（デフォルト表示） -->
     <button class="rec-summary-toggle" id="rec-summary-toggle" aria-expanded="false"
@@ -974,48 +1258,39 @@
         {{- if and (not $imageUrl) $articlePage -}}
         {{- $imageUrl = $articlePage.Params.image -}}
         {{- end -}}
-        <div class="competitor-card" id="rec-pick-{{ add $index 1 }}" data-category="{{ $rec.category }}" style="scroll-margin-top: 84px;">
+        <article class="competitor-card" id="rec-pick-{{ add $index 1 }}" data-category="{{ $rec.category }}" style="scroll-margin-top: 84px;">
             <!-- Rank Badge -->
             <div class="rank-badge">
                 {{ add $index 1 }}
             </div>
 
-            <div
-                style="display: flex; gap: var(--spacing-lg); align-items: flex-start; flex-wrap: wrap; flex: 1; min-width: 0;">
-
-                <!-- Product Image -->
-                <div style="flex-shrink: 0; width: 100%; max-width: 200px; text-align: center; margin: 0 auto;">
+            <!-- Compact Header: Thumbnail + Meta/Title/Price -->
+            <div class="rec-card-header">
+                <div class="rec-card-thumb">
+                    {{- if $articlePage -}}
+                    <a href="{{ $articlePage.RelPermalink }}" aria-hidden="true" tabindex="-1">
+                    {{- end -}}
                     {{- if $imageUrl -}}
-                    <img src="{{ $imageUrl }}" alt="{{ $rec.title }}"
-                        style="width: 100%; max-height: 200px; object-fit: contain; background-color: #ffffff; padding: 0.5rem; border-radius: var(--radius-md);">
+                    <img src="{{ $imageUrl }}" alt="{{ $rec.title }}" loading="lazy" decoding="async">
                     {{- else -}}
-                    <div class="card-image-noimage"
-                        style="height: 150px; display: flex; align-items: center; justify-content: center; background: var(--color-bg-secondary); border-radius: var(--radius-md);">
-                        No Image</div>
+                    <div class="card-image-noimage" style="font-size:0.75rem;">No Image</div>
+                    {{- end -}}
+                    {{- if $articlePage -}}
+                    </a>
                     {{- end -}}
                 </div>
 
-                <!-- Product Info (Simplified Vertical Layout: Category -> Price -> Description) -->
-                <div
-                    style="flex-grow: 1; min-width: 0; display: flex; flex-direction: column; gap: var(--spacing-sm); align-self: stretch;">
-
-                    <div
-                        style="display: flex; gap: var(--spacing-xs); flex-wrap: wrap; align-items: center; margin-bottom: var(--spacing-sm);">
-                        <a href="{{ printf `categories/%s/` ($rec.category | urlize) | relURL }}" class="card-tag" style="margin-bottom: 0; text-decoration: none;">{{- $rec.category -}}</a>
+                <div class="rec-card-head-meta">
+                    <div class="rec-card-badges">
+                        <a href="{{ printf `categories/%s/` ($rec.category | urlize) | relURL }}" class="card-tag">{{- $rec.category -}}</a>
                         {{- with $rec.pickType -}}
                         {{- $pickLabel := dict "gem" "名品発掘" "seasonal" "季節・シーン" "niche" "課題解決" "deal" "注目セール" -}}
                         {{- with index $pickLabel . -}}
                         <span class="rec-pick-badge pick-{{ $rec.pickType }}">{{ . }}</span>
                         {{- end -}}
                         {{- end -}}
-                        {{- if $rec.rankReason -}}
-                        <span class="card-tag"
-                            style="margin-bottom: 0; background-color: var(--color-bg-secondary); color: var(--color-text-main); border: 1px solid var(--color-border);">
-                            <span class="material-symbols-outlined" aria-hidden="true" style="font-size:0.9rem;">ads_click</span> {{- $rec.rankReason -}}
-                        </span>
-                        {{- end -}}
                         {{- if and $articlePage $articlePage.Params.is_furusato -}}
-                        <span class="badge-furusato m3-badge m3-badge-furusato" style="font-size: 0.85rem; padding: 2px 8px;">ふるさと納税</span>
+                        <span class="badge-furusato m3-badge m3-badge-furusato" style="font-size: 0.74rem; padding: 2px 7px;">ふるさと納税</span>
                         {{- end -}}
                         {{- if $score -}}
                         {{- $scoreClass := "score-caution" -}}
@@ -1026,144 +1301,156 @@
                         {{- else if ge $score 50 -}}
                         {{- $scoreClass = "score-fair" -}}
                         {{- end -}}
-                        <span class="card-score m3-badge m3-badge-score {{ $scoreClass }}" style="font-size: 0.85rem; padding: 2px 8px;">
+                        <span class="card-score m3-badge m3-badge-score {{ $scoreClass }}" style="font-size: 0.76rem; padding: 2px 7px;">
                             <span class="material-symbols-outlined icon-score" aria-hidden="true">trophy</span> {{- $score -}}点
                         </span>
                         {{- end -}}
                     </div>
 
-                    <div style="font-size: 1.75rem; font-weight: bold; color: var(--color-danger); line-height: 1.2;">
-                        {{- partial "utils-price-format.html" $rec.price -}}
-                    </div>
-
-                    <h3 class="card-title"
-                        style="margin: var(--spacing-xs) 0 var(--spacing-sm); font-size: 1.4rem; line-height: 1.4;">
+                    <h3 class="card-title rec-card-title">
                         {{- if $articlePage -}}
                         <a href="{{ $articlePage.RelPermalink }}">{{- $rec.title -}}</a>
                         {{- else -}}
                         {{- $rec.title -}}
                         {{- end -}}
                     </h3>
-                    {{- with $rec.catchphrase }}
-                    <p class="rec-catchphrase">{{ . }}</p>
-                    {{- end }}
 
-                    <!-- Keepa Price Graph -->
-                    <details class="keepa-details">
-                    <summary>Keepaで価格推移を見る</summary>
-                    <div class="keepa-graph-container"
-                        style="margin-top: var(--spacing-sm); margin-bottom: var(--spacing-sm); max-width: 500px; text-align: left;">
-                        <a href="https://keepa.com/#!product/5-{{ $rec.asin }}" target="_blank"
-                            rel="noopener noreferrer" aria-label="Keepaで価格推移を見る (新しいタブで開く)" title="Keepaで価格推移を見る">
-                            <img src="https://graph.keepa.com/pricehistory.png?asin={{ $rec.asin }}&domain=5&amazon=1&new=1&used=1&salesrank=1&bb=1&range=90&width=600&height=300"
-                                alt="{{ $rec.title }} の価格履歴グラフ" class="keepa-graph-image" width="600" height="300" loading="lazy"
-                                decoding="async" referrerpolicy="no-referrer"
-                                style="width: 100%; height: auto; border-radius: var(--radius-sm); border: 1px solid var(--color-border); background: #fff; padding: 4px; margin-left: 0;">
-                        </a>
-                        <p class="keepa-note"
-                            style="margin-top: var(--spacing-xs); font-size: 0.75rem; text-align: left;">※ クリックで Keepa
-                            の詳細ページを開きます</p>
-                    </div>
-                    </details>
-
-                    {{- if and $rec.scoreDisclaimer (ne $rec.scoreDisclaimer "") -}}
-                    <div
-                        style="margin: var(--spacing-sm) 0 var(--spacing-xs); padding: var(--spacing-sm) var(--spacing-md); background: #fef2f2; border: 1px solid #fca5a5; border-radius: var(--radius-md); display: flex; align-items: center; gap: 0.5rem; color: #b91c1c; font-size: 0.9rem; font-weight: bold;">
-                        <span class="material-symbols-outlined" aria-hidden="true">warning</span>
-                        <span>注意: {{- $rec.scoreDisclaimer -}}</span>
-                    </div>
-                    {{- end -}}
-
-                    <div class="rec-why-box">
-                        <h4
-                            style="color: var(--color-recommend-why-header); font-size: 1rem; margin-bottom: var(--spacing-xs); display: flex; align-items: center; gap: 0.25rem;">
-                            <span class="material-symbols-outlined" aria-hidden="true" style="font-size:1.1rem;">auto_awesome</span>
-                            {{- if eq $rec.pickType "deal" }} 今が狙い目の理由
-                            {{- else if eq $rec.pickType "gem" }} 編集部の推しポイント
-                            {{- else if eq $rec.pickType "seasonal" }} 今の暮らしに効く理由
-                            {{- else if eq $rec.pickType "niche" }} 言われてみれば欲しい理由
-                            {{- else }} 編集部の推しポイント{{ end }}
-                        </h4>
-                        <p style="margin: 0; font-size: 0.95rem; font-weight: 600; color: var(--color-text-main);">{{-
-                            $rec.whyBuyNow -}}</p>
-
-                        {{- if $rec.source -}}
-                        <div
-                            style="margin-top: var(--spacing-sm); font-size: 0.85rem; color: var(--color-text-muted); display: flex; align-items: center; gap: 0.25rem;">
-                            <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24"
-                                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
-                                stroke-linejoin="round">
-                                <path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path>
-                                <path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path>
-                            </svg>
-                            情報元:
-                            {{- if $rec.source.url -}}
-                            <a href="{{ $rec.source.url }}" target="_blank" rel="noopener noreferrer"
-                                style="color: var(--color-primary); text-decoration: underline; display: inline-flex; align-items: center; gap: 2px;">
-                                {{- $rec.source.name -}}
-                                <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24"
-                                    fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
-                                    stroke-linejoin="round" style="display:inline-block; vertical-align:middle;"
-                                    role="img" aria-label="新しいタブで開く">
-                                    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
-                                    <polyline points="15 3 21 3 21 9"></polyline>
-                                    <line x1="10" y1="14" x2="21" y2="3"></line>
-                                </svg>
-                            </a>
-                            {{- else -}}
-                            <span>{{- $rec.source.name -}}</span>
-                            {{- end -}}
-                        </div>
-                        {{- end -}}
-                    </div>
-
-                    <p
-                        style="color: var(--color-text-secondary); font-size: 0.95rem; line-height: 1.6; margin-bottom: var(--spacing-md);">
-                        {{- $rec.reason -}}
-                    </p>
-
-                    {{- if $rec.highlights -}}
-                    <ul
-                        style="list-style-type: disc; padding-left: 1.5rem; margin-bottom: var(--spacing-md); color: var(--color-text-secondary); font-size: 0.9rem;">
-                        {{- range $rec.highlights -}}
-                        <li style="margin-bottom: 0.25rem;">{{- . -}}</li>
-                        {{- end -}}
-                    </ul>
-                    {{- end -}}
-
-                    <div class="rec-card-actions">
-                        {{- partial "product-shop-buttons.html" (dict
-                            "context" $articlePage
-                            "variant" "competitor"
-                            "asin" $rec.asin
-                            "title" $rec.title
-                            "price" $rec.price
-                            "score" $score
-                            "category" $rec.category
-                        ) -}}
-                        {{- if $articlePage -}}
-                        <div class="rec-action-row">
-                            <button type="button" class="btn-compare-card" data-compare-btn="1" data-asin="{{ $rec.asin }}"
-                                data-title="{{ $rec.title }}" data-url="{{ $articlePage.RelPermalink }}"
-                                data-affiliate-url='{{ printf "https://www.amazon.co.jp/dp/%s?tag=aegis-22" $rec.asin }}'
-                                data-image="{{ $imageUrl }}"
-                                data-price="{{ $rec.price }}" data-score="{{ $score }}"
-                                data-savings="0"
-                                data-category="{{ $rec.category }}"
-                                data-specs='{{ if $articlePage.Params.specs }}{{ partial "product-specs-json.html" $articlePage.Params.specs }}{{ end }}'
-                                aria-pressed="false" aria-label="{{ $rec.title }}を比較に追加">
-                                <span class="material-symbols-outlined compare-icon" aria-hidden="true">balance</span>
-                                <span class="compare-label">比較</span>
-                            </button>
-                            <a href="{{ $articlePage.RelPermalink }}" class="btn-internal-small">
-                                <span class="material-symbols-outlined" aria-hidden="true" style="font-size:1.1rem; margin-right:4px;">edit_note</span> サイト内レビュー
-                            </a>
-                        </div>
+                    <div class="rec-card-price-row">
+                        <span class="rec-card-price">{{- partial "utils-price-format.html" $rec.price -}}</span>
+                        {{- if $rec.rankReason -}}
+                        <span class="rec-rank-reason">
+                            <span class="material-symbols-outlined" aria-hidden="true" style="font-size:0.85rem;">ads_click</span> {{- $rec.rankReason -}}
+                        </span>
                         {{- end -}}
                     </div>
                 </div>
             </div>
-        </div>
+
+            {{- with $rec.catchphrase }}
+            <p class="rec-catchphrase">{{ . }}</p>
+            {{- end }}
+
+            {{- if $rec.highlights -}}
+            <ul class="rec-highlights-chips">
+                {{- range $rec.highlights -}}
+                <li class="rec-highlight-chip">
+                    <span class="material-symbols-outlined" aria-hidden="true">check</span>
+                    <span>{{- . -}}</span>
+                </li>
+                {{- end -}}
+            </ul>
+            {{- end -}}
+
+            {{- if and $rec.scoreDisclaimer (ne $rec.scoreDisclaimer "") -}}
+            <div
+                style="padding: 0.45rem 0.7rem; background: #fef2f2; border: 1px solid #fca5a5; border-radius: var(--radius-md); display: flex; align-items: center; gap: 0.4rem; color: #b91c1c; font-size: 0.82rem; font-weight: 700;">
+                <span class="material-symbols-outlined" aria-hidden="true" style="font-size: 1rem;">warning</span>
+                <span>注意: {{- $rec.scoreDisclaimer -}}</span>
+            </div>
+            {{- end -}}
+
+            <!-- Collapsible Detailed Reason, Source & Keepa -->
+            <details class="rec-more-details">
+                <summary>
+                    <span class="rec-more-summary-label">
+                        <span class="material-symbols-outlined" aria-hidden="true" style="font-size: 0.98rem;">auto_awesome</span>
+                        <span>選定理由・価格推移を見る</span>
+                    </span>
+                    <span class="material-symbols-outlined rec-more-chevron" aria-hidden="true">expand_more</span>
+                </summary>
+                <div class="rec-more-body">
+                    {{- if $rec.whyBuyNow -}}
+                    <h4 class="rec-why-heading">
+                        <span class="material-symbols-outlined" aria-hidden="true" style="font-size:0.98rem;">auto_awesome</span>
+                        {{- if eq $rec.pickType "deal" }} 今が狙い目の理由
+                        {{- else if eq $rec.pickType "gem" }} 編集部の推しポイント
+                        {{- else if eq $rec.pickType "seasonal" }} 今の暮らしに効く理由
+                        {{- else if eq $rec.pickType "niche" }} 言われてみれば欲しい理由
+                        {{- else }} 編集部の推しポイント{{ end }}
+                    </h4>
+                    <p class="rec-why-text">{{- $rec.whyBuyNow -}}</p>
+                    {{- end -}}
+
+                    {{- if $rec.reason -}}
+                    <p class="rec-reason-text">{{- $rec.reason -}}</p>
+                    {{- end -}}
+
+                    {{- if $rec.source -}}
+                    <div class="rec-source-line">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" viewBox="0 0 24 24"
+                            fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                            stroke-linejoin="round" aria-hidden="true">
+                            <path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path>
+                            <path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path>
+                        </svg>
+                        <span>情報元:</span>
+                        {{- if $rec.source.url -}}
+                        <a href="{{ $rec.source.url }}" target="_blank" rel="noopener noreferrer"
+                            style="color: var(--color-primary); text-decoration: underline; display: inline-flex; align-items: center; gap: 2px;">
+                            {{- $rec.source.name -}}
+                            <svg xmlns="http://www.w3.org/2000/svg" width="11" height="11" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round" style="display:inline-block; vertical-align:middle;"
+                                role="img" aria-label="新しいタブで開く">
+                                <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                                <polyline points="15 3 21 3 21 9"></polyline>
+                                <line x1="10" y1="14" x2="21" y2="3"></line>
+                            </svg>
+                        </a>
+                        {{- else -}}
+                        <span>{{- $rec.source.name -}}</span>
+                        {{- end -}}
+                    </div>
+                    {{- end -}}
+
+                    <!-- Keepa Price Graph -->
+                    <details class="keepa-details">
+                        <summary>Keepaで価格推移グラフを表示</summary>
+                        <div class="keepa-graph-container" style="margin-top: 0.35rem; max-width: 500px; text-align: left;">
+                            <a href="https://keepa.com/#!product/5-{{ $rec.asin }}" target="_blank"
+                                rel="noopener noreferrer" aria-label="Keepaで価格推移を見る (新しいタブで開く)" title="Keepaで価格推移を見る">
+                                <img src="https://graph.keepa.com/pricehistory.png?asin={{ $rec.asin }}&domain=5&amazon=1&new=1&used=1&salesrank=1&bb=1&range=90&width=600&height=300"
+                                    alt="{{ $rec.title }} の価格履歴グラフ" class="keepa-graph-image" width="600" height="300" loading="lazy"
+                                    decoding="async" referrerpolicy="no-referrer"
+                                    style="width: 100%; height: auto; border-radius: var(--radius-sm); border: 1px solid var(--color-border); background: #fff; padding: 4px; margin-left: 0;">
+                            </a>
+                            <p class="keepa-note" style="margin-top: 0.25rem; font-size: 0.72rem; text-align: left;">※ クリックで Keepa の詳細ページを開きます</p>
+                        </div>
+                    </details>
+                </div>
+            </details>
+
+            <div class="rec-card-actions">
+                {{- partial "product-shop-buttons.html" (dict
+                    "context" $articlePage
+                    "variant" "competitor"
+                    "asin" $rec.asin
+                    "title" $rec.title
+                    "price" $rec.price
+                    "score" $score
+                    "category" $rec.category
+                ) -}}
+                {{- if $articlePage -}}
+                <div class="rec-action-row">
+                    <button type="button" class="btn-compare-card" data-compare-btn="1" data-asin="{{ $rec.asin }}"
+                        data-title="{{ $rec.title }}" data-url="{{ $articlePage.RelPermalink }}"
+                        data-affiliate-url='{{ printf "https://www.amazon.co.jp/dp/%s?tag=aegis-22" $rec.asin }}'
+                        data-image="{{ $imageUrl }}"
+                        data-price="{{ $rec.price }}" data-score="{{ $score }}"
+                        data-savings="0"
+                        data-category="{{ $rec.category }}"
+                        data-specs='{{ if $articlePage.Params.specs }}{{ partial "product-specs-json.html" $articlePage.Params.specs }}{{ end }}'
+                        aria-pressed="false" aria-label="{{ $rec.title }}を比較に追加">
+                        <span class="material-symbols-outlined compare-icon" aria-hidden="true">balance</span>
+                        <span class="compare-label">比較</span>
+                    </button>
+                    <a href="{{ $articlePage.RelPermalink }}" class="btn-internal-small">
+                        <span class="material-symbols-outlined" aria-hidden="true" style="font-size:1.05rem; margin-right:4px;">edit_note</span> サイト内レビュー
+                    </a>
+                </div>
+                {{- end -}}
+            </div>
+        </article>
         {{- end -}}
     </div>
     </div>
