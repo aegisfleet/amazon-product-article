@@ -1061,7 +1061,27 @@
                 </div>
 
                 <div style="margin-bottom:4px; display:flex; gap:4px; flex-wrap:wrap;">
-                    <a href="{{ printf `categories/%s/` ($drop.category | urlize) | relURL }}" class="card-tag" style="margin-bottom:0; font-size:0.75rem; padding:1px 6px; text-decoration:none;">{{ $drop.category }}</a>
+                    {{- $dropCatUrl := "" -}}
+                    {{- $dropCatLabel := $drop.category -}}
+                    {{- if $articlePage -}}
+                        {{- $articleCategories := $articlePage.GetTerms "categories" -}}
+                        {{- if $articleCategories -}}
+                            {{- $firstCat := index $articleCategories 0 -}}
+                            {{- $dropCatUrl = $firstCat.RelPermalink -}}
+                            {{- $dropCatLabel = $firstCat.LinkTitle -}}
+                        {{- end -}}
+                    {{- end -}}
+                    {{- if and (not $dropCatUrl) $dropCatLabel -}}
+                        {{- with site.GetPage (printf "/categories/%s" ($dropCatLabel | urlize)) -}}
+                            {{- $dropCatUrl = .RelPermalink -}}
+                            {{- $dropCatLabel = .LinkTitle -}}
+                        {{- end -}}
+                    {{- end -}}
+                    {{- if $dropCatUrl -}}
+                    <a href="{{ $dropCatUrl }}" class="card-tag" style="margin-bottom:0; font-size:0.75rem; padding:1px 6px; text-decoration:none;">{{ $dropCatLabel }}</a>
+                    {{- else if $dropCatLabel -}}
+                    <span class="card-tag" style="margin-bottom:0; font-size:0.75rem; padding:1px 6px;">{{ $dropCatLabel }}</span>
+                    {{- end -}}
                     {{- with $drop.brand -}}
                     {{- if ne . "不明" -}}
                     {{- $brandInfo := partial "get-brand-info.html" . -}}
@@ -1282,7 +1302,27 @@
 
                 <div class="rec-card-head-meta">
                     <div class="rec-card-badges">
-                        <a href="{{ printf `categories/%s/` ($rec.category | urlize) | relURL }}" class="card-tag">{{- $rec.category -}}</a>
+                        {{- $recCatUrl := "" -}}
+                        {{- $recCatLabel := $rec.category -}}
+                        {{- if $articlePage -}}
+                            {{- $articleCategories := $articlePage.GetTerms "categories" -}}
+                            {{- if $articleCategories -}}
+                                {{- $firstCat := index $articleCategories 0 -}}
+                                {{- $recCatUrl = $firstCat.RelPermalink -}}
+                                {{- $recCatLabel = $firstCat.LinkTitle -}}
+                            {{- end -}}
+                        {{- end -}}
+                        {{- if and (not $recCatUrl) $recCatLabel -}}
+                            {{- with site.GetPage (printf "/categories/%s" ($recCatLabel | urlize)) -}}
+                                {{- $recCatUrl = .RelPermalink -}}
+                                {{- $recCatLabel = .LinkTitle -}}
+                            {{- end -}}
+                        {{- end -}}
+                        {{- if $recCatUrl -}}
+                        <a href="{{ $recCatUrl }}" class="card-tag">{{- $recCatLabel -}}</a>
+                        {{- else if $recCatLabel -}}
+                        <span class="card-tag">{{- $recCatLabel -}}</span>
+                        {{- end -}}
                         {{- with $rec.pickType -}}
                         {{- $pickLabel := dict "gem" "名品発掘" "seasonal" "季節・シーン" "niche" "課題解決" "deal" "注目セール" -}}
                         {{- with index $pickLabel . -}}
