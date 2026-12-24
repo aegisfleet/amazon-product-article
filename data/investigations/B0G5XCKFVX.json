@@ -1,149 +1,325 @@
 {
   "analysis": {
-    "productName": "POCO F8 Pro",
-    "parentAsin": "B0G5XCKFVX",
-    "productDescription": "最新のSnapdragon 8 Eliteと6210mAhの大容量バッテリーを搭載し、Bose監修サウンドを備えたハイエンドスマートフォン。",
+    "productName": "Xiaomi POCO F8 Pro 12GB+256GB ブラック 日本語版",
+    "parentAsin": "B0G5X398D5",
+    "productDescription": "Snapdragon 8 Eliteを搭載しつつ市場想定価格89,980円（税込）に抑えた、Xiaomiの6.59インチSIMフリーハイエンドスマートフォン。Fシリーズ初の5,000万画素望遠カメラ、eSIM対応、Bose監修ステレオスピーカー、6,210mAh大容量バッテリーを備える。",
     "productUsage": [
-      "高負荷な3Dゲームのプレイ",
-      "動画視聴や音楽鑑賞",
-      "日常的な通話やSNS利用",
-      "高画質な写真・動画撮影"
+      "高負荷な3Dゲームプレイ",
+      "動画・音楽などのエンターテインメント視聴",
+      "日常の望遠・スナップ撮影",
+      "デュアルSIM/eSIMを活用したメインまたはサブ端末運用"
     ],
     "positivePoints": [
-      "最新のSnapdragon 8 Elite搭載による圧倒的な処理性能と低消費電力設計",
-      "6.59インチ2K相当・3500nitsの超高輝度AMOLEDディスプレイ",
-      "6210mAhの超大容量バッテリーと100W PPS対応ハイパーチャージによる急速充電",
-      "Sound by Bose監修の左右対称ステレオスピーカーによる没入感のあるオーディオ体験",
-      "下部ベゼルわずか1.68mmの極小ベゼルデザインによる高い画面占有率"
+      "3nmプロセスのフラッグシップSoC「Snapdragon 8 Elite」とLPDDR5X 12GBメモリ・UFS 4.1 256GBストレージを搭載し、3DトリプルレイヤーIceLoop冷却システムにより高負荷時でも安定したパフォーマンス設計となっている",
+      "6.59インチPOCO HyperRGB有機EL（AMOLED）ディスプレイを採用し、RGBサブピクセル構造で2K相当の高精細感と前世代比22.3%の消費電力削減、最大120Hz駆動、ピーク輝度3500nitsを実現している",
+      "6,210mAh（typ）の大容量バッテリーと100Wハイパーチャージ（PD3.0/PD2.0互換、最大22.5W有線リバース充電）に対応し、1,600回充電後も80%以上の容量維持がうたわれている",
+      "Fシリーズとして初めて5,000万画素の望遠カメラ（60mm相当）を搭載し、Light Fusion 800（1/1.55型、OIS対応）の5,000万画素メインカメラと合わせて実用的な撮影構成を備えている",
+      "Boseと共同チューニングした「Sound by Bose」シンメトリカルステレオスピーカー、Hi-Res/Dolby Atmos対応、IP68防水防塵、超音波ディスプレイ内指紋センサーを装備している",
+      "Fシリーズとして初めてeSIM（nanoSIM+eSIM / eSIM+eSIMのデュアルeSIM含む）に対応し、主要4キャリア（docomo/au/SoftBank/Rakuten Mobile）回線やWi-Fi 7、Bluetooth 5.4（LDAC/aptX Adaptive等）をサポートしている",
+      "試供品のACアダプタ、USB Type-Cケーブル、ソフトケース、貼付済み保護フィルムが標準同梱されている"
     ],
     "negativePoints": [
-      "6210mAhの大容量バッテリー搭載による重量増加の懸念（具体的な重量数値は未公開）",
-      "望遠カメラの搭載有無や詳細スペックが未公開（メインカメラのみ5000万画素と明記）"
+      "日本国内向けのFeliCa（おサイフケータイ）に非対応である（NFCには対応）",
+      "超広角カメラは800万画素（F値2.2）の構成にとどまり、5,000万画素のメイン・望遠カメラと比べると画素数・性能差がある",
+      "公式仕様においてワイヤレス充電の記載がなく、充電方式は有線USB Type-C（100W急速充電・PD対応）中心の構成である",
+      "今回のAmazon調査時点では販売価格が取得不可（価格情報なし）となっており、購入時期によっては公式早割価格（74,980円）との差や通常価格（89,980円）以上での流通に注意が必要"
     ],
     "useCases": [
-      "長時間のゲームプレイ",
-      "外出先での映画鑑賞",
-      "モバイルバッテリーを持ち歩かない外出",
-      "風景やポートレートの高画質撮影"
+      "原神やスターレイルなど重量級3Dゲームを高画質・高フレームレートで長時間プレイする用途",
+      "外部スピーカーなしでも迫力あるステレオ音質で動画配信や音楽を楽しむホームエンタメ用途",
+      "6.59インチ・幅75.25mmの比較的扱いやすいサイズ感と大容量バッテリーを活かした外出時の長時間利用",
+      "おサイフケータイをスマートウォッチや別端末で補完する2台持ち・海外旅行対応SIMフリー機運用"
     ],
     "userStories": [
       {
-        "userType": "モバイルゲーマー",
-        "scenario": "外出先での高負荷3Dゲームプレイ",
-        "experience": "Snapdragon 8 Eliteのおかげで、最高画質設定でもフレームレートが安定しており、本体の発熱も抑えられています。6210mAhのバッテリーのおかげで、モバイルバッテリーを持ち歩かなくても1日中ゲームを楽しめるのが最大の決め手でした。",
-        "supportingSourceIds": [
-          "amazon-official"
-        ],
+        "userType": "3Dゲーム重視のスマホユーザー",
+        "scenario": "高負荷なゲームを安定したフレームレートと発熱抑制で遊びたくてフラッグシップ級端末を比較検討",
+        "experience": "他社のSnapdragon 8 Elite搭載機が15万円前後する中、市場想定価格89,980円で同SoCとLPDDR5X/UFS 4.1、さらに3DトリプルレイヤーIceLoop冷却を備えている点が決め手になった。6.59インチのHyperRGBディスプレイはベゼルが細く没入感があり、2560Hzの瞬間タッチサンプリングレート（ゲームターボ時）や6,210mAhの大容量バッテリーのおかげで、充電頻度を気にせず長時間のプレイに集中できる。",
+        "supportingSourceIds": ["src-1", "src-2", "src-3", "src-4"],
         "sentiment": "positive"
       },
       {
-        "userType": "エンタメ重視ユーザー",
-        "scenario": "自宅や移動中の動画視聴と音楽鑑賞",
-        "experience": "極細ベゼルのディスプレイは臨場感があり、何よりBose監修のスピーカーの音質が素晴らしいです。スマホのスピーカーとは思えないほど低音が響き、映画の世界に没入できます。ただし、バッテリー容量が大きいため本体が少し重く感じる時があります。",
-        "supportingSourceIds": [
-          "amazon-official"
-        ],
+        "userType": "動画視聴・サウンド重視のユーザー",
+        "scenario": "自宅やベッドサイドでイヤホンを着けずに動画やライブ映像を楽しむ端末を探している",
+        "experience": "一般的な高コスパスマホはスピーカー音質が割り切られがちだが、本機は「Sound by Bose」共同チューニングのシンメトリカルステレオスピーカーを搭載している点が大きな魅力だった。最大3500nitsの高輝度有機ELディスプレイはDolby VisionやHDR10+にも対応しており、左右対称配置のスピーカーとあわせて映像・音響の臨場感を単体でしっかり味わえる。",
+        "supportingSourceIds": ["src-1", "src-2", "src-3", "src-5"],
+        "sentiment": "positive"
+      },
+      {
+        "userType": "国内メイン端末の買い替え検討者",
+        "scenario": "1台のスマホで通勤時の交通系IC決済から日常のスナップ撮影まで完結させたい",
+        "experience": "Fシリーズ初の60mm望遠カメラやeSIM対応が追加された点は魅力的だったが、日本国内の通勤・買い物で日常的に使うおサイフケータイ（FeliCa）に非対応であることが判明した。NFC自体は搭載しているもののSuicaやiD/QUICPayを本体タッチ決済で使えないため、FeliCa必須のメイン端末としてはスマートウォッチ等の併用を前提にするか、AQUOS R10やGalaxy S26など対応機種を選ぶ必要がある。",
+        "supportingSourceIds": ["src-2", "src-5", "src-6"],
         "sentiment": "mixed"
       }
     ],
-    "userImpression": "Snapdragon 8 Eliteと6210mAhバッテリー、100W急速充電という圧倒的なスペックに惹かれるユーザーが多く、特にゲームやエンタメ用途で高い評価が予想される。総じて、コストパフォーマンスとパフォーマンスを最重視する層に最適な一台。",
+    "userImpression": "Snapdragon 8 Elite搭載機としては非常に競争力の高い価格設定と、6,210mAh大容量バッテリー・100W急速充電・Bose監修スピーカー・eSIMおよび望遠カメラ追加という実用面での進化が専門メディア・発表情報で高く評価されている。一方で、国内ユーザーに根強いおサイフケータイ（FeliCa）非対応や超広角800万画素という明確な割り切りが存在するため、「決済機能は別端末やウェアラブルで補い、処理性能・電池持ち・音響のコストパフォーマンスを最優先するユーザー」が選んで満足しやすく、「スマホ1台で交通系IC決済や超広角撮影まで完結させたいユーザー」は後悔しやすい一台と言える。",
     "sources": [
       {
-        "id": "amazon-official",
-        "name": "Amazon.co.jp 商品ページ",
-        "url": "https://www.amazon.co.jp/dp/B0G5XCKFVX",
+        "id": "src-1",
+        "name": "POCO F8 Pro | Xiaomi 日本 | すべての仕様と機能",
+        "url": "https://www.mi.com/jp/product/poco-f8-pro/",
         "tier": "high",
         "evidenceType": "primary",
-        "publishedAt": "2026-10-15",
-        "author": "Amazon / Xiaomi",
+        "publishedAt": "2026-01-22",
+        "author": "Xiaomi Japan",
         "conflictOfInterest": "possible",
-        "notes": "商品特徴および仕様情報の確認"
+        "notes": "Snapdragon 8 Elite、6.59インチHyperRGBディスプレイ、6210mAhバッテリー、100Wハイパーチャージ、Sound by Bose等の公式製品概要を確認。"
+      },
+      {
+        "id": "src-2",
+        "name": "Poco F8 Pro 仕様、機能 | Xiaomi 日本",
+        "url": "https://www.mi.com/jp/product/poco-f8-pro/specs/",
+        "tier": "high",
+        "evidenceType": "primary",
+        "publishedAt": "2026-01-22",
+        "author": "Xiaomi Japan",
+        "conflictOfInterest": "possible",
+        "notes": "詳細スペック（2510×1156、Gorilla Glass 7i、Light Fusion 800 1/1.55型、5000万画素望遠、800万画素超広角、157.49×75.25×8.0mm、199g、IP68、Wi-Fi 7、Bluetooth 5.4、Android 16ベースXiaomi HyperOS 3、eSIM、NFC、同梱品）を一次確認。"
+      },
+      {
+        "id": "src-3",
+        "name": "「UltraPower Ascended」POCO Fシリーズより、「Sound By Bose」で革新的サウンド体験を提供する「POCO F8 Pro」を1月22日（木）より発売",
+        "url": "https://prtimes.com/main/html/rd/p/000000021.000103685.html",
+        "tier": "high",
+        "evidenceType": "primary",
+        "publishedAt": "2026-01-22",
+        "author": "小米技術日本株式会社",
+        "conflictOfInterest": "possible",
+        "notes": "発売日2026年1月22日、市場想定価格89,980円（12GB+256GB）/99,980円（12GB+512GB）、3DトリプルレイヤーIceLoop、WildBoost Optimization、Sound by Boseの公式発表内容を確認。"
+      },
+      {
+        "id": "src-4",
+        "name": "シャオミ、Snapdragon 8 Elite搭載の「POCO F8 Pro」を発売 - ケータイ Watch",
+        "url": "https://k-tai.watch.impress.co.jp/docs/news/2077844.html",
+        "tier": "high",
+        "evidenceType": "secondary",
+        "publishedAt": "2026-01-22",
+        "author": "ケータイ Watch編集部",
+        "conflictOfInterest": "none",
+        "notes": "通常価格（89,980円/99,980円）、発売記念早割キャンペーン価格（74,980円/84,980円）、IceLoop冷却およびHyperRGBディスプレイ仕様をクロスチェック。"
+      },
+      {
+        "id": "src-5",
+        "name": "Xiaomiが「POCO F8 Pro」発売 8万9980円からのハイエンド 初の望遠レンズやBose音響を搭載 - ITmedia Mobile",
+        "url": "https://www.itmedia.co.jp/mobile/articles/2601/22/news007.html",
+        "tier": "high",
+        "evidenceType": "secondary",
+        "publishedAt": "2026-01-22",
+        "author": "ITmedia Mobile",
+        "conflictOfInterest": "none",
+        "notes": "Fシリーズ初となる望遠レンズ搭載およびデュアルeSIM対応、市場想定価格・早割価格を独立報道として確認。"
+      },
+      {
+        "id": "src-6",
+        "name": "高コスパで人気のスマホ「POCO F8 Pro」は 最上位モデルを待たずに買うべきか？ - 週刊アスキー",
+        "url": "https://weekly.ascii.jp/elem/000/004/376/4376140/2/",
+        "tier": "high",
+        "evidenceType": "secondary",
+        "publishedAt": "2026-02-01",
+        "author": "週刊アスキー",
+        "conflictOfInterest": "none",
+        "notes": "実機レビュー記事にてFeliCa（おサイフケータイ）非対応・NFC対応であることを確認。"
       }
     ],
     "claims": [
       {
-        "claim": "1,600回の充電後でもバッテリー容量80%以上を維持",
+        "claim": "HyperRGB有機ELディスプレイは2K相当のシャープさを維持しつつ前世代比で消費電力を22.3%削減する",
+        "category": "comparativeAdvantage",
+        "confidence": "high",
+        "supportingSourceIds": ["src-1", "src-3", "src-4"],
+        "crossChecked": true,
+        "notes": "メーカー公式情報およびケータイ Watchの発表報道で仕様（RGBサブピクセル構造、解像度2510×1156）が一致している。実使用での削減幅は画面輝度やアプリ環境に依存する。"
+      },
+      {
+        "claim": "1,600回の充電後でもバッテリー容量は80%以上を維持する",
         "category": "durability",
         "confidence": "medium",
-        "supportingSourceIds": [
-          "amazon-official"
-        ],
+        "supportingSourceIds": ["src-1", "src-2"],
         "crossChecked": false,
-        "notes": "メーカー公称値であり、第三者機関による長期検証データは未確認。"
+        "notes": "Xiaomi公式のラボ試験に基づく公称値であり、長期実使用での第三者検証データは確認できないためconfidenceはmediumとした。"
+      },
+      {
+        "claim": "Sound by Bose共同チューニングにより新次元のモバイル音響体験を提供する",
+        "category": "quality",
+        "confidence": "medium",
+        "supportingSourceIds": ["src-1", "src-3", "src-5"],
+        "crossChecked": true,
+        "notes": "Bose監修のシンメトリカルステレオスピーカー搭載は公式・複数メディアで確認済み。音質の感じ方には個人差があるが、同価格帯の一般的なモノラル/非対称スピーカーに対する優位性は高い。"
+      },
+      {
+        "claim": "Light Fusion 800イメージセンサーにより13.2EVの超ダイナミックレンジを実現する",
+        "category": "quality",
+        "confidence": "high",
+        "supportingSourceIds": ["src-1", "src-2"],
+        "crossChecked": true,
+        "notes": "公式スペック表の1/1.55型・F値1.88・OIS搭載仕様と整合しており、高コントラスト環境での白飛び・黒つぶれ抑制に有効なハードウェア構成。"
       }
     ],
-    "lastInvestigated": "2026-10-15",
+    "lastInvestigated": "2026-12-25",
     "investigatedPrice": "価格情報なし",
     "competitiveAnalysis": [
       {
-        "name": "nubia Z70 Ultra",
-        "asin": "B0DTY9Y417",
-        "priceComparison": "POCO F8 Proの価格は不明だが、nubia Z70 Ultra（約85,000円）と同等またはそれ以下の価格設定であれば、POCOのバッテリー容量とBoseスピーカーの付加価値が光る。",
+        "name": "Xiaomi POCO F7 Ultra 12GB+256GB",
+        "asin": "B0DYF462N2",
+        "priceComparison": "前世代上位モデルのPOCO F7 Ultraに対し、本機は市場想定価格ベースでやや抑えた価格帯に位置しつつ、同クラスのSnapdragon 8 Eliteやより新しい大容量バッテリー・音響チューニングを備える。",
         "featureComparison": [
-          "共通点：Snapdragon 8 Elite搭載、6000mAh超の大容量バッテリー、高リフレッシュレート対応",
-          "相違点：nubia Z70 Ultraは6.85インチ144HzとIP68防水防塵に対応。POCO F8 ProはBose監修サウンドと100W充電に対応。"
+          "共通点：同じSnapdragon 8 Elite搭載、12GB+256GB構成、IP68防水防塵、日本語版SIMフリー",
+          "相違点：POCO F8 Proは6,210mAhバッテリー・Sound by Bose・eSIM対応を備える一方、F7 Ultraは120Wハイパーチャージなど充電出力でわずかに上回る"
         ],
         "differentiators": [
-          "POCO F8 Proの利点：Bose監修の高品質なサウンド体験と100Wの超高速充電を重視し、エンタメ用途に特化したいなら迷わずこちら",
-          "nubia Z70 Ultraの利点：より大きな6.85インチディスプレイと144Hzのリフレッシュレート、IP68防水防塵の安心感を求めるケース"
+          "POCO F8 Proの利点：eSIM対応・Bose監修ステレオスピーカー・6,210mAh大容量バッテリーを重視するなら迷わずこちら",
+          "POCO F7 Ultraの利点：120W急速充電など前世代Ultra特有の仕様を実売価格次第で優先したい人向け"
         ]
       },
       {
-        "name": "Xiaomi 17 Ultra",
-        "asin": "B0GK861B7D",
-        "priceComparison": "Xiaomi 17 Ultraは20万円近いプレミアム価格帯であり、POCO F8 Proはより手頃なフラッグシップキラーとして棲み分けがされている。",
+        "name": "Xiaomi POCO F8 Ultra 12GB+256GB",
+        "asin": "B0GRKNW7LF",
+        "priceComparison": "最上位のPOCO F8 Ultraより市場想定価格で大きく抑えられており、コストと実用サイズのバランスに優れる。",
         "featureComparison": [
-          "共通点：Snapdragon 8 Elite搭載、Xiaomi系の高機能スマートフォン",
-          "相違点：Xiaomi 17 Ultraは2億画素超望遠カメラなど圧倒的なカメラ性能を持つ。POCO F8 Proはコスパと基本性能（バッテリー・処理速度）に特化。"
+          "共通点：POCO F8シリーズで12GB+256GB構成、120Hz有機ELディスプレイを搭載",
+          "相違点：F8 UltraはSnapdragon 8 Elite Gen 5・6.9インチ大画面を採用する一方、F8 ProはSnapdragon 8 Elite・6.59インチの扱いやすいサイズに収めている"
         ],
         "differentiators": [
-          "POCO F8 Proの利点：最高峰の処理性能を維持しつつ、価格を抑えてゲームや日常利用に十分な性能を求めるなら迷わずこちら",
-          "Xiaomi 17 Ultraの利点：プロレベルの写真撮影能力や、妥協のない最高スペックのカメラ体験を重視するケース"
+          "POCO F8 Proの利点：片手での取り回し（幅75.25mm・199g）と価格対性能比を最重視するならこちら",
+          "POCO F8 Ultraの利点：予算に余裕があり、より大型の6.9インチ画面と次世代SoCの最高性能を求める人向け"
+        ]
+      },
+      {
+        "name": "Xiaomi POCO F8 Pro 12GB+512GB チタンシルバー",
+        "asin": "B0GBVSYHYT",
+        "priceComparison": "同一シリーズのストレージ倍増版（512GB）と比べて市場想定価格で1万円安く、コストを抑えて同性能を手にできる。",
+        "featureComparison": [
+          "共通点：SoC（Snapdragon 8 Elite）、6.59インチHyperRGBディスプレイ、6,210mAhバッテリー、カメラ、音響仕様は完全に同一",
+          "相違点：本機は256GB・ブラック、比較対象は512GB・チタンシルバー"
+        ],
+        "differentiators": [
+          "POCO F8 Pro（12GB+256GB）の利点：クラウド保存を活用し、価格を抑えて同じハイエンド性能を得たい人はこちら",
+          "POCO F8 Pro（12GB+512GB）の利点：大型3Dゲームを複数インストールし、8K/4K動画も端末内に大量保存する人向け"
+        ]
+      },
+      {
+        "name": "Xiaomi 15T Pro 12GB+512GB",
+        "asin": "B0FNM9S3YN",
+        "priceComparison": "Xiaomi 15T Proより市場想定価格が低く、カメラよりも純粋なSoC性能と価格対効果を重視する層に優位性がある。",
+        "featureComparison": [
+          "共通点：Xiaomi製SIMフリーハイエンド、高性能ディスプレイと充実した国内回線対応",
+          "相違点：POCO F8 ProはSnapdragon 8 EliteとSound by Boseを採用し、Xiaomi 15T ProはライカSummilux 5倍望遠カメラを搭載する"
+        ],
+        "differentiators": [
+          "POCO F8 Proの利点：Snapdragon 8 Eliteによるゲーム性能・省電力性とBose音響を低コストで手に入れたい人はこちら",
+          "Xiaomi 15T Proの利点：ライカ監修の色作りと5倍光学望遠カメラを重視する写真好きユーザー向け"
+        ]
+      },
+      {
+        "name": "シャープ AQUOS R10 256GB",
+        "asin": "B0H38YTVXV",
+        "priceComparison": "価格帯が非常に近い直接のライバルだが、重視する強みが「SoC・ゲーム・音響」か「ライカカメラ・国産使い勝手」かで明確に分かれる。",
+        "featureComparison": [
+          "共通点：256GBストレージ、高輝度有機EL（3,000nit以上）、防水防塵、SIMフリー",
+          "相違点：POCO F8 ProはSnapdragon 8 Eliteと6,210mAhバッテリーを備える一方、AQUOS R10はライカ監修カメラやmicroSD/国内向け機能に強みを持つ"
+        ],
+        "differentiators": [
+          "POCO F8 Proの利点：ゲーム性能、充電速度、Boseステレオスピーカー、大容量バッテリーを優先するなら迷わずこちら",
+          "AQUOS R10の利点：ライカ監修カメラや国産メーカーならではの使い勝手・拡張性を重視する人向け"
+        ]
+      },
+      {
+        "name": "Samsung Galaxy S26 256GB",
+        "asin": "B0GK96HVP1",
+        "priceComparison": "国内正規品のGalaxy S26は大幅に高価であり、FeliCaやGalaxy AIへの投資価値をどう見るかが選択の分かれ目となる。",
+        "featureComparison": [
+          "共通点：256GBストレージ搭載のハイエンドSIMフリー機",
+          "相違点：POCO F8 Proは大容量6,210mAhバッテリーと100W充電・価格優位性に強みがあり、Galaxy S26は6.3インチのコンパクト筐体とFeliCa・Galaxy AIに対応する"
+        ],
+        "differentiators": [
+          "POCO F8 Proの利点：予算を抑えつつ、長持ちする大容量バッテリーと高い処理性能を享受したい人はこちら",
+          "Galaxy S26の利点：片手サイズの6.3インチ筐体、おサイフケータイ（FeliCa）、充実したAI機能と長期国内サポートが必須な人向け"
+        ]
+      },
+      {
+        "name": "Google Pixel 9a 128GB+8GB",
+        "asin": "B0F535RF9Z",
+        "priceComparison": "Pixel 9aはより手頃なミドルハイ価格帯だが、処理性能・メモリ容量・ストレージ・充電速度ではPOCO F8 Proが大きく上回る。",
+        "featureComparison": [
+          "共通点：国内で人気の高いSIMフリーAndroidスマートフォン",
+          "相違点：POCO F8 ProはSnapdragon 8 Elite・12GB/256GB・望遠カメラ・100W充電を搭載し、Pixel 9aはコンパクトサイズやGoogle純正のソフトウェア体験を売りとする"
+        ],
+        "differentiators": [
+          "POCO F8 Proの利点：重い3Dゲームやマルチタスクを妥協なく快適に動かしたいなら、価格差以上の価値があるこちら",
+          "Google Pixel 9aの利点：ゲーム性能は控えめでよく、手頃な価格とGoogle純正のシンプルさ・カメラ処理を重視する人向け"
         ]
       }
     ],
     "recommendation": {
       "targetUsers": [
-        "最新のSnapdragon 8 Eliteの処理性能を求めつつ、プレミアム機（Xiaomi 17 Ultra等）より価格を抑えたいモバイルゲーマー",
-        "Bose監修スピーカーと極細ベゼルで、動画視聴や音楽鑑賞の没入感を重視する人",
-        "モバイルバッテリーを持ち歩かず、1日中ハードにスマホを使いたい人"
+        "14万円前後する他社フラッグシップ機を避けつつ、Snapdragon 8 Eliteの処理性能と6,210mAhバッテリーを約9万円以下（市場想定価格）で手に入れたいゲーマー",
+        "おサイフケータイ（FeliCa）はスマートウォッチや別端末で補完できるため、Bose監修スピーカーや高輝度HyperRGB画面のコストパフォーマンスを最優先したい人",
+        "前世代POCO Fシリーズで課題だった望遠カメラ非搭載・eSIM非対応を解消した1台を探しているユーザー"
       ],
       "pros": [
-        "Snapdragon 8 Eliteと6210mAhの組み合わせにより、外出先でも充電を気にせず最高画質で長時間ゲームに没頭できる",
-        "Boseチューニングのスピーカーにより、イヤホンなしでも映画館のような迫力あるサウンドを楽しめる"
+        "3Dゲームも高画質で快適に動作するSnapdragon 8 EliteとIceLoop冷却を、他社フラッグシップより大幅に抑えた価格で手に入れられる",
+        "6,210mAhの大容量と100W急速充電の組み合わせにより、充電の待ち時間や外出先の電池切れストレスを大幅に減らせる",
+        "Bose監修の左右対称ステレオスピーカーと3500nitsの高輝度有機ELにより、イヤホンなしでも動画・ゲームの没入感を存分に味わえる",
+        "Fシリーズ初の60mm望遠カメラとデュアルeSIM対応により、日常のスナップ撮影やサブ回線・海外渡航時の使い勝手が格段に向上している",
+        "ACアダプタ・ケーブル・保護ケース・貼付済みフィルムが標準付属するため、購入直後から追加出費なしで使い始められる"
       ],
       "cons": [
-        "6210mAhの超大容量バッテリーを搭載しているため、長時間の片手操作など重さがネックになる利用シーンが多い人は注意が必要"
+        "おサイフケータイ（FeliCa）に非対応のため、Suica・PASMOやiD/QUICPayをスマホ本体だけで決済したい人は購入前に必ず代替手段（ウェアラブル等）を確認すること",
+        "超広角カメラは800万画素にとどまるため、風景や建築物のダイナミックな広角撮影にこだわる人は上位カメラ機（Xiaomi 15T Pro等）も比較検討すること",
+        "ワイヤレス充電は公式仕様に記載がないため、卓上Qi充電スタンドを日常的に活用している人は有線充電への切り替えが必要か確認すること",
+        "調査時点でAmazonの販売価格が取得不可となっているため、在庫復活時や他販路（公式・量販店）の市場想定価格89,980円と比較して適正価格か確認すること"
       ],
-      "score": 86,
-      "scoreRationale": "[基本点: 70]\n[加点: +8] (Snapdragon 8 Elite搭載による最高峰の処理性能とゲーム適性)\n[加点: +5] (6210mAhの超大容量バッテリーと100W超高速充電の実用性)\n[加点: +3] (Bose監修ステレオスピーカーによるオーディオ体験の向上)\n[合計: 86]"
+      "score": 79,
+      "scoreRationale": "[基本点: 70] (固定)\n[加点: +5] (Snapdragon 8 Elite・LPDDR5X 12GB・UFS 4.1・3DトリプルレイヤーIceLoop冷却による高い処理性能)\n[加点: +3] (6,210mAh大容量バッテリーと100Wハイパーチャージ急速充電・1,600回80%維持設計)\n[加点: +2] (Fシリーズ初の5,000万画素望遠カメラおよびデュアルeSIM対応による実用性向上)\n[加点: +4] (市場想定価格89,980円でハイエンドSoC・IP68・ACアダプタ同梱の高い価格競争力)\n[減点: -3] (調査時点でAmazon上の価格が取得不可であり、発売早割価格74,980円との価格差変動リスクがある)\n[加点: +2] (6.59インチ・幅75.25mm・199gの扱いやすいサイズ感、IP68防水防塵、Gorilla Glass 7i採用)\n[減点: -5] (おサイフケータイ/FeliCa非対応のため国内メイン端末としての決済利便性に制約がある)\n[減点: -2] (超広角カメラが800万画素にとどまり、カメラ特化フラッグシップ機比で表現力に差がある)\n[加点: +3] (Bose監修「Sound by Bose」シンメトリカルステレオスピーカーと省電力HyperRGB有機ELディスプレイ)\n[合計: 79]"
     },
     "technicalSpecs": {
-      "os": "Android",
-      "cpu": "Snapdragon 8 Elite (3nm, Oryon CPU)",
-      "ram": "12GB",
-      "storage": "256GB",
+      "os": "Android 16ベース Xiaomi HyperOS 3",
+      "cpu": "Qualcomm Snapdragon 8 Elite (3nm, オクタコア: プライムコア×2 最大4.32GHz + パフォーマンスコア×6 最大3.53GHz)",
+      "ram": "12GB (LPDDR5X 9600Mbps)",
+      "storage": "256GB (UFS 4.1)",
       "display": {
         "size": "6.59インチ",
-        "resolution": "2K相当",
-        "type": "Hyper RGB AMOLED (有機EL)",
-        "refreshRate": "120Hz"
+        "resolution": "2510×1156 (1.5K / HyperRGB)",
+        "type": "AMOLED (有機EL / Corning Gorilla Glass 7i / ピーク輝度3500nits)",
+        "refreshRate": "最大120Hz (タッチサンプリング最大480Hz / 瞬間2560Hz)"
       },
       "battery": {
-        "capacity": "6210mAh",
-        "charging": "100Wハイパーチャージ (PPS急速充電規格対応)"
+        "capacity": "6210mAh (typ)",
+        "charging": "100Wハイパーチャージ急速充電 / PD3.0・PD2.0対応 / 最大22.5W有線リバース充電"
       },
       "camera": {
-        "main": "50MP (Light Fusion 800, 13.2EVダイナミックレンジ)"
+        "main": "5000万画素 (Light Fusion 800, 1/1.55型, F値1.88, OIS光学式手ブレ補正)",
+        "ultrawide": "800万画素 (F値2.2)",
+        "telephoto": "5000万画素 (60mm相当, F値2.2)",
+        "front": "2000万画素"
       },
+      "dimensions": {
+        "height": "157.49mm",
+        "width": "75.25mm",
+        "depth": "8.0mm",
+        "weight": "199g"
+      },
+      "weight": "199g",
       "connectivity": [
-        "docomo / au / SoftBank / Rakuten Mobile 回線対応",
-        "SIMフリー"
+        "5G (n1/2/3/5/7/8/20/26/28/38/40/41/48/66/71/77/78)",
+        "Wi-Fi 7 (Wi-Fi 6/5/4・2.4GHz/5GHz対応)",
+        "Bluetooth 5.4 (SBC/AAC/AptX/AptX HD/AptX Adaptive/LDAC/LHDC 5.0/LC3/ASHA/Auracast)",
+        "NFC対応",
+        "デュアルSIM (nanoSIM+nanoSIM / nanoSIM+eSIM / eSIM+eSIM)",
+        "USB Type-C"
       ],
       "other": [
-        "Bose監修 左右対称ステレオスピーカー",
-        "ベゼル幅: 下部1.68mm / サイド1.50mm",
-        "ピーク輝度: 3500nits"
+        "防塵防水: IP68",
+        "生体認証: 超音波ディスプレイ内指紋センサー / AI顔認証",
+        "オーディオ: Sound by Bose監修 シンメトリカルステレオスピーカー / 3マイクアレイ / Dolby Atmos / Hi-Res認定",
+        "冷却: 3DトリプルレイヤーIceLoopシステム / WildBoost Optimization",
+        "動画撮影: 最大8K 30fps / 4K 60fps",
+        "付属品: ACアダプタ(試供品) / USB Type-Cケーブル(試供品) / ソフトケース(試供品) / 保護フィルム(貼付済み)",
+        "※おサイフケータイ (FeliCa) 非対応",
+        "モデル番号: MZB0M4KJP",
+        "カラー: ブラック",
+        "発売日: 2026年1月22日"
       ]
     }
   }
