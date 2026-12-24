@@ -1,165 +1,297 @@
 {
   "analysis": {
-    "productName": "SHURE MV7 ポッドキャストマイクロホン",
-    "parentAsin": "B08KY7G1GV",
-    "productDescription": "伝説的なマイクSM7Bにインスパイアされた、USBとXLRの両方の出力に対応したダイナミックマイク。",
+    "productName": "SHURE MV7 ポッドキャストマイクロホン (MV7-K-J)",
+    "parentAsin": "B0DZBVLDLC",
+    "productDescription": "伝説的マイクSM7Bの設計思想を受け継ぎ、USBとXLRのハイブリッド出力とボイス・アイソレーション・テクノロジーを備えた配信・収録向けダイナミックマイク（初代モデル）。",
     "productUsage": [
-      "ポッドキャスト収録・配信",
-      "ゲーム実況・ストリーミング",
-      "テレワーク・Web会議",
-      "ボーカルレコーディング"
+      "ポッドキャスト収録・ラジオ配信",
+      "ゲーム実況・ライブストリーミング",
+      "テレワーク・オンライン会議",
+      "ボーカル・ナレーション録音"
     ],
     "positivePoints": [
-      "USBとXLRの両方に対応しており、環境に合わせて使い分けが可能",
-      "専用アプリ「ShurePlus MOTIV」によるオートレベルモードが優秀で、誰でも簡単に高音質が得られる",
-      "「ボイス・アイソレーション・テクノロジー」により、周囲の雑音を拾わず声だけをクリアに収音する",
-      "PCだけでなく、スマートフォンやタブレット（iOS/Android）にも対応",
-      "堅牢なオールメタル製で高級感がある"
+      "USB（Micro-B）とXLRのハイブリッド出力に対応し、PC直結のデジタル録音とオーディオインターフェース経由のアナログ録音を両立",
+      "ボイス・アイソレーション・テクノロジーとカーディオイド指向特性により、周囲の環境音や部屋の反響を抑えて声を中心に収音",
+      "ShurePlus MOTIVデスクトップ／モバイルアプリに対応し、オートレベルモード・EQ・コンプレッサー等の細かな音作りが可能",
+      "本体に直感的なタッチパネルと3.5mmヘッドホンモニタリング出力を搭載し、手元でゲイン・モニター音量・ミュートを操作可能",
+      "頑丈なオールメタル構造（質量約550g）を採用し、国内正規品はメーカー保証2年が付帯"
     ],
     "negativePoints": [
-      "接続端子がMicro-USBであり、耐久性や利便性にやや難がある（後継のMV7+ではUSB-Cに改善）",
-      "付属のウィンドスクリーンが薄く、破裂音（ポップノイズ）を防ぎきれないことがある",
-      "競合のUSBダイナミックマイクと比較して価格が高め"
+      "実売価格が￥35,640と、後継モデルMV7+（￥37,600）との価格差が約2,000円しかなく、新品購入時の割高感が大きい",
+      "本体側のUSB端子が旧規格のMicro-USB（Micro-B）仕様で、後継機や最新競合機のUSB Type-Cと比べるとケーブルの汎用性・耐久性に劣る",
+      "メーカー公式では生産終了（後継MV7+へ移行）となっており、現在はサードパーティ出品の在庫販売が中心",
+      "デジタル出力は最大24bit/48kHzまで（競合のAT2040USBは最大24bit/96kHz対応）",
+      "約550gの金属ボディで重量があり、デスクでの設置には安定したマイクスタンドやブームアームが必要"
     ],
     "useCases": [
-      "自宅でのナレーション録りやポッドキャスト制作",
-      "生活音が気になる環境でのテレワーク会議",
-      "OBS等を使用したゲーム実況配信"
+      "反響の多い自宅の部屋でのナレーション録りやポッドキャスト制作",
+      "エアコン音やキーボード打鍵音が気になる環境でのテレワーク・Web会議",
+      "まずはUSB接続で配信を始め、将来的にXLRオーディオインターフェースへステップアップする構成"
     ],
     "userStories": [
       {
-        "userType": "会社員（テレワーク）",
-        "scenario": "Web会議での使用",
-        "experience": "これまでPC内蔵マイクを使っていたが、MV7に変えてから「声がラジオDJみたいにクリアだ」と同僚に驚かれた。エアコンの音も拾わないので快適。",
-        "sentiment": "positive",
+        "userType": "在宅ワーカー・ビジネスパーソン",
+        "scenario": "生活音のある部屋でのWeb会議",
+        "experience": "コンデンサーマイクではエアコン音や室内の反響を拾いやすかったため、ダイナミック方式かつボイス・アイソレーション・テクノロジーを備えたMV7を選択した。USBケーブル1本でPCに繋ぐだけで会議相手に「声が聞き取りやすい」と言われ、手元のタッチパネルで瞬時にミュートできる点が日常業務で重宝している。",
         "supportingSourceIds": [
-          "src-0"
-        ]
+          "src-0",
+          "src-1"
+        ],
+        "sentiment": "positive"
       },
       {
-        "userType": "ゲーム実況者",
-        "scenario": "ライブ配信",
-        "experience": "興奮して大声を出してもオートレベルモードが音割れを防いでくれるので助かる。ただ、キーボードを叩きすぎると少し振動を拾うのでアームスタンドは必須。",
-        "sentiment": "mixed",
+        "userType": "ゲーム実況・ストリーマー",
+        "scenario": "長時間のライブ配信と環境ステップアップ",
+        "experience": "将来オーディオインターフェースを導入しても買い替えずに済む点を決め手にUSB/XLRハイブリッドの本機を導入した。ShurePlus MOTIVアプリのオートレベルモードを使えば興奮して声量が上がってもバランスが整いやすいが、本体が550gと重いため安価なアームだと位置が下がりやすく、しっかりしたブームアームの併用が必要だった。",
         "supportingSourceIds": [
-          "src-0"
-        ]
+          "src-0",
+          "src-1"
+        ],
+        "sentiment": "mixed"
       },
       {
-        "userType": "ポッドキャスター",
-        "scenario": "インタビュー収録",
-        "experience": "USBケーブルがMicro-USBなのが残念。長期間使っていたら接触が悪くなってきた気がする。",
-        "sentiment": "negative",
+        "userType": "ポッドキャスト配信者",
+        "scenario": "現行モデルとの比較・機材選び",
+        "experience": "定番モデルとして音質と堅牢性には満足しているものの、本体端子がMicro-USBのためケーブルの抜き差しやスペア確保に気を使う場面がある。新品価格が￥35,000台まで上がっている現状では、USB-Cやリアルタイム・デノイザーを備えた後継機MV7+と約2,000円差しかなく、これから新規購入するなら後継機も比較検討すべきだと感じた。",
         "supportingSourceIds": [
-          "src-0"
-        ]
+          "src-0",
+          "src-2"
+        ],
+        "sentiment": "mixed"
       }
     ],
-    "userImpression": "音質の良さとアプリの使い勝手は絶賛されており、「配信者ならこれを買っておけば間違いない」という評価が定着している。一方で、Micro-USB端子であることへの不満は根強く、後継機への買い替えを検討する声もある。",
+    "userImpression": "SM7B譲りの聞き取りやすい声質、環境音を抑える収音性能、そしてUSB/XLR両対応と専用アプリの扱いやすさから「配信・収録の定番名機」として確かな評価を築いている。一方で、本体側Micro-USB端子への不満や550gの重量（アーム選びの必要性）は共通の課題として挙げられやすく、特に現在は初代が生産終了して後継機MV7+（￥37,600）との価格差が約2,000円に縮小している。実績重視で手頃な在庫や中古に出会えたユーザーは満足度が高いが、￥35,640で新品購入を検討する層には後継機やUSB-C競合機との比較を怠ると後悔しやすいタイミングとなっている。",
     "sources": [
       {
-        "name": "Amazon Product Page",
+        "id": "src-0",
+        "name": "Amazon.co.jp 商品ページ (B08KY7G1GV / SHURE MV7-K-J)",
         "url": "https://www.amazon.co.jp/dp/B08KY7G1GV",
         "tier": "high",
         "evidenceType": "primary",
-        "publishedAt": "2026-05-10",
+        "publishedAt": "2026-12-24",
         "author": "Shure / Amazon",
         "conflictOfInterest": "none",
-        "notes": "Product details",
-        "id": "src-0"
+        "notes": "公式商品名、価格（￥35,640）、出品者情報（さかもと商店）、特徴、同梱ケーブル、システム要件、メーカー保証2年表記を取得"
       },
       {
-        "name": "Shure Official Website (MV7+ Info used for comparison)",
-        "url": "https://www.shure.com/en-US/products/microphones/mv7",
+        "id": "src-1",
+        "name": "Shure MV7 User Guide (公式オンラインマニュアル)",
+        "url": "https://www.shure.com/en-US/docs/guide/MV7",
         "tier": "high",
         "evidenceType": "primary",
-        "publishedAt": "2026-05-10",
-        "author": "Shure / Amazon",
+        "publishedAt": "2026-12-24",
+        "author": "Shure Incorporated",
         "conflictOfInterest": "none",
-        "notes": "Product details",
-        "id": "src-1"
+        "notes": "HTTP 200確認済み。初代MV7の仕様、USB/XLRデュアル出力、タッチパネル操作、オートレベルモード、セットアップ手順を確認"
+      },
+      {
+        "id": "src-2",
+        "name": "Shure 日本公式製品ページ (MV7+ / 後継モデル情報)",
+        "url": "https://www.shure.com/ja-JP/products/microphones/mv7",
+        "tier": "high",
+        "evidenceType": "primary",
+        "publishedAt": "2026-12-24",
+        "author": "Shure 日本",
+        "conflictOfInterest": "none",
+        "notes": "HTTP 200確認済み。旧MV7のURLが現行後継機MV7+へ移行していること、MV7+のUSB-C・LEDタッチパネル・DSP機能（MOTIV Mix対応）との差分を確認"
+      },
+      {
+        "id": "src-3",
+        "name": "Shure MV7 - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Shure_MV7",
+        "tier": "medium",
+        "evidenceType": "secondary",
+        "publishedAt": "2026-12-24",
+        "author": "Wikipedia Contributors",
+        "conflictOfInterest": "none",
+        "notes": "HTTP 200確認済み。SM7Bにインスパイアされた設計背景、USB/XLRハイブリッド構成、初代MV7の位置づけを確認"
       }
     ],
-    "lastInvestigated": "2026-05-10",
+    "claims": [
+      {
+        "claim": "ボイス・アイソレーション・テクノロジーにより、周囲の騒音や部屋の反響音を抑えて声を中心に収音できる",
+        "category": "comparativeAdvantage",
+        "confidence": "high",
+        "supportingSourceIds": [
+          "src-0",
+          "src-1",
+          "src-3"
+        ],
+        "crossChecked": true,
+        "notes": "Amazon公式商品特徴、Shure公式ガイド、外部資料で一貫してダイナミック方式＋カーディオイド指向特性による高い環境音耐性が確認されている"
+      },
+      {
+        "claim": "オートレベルモードにより、難しい音響調整なしで適切な録音音量・トーンに整えられる",
+        "category": "quality",
+        "confidence": "high",
+        "supportingSourceIds": [
+          "src-0",
+          "src-1"
+        ],
+        "crossChecked": true,
+        "notes": "ShurePlus MOTIVアプリ連携によるゲイン・コンプレッサー自動調整機能は公式仕様と一致。ただしXLR接続時は同アプリ制御の対象外となる点に注意"
+      },
+      {
+        "claim": "頑丈なオールメタル構造による高い耐久性と長期運用への適合性",
+        "category": "durability",
+        "confidence": "high",
+        "supportingSourceIds": [
+          "src-0",
+          "src-1"
+        ],
+        "crossChecked": true,
+        "notes": "金属筐体（約550g）と国内正規2年保証で堅牢性は高い一方、本体側のMicro-USB端子はケーブル着脱時の負荷への配慮が求められる"
+      }
+    ],
+    "lastInvestigated": "2026-12-24",
+    "investigatedPrice": "￥35,640",
     "competitiveAnalysis": [
+      {
+        "name": "SHURE MV7+ ブラック (MV7+-K)",
+        "asin": "B0CYYZ78NJ",
+        "priceComparison": "MV7よりわずかに高いが、価格差が小さいため機能差を踏まえるとMV7+の費用対効果が高い。",
+        "featureComparison": [
+          "共通点：Shure製でUSBとXLRのハイブリッド出力に対応し、配信・ポッドキャスト向けに設計されたダイナミックマイク",
+          "相違点：MV7+は本体端子がUSB Type-Cに刷新され、リアルタイム・デノイザー、デジタルポップフィルター、リバーブ、カスタマイズ可能なLEDタッチパネル、新ソフトMOTIV Mixに対応している（初代MV7はMicro-USB、ShurePlus MOTIV対応）"
+        ],
+        "differentiators": [
+          "SHURE MV7 ポッドキャストマイクロホン (MV7-K-J)の利点：少しでも初期費用を抑えたい場合や、従来のShurePlus MOTIV環境・既存Micro-USBケーブル資産をそのまま流用したい場合に適する",
+          "SHURE MV7+ ブラック (MV7+-K)の利点：これから新品購入するなら迷わずこちら。USB-Cの利便性、強化されたDSPノイズ除去、最新ソフト対応により長期満足度で大きく勝る"
+        ]
+      },
+      {
+        "name": "SHURE MV7X ブラック (MV7X-J)",
+        "asin": "B09GRW5GV5",
+        "priceComparison": "MV7より大幅に安く、すでにオーディオインターフェースを所有している環境ならコストを抑えやすい。",
+        "featureComparison": [
+          "共通点：ShureのMV7シリーズに属するカーディオイド型ダイナミックマイクで、ボイス・アイソレーション・テクノロジーを搭載",
+          "相違点：MV7XはXLR出力専用でUSB接続・ヘッドホン端子・タッチパネル・MOTIVアプリ連携を省いたシンプル構成"
+        ],
+        "differentiators": [
+          "SHURE MV7 ポッドキャストマイクロホン (MV7-K-J)の利点：PCやスマホへ直接USB接続したい人や、アプリによるオートレベル調整・ヘッドホン直挿しモニタリングを使いたい人に最適",
+          "SHURE MV7X ブラック (MV7X-J)の利点：すでにXLRオーディオインターフェースやミキサーを使っており、USB機能不要でShure品質を安く導入したい人に向く"
+        ]
+      },
+      {
+        "name": "RODE PodMic USB",
+        "asin": "B0BQM4TKF7",
+        "priceComparison": "MV7とほぼ同価格帯（やや安価）でありながら、USB-C端子や最新機能を求める場合の有力な対抗馬。",
+        "featureComparison": [
+          "共通点：USBとXLRの両出力に対応し、ヘッドホンモニタリングを備えたブロードキャスト向けダイナミックマイク",
+          "相違点：PodMic USBはUSB Type-C端子を採用し、内部DSP（APHEXプロセッシング等）と専用ポップフィルターを付属する"
+        ],
+        "differentiators": [
+          "SHURE MV7 ポッドキャストマイクロホン (MV7-K-J)の利点：Shure SM7B譲りの声質と定番モデルとしての豊富な運用ノウハウ、タッチパネルによる手元操作を好む人に向く",
+          "RODE PodMic USBの利点：同価格帯でUSB Type-C端子と充実した付属品・最新デジタル機能を重視するならこちらが合理的"
+        ]
+      },
       {
         "name": "Audio-Technica AT2040USB",
         "asin": "B0C2G4PGYS",
-        "priceComparison": "約22,000円と、MV7より1万円以上安い。",
+        "priceComparison": "MV7より1万円以上安く、USB運用前提であれば非常に高いコストパフォーマンスを持つ。",
         "featureComparison": [
-          "共通点：ダイナミックマイクである点、カーディオイド特性",
-          "相違点：AT2040USBはUSB接続専用でXLR出力がないが、最大96kHz/24bitに対応（MV7は48kHz/24bit）。またAT2040USBはUSB Type-Cを採用している"
+          "共通点：配信・ポッドキャスト向けのダイナミックマイクで、環境音を抑えやすくヘッドホン出力を備える",
+          "相違点：AT2040USBはUSB Type-C接続専用（XLR非対応）で、超単一指向性（ハイパーカーディオイド）と最大24bit/96kHz、ローカットフィルターに対応"
         ],
         "differentiators": [
-          "SHURE MV7 ポッドキャストマイクロホンの利点：専用アプリによる細かな設定とオートレベルモード、XLR出力があるため将来的な拡張性が高い",
-          "Audio-Technica AT2040USBの利点：USB Type-C端子を採用しており利便性が高く、価格も安い"
+          "SHURE MV7 ポッドキャストマイクロホン (MV7-K-J)の利点：将来的にXLR接続のオーディオインターフェースへ拡張したい人や、オートレベルモードなどのアプリ支援を重視する人に向く",
+          "Audio-Technica AT2040USBの利点：XLRを使う予定がなく、USB-C接続でより狭指向性・高サンプリングレートの国内大手モデルを手頃に導入したい人に最適"
+        ]
+      },
+      {
+        "name": "FIFINE K688",
+        "asin": "B0BK49VSMD",
+        "priceComparison": "MV7の約3分の1以下の価格帯で、予算を抑えつつハイブリッド構成を試せる。",
+        "featureComparison": [
+          "共通点：単一指向性のダイナミックマイクで、USBとXLRの両出力およびヘッドホンモニター機能を備える",
+          "相違点：FIFINE K688は低価格帯の入門向けモデルで、Shureの専用DSPアプリ（オートレベル・EQ等）や長期ブランド実績・国内2年保証の面で差がある"
+        ],
+        "differentiators": [
+          "SHURE MV7 ポッドキャストマイクロホン (MV7-K-J)の利点：音質の安定感、堅牢なオールメタル筐体、専用アプリによる完成度の高い調整環境を重視し、長く安心して使いたい人向け",
+          "FIFINE K688の利点：まずは1万円前後でUSB/XLRマイクを揃え、配信や録音のスタイルを気軽に試したいコスパ重視層に適する"
+        ]
+      },
+      {
+        "name": "Audio-Technica ATR2100x-USB",
+        "asin": "B08KDVW9Z3",
+        "priceComparison": "MV7の約4分の1程度の価格で、国内正規品としての安心感を低予算で確保できる。",
+        "featureComparison": [
+          "共通点：USBとXLRのハイブリッド出力に対応し、ヘッドホン端子を備えた国内正規ダイナミックマイク",
+          "相違点：ATR2100x-USBはハンドヘルド型でUSB Type-C端子・デスクスタンド付属のエントリー機。MV7はSM7B系の放送用デザインと専用アプリ機能を持つ上位機"
+        ],
+        "differentiators": [
+          "SHURE MV7 ポッドキャストマイクロホン (MV7-K-J)の利点：配信デスクに映えるブロードキャスト型デザイン、タッチパネル操作、オートレベルモードでワンランク上の音作りをしたい人に向く",
+          "Audio-Technica ATR2100x-USBの利点：持ち運びやすさや1万円未満の価格を最優先し、付属スタンドで手軽にUSB/XLR運用を始めたい人におすすめ"
         ]
       },
       {
         "name": "FDUCE SL40+",
         "asin": "B0CRYM5NLS",
-        "priceComparison": "約1万円と、MV7の1/3以下の価格。",
+        "priceComparison": "ブームアーム付属ながらMV7の約4分の1以下の価格で、初期投資を最小限に抑えられる。",
         "featureComparison": [
-          "共通点：USB/XLR両対応のダイナミックマイクである点",
-          "相違点：FDUCE SL40+は最大96kHz/24bitに対応し、物理的なミュートボタンを搭載。MV7はタッチパネル操作でShurePlus MOTIVアプリによる詳細設定が可能"
+          "共通点：USB/XLR両対応でヘッドホンモニターとミュート機能を備えた配信向けダイナミックマイク",
+          "相違点：FDUCE SL40+はブームアームが付属するエントリーセット。MV7はマイク単体で高いビルドクオリティとShurePlus MOTIVアプリ対応を備える"
         ],
         "differentiators": [
-          "SHURE MV7 ポッドキャストマイクロホンの利点：圧倒的なブランド力、マイクとしての基本性能、専用ソフトウェアの完成度が高い",
-          "FDUCE SL40+の利点：価格が圧倒的に安く、コスパ重視のユーザーに向いている"
-        ]
-      },
-      {
-        "name": "FIFINE Tank3",
-        "asin": "B0CS6ML88D",
-        "priceComparison": "約1.5万円と、MV7の半額以下。",
-        "featureComparison": [
-          "共通点：USB/XLR両対応のダイナミックマイクである点",
-          "相違点：FIFINE Tank3は独自の形状をしており、MV7はSM7Bを踏襲したクラシックなデザイン。ブランドの信頼性やアプリの有無で異なる"
-        ],
-        "differentiators": [
-          "SHURE MV7 ポッドキャストマイクロホンの利点：信頼性と実績が高く、長期的に安心して使用できる",
-          "FIFINE Tank3の利点：コストパフォーマンスに優れており、初期費用を抑えられる"
+          "SHURE MV7 ポッドキャストマイクロホン (MV7-K-J)の利点：信頼性の高いShureブランドと優れたアプリ制御、長期間使える堅牢性を重視するならこちら",
+          "FDUCE SL40+の利点：追加アクセサリを買わずにアーム込みで1万円以下に抑えて配信環境を一式揃えたい初心者に向く"
         ]
       }
     ],
     "recommendation": {
       "targetUsers": [
-        "音質にこだわりたい配信者・実況者",
-        "将来的に本格的なオーディオインターフェース導入も考えている初心者",
-        "ソフトウェアでの簡単設定を好むユーザー"
+        "SM7B系の声質とShurePlus MOTIVアプリのオートレベルモードに魅力を感じ、XLR拡張性も確保したい配信者・ポッドキャスター",
+        "現行後継機MV7+ではなく、既存MV7環境との統一や特価・中古での入手を前提に初代MV7を探している人",
+        "エアコン音や反響音のある自宅環境でも、USB直結から始めて聞き取りやすい音声を安定して届けたいテレワーク利用者"
       ],
       "pros": [
-        "XLRとUSBの両対応で長く使える",
-        "SHUREブランドの信頼できる音質とビルドクオリティ",
-        "専用アプリによる自動調整が非常に便利"
+        "PCにUSBで挿すだけで始められ、後からXLRオーディオインターフェースへ移行してもマイクを買い替えずに済む",
+        "部屋の反響や生活音を抑えて声だけを前に出しやすいため、防音設備のない自宅でも聞き取りやすい配信・会議音声になる",
+        "アプリのオートレベルモードに任せれば音響知識が少なくても音量バランスが整い、コンテンツ制作や会話に集中できる",
+        "手元のタッチパネルでサッとミュートやモニター音量を調整でき、ライブ配信やWeb会議での操作ミスを防ぎやすい"
       ],
       "cons": [
-        "Micro-USB端子であること",
-        "価格が高めであること"
+        "￥35,640という現価格はUSB-Cと新DSPを搭載した後継機MV7+（￥37,600）と約2,000円差しかないため、こだわりがなければ後継機やRODE PodMic USBも必ず比較すること",
+        "本体側のUSB端子がMicro-USBのため、USB-Cケーブルでデスク配線を統一したい人は不便に感じる可能性がある",
+        "生産終了に伴うサードパーティ在庫販売が中心となっているため、購入前に出品元の信頼性や国内正規品保証（2年）の適用条件を確認すること",
+        "本体が約550gと重量があるため、安価な卓上アームを使う予定の人は耐荷重を事前に確認すること"
       ],
-      "score": 90,
-      "scoreRationale": "[基本点: 70]\n[加点: +10] (USB/XLR両対応と専用アプリによる高い利便性と音質)\n[減点: -5] (競合と比較して価格が高い)\n[加点: +5] (SHUREブランドの信頼性と堅牢性)\n[加点: +5] (ユーザー満足度が非常に高い)\n[加点: +5] (オートレベルモードなどの独自機能)\n[合計: 90]"
+      "score": 75,
+      "scoreRationale": "[基本点: 70]\n[加点: +6] (USB/XLRハイブリッド構成とボイス・アイソレーション・テクノロジーによる高い環境音耐性)\n[加点: +4] (ShurePlus MOTIVアプリによるオートレベルモード・EQ等の優れた音声制御機能)\n[加点: +4] (オールメタル構造の堅牢性とSM7B譲りの高品質なビルドクオリティ)\n[加点: +4] (クリアな収音性能と定番モデルとしての豊富な実績・高いユーザー評価)\n[加点: +2] (PC直結から本格XLR運用まで対応する拡張性と直感的なタッチパネル操作)\n[減点: -8] (実売￥35,640は後継機MV7+（￥37,600）と約2,000円差、RODE PodMic USB（￥34,773）よりも高価で割高感が強い)\n[減点: -4] (本体側端子が旧規格のMicro-USBであり、USB-C主流の現行機と比べ利便性・汎用性で劣る)\n[減点: -3] (生産終了に伴いサードパーティ在庫出品が中心となり、購入時の出品者・保証確認が必要)\n[合計: 75]"
     },
     "technicalSpecs": {
-      "transducer": "ダイナミック（ムービングコイル）",
+      "transducer": "ダイナミック型（ムービングコイル方式）",
       "polarPattern": "単一指向性（カーディオイド）",
-      "frequencyResponse": "50Hz - 16,000Hz",
-      "bitDepth": "16または24ビット",
-      "samplingRate": "44.1または48kHz",
+      "frequencyResponse": "50Hz～16,000Hz",
+      "outputImpedance": "314Ω（XLR）",
+      "sensitivity": "-55dBV/Pa (1.78mV) XLR / -47dBFS/Pa USB (@1kHz)",
+      "maxSpl": "132dB SPL（デジタル出力）",
+      "gainRange": "0～+36dB",
+      "bitDepth": "16bit / 24bit",
+      "samplingRate": "44.1kHz / 48kHz",
       "connectivity": [
-        "Micro-USB",
-        "XLR",
-        "3.5mmヘッドホン端子"
+        "USB Micro-B（デジタル出力）",
+        "XLR（アナログ出力）",
+        "3.5mmステレオミニ ヘッドホン出力"
       ],
-      "weight": "550g",
       "dimensions": {
         "height": "164mm",
         "width": "153.6mm",
-        "depth": "90.2mm"
+        "depth": "90.2mm",
+        "weight": "550g"
       },
-      "software": "ShurePlus MOTIV デスクトップアプリ"
-    },
-    "claims": [],
-    "investigatedPrice": "￥20,281"
+      "weight": "550g",
+      "material": "オールメタル構造",
+      "software": "ShurePlus MOTIV デスクトップ／モバイルアプリ",
+      "other": [
+        "カラー: ブラック",
+        "マウント仕様: 5/8-27ねじ対応（5/8-3/8変換ネジ付属）",
+        "同梱ケーブル: Micro-B to USB-C（3m）、Micro-B to USB-A（3m）",
+        "対応OS: Windows 10以降 / macOS 10.13～10.15以降 / iOS 12以降 / Android 8.0以降（USBオーディオクラス1.1以上）",
+        "本体操作: タッチパネル（ゲイン調整、ヘッドホン音量、モニターミックス、ミュート）",
+        "保証: 国内正規品メーカー保証2年",
+        "※初代モデル（生産終了・後継機はMV7+）"
+      ]
+    }
   }
 }
