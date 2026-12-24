@@ -1,208 +1,322 @@
 {
   "analysis": {
-    "productName": "Xiaomi Pad 8",
-    "parentAsin": "B0FY4YF9S1",
-    "productDescription": "Xiaomiの11.2インチ 3.2K 144Hzディスプレイを搭載した高性能タブレット。Snapdragon 8s Gen 4を採用し、AI機能(Google Gemini搭載)やWPS Office PCサポートにより、エンターテインメントからオフィスワークまで幅広く対応します。",
+    "productName": "Xiaomi Pad 8 (8GB+128GB グレー)",
+    "parentAsin": "B0H87TGYCT",
+    "productDescription": "Snapdragon 8s Gen 4と11.2インチ 3.2K・144Hz（3:2比率）高精細ディスプレイを搭載した、厚さ5.75mm・重量485gの薄型軽量Androidタブレット。Xiaomi HyperOS 3（Android 16ベース）やAI機能、9,200mAhバッテリーを備え、エンタメから文書作成まで幅広くこなすモデル。",
     "productUsage": [
-      "動画視聴・ゲーム等のエンターテインメント",
-      "WPS Officeを使った文書作成・プレゼン資料作成",
-      "リモート会議やオンライン学習"
+      "動画視聴・映画鑑賞（Dolby Vision・Dolby Atmos対応クワッドスピーカー）",
+      "電子書籍・PDF閲覧・資料作成（3:2アスペクト比ディスプレイ）",
+      "高負荷3Dゲーム・マルチタスク作業（Snapdragon 8s Gen 4搭載）",
+      "オンライン会議・Webブラウジング・WPS Office PCでの文書編集"
     ],
     "positivePoints": [
-      "Snapdragon 8s Gen 4を搭載し、高負荷なゲームや動画編集において高いパフォーマンスを発揮",
-      "11.2インチの3.2K解像度(アスペクト比3:2)・144Hz高精細ディスプレイを採用し、文書作成やプレゼン資料の閲覧に最適",
-      "WPS Office PCをサポートし、アップグレードされたワークステーションモードによりPCレベルのマルチタスク操作が可能",
-      "9200mAhの大容量バッテリーを搭載し、45W急速充電に対応",
-      "クワッドスピーカー搭載およびDolby Vision対応による高いエンターテインメント性能",
-      "Xiaomi HyperOS 3とAIエージェント(Google Gemini)が融合し、シームレスなAI機能連携が可能"
+      "4nmプロセスのSnapdragon 8s Gen 4（Adreno 825）とLPDDR5X 8GBメモリを搭載し、動画編集や3Dゲームまで余裕のある処理性能を確認",
+      "11.2インチ 3.2K（3200×2136、345ppi）、最大144Hzリフレッシュレート、最大輝度800nits、アスペクト比3:2のディスプレイを搭載し、Dolby VisionおよびTÜV Rheinland認証にも対応",
+      "厚さ5.75mm・重量485gの薄型軽量ボディに9,200mAh大容量バッテリーを内蔵し、45Wターボチャージ（USB Type-C）に対応",
+      "Android 16ベースのXiaomi HyperOS 3を採用し、アップグレードされたワークステーションモード、WPS Office PC対応、Xiaomi HyperAI・Google Gemini連携を実装",
+      "Wi-Fi 7、Bluetooth 6.0、USB 3.2 Gen 1（最大5Gbps、対応ケーブル別売）、Dolby Atmos・ハイレゾ対応クワッドスピーカーなど最新世代の周辺仕様を網羅"
     ],
     "negativePoints": [
-      "重量や詳細な本体寸法の公式データが商品説明文から欠落している(パッケージ寸法のみの記載の可能性あり)",
-      "おサイフケータイ(FeliCa)や防水防塵等級に関する明確な記載がない",
-      "モバイル通信(5G/LTE)対応に関する記述がなく、Wi-Fi環境が前提となる可能性がある"
+      "日本国内の標準モデルは8GB+128GB（UFS 3.1）構成のみで、microSDカードによる外部ストレージ拡張に非対応",
+      "生体認証はAI顔認証のみで、側面指紋認証は上位のXiaomi Pad 8 Proのみの仕様",
+      "Xiaomi Focus Pen Proやフォーカスキーボード等の専用アクセサリーは別売りのため、フルセット運用では追加費用が発生する",
+      "Amazon.co.jpでの販売価格（￥74,980）は市場想定価格と同水準であり、価格.com等のEC実売最安帯と比較すると価格差が生じる場合がある"
     ],
     "useCases": [
-      "日々の通勤・通学での持ち運びやオフィスワーク",
-      "自宅での映画鑑賞や高画質ゲームのプレイ",
-      "カフェ等でのリモートワークにおける資料作成"
+      "通勤・通学時のバッグに収めて持ち運び、外出先でPDF資料や電子書籍を閲覧するシーン",
+      "自宅のリビングやベッドでDolby Vision・Dolby Atmos対応の映画・アニメを高精細画面で楽しむシーン",
+      "別売のフォーカスキーボードと組み合わせて、ワークステーションモードやWPS Office PCで文書・プレゼン資料を編集するシーン",
+      "外出先から帰宅後のオンライン会議や、高フレームレート対応ゲームのプレイ用途"
     ],
     "userStories": [
       {
-        "userType": "ビジネスパーソン",
-        "scenario": "外出先やカフェでの資料作成",
-        "experience": "画面のアスペクト比が3:2なので、WordやExcelのファイルを開いたときに表示領域が広く非常に作業しやすいです。また、WPS Office PC版のサポートと進化したワークステーションモードのおかげで、複数アプリを並べてのマルチタスクもPCライクにこなせます。45W急速充電に対応しているため、休憩中にサッと充電できるのも安心です。",
+        "userType": "外出先で資料閲覧・文書作業を行うビジネスパーソン",
+        "scenario": "ノートPCのサブ機として通勤・出張時に持ち運べる軽量タブレットを選定",
+        "experience": "厚さ5.75mm・重さ485gのスリムな筐体はカバンの中で場所を取らず、従来の16:10比率タブレットよりも縦に情報量が多い3:2アスペクト比のおかげでPDFやプレゼン資料が見やすい。ワークステーションモードとWPS Office PC対応が決め手となり、軽作業ならPCを開かず済ませられる一方、本格的なキーボード運用には別売りのフォーカスキーボード追加が必要だった。",
         "supportingSourceIds": [
-          "amazon-features"
+          "src-1",
+          "src-2",
+          "src-3"
         ],
         "sentiment": "positive"
       },
       {
-        "userType": "エンタメ重視ユーザー",
-        "scenario": "自宅での動画視聴とゲームプレイ",
-        "experience": "11.2インチの3.2Kディスプレイは非常に綺麗で、144Hzのリフレッシュレートによりアクションゲームも滑らかに動きます。クワッドスピーカーとDolby Visionの組み合わせで映画を見る際の没入感が素晴らしいです。ただ、手持ちで長時間プレイする際の詳細な重量感が気になるところです。",
+        "userType": "動画視聴・ゲームを1台で楽しみたいライト～ミドル層",
+        "scenario": "10万円超のハイエンド機を避け、7万円台で性能と画質に妥協しないタブレットを購入",
+        "experience": "同価格帯のiPad (A16)（60Hz）と比較して、3.2K・144Hzの滑らかな表示とDolby Atmos対応クワッドスピーカー、Snapdragon 8s Gen 4の処理性能を決め手に選択。9,200mAhバッテリーで1日中の利用にも安心感があり45W充電も実用的だが、128GB単一構成かつmicroSD非対応のため、大型3Dゲームやオフライン動画を多数保存したい場合はこまめな容量整理が求められる。",
         "supportingSourceIds": [
-          "amazon-features"
+          "src-1",
+          "src-2",
+          "src-4"
+        ],
+        "sentiment": "mixed"
+      },
+      {
+        "userType": "学生・オンライン学習ユーザー",
+        "scenario": "講義資料の閲覧・メモ取り・オンライン授業用タブレットとして導入",
+        "experience": "TÜV Rheinland低ブルーライト・フリッカーフリー認証を取得した3:2画面は長時間の学習でも画面の見やすさが保たれている。AI顔認証は手軽だが、マスク着用時や暗い場所では指紋認証がない点がやや不便と感じる場面もあり、セキュリティやペン入力重視の人は別売りXiaomi Focus Pen Proの購入費用も事前に予算へ組み込む必要がある。",
+        "supportingSourceIds": [
+          "src-2",
+          "src-3",
+          "src-4"
         ],
         "sentiment": "positive"
       }
     ],
-    "userImpression": "ハイエンドモデルに迫るSnapdragon 8s Gen 4と144Hz 3.2Kディスプレイを搭載し、特に3:2のアスペクト比とWPS Office PC対応により、単なるエンタメ機にとどまらずビジネス用途での実用性が高く評価されます。一方で、おサイフケータイ非対応や防水機能の有無など、持ち歩き前提のモバイル機としての細かな仕様に懸念を抱くユーザーも一部いると推測されますが、総じて7万円台半ばという価格設定に対して非常に高いコストパフォーマンスを発揮するタブレットという印象です。",
+    "userImpression": "7万円台の価格帯でSnapdragon 8s Gen 4、11.2インチ 3.2K・144Hz・3:2ディスプレイ、厚さ5.75mm・重さ485gの薄型軽量ボディ、9,200mAhバッテリーを揃えた点が極めて高く評価されている。一方で「128GB固定かつmicroSD非対応」「指紋認証非搭載」「ペン・キーボード別売り」といった割り切りは明確で、大容量のローカルデータ保存を求めるユーザーは上位モデルや他社microSD対応機を検討すべきだが、普段のエンタメ・閲覧・軽作業を中心にコスパよく高性能機を手に入れたい層には非常に満足度の高い選択肢として受け入れられている。",
     "sources": [
       {
-        "id": "amazon-features",
-        "name": "Amazon商品ページ",
+        "id": "src-1",
+        "name": "Amazon.co.jp 商品ページ（B0FY4YF9S1）",
         "url": "https://www.amazon.co.jp/dp/B0FY4YF9S1",
         "tier": "high",
         "evidenceType": "primary",
-        "publishedAt": "2026-10-08",
-        "author": "Amazon/Xiaomi公式",
+        "publishedAt": "2026-03-02",
+        "author": "Amazon.co.jp / シャオミ(Xiaomi)",
+        "conflictOfInterest": "possible",
+        "notes": "Amazon直販の価格（￥74,980）、製品特徴（Snapdragon 8s Gen 4、3.2K 144Hz 3:2ディスプレイ、ワークステーションモード、WPS Office PC、Xiaomi HyperAI、9200mAhバッテリー、45W急速充電）を確認。なおAmazon仕様の寸法値（インチ表記）は実寸と桁が異なる誤登録が見られたため、メーカー公式値を正として採用。"
+      },
+      {
+        "id": "src-2",
+        "name": "Xiaomi Pad 8 仕様、機能 | Xiaomi 日本公式サイト",
+        "url": "https://www.mi.com/jp/product/xiaomi-pad-8/specs/",
+        "tier": "high",
+        "evidenceType": "primary",
+        "publishedAt": "2026-03-02",
+        "author": "Xiaomi Japan",
+        "conflictOfInterest": "possible",
+        "notes": "公式一次スペックを確認：高さ251.22mm・幅173.42mm・厚さ5.75mm・重量485g、11.2インチ 3200×2136（345ppi）3:2・最大144Hz・800nits、Snapdragon 8s Gen 4（Adreno 825）、LPDDR5X 8GB/UFS 3.1 128GB、リア1300万画素（1/3.06型）・フロント800万画素（1/4型）、9200mAh・45Wターボチャージ、USB 3.2 Gen 1（最大5Gbps）、Wi-Fi 7、AI顔認証、クワッドスピーカー/Dolby Atmos、HyperOS 3。"
+      },
+      {
+        "id": "src-3",
+        "name": "薄くてパワフル、オールマイティタブレット「Xiaomi Pad 8シリーズ」を3月2日（月）より発売（PR TIMES）",
+        "url": "https://prtimes.jp/main/html/rd/p/000000217.000098799.html",
+        "tier": "high",
+        "evidenceType": "primary",
+        "publishedAt": "2026-03-02",
+        "author": "小米技術日本株式会社（Xiaomi Japan）",
+        "conflictOfInterest": "possible",
+        "notes": "2026年3月2日の日本国内発売情報、Xiaomi Pad 8 / 8 Proのラインナップ展開、専用アクセサリー（Xiaomi Focus Pen Pro 税込16,980円等）の別売り情報を確認。"
+      },
+      {
+        "id": "src-4",
+        "name": "シャオミ、11.2型タブレット「Xiaomi Pad 8」シリーズ。約74980円から - AV Watch",
+        "url": "https://av.watch.impress.co.jp/docs/news/2088980.html",
+        "tier": "high",
+        "evidenceType": "secondary",
+        "publishedAt": "2026-03-02",
+        "author": "AV Watch（インプレス）",
         "conflictOfInterest": "none",
-        "notes": "製品の主要機能（SoC、ディスプレイ、バッテリー、OS、オフィスサポート等）を確認"
+        "notes": "独立系専門メディアによる仕様クロスチェック。Android 16ベースのXiaomi HyperOS 3、Wi-Fi 7、Bluetooth 6.0、9,200mAhバッテリー、市場想定価格74,980円前後、およびPro版との仕様差（ProはSnapdragon 8 Elite・カメラ強化・側面指紋認証対応）を確認。"
+      },
+      {
+        "id": "src-5",
+        "name": "Xiaomi Xiaomi Pad 8 8GB+128GB 価格比較 - 価格.com",
+        "url": "https://kakaku.com/item/J0000050030/",
+        "tier": "medium",
+        "evidenceType": "secondary",
+        "publishedAt": "2026-12-24",
+        "author": "価格.com",
+        "conflictOfInterest": "none",
+        "notes": "国内正規型番（グレー：VHU6368JP等）と市場想定価格・他ECショップ実売価格帯（6万円台前半～7万円台前半の変動レンジ）を確認。"
       }
     ],
     "claims": [
       {
-        "claim": "PCレベルの操作体験とWPS Office PCのサポート",
+        "claim": "強化された4nmプロセスのSnapdragon 8s Gen 4により、動画編集や高負荷ゲームでも卓越したパフォーマンスと電力効率を提供する",
         "category": "comparativeAdvantage",
         "confidence": "high",
         "supportingSourceIds": [
-          "amazon-features"
+          "src-1",
+          "src-2",
+          "src-4"
         ],
-        "crossChecked": false,
-        "notes": "商品特徴に明記されており、アスペクト比3:2の画面との相乗効果で高い生産性が期待できる。"
+        "crossChecked": true,
+        "notes": "メーカー公式スペックで1x X4@3.2GHz＋3x A720@3.0GHz構成とAdreno 825を確認。同価格帯のミドルレンジSoC搭載機と比較して処理性能の優位性は高い。"
       },
       {
-        "claim": "9200mAhの大容量バッテリーで1日中使用可能",
+        "claim": "9,200mAhの大容量バッテリーは1日中使用でき、45Wターボチャージで素早く充電できる",
         "category": "durability",
         "confidence": "high",
         "supportingSourceIds": [
-          "amazon-features"
+          "src-1",
+          "src-2",
+          "src-4"
         ],
-        "crossChecked": false,
-        "notes": "バッテリー容量自体は明記されているが、高解像度144Hz駆動時の実際の持ち時間は使用状況に依存する。"
+        "crossChecked": true,
+        "notes": "公式スペックおよびAV Watchで9,200mAh・45Wターボチャージ（QC3+/PD3.0等）の対応を確認。実際の稼働時間や最大充電速度は使用環境・充電器仕様に依存する。"
+      },
+      {
+        "claim": "ワークステーションモードとWPS Office PC対応により、PCレベルの操作体験と文書編集環境を提供する",
+        "category": "quality",
+        "confidence": "medium",
+        "supportingSourceIds": [
+          "src-1",
+          "src-2",
+          "src-3"
+        ],
+        "crossChecked": true,
+        "notes": "Dock表示拡張やWPS Office PC対応は公式に実装されているが、本格的なPC代替として使う場合は別売の専用キーボード購入が事実上必須となる。"
       }
     ],
-    "lastInvestigated": "2026-10-08",
+    "lastInvestigated": "2026-12-24",
     "investigatedPrice": "￥74,980",
     "competitiveAnalysis": [
       {
-        "name": "Xiaomi Pad 7 8G+128G",
-        "asin": "B0DXFC87GF",
-        "priceComparison": "本商品(Pad 8)は74,980円、Pad 7は54,980円と約2万円の価格差があります。価格が安いPad 7はSnapdragon 7+ Gen3を搭載しているため、性能を求める場合はPad 8の価格差の価値があります。",
+        "name": "Xiaomi Pad 8 Pro (8GB+128GB グレー)",
+        "asin": "B0FY52TWPQ",
+        "priceComparison": "本商品より高価な上位モデルだが、Snapdragon 8 Elite搭載、67W急速充電、カメラ強化、側面指紋認証対応といった差に価値を感じるヘビーユーザー向けの価格差。",
         "featureComparison": [
-          "共通点：8GB RAM、128GBストレージ、3.2K 144Hz高精細ディスプレイ、45W急速充電に対応している点",
-          "相違点：本商品はSnapdragon 8s Gen 4、9200mAhバッテリー、HyperOS 3を搭載。対するPad 7はSnapdragon 7+ Gen3、8850mAhバッテリー、HyperOS 2を搭載している点"
+          "共通点：11.2インチ 3.2K・144Hz・3:2ディスプレイ、厚さ5.75mm・9,200mAhバッテリー、Wi-Fi 7・HyperOS 3を搭載する同シリーズ機",
+          "相違点：ProはSnapdragon 8 Elite、カメラ強化（リア5,000万/フロント3,200万画素）、67W急速充電、側面指紋認証に対応。本商品はSnapdragon 8s Gen 4・45W充電・AI顔認証のみ"
         ],
         "differentiators": [
-          "Xiaomi Pad 8の利点：より新しいSoC(Snapdragon 8s Gen 4)とHyperOS 3による高い処理性能・AI連携機能を求める人、またWPS Office PC版のサポートによりノートPCライクな作業環境を構築したい人に適しています。",
-          "Xiaomi Pad 7 8G+128Gの利点：最新のハイエンド性能までは必要とせず、5万円台で高解像度ディスプレイや快適な基本動作を得たいコスパ重視のユーザーに適しています。"
+          "Xiaomi Pad 8の利点：日常のエンタメ・文書作成・ゲームをバランスよくこなしながら、購入コストを抑えたいなら迷わずこちら。",
+          "Xiaomi Pad 8 Proの利点：最高峰のゲーム性能や67W急速充電、指紋認証の利便性、カメラ画質まで妥協したくないパワーユーザー向け。"
         ]
       },
       {
-        "name": "Xiaomi Pad Mini 8GB+256GB",
-        "asin": "B0FNN1F8C7",
-        "priceComparison": "本商品(Pad 8)と同じ74,980円です。画面サイズやコンセプトが異なるため、用途に応じた選択になります。",
+        "name": "Apple 11インチ iPad (A16) 128GB Wi-Fi",
+        "asin": "B0DZ7WF87P",
+        "priceComparison": "本商品とほぼ同価格帯の直接的な競合。ディスプレイ精細度・駆動速度・スピーカー・充電性能では本商品が大きく上回る一方、iPadOSエコシステムやリセールバリューはiPadの強み。",
         "featureComparison": [
-          "共通点：価格が同額であり、動画視聴やゲームなどのエンタメ用途に適した高性能タブレットである点",
-          "相違点：本商品は11.2インチ(3.2K 144Hz)でSnapdragon 8s Gen 4を搭載。対するPad Miniは8.8インチ(3K 165Hz)でDimensity 9400+を搭載し、ストレージ容量が256GBと多い点"
+          "共通点：11インチクラスの画面サイズと128GBストレージを備えた、7万円台半ばのスタンダードタブレット",
+          "相違点：本商品は3.2K・144Hz・3:2比率・800nits・Wi-Fi 7・9,200mAh対応。iPad (A16)は60Hz液晶・iPadOS・Apple A16搭載でWi-Fi 6止まり"
         ],
         "differentiators": [
-          "Xiaomi Pad 8の利点：11.2インチの大画面と3:2のアスペクト比を活かし、オフィスワークや資料作成、映画鑑賞など大画面の恩恵を受けたいユーザーに適しています。",
-          "Xiaomi Pad Miniの利点：8.8インチのコンパクトな筐体と165Hzの超高速リフレッシュレートにより、持ち運んでのゲームプレイや読書など、取り回しの良さを重視するユーザーに適しています。"
+          "Xiaomi Pad 8の利点：同じ予算で144Hzの滑らかな表示、高精細な3.2K画面、迫力のあるクワッドスピーカーを求めるなら本商品が圧倒的に有利。",
+          "iPad (A16)の利点：すでにiPhoneやMacを使っておりAirDrop連携やiPadOS専用アプリ、将来の高いリセールバリューを重視するならこちら。"
         ]
       },
       {
-        "name": "Redmi Pad 2 4GB+128GB",
-        "asin": "B0F9P4719Q",
-        "priceComparison": "本商品(Pad 8)は74,980円、Redmi Pad 2は30,600円と半額以下です。エントリーモデルであるため性能に大きな差があります。",
+        "name": "Apple 11インチ iPad Air (M4) 128GB Wi-Fi",
+        "asin": "B0GQWJCR4K",
+        "priceComparison": "本商品より大幅に高価なプレミアム帯。M4チップの圧倒的処理性能とAppleエコシステムにそれだけの予算を投じられるかどうかの選択になる。",
         "featureComparison": [
-          "共通点：11インチクラスのディスプレイを搭載し、Dolby Atmosなどのエンタメ機能に対応している点",
-          "相違点：本商品はハイエンドSoC(Snapdragon 8s Gen 4)、8GB RAM、3.2K解像度を搭載。対するRedmi Pad 2はエントリー向けSoC(Helio G100-Ultra)、4GB RAM、2.5K解像度である点"
+          "共通点：11インチクラスの薄型ボディにWi-Fi 7や最新AI機能を備えた主力ミドル～ハイエンドタブレット",
+          "相違点：iPad Air (M4)はApple M4チップとiPadOS特有のクリエイティブアプリ群が強力だが、リフレッシュレートは60Hz。本商品は3.2K・144Hz・3:2画面と低価格が武器"
         ],
         "differentiators": [
-          "Xiaomi Pad 8の利点：高負荷なゲーム、動画編集、または複数アプリを同時に開くオフィス作業など、メイン機としてバリバリ使いたいユーザーに適しています。",
-          "Redmi Pad 2の利点：子供用のタブレットや、自宅での軽いブラウジング・動画視聴専用など、最低限の機能と価格の安さを最優先するユーザーに適しています。"
+          "Xiaomi Pad 8の利点：10万円超の出費を避けつつ、144Hzの滑らかな描画と9,200mAhバッテリーで快適に日常使い・ゲームを楽しみたい人向け。",
+          "iPad Air (M4)の利点：プロ向け動画編集・本格イラスト制作やApple製品間のシームレス連携に予算を惜しまないクリエイター向け。"
         ]
       },
       {
-        "name": "Xiaomi POCO Pad M1 8GB+256GB",
-        "asin": "B0G6LSJMPH",
-        "priceComparison": "本商品(Pad 8)は74,980円、POCO Pad M1は46,700円と約28,000円安いです。POCOはコスパに優れたミドルレンジ機という位置づけです。",
+        "name": "Samsung Galaxy Tab S10 FE (10.9インチ 128GB)",
+        "asin": "B0F1XSJSTF",
+        "priceComparison": "本商品よりやや高価だが、Sペンが標準付属する点とIP68防水防塵・microSD拡張対応を加味すると用途次第では納得できる価格差。",
         "featureComparison": [
-          "共通点：8GB RAMを搭載し、Dolby Atmosに対応している点",
-          "相違点：本商品は11.2インチ(3.2K 144Hz)・Snapdragon 8s Gen 4・128GBストレージを搭載。POCO Pad M1は12.1インチ(2.5K 120Hz)・Snapdragon 7s Gen 4・256GBストレージを搭載している点"
+          "共通点：約11インチクラス・128GBストレージ・AI機能対応のAndroidタブレット国内正規品",
+          "相違点：本商品はSnapdragon 8s Gen 4・3.2K・144Hz・Wi-Fi 7で基本性能が上。Galaxy Tab S10 FEはIP68防水防塵、Sペン標準同梱、最大2TBのmicroSD拡張に対応"
         ],
         "differentiators": [
-          "Xiaomi Pad 8の利点：より高精細で滑らかなディスプレイと、一つ上のクラスのCPU性能を活かし、クリエイティブ作業や高画質ゲームを妥協なく楽しみたい人に適しています。",
-          "Xiaomi POCO Pad M1の利点：ストレージ容量(256GB)の多さと大画面(12.1インチ)を重視しつつ、5万円以下に価格を抑えたいバランス重視のユーザーに適しています。"
+          "Xiaomi Pad 8の利点：ゲームや動画編集などの処理性能と、3.2K・144Hzの画面品質を重視するなら迷わずこちら。",
+          "Galaxy Tab S10 FEの利点：追加出費なしで手書きペンを使いたい人、お風呂・キッチン等の水回り利用やmicroSD拡張が必須の人向け。"
         ]
       },
       {
-        "name": "Redmi Pad 2 9.7 4GB+64GB",
-        "asin": "B0GWKNKXM7",
-        "priceComparison": "本商品(Pad 8)は74,980円、Redmi Pad 2 9.7は23,400円です。完全にターゲット層が異なる製品です。",
+        "name": "Lenovo Yoga Tab (11.1インチ Snapdragon 8 Gen 3 / 12GB+256GB)",
+        "asin": "B0FTYW523D",
+        "priceComparison": "本商品と同等～やや安価な価格帯ながらメモリ12GB・ストレージ256GBを搭載しており、容量重視のユーザーにとって強力な対抗馬となる。",
         "featureComparison": [
-          "共通点：Xiaomiブランドのタブレットである点",
-          "相違点：本商品は11.2インチ(3.2K)・Snapdragon 8s Gen 4・128GBストレージ搭載のハイエンド機。対するRedmi Pad 2 9.7は9.7インチ(2K)・Snapdragon 6s 4G Gen 2・64GBストレージ搭載のエントリー機である点"
+          "共通点：11インチ級ディスプレイとQualcomm Snapdragon 8系ハイエンドチップを搭載した高コスパAndroidタブレット",
+          "相違点：本商品は最新4nm世代のSnapdragon 8s Gen 4・3:2比率・厚さ5.75mmの薄型筐体・9,200mAhバッテリー。Yoga Tabは12GB+256GBの大容量構成と世代が一つ前のSnapdragon 8 Gen 3"
         ],
         "differentiators": [
-          "Xiaomi Pad 8の利点：PCライクなマルチタスクや最新のAI機能など、タブレットに高い生産性と処理能力を求めるユーザーに適しています。",
-          "Redmi Pad 2 9.7の利点：片手で持ちやすい9.7インチサイズと2万円台の圧倒的な安さから、電子書籍リーダーやサブ機としての手軽さを求めるユーザーに適しています。"
+          "Xiaomi Pad 8の利点：より薄型軽量なボディ、電子書籍や資料閲覧に有利な3:2画面、最新HyperOS 3とWi-Fi 7を重視するならこちら。",
+          "Lenovo Yoga Tabの利点：同じくらいの予算でメモリ12GB・ストレージ256GBの余裕を確保したい人向け。"
+        ]
+      },
+      {
+        "name": "Lenovo Legion Tab (8.8インチ Snapdragon 8 Gen 3 / 12GB+256GB)",
+        "asin": "B0DTK4TMJH",
+        "priceComparison": "本商品と近い価格帯にあるコンパクト・ゲーミング特化機。携帯性と容量を取るか、大画面と実用性を取るかの選択になる。",
+        "featureComparison": [
+          "共通点：7万円台で購入できるSnapdragon 8系搭載の高性能Androidタブレット",
+          "相違点：本商品は11.2インチ 3:2・9,200mAhのオールラウンダー。Legion Tabは8.8インチの片手持ちサイズに12GB+256GBを搭載したゲーム特化モデル"
+        ],
+        "differentiators": [
+          "Xiaomi Pad 8の利点：映画鑑賞や資料閲覧、WPS Office PCでの作業など幅広い用途を大画面で快適にこなしたいならこちら。",
+          "Lenovo Legion Tabの利点：通勤電車などで片手・両手持ちしながら高負荷ゲームを中心に遊びたいゲーマー向け。"
+        ]
+      },
+      {
+        "name": "Xiaomi REDMI Pad 2 Pro (12.1インチ 6GB+128GB)",
+        "asin": "B08N65TPYD",
+        "priceComparison": "本商品より大幅に安価なエントリー～ミドル帯モデル。処理性能や画面精細度を抑えることで価格を下げているため、用途に応じた住み分けが明確。",
+        "featureComparison": [
+          "共通点：Xiaomi製のAndroidタブレットでDolby AtmosやXiaomi相互接続機能に対応",
+          "相違点：本商品はSnapdragon 8s Gen 4・8GBメモリ・3.2K 144Hz・485gの薄型ハイスペック。REDMI Pad 2 ProはSnapdragon 7s Gen 4・6GBメモリ・12.1インチ 2.5K 120Hz・12,000mAh・microSD拡張対応"
+        ],
+        "differentiators": [
+          "Xiaomi Pad 8の利点：重いゲームや動画編集、長期のサクサク動作、携帯しやすい薄型軽量設計を求めるなら本商品が圧倒的におすすめ。",
+          "REDMI Pad 2 Proの利点：動画視聴やWeb閲覧がメインで、12.1インチの大画面と12,000mAhバッテリー、microSD拡張をできるだけ安く手に入れたい人向け。"
         ]
       }
     ],
     "recommendation": {
       "targetUsers": [
-        "最新のハイエンド処理性能(Snapdragon 8s Gen 4)と高画質ディスプレイを7万円台の優れたコスパで手に入れたいAndroid/Xiaomiユーザー",
-        "WPS Office PC版と3:2の画面アスペクト比を活かして、ノートPCライクに文書作成やプレゼン準備を行いたいビジネスパーソン"
+        "同価格帯のiPad (A16)（60Hz）より滑らかな144Hz・3.2K高精細ディスプレイと高い処理性能を7万円台で手に入れたい人",
+        "動画鑑賞だけでなく、電子書籍・PDF・Office文書の閲覧効率を重視し、3:2アスペクト比と薄型軽量ボディを求める通勤・通学ユーザー",
+        "Xiaomi Pad 8 ProやiPad Air (M4)ほどの予算をかけずに、Snapdragon 8s Gen 4搭載の快適なAndroid環境を求める人"
       ],
       "pros": [
-        "高解像度3.2Kかつ144Hzの滑らかな画面により、アクションゲームのプレイや長時間のドキュメント閲覧でも目が疲れにくく快適な体験が得られます。",
-        "進化したワークステーションモードとWPS Office PC版のサポートにより、複数のアプリを同時に立ち上げてのマルチタスク作業がスムーズに行え、外出先での作業効率が格段に向上します。",
-        "9200mAhの大容量バッテリーと45W急速充電の組み合わせで、1日持ち歩いて酷使してもバッテリー切れの不安が少なく、隙間時間で一気に充電可能です。"
+        "厚さ5.75mm・重さ485gのスリムボディなので、毎日のバッグへの収納や寝転がりながらの動画・電子書籍閲覧でも手首が疲れにくい",
+        "3.2K・144Hz・3:2比率ディスプレイとDolby Vision/Atmosクワッドスピーカーの組み合わせにより、資料作成の作業効率と映画鑑賞の没入感を1台で両立できる",
+        "Snapdragon 8s Gen 4と9,200mAhバッテリー・45W急速充電により、外出先での長時間作業から高負荷ゲームまで充電切れや動作のもたつきを気にせず使える",
+        "Wi-Fi 7・Bluetooth 6.0・USB 3.2 Gen 1・ワークステーションモードを備え、数年先を見据えたメインタブレットとして長く活用しやすい"
       ],
       "cons": [
-        "防水防塵規格やおサイフケータイ非対応の可能性が高いため、水回りでの使用や非接触決済を想定している場合は購入前に運用方法を確認すること。",
-        "スペックの高さに対して重量や厚みの詳細が不明なため、常に手持ちで使用する用途(電子書籍など)を想定している人は注意が必要です。"
+        "国内版は128GB単一構成かつmicroSDカード非対応のため、大型3Dゲームや高画質動画を多数オフライン保存したい人は容量不足に陥りやすく、256GB以上の競合機も併せて検討すべき",
+        "標準モデルはAI顔認証のみで指紋認証を搭載していないため、マスク着用時や暗所でのロック解除頻度が高い人は購入前に注意が必要",
+        "Xiaomi Focus Pen Proや専用キーボードは別売りのため、ノート用途やPCライクな文書作成を想定する場合はアクセサリー込みの総額を確認しておくこと",
+        "ECサイト間で実売価格に幅があるため、急ぎでなければ価格.com等の最安動向やセール時期も比較してから購入すると無駄を抑えられる"
       ],
-      "score": 83,
-      "scoreRationale": "[基本点: 70]\n[加点: +8] (Snapdragon 8s Gen 4と3.2K/144Hzディスプレイ搭載による高い基本性能と実用性)\n[加点: +7] (WPS Office PC対応やAI機能など、ビジネス・クリエイティブ用途における独自機能と利便性)\n[加点: +4] (同等スペックの競合製品と比較して、7万5千円以下に抑えられた高いコストパフォーマンス)\n[減点: -6] (防水性能や本体の詳細な重量・寸法など、モバイル機として重要な一部仕様が不透明である点)\n[合計: 83]"
+      "score": 80,
+      "scoreRationale": "[基本点: 70] (固定)\n[加点: +5] (Snapdragon 8s Gen 4搭載による高い処理性能)\n[加点: +3] (11.2インチ 3.2K・144Hz・3:2比率・800nitsの高品質ディスプレイ)\n[加点: +2] (9,200mAh大容量バッテリーと45W急速充電、Wi-Fi 7・USB 3.2 Gen 1対応)\n[加点: +3] (厚さ5.75mm・重量485gの優れた薄型軽量デザイン)\n[加点: +3] (ワークステーションモードやWPS Office PC、HyperAI/Google Gemini連携の先進性)\n[加点: +3] (同価格帯の競合機に対する表示品質・処理性能のコストパフォーマンス)\n[加点: +2] (国内正規品・Amazon直販の安心感とクワッドスピーカー/Dolby Atmos等の総合力)\n[減点: -4] (128GB単一構成かつmicroSD非対応によるストレージ拡張性の制約)\n[減点: -2] (AI顔認証のみで指紋認証非搭載、専用ペン・キーボード別売り)\n[減点: -3] (他EC実売最安帯と比較して市場想定価格通りのAmazon価格は割高なタイミングがある)\n[減点: -2] (Amazon登録の寸法値に誤記と思われる不整合があり公式仕様の別途確認が必要)\n[合計: 80]"
     },
     "technicalSpecs": {
-      "os": "Xiaomi HyperOS 3",
-      "cpu": "Snapdragon 8s Gen 4",
-      "ram": "8GB",
-      "storage": "128GB",
+      "os": "Xiaomi HyperOS 3 (Android 16ベース)",
+      "cpu": "Qualcomm Snapdragon 8s Gen 4 Mobile Platform (4nm / 1x X4@3.2GHz + 3x A720@3.0GHz + 2x A720@2.8GHz + 2x A720@2.0GHz / GPU: Adreno 825)",
+      "ram": "8GB (LPDDR5X)",
+      "storage": "128GB (UFS 3.1 ※microSD非対応)",
       "display": {
-        "size": "11.2インチ",
-        "resolution": "3.2K (アスペクト比 3:2)",
-        "type": "800nits 高輝度ディスプレイ",
-        "refreshRate": "144Hz"
+        "size": "11.2インチ (アスペクト比 3:2)",
+        "resolution": "3200×2136 (3.2K / 345ppi)",
+        "type": "液晶 (DCI-P3 / Dolby Vision / 最大輝度800nits / TÜV Rheinland低ブルーライト・フリッカーフリー認証)",
+        "refreshRate": "最大144Hz (タッチサンプリングレート最大360Hz / ペン使用時240Hz)"
       },
       "battery": {
         "capacity": "9200mAh",
-        "charging": "45W急速充電 (ターボチャージ)"
+        "charging": "45Wターボチャージ対応 (USB Type-C / QC3+・QC3.0・PD3.0・MI FC2.0)"
       },
       "camera": {
-        "main": "未記載",
-        "front": "未記載"
+        "main": "1300万画素 (1/3.06型 / F値2.2 / PDAF / 4K 30fps動画撮影対応)",
+        "front": "800万画素 (1/4型 / F値2.28 / 1080P 30fps動画撮影対応)"
       },
       "dimensions": {
-        "height": "未記載 (※パッケージ寸法: 1734.2mm)",
-        "width": "未記載 (※パッケージ寸法: 61.8mm)",
-        "depth": "未記載",
-        "weight": "未記載"
+        "height": "251.22mm",
+        "width": "173.42mm",
+        "depth": "5.75mm",
+        "weight": "485g"
       },
-      "weight": "未記載",
+      "weight": "485g",
+      "material": "金属ボディ (カラー：グレー)",
+      "origin": "中国",
       "connectivity": [
-        "Wi-Fi"
+        "Wi-Fi 7 (2x2 MIMO)",
+        "Bluetooth 6.0",
+        "USB Type-C (USB 3.2 Gen 1 最大5Gbps ※対応ケーブル別売)",
+        "IRリモコン"
       ],
       "other": [
-        "Dolby Vision対応",
-        "クワッドスピーカー搭載",
-        "AI機能 (Google Gemini, Xiaomi HyperAI) 搭載",
-        "ワークステーションモード対応",
-        "WPS Office PCサポート"
+        "生体認証: AI顔認証（※側面指紋認証は非搭載）",
+        "オーディオ: クワッドスピーカー / Dolby Atmos / ハイレゾ＆ハイレゾワイヤレス認証 / 200%音量アップ",
+        "センサー: 加速度計 / ジャイロスコープ / フロント環境光(色温度) / リア環境光 / フリッカー / ホール / 磁気 / 近接 / RGB LED",
+        "AI・PC連携: Xiaomi HyperAI / Google Gemini / ワークステーションモード / WPS Office PC対応",
+        "同梱物: 本体 / ACアダプタ(試供品) / USB Type-Cケーブル(試供品) / クイックスタートガイド",
+        "※microSDカード非対応",
+        "※専用ペン(Xiaomi Focus Pen Pro)・専用キーボードは別売り"
       ]
     }
   }
