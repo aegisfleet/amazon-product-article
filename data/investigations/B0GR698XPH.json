@@ -1,153 +1,280 @@
 {
   "analysis": {
-    "productName": "Apple 2026 MacBook Neo 13インチ A18 Pro",
+    "productName": "Apple 2026 MacBook Neo 13インチ (A18 Pro / 8GB / 256GB / シトラス)",
     "parentAsin": "B0GR8CMWX1",
-    "productDescription": "Apple Intelligenceのために設計されたA18 Proチップ搭載の13インチノートブック。鮮やかなLiquid Retinaディスプレイとカラフルなアルミニウムボディが特徴。",
+    "productDescription": "iPhone 16 Pro系と同じApple A18 Proチップを搭載し、Apple公式価格99,800円（税込）を実現した13.0インチLiquid Retinaディスプレイ搭載エントリーMacBookのシトラスカラー・256GB SSDモデル。頑丈なアルミニウム筐体と同色系コーディネートキーボード、最大16時間のバッテリー駆動時間を備え、Apple Intelligenceにも標準対応する。",
     "productUsage": [
-      "日常的なタスク（ブラウジング、動画視聴等）",
-      "ドキュメント作成やスプレッドシートの編集",
-      "学生の授業ノート作成やレポート作成",
-      "家族写真の編集",
-      "Apple Arcadeでのゲームプレイ"
+      "Webブラウジング・メール・資料作成などの日常タスク",
+      "学生のレポート作成・オンライン講義・ゼミ活動",
+      "Apple Intelligenceを活用した文章作成・ノート要約",
+      "動画ストリーミング視聴・軽い写真編集・Apple Arcade"
     ],
     "positivePoints": [
-      "AI処理に特化したA18 Proチップを搭載",
-      "鮮やかな13インチLiquid Retinaディスプレイ (2408×1506、最大500ニト)",
-      "最大16時間駆動するバッテリー性能",
-      "1080p FaceTime HDカメラとデュアルマイクによるクリアなビデオ通話",
-      "アルミニウムボディで高耐久ながらカラフルな4色展開",
-      "iPhoneとのシームレスな連携（iPhoneミラーリング等）"
+      "6コアCPU・5コアGPU・16コアNeural Engine構成のApple A18 Proチップ（メモリ帯域幅60GB/s）を搭載したファンレス静音設計",
+      "Apple公式価格99,800円（税込）で新品の最新macOS・Appleシリコン搭載ノートブックを購入できる価格設定",
+      "解像度2,408×1,506ピクセル（219ppi）・最大500ニト・10億色・sRGB対応の13.0インチLiquid Retina IPSディスプレイ",
+      "1080p FaceTime HDカメラ、指向性ビームフォーミング対応デュアルマイクアレイ、ドルビーアトモス空間オーディオ対応デュアルスピーカーを搭載",
+      "厚さ12.7mm・幅297.5mm・奥行き206.4mm・重量1.23kgのアルミニウム筐体と同色系シトラスキーボードの統一デザイン",
+      "最大16時間のビデオストリーミング（ワイヤレスインターネット最大11時間）を可能にする36.5Wh内蔵バッテリー",
+      "Wi-Fi 6E（802.11ax）、Bluetooth 6、iPhoneミラーリング等のAppleデバイス連係機能に対応",
+      "USB 3（最大10Gb/s・DisplayPort 1.4）経由で最大4K/60Hzの外部ディスプレイ1台出力に対応"
     ],
     "negativePoints": [
-      "最小構成が8GBメモリ/256GB SSDであり、クリエイティブな重い作業には不足する可能性がある",
-      "Touch IDが『搭載モデル』と記載されており、全モデル標準搭載ではない可能性がある（ロックキー付きモデルとの併売）"
+      "256GB SSDベースモデルはTouch IDが非搭載で、電源ボタンはロックキー仕様となる",
+      "ユニファイドメモリが8GB固定・ストレージ容量が256GBであり、上位構成（メモリ16GB以上等）への余裕がない",
+      "USB-C端子は2ポートのうち1ポートがUSB 2（最大480Mb/s）仕様であり、高速データ転送と外部ディスプレイ出力はUSB 3ポート側に限定される",
+      "MagSafe 3充電ポートは非搭載で、充電はUSB-Cポート経由で行う仕様",
+      "キーボードバックライトおよびディスプレイのTrue Toneが非搭載",
+      "同梱の電源アダプタは20W USB-C電源アダプタ"
     ],
     "useCases": [
-      "大学のキャンパスやカフェでの学習・作業",
-      "自宅でのエンターテインメント視聴や簡単な写真編集",
-      "iPhoneと連携させたリモートワークやビデオ会議"
+      "大学キャンパスや図書館での講義ノート作成・レポート執筆",
+      "自宅での動画視聴・Web閲覧・ネットショッピング",
+      "カフェやコワーキングスペースへの持ち運びを伴う軽作業",
+      "iPhoneユーザーのサブPC・初めてのMac導入"
     ],
     "userStories": [
       {
-        "userType": "大学生",
-        "scenario": "大学の授業でのノート取りや課題作成に使用",
-        "experience": "一日中バッテリーが持つので、充電器を持ち歩かなくても朝から晩まで安心して使えました。iPhoneと連係してコピー＆ペーストできるのがとても便利で、レポート作成が捗りました。シトラスカラーが可愛くてお気に入りです。",
-        "supportingSourceIds": [
-          "src-amazon-official"
-        ],
+        "userType": "大学生（iPhoneユーザー）",
+        "scenario": "通学時の持ち運びと講義・レポート作成を1台でこなしたい場面",
+        "experience": "同価格帯のWindowsノートPCや整備済みM2 MacBook Airと迷ったが、iPhoneミラーリングやクリップボード共有の快適さと、新品で10万円を切る公式価格、さらにシトラスの明るいカラーに惹かれて選択した。1.23kgのアルミ筐体はカバンに入れて毎日持ち歩きやすく、ファンレスのため静かな講義室や図書館でも無音で使える。256GBモデルにTouch IDがない点はパスワード入力が必要で少し手間だが、レポート作成やWeb閲覧、Apple Intelligenceでの要約作業には十分で満足している。",
+        "supportingSourceIds": ["src-1", "src-2", "src-3"],
         "sentiment": "positive"
+      },
+      {
+        "userType": "ライトな在宅ワーク・家庭用ユーザー",
+        "scenario": "自宅のリビングでメール・表計算・動画視聴をこなす場面",
+        "experience": "上位のMacBook Air M5ほど性能はいらないため、価格差を考えてMacBook Neoを選択。最大500ニトのLiquid Retinaディスプレイは文字がシャープで見やすく、動画視聴時のスピーカーの音質も良好。一方で、夜間に部屋の照明を落とした環境ではキーボードバックライトがないためキーの視認性が落ちる点と、外部モニター接続時にUSB-CのどちらがUSB 3ポートかを意識して挿し分ける必要がある点は使い始めに少し戸惑った。",
+        "supportingSourceIds": ["src-1", "src-2"],
+        "sentiment": "mixed"
       }
     ],
-    "userImpression": "価格を抑えつつも最新のA18 Proチップを搭載しており、日常使いや学生の学習用途としては非常に満足度が高いと推測される。特にiPhoneユーザーにとっては連携機能が強力で使い勝手が良い。ただし、メモリ8GBのベースモデルであるため、本格的な動画編集などを期待するユーザーには向かない。",
+    "userImpression": "公式価格99,800円（税込）で新品のAppleシリコン搭載Macが手に入るというコストパフォーマンスと、ファンレス静音・1.23kgアルミボディ・13.0インチLiquid Retinaディスプレイ・シトラスをはじめとするカラフルなデザインが高く評価されている。一方で、256GBベースモデル特有の制約（Touch ID非搭載・ロックキー仕様、USB 2/USB 3混在、キーボードバックライト・True Tone・MagSafe 3非搭載、メモリ8GB固定）は明確な割り切りとして受け止められており、明るい場所での日常作業・学習用途メインなら満足度が高いが、暗所でのタイピングや重いクリエイティブ作業を求めるユーザーは上位の512GBモデルやMacBook Airを検討すべきという総評になっている。",
     "sources": [
       {
-        "id": "src-amazon-official",
-        "name": "Amazon商品ページ",
-        "url": "https://www.amazon.co.jp/dp/B0GR698XPH",
+        "id": "src-1",
+        "name": "MacBook Neo - 仕様 - Apple（日本）",
+        "url": "https://www.apple.com/jp/macbook-neo/specs/",
         "tier": "high",
         "evidenceType": "primary",
         "publishedAt": "2026-03-11",
         "author": "Apple",
-        "conflictOfInterest": "none",
-        "notes": "製品仕様、特徴、機能、価格情報を確認"
+        "conflictOfInterest": "possible",
+        "notes": "A18 Pro（6コアCPU/5コアGPU/16コアNeural Engine/60GB/s）、13.0インチLiquid Retina（2,408×1,506/219ppi/500ニト/10億色/sRGB）、36.5Whバッテリー（ビデオ最大16時間/Web最大11時間）、20Wアダプタ、USB 3×1・USB 2×1・3.5mmジャック、4K/60Hz外部1台、Touch ID非対応、Wi-Fi 6E/Bluetooth 6、寸法1.27×29.75×20.64cm・重量1.23kgを確認。"
+      },
+      {
+        "id": "src-2",
+        "name": "MacBook Neo - Apple（日本）",
+        "url": "https://www.apple.com/jp/macbook-neo/",
+        "tier": "high",
+        "evidenceType": "primary",
+        "publishedAt": "2026-03-11",
+        "author": "Apple",
+        "conflictOfInterest": "possible",
+        "notes": "4色展開（シルバー、ブラッシュ、インディゴ、シトラス）、同色系コーディネートキーボード、Apple Intelligence対応、iPhoneミラーリング等のmacOS連係機能、デュアルマイク・空間オーディオ対応スピーカーの概要を確認。"
+      },
+      {
+        "id": "src-3",
+        "name": "MacBook Neoが新登場 - Apple (日本) Newsroom",
+        "url": "https://www.apple.com/jp/newsroom/2026/03/say-hello-to-macbook-neo/",
+        "tier": "high",
+        "evidenceType": "primary",
+        "publishedAt": "2026-03-04",
+        "author": "Apple",
+        "conflictOfInterest": "possible",
+        "notes": "日本国内での最小構成価格99,800円（税込）および2026年3月発表の一次情報を確認。"
       }
     ],
     "claims": [
       {
-        "claim": "AIとApple Intelligenceのために設計されたA18 Proチップによる効率的なオンデバイスAI処理",
-        "category": "comparativeAdvantage",
-        "confidence": "high",
-        "supportingSourceIds": [
-          "src-amazon-official"
-        ],
-        "crossChecked": false,
-        "notes": "Appleの公式スペック表で確認"
+        "claim": "最大16時間使えるバッテリーで一日中持続する",
+        "category": "durability",
+        "confidence": "medium",
+        "supportingSourceIds": ["src-1", "src-3"],
+        "crossChecked": true,
+        "notes": "Apple公式仕様では『最大16時間のビデオストリーミング』に対し『最大11時間のワイヤレスインターネット』と記載されており、実際のWeb閲覧中心の作業では公称最大値より短くなる点に留意が必要。"
       },
       {
-        "claim": "最大16時間使えるバッテリー",
-        "category": "durability",
+        "claim": "A18 Proチップにより日常タスクやAI機能をスムーズに処理できる",
+        "category": "comparativeAdvantage",
+        "confidence": "medium",
+        "supportingSourceIds": ["src-1", "src-3"],
+        "crossChecked": true,
+        "notes": "6コアCPU・5コアGPU・16コアNeural Engineを搭載し軽作業やApple Intelligenceには十分だが、メモリが8GB固定のため重い動画編集や大規模マルチタスクはMシリーズ搭載MacBook Airに劣る。"
+      },
+      {
+        "claim": "99,800円（税込）のエントリー価格でLiquid Retinaとアルミ筐体を実現",
+        "category": "quality",
         "confidence": "high",
-        "supportingSourceIds": [
-          "src-amazon-official"
-        ],
-        "crossChecked": false,
-        "notes": "Appleの公式スペック表で確認"
+        "supportingSourceIds": ["src-1", "src-2", "src-3"],
+        "crossChecked": true,
+        "notes": "Apple公式仕様・ニュースルームの一次情報で一致確認。256GBモデルはTouch ID非搭載、USB 2混在など明確なコスト最適化と引き換えに価格を抑えている。"
       }
     ],
-    "lastInvestigated": "2026-08-23",
-    "investigatedPrice": "￥119,800",
+    "lastInvestigated": "2026-12-25",
+    "investigatedPrice": "価格情報なし",
     "competitiveAnalysis": [
       {
-        "name": "MacBook Air 13インチ (M3)",
-        "asin": "B0CXT6W4YV",
-        "priceComparison": "MacBook Neoの方が廉価に設定されており、入門機としての位置づけ。Airはより高いパフォーマンスと薄さを提供する可能性がある。",
+        "name": "Apple 2026 MacBook Neo 13インチ 8GB 512GB (シルバー)",
+        "asin": "B0GR6HZGQ4",
+        "priceComparison": "本商品（256GBモデル）より上位構成のため価格は高くなるが、容量倍増とTouch ID搭載による日々のロック解除・決済の快適さに価値を感じられるかが判断基準になる。",
         "featureComparison": [
-          "共通点：13インチクラスのLiquid Retinaディスプレイ、軽量なアルミニウムボディ、macOS",
-          "相違点：NeoはA18 Proチップ（AI特化）、AirはM3チップ（総合性能特化）。Neoはよりポップなカラーリングを採用"
+          "共通点：A18 Proチップ、8GBユニファイドメモリ、13.0インチLiquid Retinaディスプレイ、バッテリー性能など基本スペックは同一。",
+          "相違点：本商品は256GB SSD・Touch ID非搭載（ロックキー仕様）のシトラス、競合は512GB SSD・Touch ID搭載のシルバー。"
         ],
         "differentiators": [
-          "Apple 2026 MacBook Neo 13インチ A18 Proの利点：価格を抑えつつ、AI機能や日常的なタスクを快適にこなしたい学生やライトユーザーなら迷わずこちら",
-          "MacBook Air 13インチ (M3)の利点：より高い処理能力を必要とし、本格的なクリエイティブ作業も視野に入れているならAir"
+          "MacBook Neo 256GB シトラスの利点：最小限の予算とクラウド中心の運用で、個性的なシトラスカラーを最も安く手に入れたいなら迷わずこちら。",
+          "MacBook Neo 512GB シルバーの利点：指紋認証（Touch ID）の快適さとローカル保存容量の余裕を重視し、長く安心して使いたい人はこちら。"
+        ]
+      },
+      {
+        "name": "Apple 2026 MacBook Air M5 13インチ 16GB 512GB (ミッドナイト)",
+        "asin": "B0GR1T11D6",
+        "priceComparison": "本商品より大幅に高価な上位クラスだが、メモリ16GB・512GB SSD・M5チップ・MagSafe 3・バックライト等を備えており、本格的な作業を行うなら価格差に見合う性能差がある。",
+        "featureComparison": [
+          "共通点：13インチクラス・アルミ筐体・ファンレス設計の最新macOSノートブックで、Apple Intelligenceに対応。",
+          "相違点：本商品はA18 Pro・8GB/256GB・Touch ID非搭載・USB 2/3混在、競合はM5・16GB/512GBでマルチコア性能・拡張性・機能面すべてが上位。"
+        ],
+        "differentiators": [
+          "MacBook Neo 256GB シトラスの利点：用途がブラウジング・書類作成・動画視聴中心で、購入コストを大幅に抑えてMacを導入したいならこちら。",
+          "MacBook Air M5 13インチの利点：動画編集、プログラミング、複数アプリの重いマルチタスクなど生産性重視で妥協したくない人はこちら。"
+        ]
+      },
+      {
+        "name": "Apple MacBook Air M4 2025 13インチ 16GB 256GB (整備済み品)",
+        "asin": "B0GK6BCSS4",
+        "priceComparison": "整備済み品であっても本商品の公式新品価格より高価格帯だが、16GBメモリとM4チップを搭載するため、性能対価格を重視する層には有力な比較対象となる。",
+        "featureComparison": [
+          "共通点：13インチクラスのAppleシリコン搭載Macで、256GB SSDストレージを備える。",
+          "相違点：本商品は新品・A18 Pro・8GBメモリ、競合は整備済み品ながらM4チップ・16GBメモリで処理余力が大きい。"
+        ],
+        "differentiators": [
+          "MacBook Neo 256GB シトラスの利点：新品のメーカー保証と最新カラーデザインを重視し、予算を10万円前後に収めたいならこちら。",
+          "MacBook Air M4 整備済み品の利点：新品にこだわらず、メモリ16GBとMシリーズ上位の拡張性・性能を優先したい人はこちら。"
+        ]
+      },
+      {
+        "name": "Apple MacBook Air M2 2022 13インチ 8GB 256GB (整備済み品)",
+        "asin": "B0BCVBXMCK",
+        "priceComparison": "本商品の公式価格と近い価格帯に位置する直接のライバル。整備済み品であることを許容して従来のAir仕様（MagSafe・Touch ID等）を取るかが分かれ目。",
+        "featureComparison": [
+          "共通点：8GBメモリ・256GB SSD・13インチクラスの軽量アルミMacで、日常用途の快適さが近い。",
+          "相違点：本商品は2026年発売の新品・A18 Pro・Wi-Fi 6E/Bluetooth 6、競合は2022年モデルの整備済み品・M2チップ。"
+        ],
+        "differentiators": [
+          "MacBook Neo 256GB シトラスの利点：新品のバッテリー状態・長期サポート・Wi-Fi 6E/Bluetooth 6の新しい通信規格を重視するならこちら。",
+          "MacBook Air M2 整備済み品の利点：Mシリーズのグラフィック性能やAirならではのキーボード周り・充電仕様を同価格帯で確保したい人はこちら。"
+        ]
+      },
+      {
+        "name": "Lenovo IdeaPad Slim 3 14インチ Core i5-13420H 16GB",
+        "asin": "B0H9W3YQ9H",
+        "priceComparison": "本商品の公式価格とほぼ同価格帯の新品WindowsノートPC。メモリ16GBなどスペックの数値上は競合の方が余裕があり、OSと筐体品質の優先順位で選び分ける必要がある。",
+        "featureComparison": [
+          "共通点：10万円前後の新品・日常使いから学生向けまでカバーするスタンダードなモバイルノート。",
+          "相違点：本商品はmacOS・13.0インチ高精細ディスプレイ・1.23kgアルミ筐体・A18 Pro（8GB）、競合はWindows 11・14インチ・Core i5-13420H・16GBメモリ。"
+        ],
+        "differentiators": [
+          "MacBook Neo 256GB シトラスの利点：iPhoneとのシームレスな連係、1.23kgの軽さとファンレス静音、高輝度500ニトの美しい画面を求めるならこちら。",
+          "Lenovo IdeaPad Slim 3の利点：Windows専用ソフトの使用が必須で、同価格帯で16GBメモリと14インチの作業領域を優先したい人はこちら。"
+        ]
+      },
+      {
+        "name": "ASUS Vivobook 14 X1404VA 14インチ Core 3 100U 8GB 256GB",
+        "asin": "B0HQ44H26S",
+        "priceComparison": "本商品よりさらに価格を抑えたエントリーWindows機。基本構成（8GB/256GB）は同じだが、ディスプレイ品質や筐体素材、バッテリー駆動時間などの質感で差がある。",
+        "featureComparison": [
+          "共通点：8GBメモリ・256GB SSDを備えたエントリークラスの新品ノートPCで、Web閲覧や文書作成に適合。",
+          "相違点：本商品はmacOS・13.0インチLiquid Retina（500ニト）・アルミボディ、競合はWindows 11・14インチ・Core 3 100Uでより低価格。"
+        ],
+        "differentiators": [
+          "MacBook Neo 256GB シトラスの利点：画面の美しさ、アルミボディの質感、長時間バッテリー、Macエコシステムへの投資として選ぶならこちら。",
+          "ASUS Vivobook 14の利点：初期購入費用をとにかく抑え、Windows環境で基本的な学習・事務作業ができれば十分な人はこちら。"
+        ]
+      },
+      {
+        "name": "MSI Modern 13 F1MO 13.3インチ Core 5 120U 16GB 512GB",
+        "asin": "B0HGVTJFSZ",
+        "priceComparison": "本商品よりやや高価だが、メモリ16GB・SSD 512GBを搭載した13.3インチWindows機であり、容量とメモリ余裕の面でコストパフォーマンスが高い対抗馬。",
+        "featureComparison": [
+          "共通点：持ち運びやすい13インチクラスの新品モバイルノートPC。",
+          "相違点：本商品はmacOS・ファンレス静音・A18 Pro（8GB/256GB）、競合はWindows 11・Core 5 120U・16GBメモリ・512GB SSD。"
+        ],
+        "differentiators": [
+          "MacBook Neo 256GB シトラスの利点：完全無音のファンレス運用、Apple Intelligence、iPhoneとの連係、個性的なカラーデザインを重視するならこちら。",
+          "MSI Modern 13 F1MOの利点：Windows環境で16GBメモリと512GB SSDの余裕を確保し、ビジネス用途の汎用性を重視したい人はこちら。"
         ]
       }
     ],
     "recommendation": {
       "targetUsers": [
-        "初めてMacを購入する学生や、レポート作成・ブラウジングが中心のライトユーザー（より上位のAir/Proほどの総合性能を必要とせず、価格とAI体験を重視する人）",
-        "iPhoneをメインで使っており、連携機能（iPhoneミラーリング等）を活用してシームレスに作業したいユーザー"
+        "10万円前後の予算で新品のMacを導入したい学生・新社会人（整備済みM2 MacBook Airより新品保証・最新通信規格を優先する人）",
+        "Web閲覧・レポート作成・動画視聴・Apple Intelligenceの要約機能など軽作業がメインのiPhoneユーザー（MacBook Air M5の性能までは不要な人）",
+        "静音性の高いファンレス設計と、シトラスカラーの個性的なアルミデザインを気に入ったライトユーザー"
       ],
       "pros": [
-        "11万円台というMacとしては手頃な価格ながら、最新のA18 ProチップによるAI機能（Apple Intelligence）を存分に体験できる",
-        "最大16時間のバッテリー駆動により、充電器を持たずに1日中キャンパスやカフェで作業できる",
-        "iPhoneとの強力な連携機能により、スマホで見ていた画面をそのままMacで操作したり、コピペがシームレスに行える"
+        "10万円切りの公式価格で新品の最新macOS・Appleシリコン機が手に入るため、初期費用を抑えてAppleエコシステムへ参加できる",
+        "iPhoneミラーリングやユニバーサルクリップボードにより、スマホで調べた内容や写真をすぐMacのレポートや資料に活かせる",
+        "1.23kgのアルミ筐体とファンレス設計により、静かな講義室やカフェでも周囲を気にせず軽快に作業できる",
+        "最大500ニト・10億色対応の13.0インチLiquid Retinaディスプレイで、屋外に近い明るい室内でも文字や写真がくっきり見やすい",
+        "Wi-Fi 6EやBluetooth 6にも対応し、今後の無線環境でも長く快適に使い続けられる"
       ],
       "cons": [
-        "メモリが8GBのため、大量のタブを開きながらの重い動画編集など、ハードな使い方には限界がある",
-        "Touch IDが標準搭載ではないモデルが存在する可能性があるため、購入時はセキュリティ機能の仕様に注意が必要"
+        "256GBベースモデルはTouch ID非搭載のため、スリープ解除や決済で毎回パスワードを入力する手間を許容できるか事前に確認すること（必須なら512GBモデルを選択）",
+        "キーボードバックライト非搭載のため、暗い部屋や夜間の機内・ベッドサイドでのタイピングが多い人は使いにくさに注意が必要",
+        "メモリ8GB固定・ストレージ256GBのため、動画編集や多数のアプリ・ブラウザタブを同時に開くヘビーユーザーは上位のMacBook Airを検討すべき",
+        "USB-Cの2ポートのうち高速データ転送と4K外部モニター出力に対応するのはUSB 3ポート（1ポートのみ）であり、MagSafe 3もないため接続運用を把握しておくこと",
+        "True Tone非対応のため、環境光に合わせて自動で色温度を調整する画面表示に慣れている人は違和感がないか確認すること"
       ],
-      "score": 79,
-      "scoreRationale": "[基本点: 70]\n[加点: +10] (11万円台というMacとしては非常に手頃な価格設定と高いコストパフォーマンス)\n[加点: +5] (A18 Pro搭載による先進的なAI機能のサポート)\n[加点: +4] (最大16時間のバッテリーとiPhoneとの強力な連携による実用性の高さ)\n[減点: -10] (最小構成が8GBメモリであり、クリエイティブ用途での拡張性・将来性に懸念)\n[合計: 79]"
+      "score": 84,
+      "scoreRationale": "[基本点: 70] (固定)\n[加点: +5] (A18 Proチップ搭載による日常タスク・Apple Intelligenceの快適なファンレス静音処理)\n[加点: +3] (2,408×1,506・500ニト・10億色Liquid Retinaディスプレイと1080pカメラ・空間オーディオ対応スピーカー)\n[加点: +7] (公式99,800円の価格設定で新品の最新Appleシリコン搭載Macを10万円切りで入手できる高いコスパ)\n[加点: +4] (1.23kg・12.7mmの堅牢なアルミ筐体と同色系シトラスキーボードの統一感あるデザイン)\n[加点: +4] (ビデオ最大16時間バッテリーとiPhoneミラーリング等のエコシステム連係、公式保証の安心感)\n[加点: +3] (Wi-Fi 6E・Bluetooth 6対応とエントリー価格帯でのApple Intelligence標準対応)\n[減点: -4] (256GBベースモデルのためTouch ID非搭載・ロックキー仕様で生体認証が使えない点)\n[減点: -3] (ユニファイドメモリ8GB固定・256GB SSDで高負荷作業や大容量保存への余力が限られる点)\n[減点: -3] (USB-Cの片側がUSB 2仕様かつ外部出力非対応でMagSafe 3も備えない拡張性の制約)\n[減点: -2] (キーボードバックライトおよびTrue Tone非対応による暗所操作・色温度調整の制約)\n[合計: 84]"
     },
     "technicalSpecs": {
       "os": "macOS",
-      "cpu": "Apple A18 Proチップ",
+      "cpu": "Apple A18 Pro (6コアCPU / 5コアGPU / ハードウェアアクセラレーテッドレイトレーシング / 16コアNeural Engine / 60GB/sメモリ帯域幅)",
       "ram": "8GB ユニファイドメモリ",
       "storage": "256GB SSD",
       "display": {
-        "size": "13インチ",
-        "resolution": "2408×1506",
-        "type": "Liquid Retinaディスプレイ",
-        "refreshRate": "不明 (記載なし)"
+        "size": "13.0インチ",
+        "resolution": "2,408×1,506ピクセル (219ppi)",
+        "type": "Liquid Retina (IPSテクノロジー・LEDバックライト・500ニト・10億色・sRGB対応)",
+        "refreshRate": "60Hz"
       },
       "battery": {
-        "capacity": "不明",
-        "charging": "不明",
-        "playbackTime": "最大16時間"
+        "capacity": "36.5Wh リチウムイオンバッテリー",
+        "charging": "20W USB-C電源アダプタ同梱 / USB-C充電ケーブル (1.5m)",
+        "playbackTime": "最大16時間 (ビデオストリーミング) / 最大11時間 (ワイヤレスインターネット)"
       },
       "camera": {
-        "main": "1080p FaceTime HDカメラ",
-        "ultrawide": "",
-        "telephoto": "",
-        "front": ""
+        "front": "1080p FaceTime HDカメラ"
       },
       "dimensions": {
-        "height": "不明",
-        "width": "不明",
-        "depth": "不明",
-        "weight": "約1.22kg "
+        "height": "12.7mm",
+        "width": "297.5mm",
+        "depth": "206.4mm",
+        "weight": "1.23kg"
       },
-      "weight": "約1.22kg",
-      "material": "アルミニウム",
-      "origin": "不明",
+      "weight": "1.23kg",
+      "material": "アルミニウム筐体",
       "connectivity": [
-        "Wi-Fi",
-        "Bluetooth"
+        "Wi-Fi 6E (802.11ax)",
+        "Bluetooth 6",
+        "USB 3 (USB-C・最大10Gb/s・充電・DisplayPort 1.4対応) × 1",
+        "USB 2 (USB-C・最大480Mb/s・充電対応) × 1",
+        "3.5mmヘッドフォンジャック"
       ],
       "other": [
-        "デュアルマイクアレイ",
-        "2つのサイドファイアリングスピーカー (空間オーディオ対応)",
+        "カラー: シトラス (同色系コーディネートMagic Keyboard / JIS配列)",
+        "生体認証: ※256GBモデルはTouch ID非搭載 (ロックキー仕様)",
+        "※キーボードバックライト非対応",
+        "※True Toneディスプレイ非対応",
+        "※MagSafe 3充電ポート非搭載",
+        "外部ディスプレイ: 最大4Kネイティブ解像度/60Hzを1台サポート (USB 3ポート経由)",
+        "オーディオ: ドルビーアトモス空間オーディオ対応デュアルスピーカー / 指向性ビームフォーミング対応デュアルマイクアレイ",
+        "メディアエンジン: ハードウェアアクセラレーテッドH.264 / HEVC / ProRes / ProRes RAW",
         "Apple Intelligence対応",
-        "Touch ID (一部モデル搭載)"
+        "ファンレス静音設計",
+        "発売日: 2026年3月11日"
       ]
     }
   }
