@@ -499,5 +499,86 @@ describe('CompareHelper', () => {
       expect(body.innerHTML).not.toContain('compare-pros-list');
       expect(body.innerHTML).not.toContain('compare-cons-list');
     });
+
+    it('ブランド・型番・発売日と家電スペックの優先順・その他折りたたみが描画されること', async () => {
+      const initial = {
+        'apa-compare-v1': JSON.stringify([
+          {
+            asin: 'B0000000DD',
+            title: '加湿器 旧モデル',
+            price: '￥15,000',
+            priceNum: 15000,
+            score: 80,
+            savingsPercentage: 0,
+            category: '加湿器',
+            specs: {},
+            addedAt: 1,
+          },
+          {
+            asin: 'B0000000EE',
+            title: '加湿器 新モデル',
+            price: '￥18,000',
+            priceNum: 18000,
+            score: 84,
+            savingsPercentage: 0,
+            category: '加湿器',
+            specs: {},
+            addedAt: 2,
+          },
+        ]),
+      };
+
+      const fetchMock = jest.fn(async (url: string) => {
+        if (url === '/data/compare-highlights/DD.json') {
+          return {
+            ok: true,
+            json: async () => ({
+              B0000000DD: {
+                brand: '象印マホービン',
+                model: 'EE-DD50',
+                releaseDate: '2024年9月1日',
+                specs: {
+                  サイズ: '365mm × 240mm × 275mm',
+                  消費電力: '985W',
+                  その他: 'チャイルドロック / ふた開閉ロック / 転倒湯もれ防止 / フィルター不要',
+                },
+              },
+            }),
+          };
+        }
+        return {
+          ok: true,
+          json: async () => ({
+            B0000000EE: {
+              brand: '象印マホービン',
+              model: 'EE-DE50',
+              releaseDate: '2026年9月1日',
+              specs: {
+                サイズ: '365mm × 240mm × 275mm',
+                消費電力: '985W',
+              },
+            },
+          }),
+        };
+      });
+
+      const context = runScriptWithDOM(initial, fetchMock);
+      context.sandbox.Compare.openModal();
+
+      await new Promise((resolve) => setImmediate(resolve));
+
+      const html = context.mockDocument.getElementById('compare-modal-body').innerHTML;
+      expect(html).toContain('ブランド');
+      expect(html).toContain('象印マホービン');
+      expect(html).toContain('型番');
+      expect(html).toContain('EE-DD50');
+      expect(html).toContain('EE-DE50');
+      expect(html).toContain('発売日');
+      expect(html).toContain('2024年9月1日');
+      expect(html).toContain('2026年9月1日');
+      expect(html).toContain('✨ 最新');
+      expect(html).toContain('<details class="compare-other-details">');
+      expect(html.indexOf('>消費電力<')).toBeLessThan(html.indexOf('>その他<'));
+    });
   });
 });

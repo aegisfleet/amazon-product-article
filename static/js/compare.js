@@ -518,28 +518,169 @@
         }
     }
 
+    const SPEC_PRIORITY = [
+        '消費電力',
+        '電源',
+        '容量',
+        '適用床面積',
+        '加湿方式',
+        '加湿能力',
+        '運転音',
+        'タイマー',
+        '連続運転時間',
+        '防水性能',
+        'バッテリー',
+        '画面',
+        'OS',
+        'プロセッサ',
+        'メモリ',
+        'ストレージ',
+        '接続・通信',
+        'サイズ',
+        '重量',
+        '素材',
+        'カラー',
+        '電源コード長',
+        '安全機能',
+        '保証期間',
+        '付属品',
+    ];
+
+    function getHighlightEntry(item) {
+        return highlightsByAsin.get((item?.asin || '').trim().toUpperCase()) || null;
+    }
+
+    function parseReleaseDateMs(dateStr) {
+        if (!dateStr || typeof dateStr !== 'string') return 0;
+        const jpMatch = /^(\d{4})年(?:(\d{1,2})月)?(?:(\d{1,2})日)?/.exec(dateStr.trim());
+        if (jpMatch) {
+            const year = parseInt(jpMatch[1], 10);
+            const month = jpMatch[2] ? parseInt(jpMatch[2], 10) - 1 : 0;
+            const day = jpMatch[3] ? parseInt(jpMatch[3], 10) : 1;
+            const ms = Date.UTC(year, month, day);
+            return Number.isNaN(ms) ? 0 : ms;
+        }
+        const isoMatch = /^(\d{4})[-/](\d{1,2})(?:[-/](\d{1,2}))?/.exec(dateStr.trim());
+        if (isoMatch) {
+            const year = parseInt(isoMatch[1], 10);
+            const month = parseInt(isoMatch[2], 10) - 1;
+            const day = isoMatch[3] ? parseInt(isoMatch[3], 10) : 1;
+            const ms = Date.UTC(year, month, day);
+            return Number.isNaN(ms) ? 0 : ms;
+        }
+        return 0;
+    }
+
+    function getMergedSpecs(item) {
+        const entry = getHighlightEntry(item);
+        const shardSpecs = entry?.specs && typeof entry.specs === 'object' ? entry.specs : null;
+        const btnSpecs = item?.specs && typeof item.specs === 'object' ? item.specs : {};
+        if (!shardSpecs) return btnSpecs;
+
+        const merged = { ...shardSpecs };
+        Object.keys(btnSpecs).forEach(function (key) {
+            if (!key || key === 'その他') return;
+            if (!merged[key] && btnSpecs[key]) {
+                merged[key] = btnSpecs[key];
+            }
+        });
+        return merged;
+    }
+
+    function sortSpecKeys(keys) {
+        return keys.slice().sort(function (a, b) {
+            if (a === 'その他') return 1;
+            if (b === 'その他') return -1;
+            const idxA = SPEC_PRIORITY.indexOf(a);
+            const idxB = SPEC_PRIORITY.indexOf(b);
+            if (idxA !== -1 && idxB !== -1) return idxA - idxB;
+            if (idxA !== -1) return -1;
+            if (idxB !== -1) return 1;
+            return 0;
+        });
+    }
+
     function getAllSpecKeys(items) {
         const keySet = new Set();
         items.forEach(function (item) {
-            if (item.specs && typeof item.specs === 'object') {
-                Object.keys(item.specs).forEach(function (key) {
+            const specs = getMergedSpecs(item);
+            if (specs && typeof specs === 'object') {
+                Object.keys(specs).forEach(function (key) {
                     if (key) keySet.add(key);
                 });
             }
         });
-        return Array.from(keySet);
+        return sortSpecKeys(Array.from(keySet));
+    }
+
+    function renderMetaRow(label, items, field) {
+        const hasAny = items.some(function (item) {
+            const val = getHighlightEntry(item)?.[field];
+            return typeof val === 'string' && val.trim().length > 0;
+        });
+        if (!hasAny) return '';
+
+        let rowHtml = `<tr><td class="compare-row-label">${escapeHtml(label)}</td>`;
+        items.forEach(function (item) {
+            const val = getHighlightEntry(item)?.[field];
+            rowHtml += `<td class="compare-cell">${val ? escapeHtml(val) : '<span class="compare-text-muted">-</span>'}</td>`;
+        });
+        rowHtml += '</tr>';
+        return rowHtml;
+    }
+
+    function renderReleaseDateRow(items) {
+        const parsedDates = items.map(function (item) {
+            const raw = getHighlightEntry(item)?.releaseDate || '';
+            return { raw: raw, ms: parseReleaseDateMs(raw) };
+        });
+        const hasAny = parsedDates.some(function (d) { return Boolean(d.raw); });
+        if (!hasAny) return '';
+
+        const validDates = parsedDates.filter(function (d) { return d.ms > 0; });
+        let maxMs = 0;
+        validDates.forEach(function (d) {
+            if (d.ms > maxMs) maxMs = d.ms;
+        });
+        const showLatestBadge = validDates.length >= 2 && validDates.some(function (d) { return d.ms < maxMs; });
+
+        let rowHtml = '<tr><td class="compare-row-label">発売日</td>';
+        parsedDates.forEach(function (d) {
+            const isLatest = showLatestBadge && d.ms === maxMs;
+            const inner = d.raw
+                ? `<div class="compare-release-wrapper"><span>${escapeHtml(d.raw)}</span>${isLatest ? '<span class="compare-badge-winner">✨ 最新</span>' : ''}</div>`
+                : '<span class="compare-text-muted">-</span>';
+            rowHtml += `<td class="compare-cell ${isLatest ? 'is-winner' : ''}">${inner}</td>`;
+        });
+        rowHtml += '</tr>';
+        return rowHtml;
+    }
+
+    function renderOtherSpecCell(val) {
+        if (!val) return '<span class="compare-text-muted">-</span>';
+        const parts = String(val)
+            .split(' / ')
+            .map(function (part) { return part.trim(); })
+            .filter(Boolean);
+        if (parts.length === 0) return '<span class="compare-text-muted">-</span>';
+
+        const listHtml = `<ul class="compare-other-list">${parts.map(function (part) { return `<li>${escapeHtml(part)}</li>`; }).join('')}</ul>`;
+        if (parts.length >= 4 || String(val).length > 100) {
+            return `<details class="compare-other-details"><summary>詳細スペックを見る（${parts.length}項目）</summary>${listHtml}</details>`;
+        }
+        return listHtml;
     }
 
     function renderHighlightsRow(label, items, field, listClass) {
         const hasAny = items.some(function (item) {
-            const entry = highlightsByAsin.get((item?.asin || '').trim().toUpperCase());
+            const entry = getHighlightEntry(item);
             return Array.isArray(entry?.[field]) && entry[field].length > 0;
         });
         if (!hasAny) return '';
 
         let rowHtml = `<tr><td class="compare-row-label">${escapeHtml(label)}</td>`;
         items.forEach(function (item) {
-            const entry = highlightsByAsin.get((item?.asin || '').trim().toUpperCase());
+            const entry = getHighlightEntry(item);
             const list = entry?.[field];
             if (Array.isArray(list) && list.length > 0) {
                 const listItems = list.map(function (text) {
@@ -577,6 +718,7 @@
             if (item.priceNum < minPrice) minPrice = item.priceNum;
         });
 
+        const mergedSpecsByIndex = items.map(getMergedSpecs);
         const specKeys = getAllSpecKeys(items);
 
         let html = '<div class="compare-table-wrapper"><table class="compare-table"><thead><tr><th class="compare-col-header">比較項目</th>';
@@ -647,21 +789,31 @@
         });
         html += '</tr>';
 
+        // 基本情報（シャードから取得済みの商品がある場合のみ表示）
+        html += renderMetaRow('ブランド', items, 'brand');
+        html += renderMetaRow('型番', items, 'model');
+        html += renderReleaseDateRow(items);
+
         // 良い点・気になる点（シャードから取得済みの商品がある場合のみ表示）
         html += renderHighlightsRow('良い点', items, 'pros', 'compare-pros-list');
         html += renderHighlightsRow('気になる点', items, 'cons', 'compare-cons-list');
 
-        // 主要スペック行 (動的)
+        // 主要スペック行 (動的・優先度順、「その他」は最後)
         if (specKeys.length > 0) {
             specKeys.forEach(function (key) {
                 html += `<tr><td class="compare-row-label">${escapeHtml(key)}</td>`;
-                items.forEach(function (item) {
-                    const val = item.specs ? item.specs[key] : null;
-                    html += `
-                        <td class="compare-cell">
-                            ${val ? escapeHtml(val) : '<span class="compare-text-muted">-</span>'}
-                        </td>
-                    `;
+                items.forEach(function (_item, idx) {
+                    const specs = mergedSpecsByIndex[idx];
+                    const val = specs ? specs[key] : null;
+                    if (key === 'その他') {
+                        html += `<td class="compare-cell is-highlights">${renderOtherSpecCell(val)}</td>`;
+                    } else {
+                        html += `
+                            <td class="compare-cell">
+                                ${val ? escapeHtml(val) : '<span class="compare-text-muted">-</span>'}
+                            </td>
+                        `;
+                    }
                 });
                 html += '</tr>';
             });
