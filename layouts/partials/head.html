@@ -285,5 +285,88 @@
     -}}
     {{- $productDict = merge $productDict (dict "aggregateRating" $ratingDict) -}}
   {{- end -}}
+  {{- $rawPros := slice -}}
+  {{- with .Params.hero.pros -}}
+    {{- $rawPros = . -}}
+  {{- else -}}
+    {{- with .Params.hero.score_rationale.plus -}}
+      {{- range . -}}
+        {{- with .desc -}}
+          {{- $rawPros = $rawPros | append . -}}
+        {{- end -}}
+      {{- end -}}
+    {{- end -}}
+  {{- end -}}
+  {{- $rawCons := slice -}}
+  {{- with .Params.hero.warnings -}}
+    {{- $rawCons = . -}}
+  {{- else -}}
+    {{- with .Params.hero.score_rationale.minus -}}
+      {{- range . -}}
+        {{- with .desc -}}
+          {{- $rawCons = $rawCons | append . -}}
+        {{- end -}}
+      {{- end -}}
+    {{- end -}}
+  {{- end -}}
+  {{- $positiveItems := slice -}}
+  {{- $posIdx := 1 -}}
+  {{- range $rawPros -}}
+    {{- $note := strings.TrimSpace (printf "%v" .) -}}
+    {{- if $note -}}
+      {{- $positiveItems = $positiveItems | append (dict "@type" "ListItem" "position" $posIdx "name" $note) -}}
+      {{- $posIdx = add $posIdx 1 -}}
+    {{- end -}}
+  {{- end -}}
+  {{- $negativeItems := slice -}}
+  {{- $negIdx := 1 -}}
+  {{- range $rawCons -}}
+    {{- $note := strings.TrimSpace (printf "%v" .) -}}
+    {{- if $note -}}
+      {{- $negativeItems = $negativeItems | append (dict "@type" "ListItem" "position" $negIdx "name" $note) -}}
+      {{- $negIdx = add $negIdx 1 -}}
+    {{- end -}}
+  {{- end -}}
+  {{- $hasReviewSignal := false -}}
+  {{- $reviewAuthorName := .Site.Title -}}
+  {{- with .Params.review.author -}}
+    {{- $reviewAuthorName = . -}}
+  {{- end -}}
+  {{- $reviewDict := dict
+    "@type" "Review"
+    "author" (dict "@type" "Organization" "name" $reviewAuthorName)
+  -}}
+  {{- with .Params.review.datePublished -}}
+    {{- $reviewDict = merge $reviewDict (dict "datePublished" .) -}}
+  {{- else -}}
+    {{- with .Params.last_investigated -}}
+      {{- $reviewDict = merge $reviewDict (dict "datePublished" .) -}}
+    {{- end -}}
+  {{- end -}}
+  {{- with .Params.review.summary -}}
+    {{- $reviewDict = merge $reviewDict (dict "reviewBody" .) -}}
+    {{- $hasReviewSignal = true -}}
+  {{- end -}}
+  {{- if gt $ratingValue 0.0 -}}
+    {{- $reviewRatingDict := dict
+      "@type" "Rating"
+      "ratingValue" (printf "%.1f" $ratingValue)
+      "bestRating" "5"
+      "worstRating" "1"
+    -}}
+    {{- $reviewDict = merge $reviewDict (dict "reviewRating" $reviewRatingDict) -}}
+    {{- $hasReviewSignal = true -}}
+  {{- end -}}
+  {{- if gt (len $positiveItems) 0 -}}
+    {{- $reviewDict = merge $reviewDict (dict "positiveNotes" (dict "@type" "ItemList" "itemListElement" $positiveItems)) -}}
+    {{- $hasReviewSignal = true -}}
+  {{- end -}}
+  {{- if gt (len $negativeItems) 0 -}}
+    {{- $reviewDict = merge $reviewDict (dict "negativeNotes" (dict "@type" "ItemList" "itemListElement" $negativeItems)) -}}
+    {{- $hasReviewSignal = true -}}
+  {{- end -}}
+  {{- if $hasReviewSignal -}}
+    {{- $productDict = merge $productDict (dict "review" $reviewDict) -}}
+  {{- end -}}
 <script type="application/ld+json">{{- $productDict | jsonify | safeJS -}}</script>
 {{- end -}}

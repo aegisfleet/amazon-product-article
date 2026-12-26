@@ -271,6 +271,7 @@ export class ArticleGenerator {
         minus,
       },
       target_users: investigation.analysis.recommendation.targetUsers,
+      pros: investigation.analysis.recommendation.pros || [],
       warnings: investigation.analysis.recommendation.cons || [],
       specs: normalizedSpecs || {},
       brand: metadata.brand,
@@ -715,30 +716,7 @@ ${sourcesList}`;
       usageSection = `### ${headingVariant.usage}\n\n${usageList}`;
     }
 
-    // 強みと弱み
-    const pros = investigation.analysis.recommendation.pros.map((pro) => `- ${pro}`).join('\n');
-    const cons = investigation.analysis.recommendation.cons.map((con) => `- ${con}`).join('\n');
-    const prosConsSection = `### ⚔️ この商品の強みと弱み
-
-<div class="pros-cons-grid">
-
-<div class="pros-card">
-<h4>👍 良い点</h4>
-
-${pros}
-
-</div>
-
-<div class="cons-card">
-<h4>👎 気になる点</h4>
-
-${cons}
-
-</div>
-
-</div>`;
-
-    const usagePart = usageSection ? `${usageSection}\n\n` : '';
+    const usagePart = usageSection ? `\n\n${usageSection}` : '';
 
     const content = `## ${headingVariant.section}
 
@@ -748,9 +726,7 @@ ${cons}
 
 ${useCases}
 
-</div>
-
-${usagePart}${prosConsSection}`;
+</div>${usagePart}`;
 
     return {
       title: '商品の特徴',
@@ -1428,8 +1404,12 @@ ${recommendationMessage}
 
     this.addHeroScoreRationale(lines, hero.score_rationale);
 
-    if (hero.warnings && hero.warnings.length > 0) {
+    if (hero.target_users && hero.target_users.length > 0) {
       lines.push(`  target_users: ${this.formatArrayForFrontMatter(hero.target_users)}`);
+    }
+
+    if (hero.pros && hero.pros.length > 0) {
+      lines.push(`  pros: ${this.formatArrayForFrontMatter(hero.pros)}`);
     }
 
     if (hero.warnings && hero.warnings.length > 0) {

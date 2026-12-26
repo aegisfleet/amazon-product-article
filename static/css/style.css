@@ -10112,6 +10112,35 @@ body.compare-modal-open {
   background-color: rgba(254, 240, 138, 0.2);
 }
 
+.compare-cell.is-highlights {
+  text-align: left;
+  vertical-align: top;
+}
+
+.compare-highlights-list {
+  margin: 0;
+  padding-left: 1.15rem;
+  font-size: 0.8125rem;
+  line-height: 1.5;
+  color: var(--color-text-main, #0f172a);
+}
+
+.compare-highlights-list li {
+  margin-bottom: 0.25rem;
+}
+
+.compare-highlights-list li:last-child {
+  margin-bottom: 0;
+}
+
+.compare-pros-list li::marker {
+  color: #16a34a;
+}
+
+.compare-cons-list li::marker {
+  color: #d97706;
+}
+
 .compare-score-wrapper,
 .compare-price-wrapper {
   display: flex;
@@ -10368,6 +10397,18 @@ body.compare-modal-open {
 
 [data-theme="dark"] .compare-cell.is-winner {
   background-color: rgba(234, 179, 8, 0.15);
+}
+
+[data-theme="dark"] .compare-highlights-list {
+  color: #e2e8f0;
+}
+
+[data-theme="dark"] .compare-pros-list li::marker {
+  color: #4ade80;
+}
+
+[data-theme="dark"] .compare-cons-list li::marker {
+  color: #fbbf24;
 }
 
 [data-theme="dark"] .compare-product-title a {

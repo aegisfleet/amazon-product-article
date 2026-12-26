@@ -66,6 +66,7 @@ export interface ArticleMetadata {
       minus: { points: number; desc: string }[];
     };
     target_users: string[];
+    pros?: string[];
     warnings: string[];
     specs: TechnicalSpecs;
     brand?: string | undefined;

@@ -8,6 +8,78 @@
 
     const STORAGE_KEY = 'apa-compare-v1';
     const MAX_COMPARE = 3;
+    const HIGHLIGHTS_BASE_PATH = '/data/compare-highlights/';
+    const shardCache = new Map();
+    const highlightsByAsin = new Map();
+
+    // ---- 良い点・気になる点（シャード遅延取得） ----
+
+    function getShardKey(asin) {
+        if (!asin || typeof asin !== 'string') return '';
+        const normalized = asin.trim().toUpperCase();
+        return normalized.length >= 2 ? normalized.slice(-2) : '';
+    }
+
+    function fetchShard(shardKey) {
+        if (!shardKey || typeof globalThis.fetch !== 'function') {
+            return Promise.resolve(null);
+        }
+        if (shardCache.has(shardKey)) {
+            return shardCache.get(shardKey);
+        }
+        const promise = globalThis
+            .fetch(`${HIGHLIGHTS_BASE_PATH}${shardKey}.json`)
+            .then(function (res) {
+                return res?.ok ? res.json() : null;
+            })
+            .catch(function () {
+                return null;
+            });
+        shardCache.set(shardKey, promise);
+        return promise;
+    }
+
+    function storeShardHighlights(shardData, targetAsins) {
+        if (!shardData || typeof shardData !== 'object') return false;
+        let updated = false;
+        targetAsins.forEach(function (asin) {
+            if (highlightsByAsin.has(asin)) return;
+            const entry = shardData[asin];
+            if (entry && typeof entry === 'object') {
+                highlightsByAsin.set(asin, entry);
+                updated = true;
+            } else {
+                highlightsByAsin.set(asin, null);
+            }
+        });
+        return updated;
+    }
+
+    function loadHighlightsForItems(items) {
+        if (!Array.isArray(items) || items.length === 0 || typeof globalThis.fetch !== 'function') {
+            return Promise.resolve(false);
+        }
+        const shardMap = new Map();
+        items.forEach(function (item) {
+            const asin = (item?.asin || '').trim().toUpperCase();
+            if (!asin || highlightsByAsin.has(asin)) return;
+            const shardKey = getShardKey(asin);
+            if (!shardKey) return;
+            if (!shardMap.has(shardKey)) shardMap.set(shardKey, []);
+            shardMap.get(shardKey).push(asin);
+        });
+        if (shardMap.size === 0) {
+            return Promise.resolve(false);
+        }
+        const tasks = Array.from(shardMap.entries()).map(function ([shardKey, asins]) {
+            return fetchShard(shardKey).then(function (data) {
+                return storeShardHighlights(data, asins);
+            });
+        });
+        return Promise.all(tasks).then(function (results) {
+            return results.some(Boolean);
+        });
+    }
 
     // ---- 価格・スペック解析ユーティリティ ----
 
@@ -420,6 +492,12 @@
         if (closeBtn) {
             closeBtn.focus();
         }
+
+        loadHighlightsForItems(list).then(function (updated) {
+            if (updated && modal.classList.contains('is-visible')) {
+                renderModalContent();
+            }
+        });
     }
 
     function closeModal() {
@@ -450,6 +528,30 @@
             }
         });
         return Array.from(keySet);
+    }
+
+    function renderHighlightsRow(label, items, field, listClass) {
+        const hasAny = items.some(function (item) {
+            const entry = highlightsByAsin.get((item?.asin || '').trim().toUpperCase());
+            return Array.isArray(entry?.[field]) && entry[field].length > 0;
+        });
+        if (!hasAny) return '';
+
+        let rowHtml = `<tr><td class="compare-row-label">${escapeHtml(label)}</td>`;
+        items.forEach(function (item) {
+            const entry = highlightsByAsin.get((item?.asin || '').trim().toUpperCase());
+            const list = entry?.[field];
+            if (Array.isArray(list) && list.length > 0) {
+                const listItems = list.map(function (text) {
+                    return `<li>${escapeHtml(text)}</li>`;
+                }).join('');
+                rowHtml += `<td class="compare-cell is-highlights"><ul class="compare-highlights-list ${escapeHtml(listClass)}">${listItems}</ul></td>`;
+            } else {
+                rowHtml += '<td class="compare-cell"><span class="compare-text-muted">-</span></td>';
+            }
+        });
+        rowHtml += '</tr>';
+        return rowHtml;
     }
 
     function renderModalContent() {
@@ -544,6 +646,10 @@
             `;
         });
         html += '</tr>';
+
+        // 良い点・気になる点（シャードから取得済みの商品がある場合のみ表示）
+        html += renderHighlightsRow('良い点', items, 'pros', 'compare-pros-list');
+        html += renderHighlightsRow('気になる点', items, 'cons', 'compare-cons-list');
 
         // 主要スペック行 (動的)
         if (specKeys.length > 0) {

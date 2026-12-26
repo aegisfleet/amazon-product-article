@@ -246,8 +246,11 @@ describe('ArticleGenerator', () => {
 
       expect(result.content).toContain('score_rationale:');
       expect(result.content).toContain('target_users:');
+      expect(result.content).toContain('pros:');
       expect(result.content).toContain('warnings:');
       expect(result.content).toContain('specs:');
+      expect(result.content).not.toContain('この商品の強みと弱み');
+      expect(result.content).not.toContain('pros-cons-grid');
       // 見出しが正しく含まれることを確認
       expect(result.content).toContain('## 📦 商品の特徴');
       expect(result.content).toContain('## 📊 ユーザーレビュー');

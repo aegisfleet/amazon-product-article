@@ -143,6 +143,8 @@ describe('CompareHelper', () => {
       });
       el.querySelector = jest.fn(() => null);
       el.querySelectorAll = jest.fn(() => []);
+      el.focus = jest.fn();
+      el.addEventListener = jest.fn();
       el.closest = jest.fn((selector: string) => {
         if (selector === '[data-compare-btn]' && el.dataset.compareBtn) return el;
         return null;
@@ -163,7 +165,10 @@ describe('CompareHelper', () => {
     let mockStorage: Record<string, string> = {};
     let mockElements: any[] = [];
 
-    const runScriptWithDOM = (initialStorage: Record<string, string> = {}) => {
+    const runScriptWithDOM = (
+      initialStorage: Record<string, string> = {},
+      fetchMock?: (...args: any[]) => Promise<any>,
+    ) => {
       mockStorage = { ...initialStorage };
       mockElements = [];
       clickListener = null;
@@ -171,6 +176,8 @@ describe('CompareHelper', () => {
       const elementRegistry: Record<string, any> = {};
 
       const mockDocument: any = {
+        activeElement: null,
+        documentElement: createMockElement('html'),
         addEventListener: jest.fn((event: string, handler: (e: any) => void) => {
           if (event === 'click') {
             clickListener = handler;
@@ -181,6 +188,7 @@ describe('CompareHelper', () => {
             mockElements.push(el);
             if (el.id) elementRegistry[el.id] = el;
           }),
+          classList: createMockElement('body').classList,
           style: {},
         },
         getElementById: jest.fn((id: string) => {
@@ -231,6 +239,9 @@ describe('CompareHelper', () => {
         CustomEvent: class CustomEvent {},
         Element: MockElement,
       };
+      if (fetchMock) {
+        sandbox.fetch = fetchMock;
+      }
       sandbox.globalThis = sandbox;
 
       vm.runInNewContext(compareJsContent, sandbox);
@@ -389,6 +400,104 @@ describe('CompareHelper', () => {
       // autoMinimize(false) で自動復帰する
       compareApi.autoMinimize(false);
       expect(compareApi.isMinimized()).toBe(false);
+    });
+
+    it('シャードJSONが取得できた場合、モーダルに良い点・気になる点が表示されること', async () => {
+      const initial = {
+        'apa-compare-v1': JSON.stringify([
+          {
+            asin: 'B0000000AA',
+            title: '商品A',
+            price: '￥1,000',
+            priceNum: 1000,
+            score: 85,
+            savingsPercentage: 0,
+            category: '家電',
+            specs: {},
+            addedAt: 1,
+          },
+          {
+            asin: 'B0000000BB',
+            title: '商品B',
+            price: '￥2,000',
+            priceNum: 2000,
+            score: 80,
+            savingsPercentage: 0,
+            category: '家電',
+            specs: {},
+            addedAt: 2,
+          },
+        ]),
+      };
+
+      const fetchMock = jest.fn(async (url: string) => {
+        if (url === '/data/compare-highlights/AA.json') {
+          return {
+            ok: true,
+            json: async () => ({
+              B0000000AA: {
+                pros: ['軽量で持ち運びやすい'],
+                cons: ['電池持ちがやや短い'],
+              },
+            }),
+          };
+        }
+        return {
+          ok: true,
+          json: async () => ({
+            B0000000BB: {
+              pros: ['バッテリー長持ち'],
+            },
+          }),
+        };
+      });
+
+      const context = runScriptWithDOM(initial, fetchMock);
+      context.sandbox.Compare.openModal();
+
+      await new Promise((resolve) => setImmediate(resolve));
+
+      const body = context.mockDocument.getElementById('compare-modal-body');
+      expect(fetchMock).toHaveBeenCalledWith('/data/compare-highlights/AA.json');
+      expect(fetchMock).toHaveBeenCalledWith('/data/compare-highlights/BB.json');
+      expect(body.innerHTML).toContain('良い点');
+      expect(body.innerHTML).toContain('気になる点');
+      expect(body.innerHTML).toContain('軽量で持ち運びやすい');
+      expect(body.innerHTML).toContain('バッテリー長持ち');
+      expect(body.innerHTML).toContain('電池持ちがやや短い');
+      expect(body.innerHTML).toContain('compare-pros-list');
+      expect(body.innerHTML).toContain('compare-cons-list');
+    });
+
+    it('シャードJSONの取得に失敗しても例外にならず通常の比較表を描画すること', async () => {
+      const initial = {
+        'apa-compare-v1': JSON.stringify([
+          {
+            asin: 'B0000000CC',
+            title: '商品C',
+            price: '￥3,000',
+            priceNum: 3000,
+            score: 75,
+            savingsPercentage: 0,
+            category: '家電',
+            specs: { 重量: '200g' },
+            addedAt: 1,
+          },
+        ]),
+      };
+
+      const fetchMock = jest.fn(async () => ({ ok: false, status: 404 }));
+      const context = runScriptWithDOM(initial, fetchMock);
+      context.sandbox.Compare.openModal();
+
+      await new Promise((resolve) => setImmediate(resolve));
+
+      const body = context.mockDocument.getElementById('compare-modal-body');
+      expect(body.innerHTML).toContain('総合スコア');
+      expect(body.innerHTML).toContain('現在価格');
+      expect(body.innerHTML).toContain('200g');
+      expect(body.innerHTML).not.toContain('compare-pros-list');
+      expect(body.innerHTML).not.toContain('compare-cons-list');
     });
   });
 });
