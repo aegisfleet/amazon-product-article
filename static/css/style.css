@@ -12484,8 +12484,18 @@ legend.font-size-label {
 
   .toc-fab {
     left: calc(0.75rem + env(safe-area-inset-left, 0px));
-    padding: 6px 11px;
-    font-size: 0.78rem;
+    padding: 5px 10px;
+    font-size: 0.75rem;
+  }
+
+  .toc-fab.visible {
+    opacity: 0.88;
+  }
+
+  .toc-fab.visible:hover,
+  .toc-fab.visible:active,
+  .toc-fab.visible:focus-visible {
+    opacity: 1;
   }
 
   .scroll-to-top {
@@ -13753,7 +13763,17 @@ legend.font-size-label {
   color: var(--color-text-muted);
 }
 
+/* H2直後にH3が続く箇所の余白を引き締める */
+.article-content .content h2 + h3 {
+  margin-top: 0.75rem;
+}
+
 /* 特徴ハイライト 3カラムカード */
+.article-content .content .feature-grid {
+  gap: 0.65rem;
+  margin: 0.75rem 0 1.25rem 0;
+}
+
 @media (min-width: 768px) {
   .article-content .content .feature-grid {
     grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -13761,11 +13781,11 @@ legend.font-size-label {
 }
 
 .article-content .content .feature-card {
-  flex-direction: column;
-  align-items: flex-start;
-  gap: 0.7rem;
-  padding: 1.15rem;
-  border-radius: 12px;
+  flex-direction: row;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.75rem 0.95rem;
+  border-radius: 10px;
   background: var(--md-sys-color-surface-container-low, #f8fafc);
 }
 
@@ -13775,19 +13795,25 @@ legend.font-size-label {
 }
 
 .article-content .content .feature-icon {
-  width: 2.5rem;
-  height: 2.5rem;
-  border-radius: 10px;
+  width: 2rem;
+  height: 2rem;
+  border-radius: 8px;
   background: rgba(245, 158, 11, 0.15);
   color: #d97706;
   display: flex;
   align-items: center;
   justify-content: center;
-  font-size: 1.35rem;
+  font-size: 1.15rem;
 }
 
 .article-content .content .feature-icon .material-symbols-outlined {
-  font-size: 1.4rem;
+  font-size: 1.15rem;
+}
+
+.article-content .content .feature-text {
+  font-size: 0.925rem;
+  font-weight: 500;
+  line-height: 1.45;
 }
 
 .article-content .content .feature-icon.feature-icon-tone-1 {
