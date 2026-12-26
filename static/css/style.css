@@ -5753,6 +5753,50 @@ body.toc-modal-open {
   }
 }
 
+.related-grid .pickup-card-link {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  text-decoration: none;
+  color: inherit;
+}
+
+.related-grid .pickup-card-actions {
+  padding: 0 var(--spacing-sm) var(--spacing-sm);
+  display: flex;
+}
+
+.related-grid .related-compare-btn {
+  width: 100%;
+  justify-content: center;
+}
+
+.article-content .content .sentiment-details {
+  margin-top: 0.5rem;
+  padding: 0.5rem 0.75rem;
+  border: 1px solid var(--md-sys-color-outline-variant, #e2e8f0);
+  border-radius: 8px;
+  background: var(--md-sys-color-surface-container-low, #f8fafc);
+  font-size: 0.8125rem;
+  color: var(--md-sys-color-on-surface-variant, #475569);
+}
+
+.article-content .content .sentiment-details summary {
+  cursor: pointer;
+  font-weight: 600;
+  color: var(--md-sys-color-on-surface-variant, #475569);
+}
+
+[data-theme="dark"] .article-content .content .sentiment-details {
+  border-color: rgba(148, 163, 184, 0.25);
+  background: rgba(15, 23, 42, 0.5);
+  color: #cbd5e1;
+}
+
+[data-theme="dark"] .article-content .content .sentiment-details summary {
+  color: #cbd5e1;
+}
+
 .pickup-card-content {
   padding: var(--spacing-sm);
   flex: 1;

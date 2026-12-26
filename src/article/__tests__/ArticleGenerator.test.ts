@@ -253,11 +253,27 @@ describe('ArticleGenerator', () => {
       expect(result.content).not.toContain('pros-cons-grid');
       // 見出しが正しく含まれることを確認
       expect(result.content).toContain('## 📦 商品の特徴');
+      expect(result.content).toContain('## 📋 スペック・基本情報');
       expect(result.content).toContain('## 📊 ユーザーレビュー');
       expect(result.content).toContain('競合商品との比較');
       expect(result.content).toContain('## 🎯 まとめ');
-      expect(result.content).toContain('## 🛒 商品詳細');
       expect(result.content).toContain('## 🔗 参考情報ソース');
+      // セクション順序: 商品の特徴 → スペック・基本情報 → ユーザーレビュー
+      const featuresIdx = result.content.indexOf('## 📦 商品の特徴');
+      const specsIdx = result.content.indexOf('## 📋 スペック・基本情報');
+      const reviewsIdx = result.content.indexOf('## 📊 ユーザーレビュー');
+      expect(featuresIdx).toBeGreaterThan(-1);
+      expect(specsIdx).toBeGreaterThan(featuresIdx);
+      expect(reviewsIdx).toBeGreaterThan(specsIdx);
+      // 重複削除: 特徴側のカード表示（こんなシーンで活躍）のみ残し、レビュー側の使用シーンは削除
+      expect(result.content).toContain('### 💡 こんなシーンで活躍');
+      expect(result.content).not.toContain('### 💡 使用シーン');
+      // まとめの冗長削除・文体統一
+      const summaryPart = result.content.slice(result.content.indexOf('## 🎯 まとめ'));
+      expect(summaryPart).not.toContain('### こんな方におすすめ');
+      expect(summaryPart).not.toContain('### 注意点');
+      expect(summaryPart).toContain('総合評価は優秀（85点）です。');
+      expect(summaryPart).toContain('が特に評価できるポイントです。');
       // 見出しが正しく含まれることを確認
       expect(result.content).toContain('🗣️ 購入者の声');
       expect(result.content).toContain('会社員の体験談 (通勤・通学)');
@@ -271,8 +287,15 @@ describe('ArticleGenerator', () => {
         '<span class="mobile-list-item">Amazon Creators API （信頼度: 高 / 情報種別: 一次情報 / 公開日: 2025-01-01 / 執筆主体: Amazon公式 / 利害関係を開示 / 評価理由: 公式一次資料）</span>',
       );
       expect(result.content).not.toContain('[Amazon Creators API](https://webservices.amazon.co.jp/creators/v1/items)');
+      // レビュー傾向分析のラベル化・詳細折りたたみ
+      expect(result.content).toContain('**総合的な評価傾向**: ポジティブ');
+      expect(result.content).toContain('品質: 高評価');
+      expect(result.content).toContain('価格: やや不満');
+      expect(result.content).not.toContain('-20.0%');
+      expect(result.content).toContain('**分析の根拠**: 信頼度 80%（参照データ 10件・ソース 3件・2025-01-10確認）');
+      expect(result.content).toContain('<details class="sentiment-details">');
       expect(result.content).toContain(
-        '**信頼度**: 80.0%（データ件数: 10 / ソース件数: 3 / 独立ソース比率: 67% / 最終確認日: 2025-01-10 / 矛盾率: 20%）',
+        'データ件数: 10 / ソース件数: 3 / 独立ソース比率: 67% / 最終確認日: 2025-01-10 / 矛盾率: 20%',
       );
 
       expect(result.wordCount).toBeGreaterThan(0);
@@ -338,8 +361,10 @@ describe('ArticleGenerator', () => {
 
       const result = await generator.generateArticle(mockProduct, mockInvestigation, pendingReviewAnalysis);
 
+      expect(result.content).toContain('**分析の根拠**: 評価保留（参照データ 1件・ソース 0件）');
+      expect(result.content).toContain('<details class="sentiment-details">');
       expect(result.content).toContain(
-        '**信頼度**: 評価保留（データ件数: 1 / ソース件数: 0 / 独立ソース比率: N/A / 最終確認日: 未確認 / 矛盾率: 0%）',
+        'データ件数: 1 / ソース件数: 0 / 独立ソース比率: N/A / 最終確認日: 未確認 / 矛盾率: 0%',
       );
     });
 

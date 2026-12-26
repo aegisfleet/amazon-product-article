@@ -460,6 +460,7 @@ export class ArticleGenerator {
 
     const sections: ArticleSection[] = [
       this.generateFeaturesSection(investigation),
+      this.generatePurchaseSection(product, affiliateTag, investigation),
       await this.generateUserReviewsSection(investigation, reviewAnalysis, template.sections.userReviews),
     ];
 
@@ -474,10 +475,7 @@ export class ArticleGenerator {
       );
     }
 
-    sections.push(
-      this.generatePurchaseSection(product, affiliateTag, investigation),
-      this.generateRecommendationSection(product, investigation, template.sections.recommendation),
-    );
+    sections.push(this.generateRecommendationSection(product, investigation, template.sections.recommendation));
 
     // 情報ソース（もしあれば）
     if (investigation.analysis.sources && investigation.analysis.sources.length > 0) {
@@ -549,7 +547,7 @@ export class ArticleGenerator {
       }
     }
 
-    const content = `## 🛒 商品詳細
+    const content = `## 📋 スペック・基本情報
 
 <div class="product-comparison">
 
@@ -560,7 +558,7 @@ ${infoRows.join('\n')}
 </div>`;
 
     return {
-      title: '商品詳細',
+      title: 'スペック・基本情報',
       content,
       wordCount: this.calculateWordCount(content),
       requiredElements: ['商品詳細表', '購入リンク'],
@@ -751,8 +749,6 @@ ${useCases}
 
     const negativePoints = investigation.analysis.negativePoints.map((point) => `- ${point}`).join('\n');
 
-    const useCases = investigation.analysis.useCases.map((useCase) => `- ${useCase}`).join('\n');
-
     // ユーザーストーリーのフィルタリング（「推測」という言葉を含む内容を除去）
     const filteredUserStories = (investigation.analysis.userStories || []).filter(
       (story) => !story.experience.includes('推測'),
@@ -796,10 +792,6 @@ ${positivePoints}
 ### ${headingVariant.negative}
 
 ${negativePoints}
-
-### ${headingVariant.useCases}
-
-${useCases}
 
 ${userStories}
 
@@ -929,8 +921,6 @@ ${competitorCards}
     const affiliateLink = this.affiliateManager.generateLinkFromProduct(product);
     const affiliateUrl = affiliateLink.url;
 
-    const targetUsers = investigation.analysis.recommendation.targetUsers.map((user) => `- ${user}`).join('\n');
-
     const score = investigation.analysis.recommendation.score;
     const scoreText = this.getScoreDescription(score);
 
@@ -945,17 +935,9 @@ ${competitorCards}
 
     const content = `## 🎯 まとめ
 
-### こんな方におすすめ
-
-${targetUsers}
-
-### 注意点
-
-${investigation.analysis.recommendation.cons.map((con) => `- ⚠️ ${con}`).join('\n')}
-
 ### コスパ評価
 
-総合評価は${scoreText}。${investigation.analysis.recommendation.pros[0] || '品質面'}が特に評価できる点である。
+総合評価は${scoreText}（${score}点）です。${investigation.analysis.recommendation.pros[0] || '品質面'}が特に評価できるポイントです。
 
 ${recommendationMessage}
 
@@ -1673,6 +1655,14 @@ ${recommendationMessage}
     return content.replaceAll(/[^\u3040-\u309F\u30A0-\u30FF\u4E00-\u9FAF\u3400-\u4DBF]/g, '').length;
   }
 
+  private formatAspectRating(score: number): string {
+    if (score >= 0.6) return '高評価';
+    if (score >= 0.2) return 'やや好評';
+    if (score > -0.2) return '普通';
+    if (score > -0.6) return 'やや不満';
+    return '不満が多い';
+  }
+
   private generateSentimentAnalysis(reviewAnalysis: ReviewAnalysisResult): string {
     const sentiment = reviewAnalysis.overallSentiment;
     let sentimentText = '中立';
@@ -1687,26 +1677,38 @@ ${recommendationMessage}
     return `
 ### 📊 レビュー傾向分析
 
-**総合的な評価傾向**: ${sentimentText} (${(sentiment.overall * 100).toFixed(1)}%)
+**総合的な評価傾向**: ${sentimentText}
 
 **側面別評価**:
-- 品質: ${(sentiment.aspects.quality * 100).toFixed(1)}%
-- 価格: ${(sentiment.aspects.value * 100).toFixed(1)}%
-- 使いやすさ: ${(sentiment.aspects.usability * 100).toFixed(1)}%
-- サポート: ${(sentiment.aspects.support * 100).toFixed(1)}%
-- 信頼性: ${(sentiment.aspects.reliability * 100).toFixed(1)}%
+- 品質: ${this.formatAspectRating(sentiment.aspects.quality)}
+- 価格: ${this.formatAspectRating(sentiment.aspects.value)}
+- 使いやすさ: ${this.formatAspectRating(sentiment.aspects.usability)}
+- サポート: ${this.formatAspectRating(sentiment.aspects.support)}
+- 信頼性: ${this.formatAspectRating(sentiment.aspects.reliability)}
 
 ${confidenceLine}`;
   }
 
   private formatConfidenceLine(sentiment: ReviewAnalysisResult['overallSentiment']): string {
+    const factors = sentiment.confidenceFactors;
     const summary = this.buildConfidenceFactorSummary(sentiment);
+    const verifiedSuffix = factors.lastVerifiedAt ? `・${factors.lastVerifiedAt}確認` : '';
 
     if (sentiment.confidence === null || sentiment.confidenceStatus === 'pending') {
-      return `**信頼度**: 評価保留（${summary}）`;
+      return `**分析の根拠**: 評価保留（参照データ ${factors.dataPointCount}件・ソース ${factors.sourceCount}件）
+
+<details class="sentiment-details">
+<summary>分析メトリクスの詳細を見る</summary>
+${summary}
+</details>`;
     }
 
-    return `**信頼度**: ${(sentiment.confidence * 100).toFixed(1)}%（${summary}）`;
+    return `**分析の根拠**: 信頼度 ${(sentiment.confidence * 100).toFixed(0)}%（参照データ ${factors.dataPointCount}件・ソース ${factors.sourceCount}件${verifiedSuffix}）
+
+<details class="sentiment-details">
+<summary>分析メトリクスの詳細を見る</summary>
+${summary}
+</details>`;
   }
 
   private buildConfidenceFactorSummary(sentiment: ReviewAnalysisResult['overallSentiment']): string {
