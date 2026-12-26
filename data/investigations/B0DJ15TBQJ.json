@@ -1,202 +1,319 @@
 {
   "analysis": {
-    "productName": "ガーミン Lily 2 Active Lunar Gold/Bone",
+    "productName": "ガーミン(GARMIN) Lily 2 Active Lunar Gold/Bone",
     "parentAsin": "B0DJ15TBQJ",
-    "productDescription": "Garminの女性向けスマートウォッチ「Lily」シリーズにGPSを内蔵し、さらにアクティブなシーンに対応したモデル。エレガントなデザインを保ちながら、スポーツアクティビティの計測が可能で、Suicaにも対応する。",
+    "productDescription": "アクセサリーのような38mm・29gの小型軽量ボディに、Lilyシリーズ初となる内蔵GPSと2つの物理サイドボタン、Garmin Pay（Suica対応）を搭載した女性向けGPSスマートウォッチ。",
     "productUsage": [
-      "日常的な健康管理・睡眠分析",
-      "ランニングなどのスポーツアクティビティ計測",
-      "Suicaでのキャッシュレス決済"
+      "ランニング・ウォーキング・ヨガ・ピラティスなど屋外・屋内アクティビティの単体記録",
+      "睡眠スコア・睡眠コーチ・Body Battery・ストレス計測による日々のコンディション管理",
+      "Garmin Pay（Suica）を使った電車乗車や日常のキャッシュレス決済",
+      "スマートフォンと連携した電話・メール・LINEなどの通知確認",
+      "生理周期・妊娠トラッキングによる女性向け健康管理"
     ],
     "positivePoints": [
-      "GPS内蔵により、スマートフォン不要で屋外でのランニングやウォーキングなどのアクティビティのルート計測が可能",
-      "Suicaに対応し、非接触型決済が可能 (Garmin Pay)",
-      "フル充電で約9日間のロングバッテリー稼働",
-      "睡眠スコア、睡眠コーチ、お昼寝検出など高度な睡眠管理機能を搭載",
-      "Body Battery機能によるエネルギーレベルの可視化",
-      "生理周期や妊娠のトラッキングなど、女性向けの健康管理機能が充実",
-      "2つの物理ボタンとタッチ操作を組み合わせた使いやすいインターフェース",
-      "ウォーキング、ランニング、ヨガ、プールスイムなど30種類のスポーツアプリを搭載"
+      "38mm×38mm×11mm・重量29gの小型軽量設計でありながら、GPS（GLONASS・Galileo・BeiDou・みちびき対応）を本体に内蔵している",
+      "Lilyシリーズで初めて2つの物理サイドボタンを搭載し、タッチ操作と併用して運動中でも操作しやすい構造を採用している",
+      "Garmin Pay（Suica対応）を標準搭載し、時計単体での交通系IC決済が可能である",
+      "スマートウォッチモードで最大約9日間、GPSモードで最大約9時間のバッテリー稼働時間を実現している（通常版Lily 2は約5日間）",
+      "パターン装飾を施したCorning Gorilla Glass 3レンズの下にモノクロ液晶を収め、消灯時はアクセサリーのように見える隠し液晶デザインを採用している",
+      "睡眠スコア・睡眠コーチ、お昼寝検出を反映するBody Battery、生理周期・妊娠トラッキングなど健康管理機能が充実している",
+      "5ATM（5気圧）防水仕様を備え、汗や雨、水泳などのシーンでも着用できる",
+      "Amazon.co.jp販売・発送の日本正規品として1年間のメーカー保証が適用される"
     ],
     "negativePoints": [
-      "ディスプレイ解像度やサイズが小さいため、一度に表示できる情報量に制限がある",
-      "バンド幅が14mmと細く、交換用バンドの選択肢が専用のものに限られやすい"
+      "ディスプレイは小型のモノクロ液晶（25.4mm×21.3mm・240×201ピクセル）であり、画面の常時点灯（AOD）には対応していない",
+      "本体にマイク・スピーカーを内蔵していないため、スマートウォッチ単体での通話や音声アシスタント操作に対応していない",
+      "同梱またはガーミン純正以外の充電ケーブルを使用して故障した場合、原因を問わずメーカー保証の対象外となる",
+      "希望小売価格52,800円に対して実売価格は約38,818円だが、同ブランドのAMOLED・GPS搭載機であるvivoactive 5より高価格な位置づけである",
+      "手首周り適応サイズが110～175mm、バンド幅が14mmの専用構造となっており、太めの手首や汎用バンドの装着には制約がある"
     ],
     "useCases": [
-      "スマートフォンを持たずにランニングしながらルートを記録する",
-      "通勤や買い物でSuicaを使ってスマートに決済する",
-      "日々の睡眠の質を分析し、より良い睡眠習慣を目指す",
-      "日常的に身につけ、ストレスレベルやBody Batteryを確認して体調管理を行う"
+      "スマートフォンを持たずに手ぶらで近所をランニング・ウォーキングするシーン",
+      "スーツやきれいめな普段着に合わせつつ、勤務中の通知確認や歩数・ストレス計測を行うシーン",
+      "電車通勤やコンビニでの買い物時に、時計のSuicaでスムーズに決済するシーン",
+      "就寝中も軽量ボディを着けたまま、睡眠スコアや翌日のBody Batteryを確認するシーン"
     ],
     "userStories": [
       {
-        "userType": "健康意識の高い女性",
-        "scenario": "日常的な健康管理と週末のランニング",
-        "experience": "以前はLily 2を使っていましたが、ランニングのルートを記録したくてActiveに買い替えました。デザインの可愛さはそのままにGPSが内蔵されたのが最大の決め手です。スマホを持たずに走れるようになり、さらにSuicaも使えるので、ランニング途中の飲み物購入もこれ一つで完結して非常に便利です。バッテリーも9日持つので、週末の充電だけで平日は気にせず使えます。",
+        "userType": "手首が細くランニングを習慣にする女性会社員",
+        "scenario": "平日の通勤・オフィス着用と週末の屋外ランニングの両立",
+        "experience": "一般的なスポーツウォッチは文字盤が大きすぎてスーツから浮くのが不満だったが、Lily 2 Activeは38mm・29gと小ぶりでルナーゴールドのベゼルが上品なため仕事中でも違和感なく着けられる点が決め手になった。週末はスマホを置いて単体GPSで走行ルートとペースを記録でき、運動中に汗をかいても2つの物理ボタンで迷わず操作できる点に満足している。",
         "supportingSourceIds": [
-          "src-specs"
+          "src-garmin-official",
+          "src-impress",
+          "src-kakakumag"
         ],
         "sentiment": "positive"
+      },
+      {
+        "userType": "健康管理とキャッシュレス決済を重視するユーザー",
+        "scenario": "24時間の睡眠・体調トラッキングと日常のちょっとした外出",
+        "experience": "通常版Lily 2の約5日間という稼働時間やGPS非内蔵に物足りなさを感じ、約9日間稼働とGPS・Suicaを両方備えたActiveモデルを選択した。就寝中も邪魔になりにくい軽さでお昼寝検出を含むBody Batteryや睡眠コーチを毎日チェックでき、ランニング帰りに時計のSuicaでそのまま飲み物を買える手軽さが日常のストレスを減らしている。",
+        "supportingSourceIds": [
+          "src-amazon",
+          "src-garmin-official",
+          "src-kakakumag"
+        ],
+        "sentiment": "positive"
+      },
+      {
+        "userType": "屋外での視認性や通話機能を求めるユーザー",
+        "scenario": "常時表示や多項目データ確認を期待して比較検討・利用した場合",
+        "experience": "消灯時にパターンレンズが美しく見える反面、画面の常時点灯には非対応なため、時間や通知を確認するたびに手首を傾けるかタップする必要がある点は好みが分かれる。また、小型モノクロ画面のためランニング中に一度に表示できる項目数が限られ、手首での直接通話もできないため、本格的なデータ分析やスマート機能を最優先するならvivoactive 5やVenu 3Sの方が合っていたと感じる場面もある。",
+        "supportingSourceIds": [
+          "src-garmin-official",
+          "src-impress",
+          "src-kakaku"
+        ],
+        "sentiment": "mixed"
       }
     ],
-    "userImpression": "GPSとSuica機能を搭載しつつ、女性らしいエレガントなデザインを維持している点が高く評価されています。従来のスマートウォッチのスポーティすぎる外観に抵抗があった層にとって、日常からアクティビティまでシームレスに使える理想的なモデルとなっています。画面の小ささを指摘する声もあると予想されますが、コンパクトで軽量な本体を重視するユーザーにはむしろメリットとして受け入れられています。",
+    "userImpression": "『ゴツいスポーツウォッチは着けたくないが、GPS・Suica・バッテリー持ちは妥協したくない』という細腕・デザイン重視層から高く評価されているモデル。小型モノクロ液晶・常時点灯非対応やマイク非搭載といった制約はあるものの、それは『普段は上品なアクセサリーに見える隠し液晶』と『29gの軽さ・約9日間稼働』を実現するための設計として概ね納得して受け入れられている。日常の健康管理と身軽なランニング・ウォーキングをスマートに両立したい人は満足度が高く、画面の鮮やかさや常時表示、本格的なトレーニング分析、通話機能を優先する人は同ブランドのvivoactive 5やVenu 3Sを選んだ方が後悔しにくい。",
     "sources": [
       {
-        "id": "src-specs",
-        "name": "Amazon商品ページ",
+        "id": "src-amazon",
+        "name": "Amazon.co.jp 商品ページ（B0DJ15TBQJ）",
         "url": "https://www.amazon.co.jp/dp/B0DJ15TBQJ",
         "tier": "high",
         "evidenceType": "primary",
         "publishedAt": "2024-10-10",
-        "author": "Garmin",
+        "author": "ガーミン(GARMIN) / Amazon.co.jp",
+        "conflictOfInterest": "disclosed",
+        "notes": "価格38,818円（調査時点）、型番010-02891-40、カラーLunar Gold/Bone、スマートウォッチモード9日間稼働、手首周り110～175mm、ディスプレイ25.4mm×21.3mm・240×201ピクセル、14mm幅バンド、純正ケーブル以外の保証対象外規定を確認。"
+      },
+      {
+        "id": "src-garmin-official",
+        "name": "Lily 2 Active | スマートウォッチ | Garmin 日本",
+        "url": "https://www.garmin.co.jp/products/wearables/lily2-active-gold/",
+        "tier": "high",
+        "evidenceType": "primary",
+        "publishedAt": "2024-10-10",
+        "author": "ガーミンジャパン株式会社",
+        "conflictOfInterest": "disclosed",
+        "notes": "公式型番010-02891-40（Lunar Gold / Bone）、希望小売価格52,800円（税込）、内蔵GPS、Garmin Pay（Suica対応）、2つの物理ボタン、Body Battery、睡眠スコア、各種スポーツアプリを確認。"
+      },
+      {
+        "id": "src-impress",
+        "name": "Impress Watch: ガーミン、GPS内蔵の小型・軽量スマートウォッチ「Lily 2 Active」",
+        "url": "https://www.watch.impress.co.jp/docs/news/1628557.html",
+        "tier": "high",
+        "evidenceType": "secondary",
+        "publishedAt": "2024-10-03",
+        "author": "Impress Watch",
         "conflictOfInterest": "none",
-        "notes": "GPS内蔵、Suica対応、9日間バッテリー、睡眠分析などの主要スペックを確認"
+        "notes": "2024年10月10日発売、Lilyシリーズ初のGPS内蔵モデル、2つの物理ボタン追加、30種類以上のスポーツアプリ、38mmアルミケースとシリコンバンド、バッテリー約9日間/GPSモード約9時間、Suica対応を確認。"
+      },
+      {
+        "id": "src-kakakumag",
+        "name": "価格.comマガジン: Garmin「Lily 2 Active」紹介記事",
+        "url": "https://kakakumag.com/pc-smartphone/?id=21407",
+        "tier": "high",
+        "evidenceType": "secondary",
+        "publishedAt": "2024-10-11",
+        "author": "価格.comマガジン",
+        "conflictOfInterest": "none",
+        "notes": "ガーミンGPS内蔵ウォッチの中で最小・最軽量クラスのコンパクトサイズ、14mm幅の細身ストラップ、GPS内蔵とSuica対応による使い勝手の向上を確認。"
+      },
+      {
+        "id": "src-kakaku",
+        "name": "価格.com: ガーミン Lily 2 Active 010-02891-40 [Lunar Gold/Bone]",
+        "url": "https://kakaku.com/item/K0001658090/",
+        "tier": "medium",
+        "evidenceType": "secondary",
+        "publishedAt": "2024-10-10",
+        "author": "価格.com",
+        "conflictOfInterest": "none",
+        "notes": "発売日2024年10月10日、型番010-02891-40、カラーLunar Gold/Bone、5ATM防水、心拍計測・血中酸素トラッキング等の仕様と国内実売相場（38,000円台前後）を確認。"
       }
     ],
     "claims": [
       {
-        "claim": "フル充電で9日間稼働",
+        "claim": "ガーミンのGPS内蔵スマートウォッチとして最小・最軽量クラスのサイズ感で、日常ファッションに馴染むデザインを実現している",
+        "category": "comparativeAdvantage",
+        "confidence": "high",
+        "supportingSourceIds": [
+          "src-garmin-official",
+          "src-kakakumag",
+          "src-impress"
+        ],
+        "crossChecked": true,
+        "notes": "公式仕様38mm×38mm×11mm・重量29gであり、価格.comマガジンおよびImpress Watchの複数メディアで小型・軽量性とアクセサリー性の高いデザインが一致確認されている。"
+      },
+      {
+        "claim": "スマートウォッチモードでフル充電から最大約9日間、GPSモードで最大約9時間稼働する",
         "category": "durability",
         "confidence": "high",
         "supportingSourceIds": [
-          "src-specs"
+          "src-amazon",
+          "src-garmin-official",
+          "src-impress"
         ],
         "crossChecked": true,
-        "notes": "スマートウォッチモードでの稼働時間。GPS使用時は短くなる。"
+        "notes": "Amazon公式商品ページ、Garmin公式サイト、Impress Watchの3ソースで数値が一致。なお、実際の稼働時間は通知頻度や血中酸素常時測定の設定等により変動する。"
+      },
+      {
+        "claim": "同梱または純正以外の充電ケーブルで故障した場合は保証対象外となる",
+        "category": "safety",
+        "confidence": "high",
+        "supportingSourceIds": [
+          "src-amazon"
+        ],
+        "crossChecked": false,
+        "notes": "Amazon.co.jp商品ページの公式案内文に明記されている日本正規品の保証規定。"
       }
     ],
-    "lastInvestigated": "2026-08-10",
+    "lastInvestigated": "2026-12-27",
+    "investigatedPrice": "￥38,818",
     "competitiveAnalysis": [
       {
-        "name": "Garmin Lily 2 Classic",
-        "asin": "B0CR449KXJ",
-        "priceComparison": "Lily 2 Activeの方が価格が高いが、GPS内蔵とバッテリー稼働時間（9日間 vs 5日間）の向上を考慮すると妥当な価格差。",
+        "name": "ガーミン(GARMIN) Lily 2 Classic Tan Leather/Cream Gold",
+        "asin": "B0CR44PCTP",
+        "priceComparison": "本商品より安価だが、GPS内蔵・2つの物理ボタン・約9日間バッテリーの差を考えると、屋外ランや使い勝手を重視するなら本商品に差額分の価値がある。",
         "featureComparison": [
-          "共通点：Suica対応、女性向け健康トラッキング機能、Body Battery、睡眠モニタリング",
-          "相違点：ActiveはGPS内蔵でバッテリーが9日間、ClassicはGPS非搭載でバッテリーが5日間。Activeには2つの物理ボタンがある。"
+          "共通点：隠し液晶＋パターンレンズのエレガントなデザイン、Garmin Pay（Suica対応）、睡眠スコアやBody Battery、生理周期トラッキングを搭載。",
+          "相違点：本商品はGPS内蔵・物理ボタン2つ搭載・スマートウォッチモード最大約9日間稼働・シリコンバンド。Lily 2 ClassicはGPS非内蔵（スマホ連携が必要）・タッチ操作のみ・約5日間稼働・レザーバンド仕様でさらに小ぶり（約35mm）。"
         ],
         "differentiators": [
-          "Garmin Lily 2 Activeの利点：スマホなしでランニングルートを記録したい人、バッテリー持ちをより重視する人",
-          "Garmin Lily 2 Classicの利点：より軽量でアクセサリー感覚で身につけたい人、価格を抑えたい人"
+          "Lily 2 Activeの利点：スマホを持たずにGPSログを取りたい人や、充電回数を減らしたい人、運動中に物理ボタンで操作したい人なら迷わずこちら。",
+          "Lily 2 Classicの利点：屋外での単体GPS計測は使わず、レザーバンドの上品さとさらに小さいケースサイズを最優先する人はこちらが適している。"
         ]
       },
       {
-        "name": "Apple Watch SE (第2世代)",
-        "asin": "B0FQFQ5BGS",
-        "priceComparison": "価格帯は同程度。Apple Watch SEはより多機能だが、バッテリー寿命は短く、Lily 2 Activeはデザイン性とバッテリー寿命で優位性がある。",
+        "name": "ガーミン(GARMIN) Lily 2 Sport Coconut/Cream Gold",
+        "asin": "B0CR47WJ4C",
+        "priceComparison": "本商品より安いが、Suica決済・GPS内蔵・バッテリー持ちに明確な機能差があり、実用面での満足度は本商品が大きく上回る。",
         "featureComparison": [
-          "共通点：GPS内蔵、Suica対応、心拍数モニタリング、睡眠トラッキング",
-          "相違点：Apple Watch SEはiPhone専用でアプリ追加が可能。Lily 2 ActiveはiOS/Android両対応で、バッテリー寿命が約9日間（Apple Watchは最大18時間）と圧倒的に長い。"
+          "共通点：シリコンバンドと小型の隠し液晶デザインを採用したLily 2シリーズの日本正規品で、健康管理や通知機能に対応。",
+          "相違点：本商品はSuica対応・GPS内蔵・物理ボタン2つ・最大約9日間稼働。Lily 2 SportはSuica非対応・GPS非内蔵・タッチ操作のみ・約5日間稼働。"
         ],
         "differentiators": [
-          "Garmin Lily 2 Activeの利点：毎日の充電が面倒な人、女性らしいエレガントなデザインを好む人",
-          "Apple Watch SE (第2世代)の利点：iPhoneユーザーで様々なアプリを追加して拡張性高く使いたい人"
+          "Lily 2 Activeの利点：日常のキャッシュレス決済（Suica）や単体GPS、長めのバッテリー稼働を求めるなら迷わずこちら。",
+          "Lily 2 Sportの利点：SuicaもGPSも一切使わず、少しでも価格を抑えて最小サイズのアクセサリーウォッチとして使いたい人向け。"
         ]
       },
       {
-        "name": "Fitbit Versa 4",
-        "asin": "B0B75TVZZZ",
-        "priceComparison": "Fitbit Versa 4の方が価格が安い。",
+        "name": "GARMIN(ガーミン) vivoactive 5 Ivory/Cream Gold",
+        "asin": "B0CJFRY955",
+        "priceComparison": "本商品より大幅に安価でありながらAMOLEDディスプレイと長持ちバッテリーを備えており、純粋なスペック対価格比ではvivoactive 5が非常に強い競合となる。",
         "featureComparison": [
-          "共通点：GPS内蔵、Suica対応、睡眠スコア、ストレス管理",
-          "相違点：Lily 2 Activeは女性向けのエレガントなデザインに特化し、バッテリーが9日間。Fitbit Versa 4はスクエア型のデザインでバッテリーが6日間。Alexaに対応している。"
+          "共通点：GPS内蔵、Suica対応、5ATM防水、Body Battery、お昼寝検出、睡眠コーチなどGarminの主要健康・フィットネス機能を網羅。",
+          "相違点：本商品は38mm・29gと小型軽量で隠し液晶＋パターンレンズの上品な外観。vivoactive 5は鮮やかなAMOLED有機EL画面を搭載し約11日間稼働する一方、ケースサイズ（約42mm）がやや大きくスマートウォッチらしい見た目。"
         ],
         "differentiators": [
-          "Garmin Lily 2 Activeの利点：時計らしいファッション性の高いデザインを重視し、GarminのBody Battery機能に魅力を感じる人",
-          "Fitbit Versa 4の利点：価格を抑えつつGPSとSuicaを利用したい人、Alexaをスマートウォッチで使いたい人"
+          "Lily 2 Activeの利点：細腕に収まる38mm・29gの華奢なサイズ感と、スーツやきれいめファッションに溶け込むデザイン性を重視するならこちら。",
+          "vivoactive 5の利点：デザインの華奢さより、鮮明な有機EL画面の見やすさ・バッテリー持ち・コストパフォーマンスを最優先するなら迷わずこちら。"
         ]
       },
       {
-        "name": "Google Pixel Watch 2",
-        "asin": "B0DY2VRDJ7",
-        "priceComparison": "Pixel Watch 2の方が価格が安い（Wi-Fiモデル）。",
+        "name": "GARMIN(ガーミン) Venu 3S French Gray/Cream Gold",
+        "asin": "B0CGJ534ZC",
+        "priceComparison": "本商品より高価だが、マイク・スピーカーによる通話機能やAMOLEDディスプレイなど上位機能が充実しており、予算が届くなら納得できる価格差。",
         "featureComparison": [
-          "共通点：GPS内蔵、Suica対応、心拍数測定、睡眠トラッキング",
-          "相違点：Pixel Watch 2は丸型ドームディスプレイでGoogleサービスと深く連携。バッテリーは24時間。Lily 2 Activeはエレガントな時計デザインでバッテリーが9日間。"
+          "共通点：GPS内蔵、Suica対応、睡眠コーチやBody BatteryなどGarminの充実した健康管理機能を備えたコンパクト寄りモデル。",
+          "相違点：本商品は38mm・29gで隠し液晶を採用し通話機能は非搭載。Venu 3Sは41mmサイズで鮮やかなAMOLED画面、約10日間稼働、本体マイク・スピーカー（通話・音声アシスタント対応）を搭載。"
         ],
         "differentiators": [
-          "Garmin Lily 2 Activeの利点：毎日の充電をしたくない人、女性特化のデザインと健康管理機能を求める人",
-          "Google Pixel Watch 2の利点：Androidユーザーで、GoogleマップなどのGoogleサービスをスマートウォッチでシームレスに使いたい人"
+          "Lily 2 Activeの利点：より小さく軽い着け心地とアクセサリーのような上品な見た目、および購入コストの抑制を求めるならこちら。",
+          "Venu 3Sの利点：時計単体での通話対応や鮮明なAMOLED画面、上位センサーを備えたコンパクトGarminのフラッグシップ体験を求めるならこちら。"
         ]
       },
       {
-        "name": "Garmin vivoactive 5",
-        "asin": "B0CJFQ7RTX",
-        "priceComparison": "vivoactive 5の方が価格が安い。",
+        "name": "GARMIN(ガーミン) vivomove Sport Peach Gold/Ivory",
+        "asin": "B09R1S3MKH",
+        "priceComparison": "本商品よりかなり安価だが、GPS非内蔵・Suica非対応のため、外出時の利便性とアクティビティ精度で本商品が明確に優位。",
         "featureComparison": [
-          "共通点：GPS内蔵、Suica対応、Body Battery、睡眠コーチ",
-          "相違点：vivoactive 5はAMOLEDディスプレイでバッテリー11日間。よりスポーティでユニセックスなデザイン。Lily 2 Activeはファッション性を重視した小型デザイン。"
+          "共通点：アナログ時計やアクセサリー感覚で身に着けられる女性向けデザインと、Body Batteryや睡眠管理などGarminの健康機能を搭載。",
+          "相違点：本商品はフルデジタルの隠し液晶にGPS内蔵・Suica対応・物理ボタン・最大約9日間稼働。vivomove Sportは本物の時計針を備えたハイブリッド型で、GPS・Suicaともに非搭載。"
         ],
         "differentiators": [
-          "Garmin Lily 2 Activeの利点：スポーティさを抑えた、アクセサリーのようなエレガントなデザインを好む女性",
-          "Garmin vivoactive 5の利点：より画面が見やすく、本格的なスポーツ機能を求める人、コスパを重視する人"
+          "Lily 2 Activeの利点：単体でのGPS計測やSuica決済、より長いバッテリー持ちが必要な人なら迷わずこちら。",
+          "vivomove Sportの利点：電子マネーやGPSは不要で、物理的な時計針のあるクラシックな見た目と手頃な価格を重視する人向け。"
         ]
       },
       {
-        "name": "Galaxy Watch6 40mm",
-        "asin": "B0CFKJTJ6L",
-        "priceComparison": "Galaxy Watch6の方が価格が高い。",
+        "name": "Fitbit Charge 6 ポーセレン／シルバー",
+        "asin": "B0CJB9C81Z",
+        "priceComparison": "本商品より大きく安価でGPS・Suicaにも対応するためコスパは高いが、腕時計としての外観・ファッション性では本商品が大きく優る。",
         "featureComparison": [
-          "共通点：GPS内蔵、Suica(Googleウォレット経由)対応、睡眠トラッキング",
-          "相違点：Galaxy Watch6はWear OS搭載でアプリ追加可能だがバッテリー寿命が短い。Lily 2 Activeは独自OSでバッテリーが長く、デザインの方向性が異なる。"
+          "共通点：Suica対応、内蔵GPS、心拍数・睡眠スコア計測、最大1週間超えクラスのバッテリー持ちを備えた小型ウェアラブル。",
+          "相違点：本商品は丸型アルミケースとパターンレンズを備えた腕時計型。Fitbit Charge 6は細長いバンド型（トラッカー型）でGoogleマップ・YouTube Music連携に対応する。"
         ],
         "differentiators": [
-          "Garmin Lily 2 Activeの利点：バッテリーの長さを重視し、ファッション性の高い時計を探している人",
-          "Galaxy Watch6 40mmの利点：Galaxyスマートフォンユーザーで、拡張性の高いスマートウォッチを求める人"
+          "Lily 2 Activeの利点：トラッカー感を抑え、仕事や普段着に馴染む上品な丸型腕時計として身に着けたいなら迷わずこちら。",
+          "Fitbit Charge 6の利点：見た目の腕時計感よりも価格の安さや、極めてスリムなバンド形状・Googleサービス連携を重視する人向け。"
+        ]
+      },
+      {
+        "name": "Apple Watch SE 3（GPSモデル）40mm スターライトアルミニウムケース",
+        "asin": "B0HJB1CR9Q",
+        "priceComparison": "価格帯は近いが、バッテリー稼働日数とiPhone連携・アプリ拡張性という設計思想が大きく異なるため、優先する体験で選び分けるべき。",
+        "featureComparison": [
+          "共通点：GPS内蔵、Suica等のキャッシュレス決済対応、日常の健康管理・運動記録、コンパクトなアルミケースモデル。",
+          "相違点：本商品はiPhone/Android両対応で最大約9日間稼働・丸型隠し液晶デザイン。Apple Watch SE 3はiPhone専用で高精細な常時・大画面表示や豊富なアプリ拡張、通話に対応するが、充電頻度は高い。"
+        ],
+        "differentiators": [
+          "Lily 2 Activeの利点：約9日間充電不要の手軽さと、丸型の上品なデザイン、Androidスマートフォンでも使える汎用性を求めるならこちら。",
+          "Apple Watch SE 3の利点：iPhoneユーザーで、毎日の充電が苦にならず、返信・通話・サードパーティアプリなどの高度なスマート機能を重視するならこちら。"
         ]
       }
     ],
     "recommendation": {
       "targetUsers": [
-        "スマートウォッチにスポーティさよりアクセサリーのようなエレガントさを求める女性",
-        "スマホを持たずにランニングなど屋外アクティビティを記録したい人",
-        "Suicaでの決済機能と長寿命バッテリー（毎日の充電不要）を両立させたい人"
+        "手首が細く、vivoactive 5やApple Watchのようなデジタル感のある大きめスマートウォッチが服装から浮くと感じている人",
+        "Lily 2（通常版）の上品なデザインは気に入っているが、GPS非内蔵や約5日間のバッテリー持ちに物足りなさを感じていた人",
+        "スマホを持たずに身軽にランニングやウォーキングの軌跡を記録し、そのままSuica決済もこなしたい人"
       ],
       "pros": [
-        "GPSが内蔵されたことで、スマホなしで身軽にランニングやウォーキングに出かけられ、正確なルート記録が可能になります",
-        "Suica対応により、通勤やちょっとした買い物での支払いが手首をかざすだけで完了し、財布やスマホを出す手間が省けます",
-        "フル充電で9日間稼働するため、出張や小旅行でも充電器を持ち歩く必要がなく、毎日の充電ストレスから解放されます"
+        "38mm・29gの華奢なサイズとルナーゴールドの上質な装飾により、スーツやきれいめな私服の日も時計だけ浮くことなく一日中着けられる",
+        "GPS内蔵と2つの物理ボタンにより、スマホを自宅に置いたまま手ぶらで走っても距離・ルート確認や運動中の操作がスムーズに完結する",
+        "最大約9日間充電不要なので、毎晩の充電に追われず睡眠スコアやBody Batteryを途切れなく記録できる",
+        "Suica対応で通勤改札やコンビニ決済を腕元ひとつで済ませられるため、荷物を減らしたい外出時に重宝する"
       ],
       "cons": [
-        "画面サイズが小さく解像度も控えめなため、一度に多くの情報を確認したい人や、視認性を最重視する人には不向きです",
-        "本格的なスポーツウォッチと比較すると、対応するスポーツモードの種類や詳細なデータ分析機能は限られている可能性があります"
+        "常時点灯非対応かつ小型モノクロ液晶のため、ランニング中に多項目の数値をひと目で確認したい人や常に文字盤を表示したい人は購入前に仕様を確認すること",
+        "マイク・スピーカー非搭載のため、運転中や家事中にスマートウォッチで直接通話したい人はVenu 3Sなど上位モデルを検討すること",
+        "サードパーティ製充電ケーブルによる故障は保証対象外となるため、予備ケーブルが必要な場合は必ずガーミン純正品を選ぶこと",
+        "純粋なコスパと有機EL画面の鮮やかさを優先する場合は、同ブランドのvivoactive 5の方が安価で満足度が高くなる可能性がある点に注意すること"
       ],
-      "score": 83,
-      "scoreRationale": "[基本点: 70]\n[加点: +8] (エレガントなデザインにGPSとSuicaを両立し、女性向けスマートウォッチとして希少性が高い)\n[加点: +5] (9日間のロングバッテリーで日常使いの利便性が高い)\n[加点: +3] (睡眠コーチやBody Batteryなど健康管理機能が充実)\n[減点: -3] (小型デザインゆえに画面の視認性や情報量には制限がある)\n[合計: 83]"
+      "score": 82,
+      "scoreRationale": "[基本点: 70] (固定)\n[加点: +6] (38mm・29gの小型軽量ボディにGPS内蔵・Suica対応・2つの物理ボタンを備え、スマホ不要の計測と日常決済を両立)\n[加点: +3] (睡眠コーチ・お昼寝検出対応Body Battery・生理/妊娠トラッキングと最大9日間のバッテリー稼働を実現)\n[加点: +4] (アルミニウムケースとパターンレンズ、14mm細幅バンドによるアクセサリー性の高い上質なデザイン)\n[加点: +2] (Amazon.co.jp販売・発送の日本正規品で1年メーカー保証が付属する安心感)\n[加点: +3] (消灯時に装飾パターンを見せる隠し液晶と本格GPSトラッキングを両立した独自の設計)\n[減点: -3] (常時点灯非対応かつ小型モノクロ液晶のため、AMOLED採用機と比べて視認性や一画面の情報量が限定的)\n[減点: -2] (同ブランドのvivoactive 5がより安価でAMOLED・11日間稼働を備えるため、機能対価格比ではデザイン料を含む水準)\n[減点: -1] (純正以外の充電ケーブル使用による故障は保証対象外となる運用上の制約)\n[合計: 82]"
     },
     "technicalSpecs": {
-      "os": "Garmin独自OS",
-      "cpu": "非公開",
-      "ram": "非公開",
-      "storage": "非公開",
       "display": {
-        "size": "25.4mm x 21.3mm",
-        "resolution": "240 x 201 ピクセル"
+        "size": "25.4mm × 21.3mm",
+        "resolution": "240×201 ピクセル",
+        "type": "TFTモノクロ液晶（隠し液晶・パターンレンズ採用、タッチスクリーン対応）"
       },
       "battery": {
-        "capacity": "スマートウォッチモード: 9日間",
-        "charging": "専用充電ケーブル"
+        "charging": "ガーミン純正充電ケーブル（有線）",
+        "playbackTime": "スマートウォッチモード: 最大約9日間 / GPSモード: 最大約9時間"
       },
       "dimensions": {
-        "height": "N/A",
-        "width": "14mm幅バンド適応 (手首周り110mm-175mm)",
-        "depth": "N/A"
+        "height": "38mm",
+        "width": "38mm",
+        "depth": "11mm",
+        "weight": "29g"
       },
       "weight": "29g",
-      "capacity": "N/A",
-      "material": "N/A",
-      "origin": "N/A",
+      "material": "アルミニウム（ケース・ベゼル）、Corning Gorilla Glass 3（レンズ）、シリコン（バンド）",
+      "connectivity": [
+        "Bluetooth",
+        "GPS / GLONASS / Galileo / BeiDou / QZSS（みちびき）内蔵",
+        "Garmin Pay（Suica対応）",
+        "iPhone / Android スマートフォン連携"
+      ],
       "other": [
-        "GPS内蔵",
-        "Garmin Pay (Suica対応)",
-        "睡眠コーチ付き睡眠モニタリング",
-        "Body Battery",
-        "生理・妊娠トラッキング",
-        "iOS/Android対応",
-        "2つの物理ボタン+タッチ操作",
-        "30種類のスポーツアプリ搭載"
+        "型番: 010-02891-40（Lunar Gold/Bone）",
+        "発売日: 2024年10月10日",
+        "防水等級: 5ATM（5気圧防水）",
+        "バンド幅: 14mm（手首周り適応サイズ: 110～175mm）",
+        "操作インターフェース: タッチスクリーン＋物理サイドボタン×2",
+        "センサー・健康機能: 光学式心拍計、血中酸素トラッキング、Body Battery（お昼寝検出対応）、睡眠スコア・睡眠コーチ、ストレスレベル計測、生理周期・妊娠トラッキング",
+        "スポーツ・スマート機能: 30種類以上のスポーツアプリ、通知機能（電話・メール・LINE等）、セーフティ機能（事故検出・援助要請）",
+        "※ディスプレイ常時点灯（AOD）非対応",
+        "※本体マイク・スピーカー非搭載（通話非対応）",
+        "※純正以外の充電ケーブル使用時の故障はメーカー保証対象外"
       ]
-    },
-    "investigatedPrice": "￥38,818"
+    }
   }
 }
