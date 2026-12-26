@@ -244,7 +244,6 @@ export async function loadInvestigationResults(targetFiles?: string[]): Promise<
   for (let i = 0; i < filesToProcess.length; i += chunkSize) {
     const chunk = filesToProcess.slice(i, i + chunkSize);
     // 意図的なバッチスロットリング: 7000件超の同時オープンによるEMFILE(Too many open files)エラーを防ぐ
-    // eslint-disable-next-line no-await-in-loop
     const chunkResults = await loadInvestigationChunk(chunk);
     results.push(...chunkResults);
   }
@@ -506,14 +505,11 @@ async function fetchAsinsInBatches(
         `Fetching batch ${Math.floor(i / chunkSize) + 1}/${Math.ceil(missingAsins.length / chunkSize)} (${chunk.length} items)...`,
       );
       // 意図的な直列待機: Creators API のレートリミット（スロットリング）に抵触しないようバッチごとに順次リクエストする
-      // eslint-disable-next-line no-await-in-loop
       const { results, permanentFailures } = await client.getMultipleProductDetails(chunk);
 
-      // eslint-disable-next-line no-await-in-loop
       await handleBatchResults(cache, chunk, results, permanentFailures);
 
       if (i + chunkSize < missingAsins.length) {
-        // eslint-disable-next-line no-await-in-loop
         await new Promise((resolve) => setTimeout(resolve, 2000));
       }
     } catch (error) {
@@ -663,7 +659,6 @@ async function processArticleChunk(
       paths.push(articlePath);
       if (publisher) {
         // 意図的な直列実行: GitHub APIのコミット競合（Git Fast-Forward Reject）を防ぐため順次コミットする
-        // eslint-disable-next-line no-await-in-loop
         await publisher.commitArticle(article.content, article.metadata);
         logger.debug(`Article committed for ${data.product.asin}`);
       }
@@ -707,7 +702,6 @@ async function processArticles(
       );
 
       // 意図的なバッチスロットリング: 数千件の一括並列はリソース枯渇(EMFILE/OOM)を招くためチャンク単位で順次処理する
-      // eslint-disable-next-line no-await-in-loop
       const { count, paths } = await processArticleChunk(chunk, generator, cache, publisher, options, skipApi, useApi);
 
       generatedCount += count;

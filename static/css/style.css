@@ -2453,54 +2453,6 @@ a.competitor-preview:hover {
   line-height: 1.5;
 }
 
-/* Pros and Cons Grid */
-.pros-cons-grid {
-  display: grid;
-  grid-template-columns: 1fr;
-  gap: var(--spacing-lg);
-  margin: var(--spacing-lg) 0;
-}
-
-@media (min-width: 640px) {
-  .pros-cons-grid {
-    grid-template-columns: repeat(2, 1fr);
-  }
-}
-
-.pros-card {
-  background: var(--bg-gradient-pros);
-  border: 1px solid #10b981;
-  border-radius: var(--radius-lg);
-  padding: var(--spacing-lg);
-}
-
-.pros-card h4 {
-  color: var(--text-pros-title);
-  margin-bottom: var(--spacing-md);
-  font-size: 1.125rem;
-}
-
-.pros-card> :last-child {
-  margin-bottom: 0;
-}
-
-.cons-card {
-  background: var(--bg-gradient-cons);
-  border: 1px solid #ef4444;
-  border-radius: var(--radius-lg);
-  padding: var(--spacing-lg);
-}
-
-.cons-card h4 {
-  color: var(--text-cons-title);
-  margin-bottom: var(--spacing-md);
-  font-size: 1.125rem;
-}
-
-.cons-card> :last-child {
-  margin-bottom: 0;
-}
-
 /* Purchase Card */
 .purchase-card {
   background: linear-gradient(135deg, #f8fafc 0%, #f1f5f9 100%);
@@ -13928,89 +13880,6 @@ legend.font-size-label {
   color: #ffb86f;
 }
 
-/* 強みと弱み（メリット vs デメリット カード） */
-.article-content .content .pros-card {
-  background: rgba(16, 185, 129, 0.07);
-  border: 1px solid rgba(16, 185, 129, 0.25);
-  border-radius: 14px;
-  padding: 1.25rem;
-}
-
-[data-theme="dark"] .article-content .content .pros-card {
-  background: rgba(78, 222, 163, 0.08);
-  border-color: rgba(78, 222, 163, 0.22);
-}
-
-.article-content .content .cons-card {
-  background: rgba(239, 68, 68, 0.06);
-  border: 1px solid rgba(239, 68, 68, 0.25);
-  border-radius: 14px;
-  padding: 1.25rem;
-}
-
-[data-theme="dark"] .article-content .content .cons-card {
-  background: rgba(255, 180, 171, 0.08);
-  border-color: rgba(255, 180, 171, 0.22);
-}
-
-.article-content .content .pros-card ul,
-.article-content .content .cons-card ul {
-  display: flex;
-  flex-direction: column;
-  gap: 0.55rem;
-  margin-bottom: 0;
-}
-
-.article-content .content .pros-card ul li,
-.article-content .content .cons-card ul li {
-  background: rgba(255, 255, 255, 0.72);
-  border: 1px solid rgba(148, 163, 184, 0.16);
-  border-radius: 10px;
-  padding: 0.65rem 0.85rem 0.65rem 2.25rem;
-  margin-bottom: 0;
-  font-size: 0.925rem;
-  line-height: 1.55;
-}
-
-[data-theme="dark"] .article-content .content .pros-card ul li,
-[data-theme="dark"] .article-content .content .cons-card ul li {
-  background: rgba(15, 23, 42, 0.55);
-  border-color: rgba(148, 163, 184, 0.14);
-}
-
-.article-content .content .pros-card ul li::before,
-.article-content .content .cons-card ul li::before {
-  font-family: "Material Symbols Outlined";
-  font-weight: normal;
-  font-style: normal;
-  font-size: 1.15rem;
-  line-height: 1;
-  width: auto;
-  height: auto;
-  background: transparent;
-  border-radius: 0;
-  left: 0.65rem;
-  top: 0.78rem;
-}
-
-.article-content .content .pros-card ul li::before {
-  content: "add_circle";
-  color: #059669;
-}
-
-[data-theme="dark"] .article-content .content .pros-card ul li::before {
-  color: #4edea3;
-}
-
-.article-content .content .cons-card ul li::before {
-  content: "remove_circle";
-  color: #dc2626;
-}
-
-[data-theme="dark"] .article-content .content .cons-card ul li::before {
-  color: #ffb4ab;
-}
-
 /* ユーザーレビュー＆まとめの2カラム 良い点/気になる点 ボックス */
 .review-points-grid {
   display: grid;
@@ -14115,45 +13984,6 @@ legend.font-size-label {
 
 [data-theme="dark"] .article-content .content ul.semantic-list--cons li::before {
   color: #ffb4ab;
-}
-
-/* 使用シーン ピルグリッド */
-.article-content .content ul.semantic-list--scenes {
-  display: grid;
-  grid-template-columns: 1fr;
-  gap: 0.65rem;
-  margin-bottom: 1.5rem;
-}
-
-@media (min-width: 768px) {
-  .article-content .content ul.semantic-list--scenes {
-    grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
-  }
-}
-
-.article-content .content ul.semantic-list--scenes li {
-  background: var(--md-sys-color-surface-container-low, #f8fafc);
-  border: 1px solid var(--color-border);
-  border-radius: 10px;
-  padding: 0.7rem 0.9rem 0.7rem 2.2rem;
-  font-size: 0.9rem;
-  font-weight: 500;
-}
-
-[data-theme="dark"] .article-content .content ul.semantic-list--scenes li {
-  background: rgba(15, 23, 42, 0.5);
-  border-color: rgba(148, 163, 184, 0.16);
-}
-
-.article-content .content ul.semantic-list--scenes li::before {
-  content: "task_alt";
-  color: #d97706;
-  left: 0.65rem;
-  top: 0.8rem;
-}
-
-[data-theme="dark"] .article-content .content ul.semantic-list--scenes li::before {
-  color: #ffb86f;
 }
 
 /* 購入者の声（総括引用ボックス＆ペルソナ体験談2カラムカード） */

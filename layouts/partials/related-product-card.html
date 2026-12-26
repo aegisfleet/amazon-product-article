@@ -1,0 +1,59 @@
+{{- $itemPriceBucket := partial "utils-price-bucket.html" .Params.price -}}
+{{- $itemCategory := "" -}}
+{{- if .Params.categories -}}
+{{- $itemCategory = index .Params.categories 0 -}}
+{{- else if .Params.category -}}
+{{- $itemCategory = .Params.category -}}
+{{- end -}}
+<div class="pickup-card related-pickup-card">
+    <a href="{{ .RelPermalink }}" class="pickup-card-link" data-track-product="1"
+        data-asin="{{ .Params.asin }}"
+        data-category="{{ $itemCategory }}"
+        data-price-bucket="{{ $itemPriceBucket }}" data-price="{{ .Params.price }}">
+        <div class="pickup-card-image">
+            {{- if .Params.images -}}
+            <img src="{{ index .Params.images 0 }}" alt="{{ .Title }}" loading="lazy" decoding="async">
+            {{- else -}}
+            <div class="pickup-card-noimage">画像なし</div>
+            {{- end -}}
+        </div>
+        <div class="pickup-card-content">
+            {{- if $itemCategory -}}
+            <span class="pickup-card-category-label">{{ $itemCategory }}</span>
+            {{- end -}}
+            <p class="pickup-card-title">{{ .Title | truncate 30 }}</p>
+            <div class="pickup-card-meta">
+                {{- if .Params.score -}}
+                {{- $score := .Params.score | int -}}
+                {{- $scoreClass := "score-caution" -}}
+                {{- if ge $score 80 -}}
+                {{- $scoreClass = "score-excellent" -}}
+                {{- else if ge $score 70 -}}
+                {{- $scoreClass = "score-good" -}}
+                {{- else if ge $score 50 -}}
+                {{- $scoreClass = "score-fair" -}}
+                {{- end -}}
+                <span class="pickup-card-score m3-badge m3-badge-score {{ $scoreClass }}">
+                    <span class="material-symbols-outlined icon-score" aria-hidden="true">trophy</span> {{ .Params.score }}点
+                </span>
+                {{- end -}}
+                {{- if .Params.price -}}<span class="pickup-card-price">{{ .Params.price }}</span>{{-
+                end -}}
+            </div>
+        </div>
+    </a>
+    <div class="pickup-card-actions">
+        <button type="button" class="btn-compare-card related-compare-btn" data-compare-btn="1"
+            data-asin="{{ .Params.asin }}" data-title="{{ .Title }}" data-url="{{ .RelPermalink }}"
+            data-affiliate-url="{{ .Params.affiliate_url }}"
+            data-image="{{ if .Params.images }}{{ index .Params.images 0 }}{{ end }}"
+            data-price="{{ .Params.price }}" data-score="{{ .Params.score | default 0 }}"
+            data-savings="{{ .Params.savings_percentage | default 0 }}"
+            data-category="{{ $itemCategory }}"
+            data-specs='{{ partial "product-specs-json.html" .Params.specs }}'
+            aria-pressed="false" aria-label="{{ .Title }}を比較に追加">
+            <span class="material-symbols-outlined compare-icon" aria-hidden="true">balance</span>
+            <span class="compare-label">比較</span>
+        </button>
+    </div>
+</div>

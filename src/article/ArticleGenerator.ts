@@ -48,7 +48,6 @@ export class ArticleGenerator {
     section: '📊 ユーザーレビュー',
     positive: '👍 良い点',
     negative: '👎 気になる点',
-    useCases: '💡 使用シーン',
     voices: '🗣️ 購入者の声',
   };
 
@@ -460,7 +459,7 @@ export class ArticleGenerator {
 
     const sections: ArticleSection[] = [
       this.generateFeaturesSection(investigation),
-      this.generatePurchaseSection(product, affiliateTag, investigation),
+      this.generateSpecsSection(product, investigation),
       await this.generateUserReviewsSection(investigation, reviewAnalysis, template.sections.userReviews),
     ];
 
@@ -489,13 +488,9 @@ export class ArticleGenerator {
   }
 
   /**
-   * 購入セクションを生成
+   * スペック・基本情報セクションを生成
    */
-  private generatePurchaseSection(
-    product: Product,
-    _affiliateTag: string,
-    investigation: InvestigationResult,
-  ): ArticleSection {
+  private generateSpecsSection(product: Product, investigation: InvestigationResult): ArticleSection {
     // 基本情報行
     const infoRows: string[] = [
       `| ASIN | ${product.asin} |`,
