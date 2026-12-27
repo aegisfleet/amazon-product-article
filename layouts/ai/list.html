@@ -332,6 +332,9 @@
                 <p class="ai-prompt-explanation" style="margin-bottom: 0;">
                     Muse をご利用の場合は、このページの内容（または MCP サーバー URL <code>https://mcp.amazon-hikaku.com/mcp</code>）を Muse に共有して「この MCP サーバーを設定して」と伝えるだけで、接続設定まで自動で行うことができます。
                 </p>
+                <p class="ai-prompt-explanation" style="margin-bottom: 0;">
+                    なお、Python の urllib で接続するクライアントでは、initialize 応答が途中で切れて <code>IncompleteRead</code> になる場合があります。その場合は requests や httpx 等の HTTP ライブラリを使うよう Muse に伝えるか、再試行してください（当サーバーは読み取り専用です）。サーバーの状態は <code>https://mcp.amazon-hikaku.com/health</code> で確認できます。
+                </p>
             </article>
 
             <!-- MCP 対応クライアント全般 -->
