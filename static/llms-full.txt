@@ -50,6 +50,7 @@ AIアシスタントや自律型エージェントがユーザーの商品選び
 - `406`: `Accept` ヘッダーに `application/json` が必要です（Streamable HTTPでは通常 `application/json, text/event-stream`）。認証・APIキーは不要で、User-Agentによる制限もありません。
 - 初回遅延: コールドスタート時はデータ読み込みで数秒〜十数秒かかることがあります。タイムアウト30秒以上を目安に、失敗時は1回だけ再試行してください。`GET https://mcp.amazon-hikaku.com/health` で `data_loaded` / `data_loading` / `load_timings` を確認できます。
 - `429`: IPあたり240 req/minのレート制限です。応答の `Retry-After`（60秒）待って再試行してください。
+- `IncompleteRead`: Pythonのurllibで接続するクライアントでは、initialize応答が途中で切れて `IncompleteRead` になる場合があります。requestsやhttpx等のHTTPライブラリを使うか、読み取り専用なので再試行してください。サーバーの状態は `https://mcp.amazon-hikaku.com/health` で確認できます。
 - プロトコルバージョン: `2024-11-05` / `2025-03-26` / `2025-06-18` / `2025-11-25` に対応し、未知の新しいバージョンは対応可能な最新版へネゴシエーションされます。
 
 ### 相談プロンプト（MCP Prompts、全3種）
