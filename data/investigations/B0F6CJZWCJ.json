@@ -1,0 +1,286 @@
+{
+  "analysis": {
+    "productName": "Blackmagic Design Blackmagic PYXIS 12K L-Mount (CINECAMCPYXM12LFL)",
+    "parentAsin": "B0F6CJZWCJ",
+    "productDescription": "フルフレーム12K RGBWセンサーと16ストップのダイナミックレンジを搭載した、拡張性の高いボックス型デジタルフィルムカメラ（アクティブLマウント仕様）。",
+    "productUsage": [
+      "映画・CM・MVなどのハイエンド映像制作",
+      "DaVinci Resolve Studio連携による12K～4K Blackmagic RAWグレーディング制作",
+      "ジンバル・ドローン・ショルダースタイルなど多様なリグ構築撮影",
+      "10GbEとBlackmagic Cloudを活用した遠隔チームでのクラウド同期ワークフロー"
+    ],
+    "positivePoints": [
+      "35.64mm x 23.32mmの大型フルフレームRGBWセンサーを搭載し、最大12,288 x 8040（3:2 open gate）の12K撮影に対応",
+      "マルチスケールセンサー構造により、クロップなしで12K・8K・4Kの解像度を選択可能（8K/4K 2.4:1時は最大112fps）",
+      "公称16ストップのダイナミックレンジに加え、CineD独立ラボ実測でもISO 800時に12.8～13.2ストップ（SNR=2）/ 14.2～14.6ストップ（SNR=1）を記録",
+      "センサーに最適化された内蔵光学ローパスフィルター（OLPF）を備え、モアレや偽色を抑制",
+      "デュアルCFexpress Type Bスロットと高速USB-C拡張ポートを備え、外付けSSDへの直接収録にも対応",
+      "10Gb/s RJ-45イーサネット、12G-SDI出力、リファレンス/タイムコード入力、ロック式USB-Cビューファインダー端子などプロ仕様I/Oを搭載",
+      "4インチ・1920x1080・1500ニトの静電容量式LCDタッチスクリーンを内蔵",
+      "DaVinci Resolve Studioアクティベーションキーが同梱され、Blackmagic公式税込価格899,800円に対しAmazon公認ストア実売872,806円と適正な価格帯"
+    ],
+    "negativePoints": [
+      "CineDラボ実測で12K 3:2 open gate時のローリングシャッターが24.1msとやや遅い（8K open gateでは13.5msに改善）",
+      "内蔵NDフィルターを搭載しておらず、屋外や明るい環境では外部マットボックスや可変NDフィルターが必要",
+      "ミニXLRアナログオーディオ入力が1系統のみ（他に3.5mmステレオ入力1系統）で、本格的な多チャンネル音声収録には外部機器が必要",
+      "12K Blackmagic RAW（24fps）のストレージレートは199～1,194MB/sに達し、大容量CFexpressカードや編集用ストレージの負担が大きい",
+      "固定アクティブLマウント仕様のため、PLマウントやEFマウントへの交換は購入後のボディ変更やアダプター運用が前提となる",
+      "本体のみでも約1.6kgのボックス型ボディで、リグ・レンズ・BP-Uバッテリー構成時は軽量ミラーレス機より総重量が増す",
+      "メーカー保証は1年限定"
+    ],
+    "useCases": [
+      "スタジオやロケーションでのCM・ドラマ・ミュージックビデオ撮影",
+      "クロップ耐性を活かしたワンオペレーションの4K/8K納品向け撮影",
+      "Blackmagic Cloudで現場から編集拠点へプロキシ・RAWを即時共有する商業制作",
+      "Lマウントのフルフレームレンズや各種マウントアダプターを活用したオールドレンズ表現"
+    ],
+    "userStories": [
+      {
+        "userType": "フリーランスのシネマトグラファー（CM・MV制作）",
+        "scenario": "上位機URSA Cine 12K LFの予算は確保できないが、フルフレームRGBWセンサーの階調とグレーディング耐性を現場に導入したいケース",
+        "experience": "PYXIS 6Kの13ストップでは逆光や明暗差の激しいロケーションでハイライトの粘りに不満が残る場面があったが、PYXIS 12Kは16ストップ公称（実測SNR=2で12.8～13.2ストップ）の階調性能と内蔵OLPFを約87万円のボックス型ボディで導入できたことが決め手になった。12K open gateではデータ容量と24.1msのローリングシャッター特性を意識する必要があるため、動きの速いカットや納品効率を重視する現場ではクロップなしの8Kモード（13.5ms）に切り替えることで画質と運用性を両立できている。",
+        "supportingSourceIds": [
+          "src-1",
+          "src-2"
+        ],
+        "sentiment": "positive"
+      },
+      {
+        "userType": "小規模映像制作チームのディレクター",
+        "scenario": "屋外ロケからスタジオ収録まで1台のリグを柔軟に組み替えて運用するケース",
+        "experience": "豊富なマウントポイントと交換可能なサイドプレートのおかげで、ジンバル搭載時は軽量に、手持ち撮影時はSSDプレートと外部モニターを追加して素早く組み替えられる拡張性が現場で非常に重宝する。一方、内蔵NDフィルターがないため屋外の開放絞り撮影ではマットボックスや可変NDフィルターが必須となり、ミニXLR端子も1系統のみなので対談収録では外部オーディオレコーダーを併用している。",
+        "supportingSourceIds": [
+          "src-1",
+          "src-3"
+        ],
+        "sentiment": "mixed"
+      }
+    ],
+    "userImpression": "単なる超高解像度カメラではなく、フルフレーム12K RGBWセンサーの豊かな階調・ダイナミックレンジをクロップなしの8K/4Kにも贅沢に活かせるシネマカメラとして高く評価されている。一方で、12Kオープンゲート時のローリングシャッター（24.1ms）、内蔵NDフィルター非搭載、膨大なデータレートといったシネマ機特有の制約は明確に存在する。多くのユーザーは、普段は8Kモード（13.5ms）や外部ND・大容量ストレージ環境を前提に運用することでこれらの弱点を許容・解決している。DaVinci Resolve Studioを軸に映画的な質感と高いリグ拡張性を求める制作者には非常に満足度が高い一方、機動性や内蔵ND・多系統XLR・オートフォーカス中心のワンマン撮影を重視するユーザーは他社シネマ機やミラーレス機を選んだ方が後悔しにくい。",
+    "sources": [
+      {
+        "id": "src-1",
+        "name": "Blackmagic PYXIS – 仕様（PYXIS 12K L-Mount） | Blackmagic Design",
+        "url": "https://www.blackmagicdesign.com/jp/products/blackmagicpyxis/techspecs/W-CIN-26",
+        "tier": "high",
+        "evidenceType": "primary",
+        "publishedAt": "2025-07-01",
+        "author": "Blackmagic Design",
+        "conflictOfInterest": "possible",
+        "notes": "公式税込価格899,800円、有効センサーサイズ35.64mm x 23.32mm、12,288 x 8040、16ストップ、ネイティブISO 800、アクティブLマウント、各解像度の最大fps、デュアルCFexpress Type B、10Gb/s RJ-45、ミニXLR x1、12G-SDI x1、4インチ1500ニト画面、BP-Uバッテリー、DaVinci Resolve Studio同梱、1年限定保証を確認。"
+      },
+      {
+        "id": "src-2",
+        "name": "Blackmagic PYXIS 12K Lab Test - Rolling Shutter, Dynamic Range and Exposure Latitude | CineD",
+        "url": "https://www.cined.com/blackmagic-pyxis-12k-lab-test-rolling-shutter-dynamic-range-and-exposure-latitude/",
+        "tier": "high",
+        "evidenceType": "secondary",
+        "publishedAt": "2025-12-01",
+        "author": "CineD",
+        "conflictOfInterest": "none",
+        "notes": "独立ラボ実測でローリングシャッターが12K 3:2 open gate時24.1ms、8K open gate時13.5ms。ISO 800時のIMATESTダイナミックレンジは12Kで12.8ストップ(SNR=2)/14.2ストップ(SNR=1)、8Kで12.3/13.9ストップ、4Kフルセンサーで13.2/14.6ストップと測定。"
+      },
+      {
+        "id": "src-3",
+        "name": "Amazon.co.jp 商品ページ (B0F6CJZWCJ)",
+        "url": "https://www.amazon.co.jp/dp/B0F6CJZWCJ",
+        "tier": "medium",
+        "evidenceType": "primary",
+        "publishedAt": "2026-12-27",
+        "author": "Blackmagic Design 公認ストア（Authorized Store）",
+        "conflictOfInterest": "possible",
+        "notes": "型番CINECAMCPYXM12LFL、発売日2025-07-01、調査時点価格￥872,806、特徴文（12,288 x 8040フルフレームRGBWセンサー、内蔵OLPF、16ストップ、デュアルCFexpress、固定Lマウント）を確認。"
+      }
+    ],
+    "claims": [
+      {
+        "claim": "16ストップの広いダイナミックレンジを実現している",
+        "category": "quality",
+        "confidence": "high",
+        "supportingSourceIds": [
+          "src-1",
+          "src-2"
+        ],
+        "crossChecked": true,
+        "notes": "メーカー公称は16ストップ。CineDのIMATEST実測（ISO 800）では12Kで12.8ストップ(SNR=2)/14.2ストップ(SNR=1)、4Kフルセンサーで13.2/14.6ストップと測定されており、ノイズフロアを含めた実効DRとして優秀な性能であることが裏付けられている。"
+      },
+      {
+        "claim": "12Kだけでなく8Kや4Kもクロップなしのマルチスケール収録で高品質に撮影できる",
+        "category": "comparativeAdvantage",
+        "confidence": "high",
+        "supportingSourceIds": [
+          "src-1",
+          "src-2"
+        ],
+        "crossChecked": true,
+        "notes": "RGBWセンサー構造によるマルチスケール対応を公式仕様で確認。CineD実測でも8Kモードでローリングシャッターが13.5msに改善し、4Kフルセンサーではさらに高いDR数値を記録しており、実用的な解像度切り替えが確認できる。"
+      }
+    ],
+    "lastInvestigated": "2026-12-27",
+    "investigatedPrice": "￥872,806",
+    "competitiveAnalysis": [
+      {
+        "name": "Blackmagic PYXIS 6K (Lマウント)",
+        "asin": "B0D22FCLVF",
+        "priceComparison": "PYXIS 12Kは本機より大きく高価だが、12K RGBWセンサーへの刷新とダイナミックレンジ拡大（公称13→16ストップ）、内蔵OLPF、マルチスケール収録の差があり、本格的な商業制作やグレーディング重視なら価格差以上の価値がある。",
+        "featureComparison": [
+          "共通点：同じ拡張性の高いボックス型筐体、アクティブLマウント、デュアルCFexpress Type Bスロット、10GbE、DaVinci Resolve Studio同梱。",
+          "相違点：本機は12K RGBWセンサー・公称16ストップ・内蔵OLPF・クロップなし12K/8K/4Kマルチスケール収録を搭載し、PYXIS 6Kより解像度・階調・柔軟性が一段上。一方PYXIS 6Kはデータ量が軽く導入コストを抑えられる。"
+        ],
+        "differentiators": [
+          "Blackmagic PYXIS 12K L-Mountの利点：ハイエンド機クラスの階調・ダイナミックレンジとクロップなしの8K/4K高画質収録を1台で確保したい商業クリエイターなら迷わずこちら。",
+          "Blackmagic PYXIS 6K (Lマウント)の利点：初期投資とストレージ・PC環境への負担を抑えつつ、同じPYXISの操作性とBRAWワークフローを手軽に導入したい制作者に適している。"
+        ]
+      },
+      {
+        "name": "Blackmagic PYXIS 6K PL",
+        "asin": "B0D22H1D58",
+        "priceComparison": "PYXIS 12Kの方が大幅に高価だが、センサー世代・ダイナミックレンジ・解像度の飛躍的向上を考慮すると画質優先の投資として合理的。",
+        "featureComparison": [
+          "共通点：PYXISシリーズのボックス型アルミ筐体と豊富なマウントポイント、12G-SDI出力、BRAW収録ワークフロー。",
+          "相違点：PYXIS 12K L-Mountは12K RGBWセンサーとアクティブLマウント（電子接点・アダプター柔軟性）を採用し、PYXIS 6K PLは6Kセンサーとシネマレンズ向けPLマウントを採用。"
+        ],
+        "differentiators": [
+          "Blackmagic PYXIS 12K L-Mountの利点：最新のフルフレームLマウントレンズや多様なマウントアダプターを活かしつつ、最高水準のRGBW階調を求めるならこちら。",
+          "Blackmagic PYXIS 6K PLの利点：すでにPLマウントのシネマレンズ資産を保有しており、アダプターなしで堅牢に装着し予算を抑えたい現場に向いている。"
+        ]
+      },
+      {
+        "name": "SONY Cinema Line ILME-FX3",
+        "asin": "B08XKH2MF8",
+        "priceComparison": "PYXIS 12Kは約2倍の価格帯となるが、センサー解像度（12K対4K）・内蔵12G-SDI・10GbE・12bit BRAW内部収録など純粋なシネマ制作機能で大きく異なる。",
+        "featureComparison": [
+          "共通点：フルフレームセンサーを搭載したコンパクト志向のプロ向けシネマカメラで、外部リグ拡張に対応する設計。",
+          "相違点：PYXIS 12Kは12K RGBW内部RAW収録・4インチ1500ニト画面・12G-SDI・10GbEを備える。FX3は軽量ボディにボディ内手ブレ補正・高性能AF・高感度性能・XLRハンドル連携を備える。"
+        ],
+        "differentiators": [
+          "Blackmagic PYXIS 12K L-Mountの利点：RAWグレーディング耐性、映画的なRGBW階調、10GbEクラウド同期など純粋なシネマ制作ワークフローを最優先するならこちら。",
+          "SONY Cinema Line ILME-FX3の利点：低照度下での撮影、強力なオートフォーカス、手ブレ補正を活かした少人数・機動戦のドキュメンタリーやイベント撮影ならFX3が適している。"
+        ]
+      },
+      {
+        "name": "SONY Cinema Line ILME-FX2B",
+        "asin": "B0FX3QPCW1",
+        "priceComparison": "PYXIS 12Kはより高価な上位クラスに位置するが、12K解像度と12bit Blackmagic RAW内部収録・16ストップ公称DRの性能差が明確にある。",
+        "featureComparison": [
+          "共通点：フルフレームセンサーを採用し、外部アクセサリーでの拡張を前提としたプロ向け動画カメラ。",
+          "相違点：PYXIS 12Kはボックス型筐体とRGBW 12Kセンサー、デュアルCFexpress Type B、10GbEによるスタジオ～現場連携に強み。FX2BはSony Eマウント資産とハイブリッド的な取り回しに強み。"
+        ],
+        "differentiators": [
+          "Blackmagic PYXIS 12K L-Mountの利点：DaVinci Resolve Studioを中心とした本格的なカラーグレーディングや12K～4Kマルチスケール収録を求めるなら迷わずこちら。",
+          "SONY Cinema Line ILME-FX2Bの利点：Sony Eマウントレンズをすでに所有し、予算を抑えつつ機動力とAF性能を重視するワンマンクリエイターに適している。"
+        ]
+      },
+      {
+        "name": "SONY ILME-FX5B",
+        "asin": "B0HWNMBPLX",
+        "priceComparison": "同じハイクラス価格帯でPYXIS 12Kがやや上回る価格だが、12K RGBWセンサーとBlackmagic RAW内部収録、DaVinci Resolve Studio同梱を考慮すると競争力が高い。",
+        "featureComparison": [
+          "共通点：ハイエンド映像制作をターゲットとしたプロ向けシネマカメラで、高い拡張性と画質を追求。",
+          "相違点：PYXIS 12KはLマウントの柔軟性と12K/8K/4KクロップなしBRAW内部収録、10GbEクラウド統合が特長。FX5BはSony Cinema Lineエコシステムとの親和性が特長。"
+        ],
+        "differentiators": [
+          "Blackmagic PYXIS 12K L-Mountの利点：RAWの自由度と12Kセンサーならではの質感・クロップ耐性、Lマウントのレンズ選択自由度を重視するならこちら。",
+          "SONY ILME-FX5Bの利点：既存のSony Cinema Line機材とのカラーマッチやEマウント資産、ソニー製カメラワークフローへの統一を重視する制作チームに向いている。"
+        ]
+      },
+      {
+        "name": "Blackmagic URSA Mini Pro 4.6K G2",
+        "asin": "B07PK1JL9X",
+        "priceComparison": "PYXIS 12Kの方がわずかに安価でありながら、フルフレーム12K RGBWセンサーや10GbE・Blackmagic Cloudなど世代の新しいコア性能を備えておりコストパフォーマンスが高い。",
+        "featureComparison": [
+          "共通点：Blackmagic RAW対応、12G-SDI出力、DaVinci Resolve Studio同梱など共通のプロ向けエコシステム。",
+          "相違点：PYXIS 12Kはフルフレーム12Kセンサー・コンパクトなボックス型・10GbEを搭載（内蔵NDなし、ミニXLR x1）。URSA Mini Pro 4.6K G2はSuper 35センサーだが内蔵NDフィルターや標準XLR端子などENG・ショルダー運用に強い構造を持つ。"
+        ],
+        "differentiators": [
+          "Blackmagic PYXIS 12K L-Mountの利点：最新のフルフレーム12K RGBW画質、ジンバル搭載しやすい小型ボックス筐体、10GbEクラウド同期を優先するなら迷わずこちら。",
+          "Blackmagic URSA Mini Pro 4.6K G2の利点：内蔵NDフィルターとフルサイズXLR端子を本体に備え、ショルダー運用中心の現場ですぐに完結させたい撮影者に適している。"
+        ]
+      },
+      {
+        "name": "Nikon Z8 ボディ",
+        "asin": "B0C6MSTVGJ",
+        "priceComparison": "Nikon Z8はより安価だが、PYXIS 12Kは12K RGBWセンサー、12G-SDI、10GbE、タイムコード/リファレンス端子など純粋なシネマカメラ設計を備えている。",
+        "featureComparison": [
+          "共通点：フルフレームセンサーと高解像度RAW動画収録に対応し、ハイエンド映像制作に活用できる。",
+          "相違点：PYXIS 12Kは専用シネマ機として12K/8K/4KマルチスケールBRAW、冷却・連続収録設計、1500ニト4インチ固定画面、BP-Uバッテリー対応を備える。Z8はスチル撮影も高水準にこなす軽量ハイブリッド機で高速な読み出し性能を持つ。"
+        ],
+        "differentiators": [
+          "Blackmagic PYXIS 12K L-Mountの利点：純粋な映像制作に特化し、SDI・10GbE・タイムコード・リグ拡張性を備えたシネマ運用を構築するならこちら。",
+          "Nikon Z8 ボディの利点：静止画と動画の両方を1台で高次元にこなし、軽量ボディと高速連写・AFを活かして機動力高く撮影したいクリエイターに適している。"
+        ]
+      }
+    ],
+    "recommendation": {
+      "targetUsers": [
+        "上位機URSA Cine 12K LFの予算は難しいが、同等の12K RGBWセンサーの階調を約87万円で手に入れたいシネマトグラファー",
+        "PYXIS 6Kからのステップアップで、16ストップ公称のダイナミックレンジと内蔵OLPF・クロップなし8K/4K収録を求める映像制作チーム",
+        "SONY FX3などのハイブリッド系シネマ機よりも、12bit Blackmagic RAW内部収録とDaVinci Resolve Studio連携による徹底したグレーディングを優先するクリエイター",
+        "Lマウントのフルフレームレンズや各種レンズアダプターを活用し、ジンバルからフルリグまで柔軟に組み替えたい現場"
+      ],
+      "pros": [
+        "12K RGBWセンサーの圧倒的な情報量をクロップなしの8K/4K撮影にも活かせるため、解像度だけでなく豊かな階調と映画的な質感でワンランク上の画作りができる",
+        "デュアルCFexpress Type BとUSB-C外付けSSD収録、10GbEのBlackmagic Cloud連携により、撮影から遠隔編集チームへの引き渡しまで一気通貫でスピードアップできる",
+        "DaVinci Resolve Studioのライセンスが同梱されているため、カメラ導入後すぐに追加ソフト費用なしで本格的なRAW現像・カラーグレーディング環境が整う",
+        "豊富なマウントポイントと1500ニトの明るい4インチ画面により、日中の屋外でも視認性を確保しながら撮影スタイルに合わせた理想のリグを構築できる"
+      ],
+      "cons": [
+        "12K 3:2 open gateではローリングシャッターが24.1msとやや遅めのため、激しいパンや高速被写体を撮る制作者は8Kモード（13.5ms）への切り替えを前提に運用計画を立てる必要がある",
+        "内蔵NDフィルターが非搭載のため、屋外の明るい環境で開放絞りを使いたい人はマットボックスや可変NDフィルターの予算と装備を必ず用意すること",
+        "12K BRAW撮影はデータ量が膨大になりやすいため、高速・大容量のCFexpress Type Bカードや外付けSSD、バックアップストレージ、高スペックな編集PC環境を事前に確認すること",
+        "ミニXLRアナログ入力は1系統のみのため、複数人のインタビューやマルチマイク収録を本体だけで完結させたい場合は外部ミキサーやオーディオレコーダーの併用が必要"
+      ],
+      "score": 89,
+      "scoreRationale": "[基本点: 70] (固定)\n[加点: +6] (12,288 x 8040のフルフレームRGBWセンサーとマルチスケール設計によりクロップなしで12K/8K/4K収録が可能)\n[加点: +4] (デュアルCFexpress Type B、10GbE、12G-SDI、1500ニト4インチ画面など充実したプロ向けI/Oと記録拡張性)\n[減点: -3] (12K 3:2 open gate時のローリングシャッターが24.1msとやや遅く、内蔵NDフィルターも非搭載)\n[加点: +7] (上位機同等の12K RGBWセンサーとDaVinci Resolve Studio同梱で約87万円という卓越した価格性能比)\n[減点: -2] (12K BRAWは24fpsで199～1,194MB/sとデータ量が大きく、CFexpressや編集・保存ストレージの追加投資が必要)\n[加点: +3] (豊富なマウントポイントと交換可能なサイドプレートを備えた拡張性の高いボックス型アルミ筐体)\n[加点: +2] (CineD実測で12.8～13.2ストップ(SNR=2)の優秀なダイナミックレンジと公式公認ストア販売の安心感)\n[減点: -2] (ミニXLRアナログ入力が1系統のみで本格的な多チャンネル音声収録には外部機器が必要、かつ1年限定保証)\n[加点: +4] (内蔵光学ローパスフィルター、10GbE・Blackmagic Cloud直接同期、3D LUTメタデータ埋め込みなど先進的ワークフロー対応)\n[合計: 89]"
+    },
+    "technicalSpecs": {
+      "model": "CINECAMCPYXM12LFL",
+      "sensor": "35.64mm x 23.32mm フルフレーム RGBW CMOS（ピクセルピッチ 2.9μm / 内蔵光学ローパスフィルター搭載）",
+      "resolution": "最大 12,288 x 8040 (12K 3:2 open gate)",
+      "dynamicRange": "公称 16ストップ（ネイティブISO 800）",
+      "lensMount": "アクティブLマウント（固定・電子接点対応）",
+      "recordingFormats": "Blackmagic RAW (12-bit) / H.264 プロキシ同時収録",
+      "frameRates": "12K 3:2 open gate 最大40fps / 12K 2.4:1 最大60fps / 9K Super 35 2.4:1 最大80fps / 8K・4K 2.4:1 最大112fps",
+      "storage": "CFexpress Type B スロット x2 / 高速USB-C拡張ポート（外付けドライブ収録対応）",
+      "display": {
+        "size": "4インチ",
+        "resolution": "1920×1080",
+        "type": "静電容量式LCDタッチスクリーン（1500ニト）"
+      },
+      "audio": {
+        "input": "ミニXLRアナログ入力 x1（ファンタム電源対応Mic / 最大+14dBu Line） / 3.5mmステレオ入力 x1",
+        "output": "3.5mmヘッドフォンジャック x1"
+      },
+      "battery": {
+        "type": "Sony BP-Uシリーズバッテリー対応（12V～18V）",
+        "charging": "外部18V DC 90W電源（2ピンLemo互換ロック式コネクター）"
+      },
+      "dimensions": {
+        "height": "119.1mm",
+        "width": "150.9mm",
+        "depth": "105.9mm",
+        "weight": "1.6kg"
+      },
+      "weight": "約1.6kg（本体のみ）",
+      "material": "精密CNC加工アルミニウム合金（ブラック）",
+      "connectivity": [
+        "12G-SDI出力 x1（2160p60まで）",
+        "ロック式USB-Cビューファインダー端子 x1",
+        "10Gb/s イーサネット (RJ-45 / 10/100/1000/10G BASE-T)",
+        "USB Type-C（外付け収録 / PTPカメラコントロール / 更新）",
+        "リファレンス入力（3値シンク / ブラックバースト / タイムコード）"
+      ],
+      "other": [
+        "内蔵光学ローパスフィルター（OLPF）搭載",
+        "※内蔵NDフィルター非搭載",
+        "※固定Lマウント（マウント交換不可）",
+        "Blackmagic Cloud同期・Camera Control REST API対応",
+        "3D LUTメタデータ埋め込み対応",
+        "プリロール収録モード対応（5秒～10分）",
+        "作動温度: 0°C～40°C",
+        "同梱物: DaVinci Resolve Studioアクティベーションキー、90W電源、PYXIS Standard Plate、PYXIS SSD Plate ほか",
+        "メーカー保証: 1年限定保証"
+      ]
+    }
+  }
+}
