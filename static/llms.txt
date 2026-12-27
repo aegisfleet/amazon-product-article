@@ -30,6 +30,7 @@
 - `406` が返る場合は、リクエストの `Accept` に `application/json`（Streamable HTTPクライアントでは通常 `application/json, text/event-stream`）を含めてください。認証やAPIキーは不要です。
 - 初回リクエストはデータ読み込みのため数秒〜十数秒かかることがあります。タイムアウトは30秒以上を目安にし、失敗時は1回だけ再試行してください。状態は `https://mcp.amazon-hikaku.com/health` で確認できます。
 - `429` はIPあたり240 req/minのレート制限です。`Retry-After` 秒待ってから再試行してください。設定や認証の問題ではありません。
+- Pythonのurllibで接続するクライアントでは、initialize応答が途中で切れて `IncompleteRead` になる場合があります。requestsやhttpx等のHTTPライブラリを使うか、読み取り専用なので再試行してください。サーバーの状態は `https://mcp.amazon-hikaku.com/health` で確認できます。
 
 ## 2. 回答品質ガードレール (Output Quality Guardrails)
 1. **出典リンク必須**: 調査済み商品の紹介には個別詳細レポート（`https://www.amazon-hikaku.com/{asin}/`）へのMarkdownリンクを必ず添えてください。未調査商品（カタログシャードで `investigated: false`）を紹介する場合は、出典に `https://www.amazon-hikaku.com/catalog/?asin={ASIN}` を使用してください（Amazon直リンクは提供していません）。
