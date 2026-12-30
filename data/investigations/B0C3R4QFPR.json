@@ -1,86 +1,137 @@
 {
   "analysis": {
-    "productName": "Anker Soundcore Q20i",
-    "parentAsin": "B0C3R4QFPR",
-    "productDescription": "アクティブノイズキャンセリングとマルチポイント接続に対応し、最大60時間の再生が可能なエントリー向けワイヤレスヘッドホン。",
+    "productName": "Anker Soundcore Q20i ブラック",
+    "parentAsin": "B0CC4R4WMT",
+    "productDescription": "ハイブリッド式アクティブノイズキャンセリング（ANC）、外音取り込み、マルチポイント接続に対応し、通常時最大60時間の長時間再生を実現したAnker Soundcoreのエントリー向けオーバーイヤーワイヤレスヘッドホン（型番：A3004Z11／AMZ-A3004）。",
     "productUsage": [
-      "音楽鑑賞",
-      "テレワーク・オンライン会議",
-      "通勤・通学時の使用"
+      "通勤・通学時の音楽鑑賞",
+      "テレワーク・Web会議",
+      "カフェや移動中での集中作業",
+      "付属AUXケーブルを使った有線リスニング"
     ],
     "positivePoints": [
-      "5000円以下の低価格帯ながらアクティブノイズキャンセリング(ANC)を搭載",
-      "2台の端末に同時接続できるマルチポイントに対応",
-      "ANCオフ時で最大60時間、ANCオン時で最大40時間のロングバッテリー",
-      "専用アプリ(Soundcore)対応で22種類のイコライザー設定が可能"
+      "6,990円という価格帯でハイブリッド式アクティブノイズキャンセリング（ANC）と外音取り込みモードを搭載している",
+      "同時に2台の機器と接続できるマルチポイントに対応し、スマートフォンとPCの切り替えが可能",
+      "ANCオフ時で最大60時間、ANCオン時で最大40時間の再生に対応し、5分間の充電で約4時間再生できる急速充電機能も備える",
+      "40mm大口径ドライバーを搭載し、付属の3.5mm AUXケーブルによる有線接続時はハイレゾ音源再生に対応する",
+      "専用Soundcoreアプリで22種類のイコライザープリセット選択やモード切り替えが行える",
+      "約246gの比較的軽量な設計で、技適マーク認証済み・AnkerDirect正規販売かつ18ヶ月保証（会員登録後＋6ヶ月）が付属する"
     ],
     "negativePoints": [
-      "LDACなどの高音質コーデックやハイレゾワイヤレスには非対応",
-      "ノイズキャンセリング性能は上位機種や最新の競合機種(最大-50dBクラス)と比較すると控えめ"
+      "Bluetooth規格は5.0であり、対応コーデックはSBC/AACのみ（LDAC等のワイヤレスハイレゾコーデックには非対応）",
+      "同ブランド上位機のSoundcore Space One（実売8,380円前後）やEarFun Tune Pro（実売7,590円前後）と比較すると、Bluetoothバージョンや対応コーデック・バッテリー寿命面で見劣りする",
+      "2023年8月発売モデルのため、上位モデルに搭載されているウルトラノイズキャンセリング 2.0/3.5世代の高度な風切り音低減アルゴリズムは非搭載"
     ],
     "useCases": [
-      "自宅でのリモートワーク",
-      "カフェなどの出先での作業",
-      "長時間の移動"
+      "電車や飛行機など低周波ノイズが多い環境での移動",
+      "自宅でのリモートワークとスマートフォン音楽再生の併用",
+      "長距離移動や充電頻度を減らしたい日常使い",
+      "有線接続でPCやオーディオ機器のハイレゾ音源を楽しむシーン"
     ],
     "userStories": [
       {
-        "userType": "テレワーク中心の会社員",
-        "scenario": "自宅でのオンライン会議と作業中のBGM再生",
-        "experience": "5,000円以下でマルチポイント接続に対応しているのが最大の決め手でした。PCでのWeb会議とスマホでの音楽再生をシームレスに切り替えられ、仕事効率が上がりました。LDAC非対応ですが、オンライン会議やBGM用途としては全く問題なく、マイク付きで重宝しています。",
+        "userType": "テレワークと外出が多い会社員",
+        "scenario": "自宅でのPC Web会議と通勤電車内での音楽鑑賞を1台でこなしたい",
+        "experience": "7,000円前後の予算で、マルチポイント対応・ANC搭載・Ankerのサポート体制が揃っている点を決め手に選定。PCで会議に参加しながらスマホ側への切り替えもスムーズで、充電も週に一度程度で済むため使い勝手が良い。一方で、LDACなどの高音質ワイヤレスコーデックには非対応なので、音質の解像度を突き詰める用途には向かないと割り切って使っている。",
         "supportingSourceIds": [
-          "src-1"
+          "src-1",
+          "src-2"
         ],
         "sentiment": "positive"
       },
       {
-        "userType": "学生",
-        "scenario": "通学時の電車内やカフェでの学習",
-        "experience": "手頃な価格でノイキャン付きのヘッドホンを探していて購入。電車の走行音など低周波ノイズを程よく抑えてくれるので、勉強に集中しやすくなりました。アプリで好みの音質にいじれるのも楽しいポイントです。",
+        "userType": "通学中の学生・カフェ作業ユーザー",
+        "scenario": "電車内やカフェの環境音を抑えて動画視聴や勉強に集中したい",
+        "experience": "高価なハイエンドANCヘッドホンには手が出ないため、手頃な価格で外音取り込みと専用アプリEQが使えるQ20iを選択。自動車や電車の低周波ノイズを抑えながら、アナウンスや会計時だけ外音取り込みに切り替えられるのが便利。約246gと軽めなため持ち運びやすいが、上位機種と比べるとANCの強さやBluetooth 5.0という世代の古さが気になる場面もある。",
         "supportingSourceIds": [
-          "src-1"
+          "src-1",
+          "src-2"
         ],
-        "sentiment": "positive"
+        "sentiment": "mixed"
       }
     ],
-    "userImpression": "5,000円以下の価格帯でありながら「ANC搭載」「マルチポイント対応」「専用アプリでのカスタマイズ」という実用性の高い機能を網羅している点で、極めてコストパフォーマンスが高いと評価されています。ハイレゾ相当の高音質(LDAC等)を求めるユーザーには不向きですが、仕事用のサブ機やノイキャン付きヘッドホンの入門機としては、Ankerならではの安定感があり、購入者の満足度は非常に高い傾向にあります。",
+    "userImpression": "6,990円でハイブリッドANC、外音取り込み、マルチポイント、最大60時間再生、専用アプリEQといった実用機能をひと通り揃えた堅実なエントリー機として評価されている。Bluetooth 5.0かつSBC/AACのみ（ワイヤレスハイレゾ非対応）という制約はあるものの、有線AUX接続でのハイレゾ対応や22種EQでの調整でカバーできる点が受け入れられている。総じて「サポートの安心感を含めて7,000円以内で失敗しにくい実用機を求める人」は満足しやすく、「あと1,000円前後出してでもLDAC対応や最新Bluetooth規格、より強力なANCが欲しい人」は上位機や競合機を選んだ方が後悔しにくい傾向にある。",
     "sources": [
       {
         "id": "src-1",
-        "name": "Amazon Product Data (Anker公式ストア)",
+        "name": "Amazon.co.jp 商品ページ（Anker Soundcore Q20i ブラック / AnkerDirect）",
         "url": "https://www.amazon.co.jp/dp/B0C3R4QFPR",
         "tier": "high",
         "evidenceType": "primary",
-        "publishedAt": "2026-08-04",
-        "author": "Anker",
+        "publishedAt": "2026-12-30",
+        "author": "Anker / Amazon.co.jp",
         "conflictOfInterest": "possible",
-        "notes": "製品仕様、価格、機能説明などの公式情報を確認。"
+        "notes": "2026-12-30時点の販売価格（￥6,990）、販売元（AnkerDirect）、機能特徴、パッケージ内容、寸法・重量・型番（AMZ-A3004）を確認。"
       },
       {
         "id": "src-2",
-        "name": "Amazon Product Data (競合商品)",
-        "url": "https://www.amazon.co.jp/s?k=ワイヤレスヘッドホン",
+        "name": "Anker Japan 公式オンラインストア（Soundcore Q20i 製品ページ）",
+        "url": "https://www.ankerjapan.com/products/a3004",
+        "tier": "high",
+        "evidenceType": "primary",
+        "publishedAt": "2026-12-30",
+        "author": "Anker Japan",
+        "conflictOfInterest": "possible",
+        "notes": "公式スペック（サイズ約176×80×185mm、重さ約246g、Bluetooth 5.0、SBC/AAC、充電時間約2時間、USB Type-C、40mmドライバー、5分充電で約4時間再生、型番A3004Z11、18ヶ月＋6ヶ月保証）を確認。"
+      },
+      {
+        "id": "src-3",
+        "name": "Amazon.co.jp 競合商品データ（Anker Soundcore Q30i ブラック）",
+        "url": "https://www.amazon.co.jp/dp/B0DPX7W84T",
         "tier": "medium",
         "evidenceType": "secondary",
-        "publishedAt": "2026-08-04",
-        "author": "Amazon",
+        "publishedAt": "2026-12-30",
+        "author": "Amazon.co.jp",
         "conflictOfInterest": "none",
-        "notes": "同価格帯の競合商品(EDIFIER, UGREEN, SOUNDPEATS等)の仕様や価格と比較。"
+        "notes": "￥8,990、Bluetooth 5.3、ウルトラノイズキャンセリング、最大80時間再生、有線ハイレゾ対応を確認。"
+      },
+      {
+        "id": "src-4",
+        "name": "Amazon.co.jp 競合商品データ（Anker Soundcore Space One ブラック）",
+        "url": "https://www.amazon.co.jp/dp/B0C6MK4LXR",
+        "tier": "medium",
+        "evidenceType": "secondary",
+        "publishedAt": "2026-12-30",
+        "author": "Amazon.co.jp",
+        "conflictOfInterest": "none",
+        "notes": "￥8,380、Bluetooth 5.3、ウルトラノイズキャンセリング 2.0、LDAC/ハイレゾ対応（無線/有線）、最大55時間再生を確認。"
+      },
+      {
+        "id": "src-5",
+        "name": "Amazon.co.jp 競合商品データ（EarFun Tune Pro ブラック）",
+        "url": "https://www.amazon.co.jp/dp/B0DJ7293PM",
+        "tier": "medium",
+        "evidenceType": "secondary",
+        "publishedAt": "2026-12-30",
+        "author": "Amazon.co.jp",
+        "conflictOfInterest": "none",
+        "notes": "￥7,590、Bluetooth 5.4、40mm+10mmデュアルドライバー、最大45dB NC、最大120時間再生、有線ハイレゾ対応を確認。"
       }
     ],
     "claims": [
       {
-        "claim": "最大60時間の長時間再生",
+        "claim": "ANCオフ時で最大60時間、ANCオン時で最大40時間の長時間再生が可能",
         "category": "durability",
         "confidence": "high",
         "supportingSourceIds": [
-          "src-1"
+          "src-1",
+          "src-2"
         ],
         "crossChecked": true,
-        "notes": "ANCオフ時の仕様であり、同価格帯の標準的なバッテリー寿命（40～50時間）を上回る長寿命を実現している。"
+        "notes": "Amazon商品ページとAnker Japan公式サイトの両方で一致確認。なお再生可能時間は音量や使用環境によって変動する注記あり。"
       },
       {
-        "claim": "同時に2台の機器に接続可能なマルチポイント対応",
+        "claim": "5分間の充電で約4時間の音楽再生ができる急速充電に対応",
+        "category": "quality",
+        "confidence": "medium",
+        "supportingSourceIds": [
+          "src-2"
+        ],
+        "crossChecked": false,
+        "notes": "Anker Japan公式サイトの製品説明で確認。満充電時間は約2時間と明記されている。"
+      },
+      {
+        "claim": "ハイブリッドアクティブノイズキャンセリングにより低周波ノイズを除去",
         "category": "comparativeAdvantage",
         "confidence": "high",
         "supportingSourceIds": [
@@ -88,82 +139,154 @@
           "src-2"
         ],
         "crossChecked": true,
-        "notes": "5,000円以下の価格帯でマルチポイントに対応している製品は珍しく、ビジネス用途での強力な利点となっている。"
+        "notes": "Amazon商品ページとAnker公式の両方で記載を確認。ただし上位機種のウルトラノイズキャンセリング 2.0/3.5ほどの遮音・風切り音抑制仕様は謳われていない。"
       }
     ],
-    "lastInvestigated": "2026-08-04",
+    "lastInvestigated": "2026-12-30",
+    "investigatedPrice": "￥6,990",
     "competitiveAnalysis": [
       {
-        "name": "EDIFIER W820NB Plus Gen2",
-        "asin": "B0FB8K95PH",
-        "priceComparison": "対象商品より約2,000円高いが、LDAC対応や強力なANC(-49dB)、より長いバッテリー寿命を備えている。",
+        "name": "Anker Soundcore Space One ブラック",
+        "asin": "B0C6MK4LXR",
+        "priceComparison": "対象商品よりやや高いが、差額以上の価値があるLDAC対応やウルトラノイズキャンセリング 2.0を備えており、価格差を許容できるなら有力な上位選択肢になる。",
         "featureComparison": [
-          "共通点：ANC搭載、マルチポイント対応、専用アプリ対応",
-          "相違点：EDIFIERはLDAC(ハイレゾ)に対応し、ANC性能が-49dBと強力。バッテリーも最大88時間とさらに長寿命だが、価格がやや高い。"
+          "共通点：Anker Soundcoreブランド、マルチポイント対応、外音取り込み、専用アプリ対応、有線ハイレゾ対応",
+          "相違点：Space OneはBluetooth 5.3・ウルトラノイズキャンセリング 2.0・ワイヤレスハイレゾ（LDAC）に対応。一方、Q20iは通常時最大60時間とSpace One（最大55時間）よりわずかに長く、価格も抑えられている。"
         ],
         "differentiators": [
-          "Anker Soundcore Q20iの利点：とにかく初期費用を5,000円未満に抑えつつ、仕事でも使える信頼性の高い機能（マルチポイント・ANC）が欲しいなら迷わずこちら。",
-          "EDIFIER W820NB Plus Gen2の利点：少し予算を足してでも、LDACによる高音質再生やより強力なノイズキャンセリング性能を重視したい人が選ぶべきモデル。"
+          "Anker Soundcore Q20iの利点：ワイヤレスハイレゾ（LDAC）は不要で、初期費用を7,000円以内に抑えつつ通常時最大60時間のバッテリー持ちと必要十分なANCを手に入れたいならこちら。",
+          "Anker Soundcore Space One ブラックの利点：少し予算を上乗せしてでも、LDACによるワイヤレス高音質や、より進化したウルトラノイズキャンセリング 2.0の静寂性を重視する人はこちら。"
         ]
       },
       {
-        "name": "UGREEN HiTune Max5c",
-        "asin": "B0CWV5LG6M",
-        "priceComparison": "対象商品より約2,000円安く、LDACにも対応している圧倒的な低価格モデル。",
+        "name": "Anker Soundcore Q30i ブラック",
+        "asin": "B0DPX7W84T",
+        "priceComparison": "対象商品より高い価格帯だが、バッテリー持続時間とノイズキャンセリング性能、Bluetooth世代のアップグレードを考えると長期利用を前提とする人には納得感がある。",
         "featureComparison": [
-          "共通点：ANC搭載、マルチポイント対応、専用アプリ対応",
-          "相違点：UGREENはLDACに対応しつつBluetooth 5.4を採用。さらに3,000円前後と非常に安価であるが、ブランドのヘッドホン領域での知名度はAnkerに劣る。"
+          "共通点：Anker Soundcoreブランド、外音取り込みモード、有線AUX接続でのハイレゾ対応、専用アプリ対応",
+          "相違点：Q30iはBluetooth 5.3、ウルトラノイズキャンセリング、最大80時間再生に対応し、Q20i（Bluetooth 5.0、最大60時間）から基本性能が引き上げられている。"
         ],
         "differentiators": [
-          "Anker Soundcore Q20iの利点：オーディオ機器・モバイルバッテリー領域で実績のあるAnkerブランドの安心感や、アプリの使い勝手・サポート体制を重視する人が選ぶべきモデル。",
-          "UGREEN HiTune Max5cの利点：ブランドの知名度よりも、3,000円台という究極の低価格とLDAC対応のスペックを最優先する人が選ぶべきモデル。"
+          "Anker Soundcore Q20iの利点：基本機能を抑えつつ出費を最小限にしたい人、通勤やWeb会議用の手頃な1台目としてコスパを重視するならこちら。",
+          "Anker Soundcore Q30i ブラックの利点：充電頻度をさらに減らせる最大80時間再生と、より新しいBluetooth 5.3・ウルトラノイズキャンセリングを求めるならこちら。"
         ]
       },
       {
-        "name": "SOUNDPEATS CovePro",
-        "asin": "B0FT7S16R1",
-        "priceComparison": "対象商品より約1,800円高く、より強力なノイズキャンセリング(-56dB)やハイレゾに対応。",
+        "name": "EarFun Tune Pro ブラック",
+        "asin": "B0DJ7293PM",
+        "priceComparison": "対象商品と近い価格帯でわずかに高いものの、スペックシート上の性能差が大きくコストパフォーマンスの面で非常に強力なライバル。",
         "featureComparison": [
-          "共通点：ANC搭載、マルチポイント対応、専用アプリ対応",
-          "相違点：SOUNDPEATSはBluetooth 6.0や-56dBの強力なANC、LDACに対応し、バッテリーも最大95時間とハイスペック。"
+          "共通点：密閉型オーバーイヤー、ANC搭載、マルチポイント対応、有線ハイレゾ対応、専用アプリ対応",
+          "相違点：EarFun Tune ProはBluetooth 5.4、40mm+10mmデュアルドライバー、最大45dB NC、最大120時間再生、USB-C有線接続に対応。Q20iはAnkerブランドの流通実績とサポート網が魅力。"
         ],
         "differentiators": [
-          "Anker Soundcore Q20iの利点：必要十分な機能が揃った手堅いエントリーモデルを、ワンコイン（5,000円札）でお釣りを出して購入したい人向け。",
-          "SOUNDPEATS CoveProの利点：最新のBluetooth規格や-56dBの業界最高クラスのANCなど、最新スペックと静寂性を重視する人が選ぶべきモデル。"
+          "Anker Soundcore Q20iの利点：国内で実績の多いAnker公式（AnkerDirect）のサポートや18ヶ月＋会員登録後6ヶ月の保証、使い慣れたSoundcoreアプリの安心感を最優先するならこちら。",
+          "EarFun Tune Pro ブラックの利点：わずかな追加予算でBluetooth 5.4や最大120時間再生、デュアルドライバー、USB-C有線接続などスペックの高さを狙いたいならこちら。"
+        ]
+      },
+      {
+        "name": "ソニー WH-CH520 ホワイト",
+        "asin": "B0BVNWMJNM",
+        "priceComparison": "対象商品より安価で手に取りやすい価格帯だが、ANC非搭載やオンイヤー型といった構造・機能差があり、用途に応じて選ぶべき。",
+        "featureComparison": [
+          "共通点：Bluetooth対応、専用アプリでのイコライザー設定に対応",
+          "相違点：WH-CH520は約147gの軽量オンイヤー型でANCは非搭載。Q20iは約246gのオーバーイヤー型でハイブリッドANCと外音取り込みを搭載する。"
+        ],
+        "differentiators": [
+          "Anker Soundcore Q20iの利点：耳を覆うオーバーイヤー型で周囲の騒音を抑えるANCと外音取り込み機能を使いたい人、有線接続も活用したいならこちら。",
+          "ソニー WH-CH520 ホワイトの利点：ノイズキャンセリングは不要で、約147gの軽さとソニーブランドのシンプルな取り回し、価格の安さを優先するならこちら。"
+        ]
+      },
+      {
+        "name": "ソニー WH-CH530 ブラック",
+        "asin": "B0HGLX49R6",
+        "priceComparison": "対象商品より安価なエントリー価格帯で、ノイズキャンセリングを省くことで軽量性と価格の安さを優先したモデル。",
+        "featureComparison": [
+          "共通点：大手ブランドのエントリー向けワイヤレスヘッドホンで、長時間の連続再生に対応",
+          "相違点：WH-CH530は最大約55時間再生の軽量設計。Q20iはハイブリッドANC・外音取り込み・通常時最大60時間再生・有線ハイレゾ対応を備える。"
+        ],
+        "differentiators": [
+          "Anker Soundcore Q20iの利点：電車や飛行機など騒音下でも使えるANCと、会話・アナウンス確認に便利な外音取り込み機能を求めるならこちら。",
+          "ソニー WH-CH530 ブラックの利点：室内や静かな環境での利用が中心で、予算を抑えつつ軽量で扱いやすいソニー製ヘッドホンを選びたいならこちら。"
+        ]
+      },
+      {
+        "name": "オーディオテクニカ ATH-S220BT WH",
+        "asin": "B095BQYZLM",
+        "priceComparison": "対象商品より安価で、国内老舗オーディオメーカー製として手頃だが、ANC非搭載のため機能差を考慮して検討する必要がある。",
+        "featureComparison": [
+          "共通点：最大60時間再生、急速充電、マルチポイント対応",
+          "相違点：ATH-S220BTはオンイヤー型で薄型設計・低遅延モードを搭載する一方、ANC非搭載。Q20iはオーバーイヤー型でハイブリッドANCと外音取り込みを備える。"
+        ],
+        "differentiators": [
+          "Anker Soundcore Q20iの利点：耳全体を包み込むオーバーイヤー型の装着感と、ANCによる遮音・集中環境を重視するならこちら。",
+          "オーディオテクニカ ATH-S220BT WHの利点：動画やゲーム向けの低遅延モードや薄型オンイヤーの携帯性、国内老舗メーカーの手頃さを重視するならこちら。"
+        ]
+      },
+      {
+        "name": "Anker Soundcore Space One Pro ミッドナイトブラック",
+        "asin": "B0D4VMVCFX",
+        "priceComparison": "対象商品の2倍以上の高価格帯であり、最上位クラスのノイズキャンセリングやLDACが必須でなければオーバースペックになりやすい。",
+        "featureComparison": [
+          "共通点：Anker Soundcoreブランド、マルチポイント、外音取り込み、最大60時間再生（通常時）、有線ハイレゾ対応",
+          "相違点：Space One ProはBluetooth 5.3、ウルトラノイズキャンセリング 3.5、LDACによるワイヤレスハイレゾに対応し、遮音・音質ともに上位仕様。"
+        ],
+        "differentiators": [
+          "Anker Soundcore Q20iの利点：ヘッドホンに1万円以上はかけたくないが、Ankerの安心感と基本的なANC・マルチポイント・長時間再生を堅実に揃えたいならこちら。",
+          "Anker Soundcore Space One Pro ミッドナイトブラックの利点：予算に余裕があり、同シリーズ最高峰のウルトラノイズキャンセリング 3.5とLDAC高音質を妥協なく求めたいならこちら。"
         ]
       }
     ],
     "recommendation": {
       "targetUsers": [
-        "予算5,000円以下で、仕事(オンライン会議)用と音楽用の両立ができるマルチポイント対応ヘッドホンを探している人",
-        "ハイレゾ等の極端な高音質は求めないが、手軽にノイズキャンセリングを試してみたいエントリーユーザー"
+        "予算7,000円以内で、ソニー WH-CH520等のANC非搭載モデルではなく、ANCと外音取り込みを備えたAnker正規保証のオーバーイヤーヘッドホンが欲しい人",
+        "LDAC等のワイヤレスハイレゾは必須ではないが、PCでのWeb会議とスマホでの音楽再生を1台で切り替えたいテレワーク・通勤ユーザー"
       ],
       "pros": [
-        "マルチポイント接続により、PCでの会議とスマホでの着信待受をシームレスに行え、接続切り替えのストレスから解放される",
-        "最大60時間のロングバッテリーにより、週末に1回充電するだけで毎日の通勤や仕事で安心して使える"
+        "マルチポイント接続により、PCでのWeb会議とスマホ操作を毎回ペアリングし直す手間から解放される",
+        "ANCオンでも最大40時間、オフなら最大60時間再生でき、さらに5分充電で約4時間使えるため、充電し忘れを気にせず毎日持ち出せる",
+        "低周波ノイズを抑えるハイブリッドANCと外音取り込みモードを専用アプリで切り替えられるため、電車内から会計時までヘッドホンを外さずに済む",
+        "AnkerDirect正規販売と18ヶ月＋6ヶ月保証が備わるため、初めてのANCヘッドホンでもトラブル時の不安が少ない"
       ],
       "cons": [
-        "LDACなどの高音質コーデックに非対応のため、ハイレゾ音源を楽しみたいオーディオファンはLDAC対応の競合機（EDIFIER等）を検討すること"
+        "Bluetooth 5.0かつSBC/AAC対応のみでLDACには非対応のため、ワイヤレスでハイレゾ音源の高解像度を楽しみたい人はSpace One等のLDAC対応機を検討すること",
+        "プラス600円～2,000円程度の予算を出せるなら、より新しいBluetooth規格や上位ANC・長時間バッテリーを備えたEarFun Tune ProやSoundcore Space One／Q30iと比較して納得の上で選ぶこと"
       ],
-      "score": 90,
-      "scoreRationale": "[基本点: 70] (固定)\n[加点: +10] 5,000円以下でANC・マルチポイント対応という圧倒的なコストパフォーマンス\n[加点: +5] ブランドの実績と専用アプリの使い勝手の良さ\n[加点: +5] 最大60時間再生の実用性の高さ\n[合計: 90]"
+      "score": 80,
+      "scoreRationale": "[基本点: 70] (固定)\n[加点: +4] (6,990円でハイブリッドANC・外音取り込み・マルチポイント・有線ハイレゾ対応など実用機能を一通り搭載)\n[加点: +3] (ANCオフ最大60時間/オン最大40時間の長時間再生と、5分充電で約4時間再生の急速充電に対応)\n[加点: +3] (同価格帯のANC非搭載機と比較して機能バランスに優れたコストパフォーマンス)\n[加点: +2] (約246gの比較的軽量なオーバーイヤー設計と22種EQを備えた専用アプリの扱いやすさ)\n[加点: +3] (AnkerDirect正規販売・技適マーク認証済み・18ヶ月＋会員登録後6ヶ月保証による高い信頼性とサポート体制)\n[減点: -3] (Bluetooth 5.0採用かつ対応コーデックがSBC/AACのみでワイヤレスハイレゾ非対応)\n[減点: -2] (近い価格帯にLDAC対応のSoundcore Space Oneや最大120時間再生のEarFun Tune Proといった上位・高スペック競合が存在する)\n[合計: 80]"
     },
     "technicalSpecs": {
+      "driver": "40mmダイナミックドライバー",
+      "battery": {
+        "playbackTime": "通常モード最大60時間 / ノイズキャンセリングモード最大40時間",
+        "charging": "USB Type-C充電（約2時間で満充電 / 5分充電で約4時間再生の急速充電対応）"
+      },
       "dimensions": {
-        "height": "79.5mm",
-        "width": "185.0mm",
-        "depth": "176.0mm"
+        "height": "185mm",
+        "width": "176mm",
+        "depth": "80mm",
+        "weight": "246g"
       },
       "weight": "246g",
-      "color": "ブラック, ホワイト, ネイビー",
-      "connectivity": "Bluetooth, 3.5mm AUX有線接続",
-      "batteryLife": "最大60時間 (ANCオフ), 最大40時間 (ANCオン)",
-      "features": [
-        "アクティブノイズキャンセリング",
-        "マルチポイント接続",
-        "専用アプリ(Soundcore)対応"
+      "connectivity": [
+        "Bluetooth 5.0",
+        "対応コーデック: SBC / AAC",
+        "マルチポイント対応（2台同時接続）",
+        "3.5mm AUX有線接続（有線時ハイレゾ対応）",
+        "USB Type-C充電ポート"
+      ],
+      "other": [
+        "型番: A3004Z11（Amazon表記: AMZ-A3004）",
+        "カラー: ブラック",
+        "タイプ: 密閉型オーバーイヤーヘッドホン",
+        "ハイブリッドアクティブノイズキャンセリング（ANC）",
+        "外音取り込みモード対応",
+        "専用Soundcoreアプリ対応（22種類のイコライザープリセット）",
+        "同梱品: 製品本体、USB-C & USB-Aケーブル、3.5mm AUXケーブル、クイックスタートガイド、安全マニュアル",
+        "技適マーク認証済み",
+        "保証: 18ヶ月保証 + 6ヶ月（Anker会員登録後）",
+        "※ワイヤレス接続時はハイレゾ（LDAC等）非対応"
       ]
-    },
-    "investigatedPrice": "￥6,990"
+    }
   }
 }
