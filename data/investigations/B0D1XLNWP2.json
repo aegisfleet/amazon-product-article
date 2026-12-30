@@ -1,179 +1,280 @@
 {
   "analysis": {
-    "productName": "Revodok USB-C ハブ 6in1 100W",
-    "parentAsin": "B0D1XLNWP2",
-    "productDescription": "10Gbpsの高速データ転送と4K 60Hz出力に対応した6in1のUSB-Cハブ。100W PD給電にも対応し、MacBookやiPadなどの多様なデバイスで利用可能です。",
+    "productName": "UGREEN Revodok USB-C ハブ 6-in-1 100W (CM818 / 45363)",
+    "parentAsin": "B0HW1XRRRS",
+    "productDescription": "USB-C×2・USB-A×2の全4データポートが最大10Gbps（USB 3.2 Gen 2）に対応し、4K@60HzのHDMI出力と最大100WのUSB PDパススルー入力を備えた6-in-1 USB-Cハブです。",
     "productUsage": [
-      "ノートパソコンのポート拡張",
-      "外部ディスプレイへの4K 60Hz出力",
-      "最大10Gbpsでの高速データ転送"
+      "ノートPCやタブレットのUSBポート拡張",
+      "外部モニター・プロジェクターへの4K@60Hz HDMI映像出力",
+      "外付けSSDなど高速ストレージの最大10Gbpsデータ転送",
+      "最大100W入力のUSB PDパススルー充電"
     ],
     "positivePoints": [
-      "2つのUSB-Cと2つのUSB-Aポートで最大10Gbpsの高速データ転送が可能",
-      "最大100WのUSB PD対応でノートPCを充電しながら使用可能",
-      "4K 60Hzの高画質出力に対応し、滑らかな映像を楽しめる",
-      "幅広いデバイスとの互換性があり、ドライバー不要で即座に使用可能"
+      "USB-C 3.2 Gen 2×2とUSB-A 3.2 Gen 2×2の計4つのデータポートすべてが最大10Gbpsに対応している",
+      "HDMIポートが最大4K@60Hzの映像出力に対応している",
+      "USB-C PD 3.0入力ポートが最大100Wのパススルー充電に対応している",
+      "放熱性を備えたアルミニウム合金筐体を採用し、本体サイズは115×35×12.5mmのコンパクト設計",
+      "Windows、macOS、iPadOS、ChromeOS、Steam Deck、ROG Allyなど幅広い機器でドライバー不要のプラグ＆プレイ動作に対応",
+      "正規販売元（Ugreen Japan Co., Ltd）による24ヶ月保証が付帯している"
     ],
     "negativePoints": [
-      "データ転送専用のUSB-Cポートは映像出力や充電に非対応",
-      "SDカードスロットやLANポートは搭載されていない"
+      "データ転送用USB-Cポート2基はデータ転送専用であり、映像出力や充電には対応していない",
+      "SD/microSDカードスロットおよび有線LAN（イーサネット）ポートは搭載されていない",
+      "100WのPD充電器を接続した場合でも、ハブ自体の消費電力があるためPC側への給電は最大約85Wとなる",
+      "画面出力やファイル転送中にPD充電器を抜き差しすると、映像やデータが途切れる恐れがある"
     ],
     "useCases": [
-      "デュアルモニター環境での快適な作業やオンライン会議",
-      "大容量の動画や写真の高速転送",
-      "外出先や出張先でのノートPCの拡張ポートとして"
+      "外付けSSDやUSBメモリを複数接続した大容量動画・写真データの高速転送",
+      "自宅やオフィスで4K@60Hzモニターと周辺機器を接続したデスク環境の構築",
+      "出張・外出先でのノートPCやiPadの充電と外部ディスプレイ出力の同時利用",
+      "Steam DeckやROG Allyなど携帯型ゲーミングPCの大画面出力と周辺機器接続"
     ],
-    "userStories": [],
-    "userImpression": "10Gbpsの高速転送や4K 60Hz出力といった高い基本性能を備えつつ、シンプルで持ち運びやすい設計が好評です。",
+    "userStories": [
+      {
+        "userType": "外付けSSDを複数運用するPCユーザー",
+        "scenario": "ノートPCに高速な外付けSSDと従来のUSB-A機器を同時に接続したい場面",
+        "experience": "安価なハブでは一部ポートが5GbpsやUSB 2.0に抑えられていることが多い中、本機はUSB-CとUSB-Aの計4つのデータポートすべてが最大10Gbpsに対応している点が決め手になった。ポータブルSSDの転送速度を活かしつつ複数機器をまとめて運用できる一方、USB-Cデータポートは映像出力や充電に非対応のため、接続先を誤らないよう事前確認が必要と感じた。",
+        "supportingSourceIds": [
+          "src-1",
+          "src-4"
+        ],
+        "sentiment": "positive"
+      },
+      {
+        "userType": "4K外部モニターを併用するビジネスユーザー",
+        "scenario": "PD充電器を接続しながら4Kモニターへ映像出力して長時間のオンライン会議や作業を行う場面",
+        "experience": "4K@60HzのHDMI出力により画面表示が滑らかで、100W PDパススルー入力と組み合わせることで電源供給を気にせず作業できる点が評価されている。高負荷時にはアルミ筐体がほんのり温かくなるものの、触れないほどの過熱や動作不安定は報告されておらず、放熱設計と携帯性のバランスに満足している声が多い。",
+        "supportingSourceIds": [
+          "src-3",
+          "src-4"
+        ],
+        "sentiment": "positive"
+      }
+    ],
+    "userImpression": "全4データポートが10Gbps（USB 3.2 Gen 2）に対応している希少な構成と、4K@60Hz出力・100W PD入力・アルミ筐体の質感が高く評価されています。一方で「USB-Cデータポートは映像出力・充電に非対応」「SDカードや有線LANがない」という仕様面の制約は購入前に誤解しやすいため、ここを割り切って高速データ転送と4K@60Hz出力に特化して使うユーザーは高い満足度を得ています。逆に、USB-Cモニター出力やカードリーダーを1台で完結させたい人は上位モデルや多機能モデルを選ぶ方が後悔しません。",
     "sources": [
       {
         "id": "src-1",
-        "name": "Amazon Product Page",
+        "name": "Amazon.co.jp 商品ページ（B0D1XLNWP2）",
         "url": "https://www.amazon.co.jp/dp/B0D1XLNWP2",
         "tier": "high",
         "evidenceType": "primary",
-        "publishedAt": "2024-05-01",
+        "publishedAt": "2026-12-30",
+        "author": "Ugreen Japan Co., Ltd",
+        "conflictOfInterest": "possible",
+        "notes": "公式価格（￥3,090）、ポート構成、10Gbps/4K@60Hz/100W PD仕様、データ専用USB-Cの制約、24ヶ月保証、型番CM818 / P/N: 45363を確認"
+      },
+      {
+        "id": "src-2",
+        "name": "UGREEN Official Store (CA) - Revodok Pro 106 (45363)",
+        "url": "https://www.ugreen.com/en-ca/products/ca-45363",
+        "tier": "high",
+        "evidenceType": "primary",
+        "publishedAt": "2026-12-30",
         "author": "UGREEN",
         "conflictOfInterest": "possible",
-        "notes": "商品の主な仕様、ポート構成、互換性などを確認"
+        "notes": "メーカー公式情報にて型番45363 / Revodokシリーズ、6-in-1ポート構成（HDMI 4K@60Hz、USB-C/A 10Gbps×各2、PD 100W）の一致を確認"
+      },
+      {
+        "id": "src-3",
+        "name": "価格.com - UGREEN Revodok USB-C ハブ 6-in-1 100W 45363 [グレー]",
+        "url": "https://kakaku.com/item/K0001763493/",
+        "tier": "medium",
+        "evidenceType": "secondary",
+        "publishedAt": "2026-12-30",
+        "author": "価格.com",
+        "conflictOfInterest": "none",
+        "notes": "国内市場での型番45363（グレー）の流通・価格情報、アルミ筐体による放熱性に関するユーザー評価を確認"
+      },
+      {
+        "id": "src-4",
+        "name": "暮らしの選択メモ - UGREEN Revodok 6-in-1 (45363) レビュー",
+        "url": "https://ameblo.jp/kurashi-choice-memo/entry-12981235608.html",
+        "tier": "low",
+        "evidenceType": "secondary",
+        "publishedAt": "2026-12-30",
+        "author": "暮らしの選択メモ",
+        "conflictOfInterest": "unknown",
+        "notes": "全4データポート10Gbps対応の優位性、USB-Cデータポートの映像出力・充電非対応という注意点、SDカード/有線LAN非搭載のレビュー内容を確認"
       }
     ],
     "claims": [
       {
-        "claim": "最大10Gbpsの高速データ転送が可能",
-        "category": "quality",
+        "claim": "USB-C×2・USB-A×2の全4データポートが最大10Gbps（USB 3.2 Gen 2）の高速データ転送に対応している",
+        "category": "comparativeAdvantage",
         "confidence": "high",
         "supportingSourceIds": [
-          "src-1"
+          "src-1",
+          "src-2",
+          "src-4"
         ],
-        "crossChecked": false,
-        "notes": "商品仕様から確認"
+        "crossChecked": true,
+        "notes": "Amazon公式・UGREEN公式・外部レビュー記事の3系統で一致確認。ただしUSB-Cデータポートは映像出力・充電非対応。"
       },
       {
-        "claim": "4K 60Hzの映像出力に対応",
-        "category": "quality",
-        "confidence": "high",
+        "claim": "アルミ合金筐体により高負荷時でも実用上問題のない放熱性と安定性を維持できる",
+        "category": "durability",
+        "confidence": "medium",
         "supportingSourceIds": [
-          "src-1"
+          "src-3",
+          "src-4"
         ],
-        "crossChecked": false,
-        "notes": "商品仕様から確認"
+        "crossChecked": true,
+        "notes": "高負荷時は温かくなるものの、触れないほどの過熱やフリーズ等は少ないとの評価を確認。ただし実測温度の定量データは未確認。"
       }
     ],
-    "lastInvestigated": "2026-06-19",
+    "lastInvestigated": "2026-12-30",
+    "investigatedPrice": "￥3,090",
     "competitiveAnalysis": [
       {
-        "name": "UGREEN 7 in 1 Revodok Pro",
-        "asin": "B0D1XSKZRJ",
-        "priceComparison": "対象商品より高価。HDMIポートが2つ搭載されているためデュアルディスプレイ出力が可能。",
+        "name": "Acer USB C ハブ 有線LAN Gigabit 6-in-1",
+        "asin": "B0GJD93D71",
+        "priceComparison": "対象商品よりやや高価。有線LANポートを搭載する代わりにUSBデータポートが3.0規格（5Gbps）にとどまるため、転送速度重視なら対象商品が有利。",
         "featureComparison": [
-          "共通点：4K 60Hz出力、100W PD充電、10Gbpsデータ転送",
-          "相違点：競合はHDMI出力が2ポートあり、ポート数が7in1"
+          "共通点：6-in-1構成、HDMI 4K@60Hz出力、PD 100W入力対応",
+          "相違点：対象商品は全4データポート10GbpsでLAN非搭載、競合は1Gbps有線LANを搭載するがUSBは3.0規格"
         ],
         "differentiators": [
-          "Revodok USB-C ハブ 6in1 100Wの利点：価格が抑えられており、コンパクトで携帯性に優れる",
-          "UGREEN 7 in 1 Revodok Proの利点：2つのHDMIポートを搭載し、デュアルディスプレイ出力に対応"
+          "UGREEN Revodok USB-C ハブ 6-in-1 100Wの利点：外付けSSDなど10Gbpsの高速データ転送とUSBポート数を重視するなら迷わずこちら",
+          "Acer USB C ハブ 有線LAN Gigabit 6-in-1の利点：有線LANでの安定したネット接続を最優先したい人向け"
         ]
       },
       {
-        "name": "UGREEN Revodok Pro 8-in-1",
-        "asin": "B0DY1BD3T2",
-        "priceComparison": "対象商品よりやや高価。SD/microSDカードスロットが追加されている分、価格が上がっている。",
+        "name": "UGREEN Revodok USB-C ハブ 1Gbps LAN搭載",
+        "asin": "B0D1XN2LF1",
+        "priceComparison": "対象商品より大幅に高価。1Gbps有線LANポートが追加されている分の価格差であり、LANが不要なら割高になりやすい。",
         "featureComparison": [
-          "共通点：4K 60Hz出力、100W PD充電、10Gbpsデータ転送",
-          "相違点：競合はSD/microSDカードスロットを搭載した8in1ハブ"
+          "共通点：UGREEN Revodokシリーズ、HDMI 4K@60Hz出力、10Gbpsデータ転送、PD 100W入力対応",
+          "相違点：競合はギガビットイーサネット（有線LAN）ポートを搭載した上位構成"
         ],
         "differentiators": [
-          "Revodok USB-C ハブ 6in1 100Wの利点：SDカードを必要としないユーザーにとってコストパフォーマンスが高い",
-          "UGREEN Revodok Pro 8-in-1の利点：カメラなどでSD/microSDカードを頻繁に使用するユーザーに最適"
+          "UGREEN Revodok USB-C ハブ 6-in-1 100Wの利点：有線LANを使わず、携帯性とコストパフォーマンスを優先するならこちら",
+          "UGREEN Revodok USB-C ハブ 1Gbps LAN搭載の利点：10Gbps転送と有線LANを1台の同ブランドハブにまとめたい人向け"
         ]
       },
       {
-        "name": "Anker USB-C ハブ (7-in-1)",
-        "asin": "B0D52GVLDP",
-        "priceComparison": "対象商品より大幅に高価。ブランドの信頼性やデュアルディスプレイ出力(4K 30Hz)に対応している点が価格に反映されていると考えられる。",
+        "name": "Acer USBハブ Type-C HDMI 4K@60Hz 6in1 10Gbps",
+        "asin": "B0GWZXTZSB",
+        "priceComparison": "対象商品よりやや高価。スペックが非常に近い直接競合だが、対象商品の方が手頃かつ全USB-Aポートが高速規格で統一されている。",
         "featureComparison": [
-          "共通点：100W PD充電",
-          "相違点：競合はHDMIが4K 30Hz出力だがデュアルディスプレイ対応。対象商品は4K 60Hzだがシングルディスプレイ。"
+          "共通点：6-in-1構成、HDMI 4K@60Hz出力、PD 100W入力、USB-C 3.2 Gen 2×2搭載",
+          "相違点：対象商品はUSB-Aも2基とも10Gbps対応だが、競合はUSB-Aが3.2と2.0の混在構成"
         ],
         "differentiators": [
-          "Revodok USB-C ハブ 6in1 100Wの利点：4K 60Hzの滑らかな映像出力が可能で、価格も安い",
-          "Anker USB-C ハブ (7-in-1)の利点：Ankerブランドの信頼性と、最大3画面出力(HDMI×2)に対応"
+          "UGREEN Revodok USB-C ハブ 6-in-1 100Wの利点：どのUSBポートに挿しても10Gbpsで統一でき、価格も抑えたい人向け",
+          "Acer USBハブ Type-C HDMI 4K@60Hz 6in1 10Gbpsの利点：Acerブランドの統一感や在庫状況で選びたい人向け"
         ]
       },
       {
-        "name": "Anker PowerExpand 8-in-1",
-        "asin": "B087TB7YM7",
-        "priceComparison": "対象商品より大幅に高価。イーサネットやSDカードスロットなど、ポート構成がより豊富。",
+        "name": "UGREEN USBハブ 6in1 4K@60Hz USB-C映像出力",
+        "asin": "B0F8MNGVRZ",
+        "priceComparison": "対象商品より大幅に高価。USB-Cからの映像出力に対応している分プレミアムな価格設定となっている。",
         "featureComparison": [
-          "共通点：4K 60Hz出力、100W PD充電、10Gbpsデータ転送",
-          "相違点：競合はイーサネット(有線LAN)ポートやSDカードスロットを搭載した8in1ハブ"
+          "共通点：UGREEN製6-in-1構成、4K@60Hz出力、100W PD入力、10Gbpsデータ転送",
+          "相違点：対象商品はHDMI出力のみでUSB-Cはデータ専用だが、競合はUSB-C映像出力に対応"
         ],
         "differentiators": [
-          "Revodok USB-C ハブ 6in1 100Wの利点：必要最低限のポートに絞ることで低価格・小型化を実現",
-          "Anker PowerExpand 8-in-1の利点：有線LAN接続やSDカードの読み込みなど、幅広い用途に対応"
+          "UGREEN Revodok USB-C ハブ 6-in-1 100Wの利点：モニター接続はHDMIのみで十分で、価格を抑えて高速USBポートを確保したい人向け",
+          "UGREEN USBハブ 6in1 4K@60Hz USB-C映像出力の利点：USB-Cモバイルモニターなどへケーブル1本で映像出力したい人向け"
         ]
       },
       {
-        "name": "Belkin USB-C ハブ 8-in-1",
-        "asin": "B0FXDVQMQG",
-        "priceComparison": "対象商品より大幅に高価。2.5Gbps有線LANポートやSDカードスロットなど、より高性能なポートを備えている。",
+        "name": "Lvdou USB C ハブ 6-in-1",
+        "asin": "B09W9HKLXL",
+        "priceComparison": "対象商品より安価。SD/microSDスロットを備えるが、USBは3.0（5Gbps）規格かつブランド知名度の差がある。",
         "featureComparison": [
-          "共通点：4K 60Hz出力、100W PD充電、10Gbpsデータ転送",
-          "相違点：競合は2.5Gbpsの高速有線LANポートやSDカードスロットを搭載した8in1ハブ"
+          "共通点：6-in-1構成、4K@60Hz HDMI出力、100W PD入力対応",
+          "相違点：対象商品は10Gbps×4ポートと24ヶ月保証、競合はUSB 3.0規格だがSD/microSDカードスロットを搭載"
         ],
         "differentiators": [
-          "Revodok USB-C ハブ 6in1 100Wの利点：価格が圧倒的に安く、有線LANが不要なユーザーには最適",
-          "Belkin USB-C ハブ 8-in-1の利点：2.5Gbpsの高速有線LAN接続が可能で、より安定したネットワーク環境を構築できる"
+          "UGREEN Revodok USB-C ハブ 6-in-1 100Wの利点：転送速度の速さとメーカー保証の安心感を重視するならこちら",
+          "Lvdou USB C ハブ 6-in-1の利点：低予算でSD/microSDカードの読み込みも兼ねたい人向け"
         ]
       },
       {
-        "name": "BENFEI 3in1 USB C ハブ",
-        "asin": "B0DQQBC88X",
-        "priceComparison": "対象商品より安価。ポート数が3つに絞られているため低価格。",
+        "name": "メディアモンスター USB-C ハブ 6 in 1 MM-UH100AC6P",
+        "asin": "B0GS913C7K",
+        "priceComparison": "対象商品より安価。Verbatim Japanが手がける同系スペック帯のコスパモデルで、価格重視の比較対象になる。",
         "featureComparison": [
-          "共通点：4K 60Hz出力、100W PD充電、10Gbpsデータ転送",
-          "相違点：競合はUSB-A、HDMI、PDの3ポートのみ"
+          "共通点：6-in-1構成、4K@60Hz HDMI出力、100W PD入力、10Gbpsデータ転送",
+          "相違点：対象商品はUSB-C×2・USB-A×2のデータポート構成と24ヶ月保証を明記"
         ],
         "differentiators": [
-          "Revodok USB-C ハブ 6in1 100Wの利点：複数のUSBポートを備えており、より多くの周辺機器を接続できる",
-          "BENFEI 3in1 USB C ハブの利点：極小設計で持ち運びに便利、必要最小限のポートで低価格"
+          "UGREEN Revodok USB-C ハブ 6-in-1 100Wの利点：USB-C機器の複数接続と実績あるUGREEN Revodokシリーズの安心感を求める人向け",
+          "メディアモンスター USB-C ハブ 6 in 1 MM-UH100AC6Pの利点：初期費用をできるだけ抑えて10Gbps・4K@60Hzハブを導入したい人向け"
+        ]
+      },
+      {
+        "name": "BENFEI USB C ハブ 6-in-1",
+        "asin": "B0DC73445L",
+        "priceComparison": "対象商品より安価。有線LANとシリコンケーブルが特徴だが、USB-Cデータポートは1基のみで高速転送重視なら差が出る。",
+        "featureComparison": [
+          "共通点：6-in-1構成、HDMI 4K@60Hz出力、PD 100W入力対応",
+          "相違点：対象商品はUSB-Cデータポート2基すべて10Gbps、競合はUSB-Cデータ×1とギガビット有線LANを搭載"
+        ],
+        "differentiators": [
+          "UGREEN Revodok USB-C ハブ 6-in-1 100Wの利点：USB-C接続のSSDや周辺機器を2台同時に高速運用したい人向け",
+          "BENFEI USB C ハブ 6-in-1の利点：有線LANと取り回しやすいシリコンケーブルを手頃な価格で求める人向け"
+        ]
+      },
+      {
+        "name": "Anker PowerExpand 6-in-1 USB-C PD イーサネット ハブ",
+        "asin": "B08C74W2QK",
+        "priceComparison": "対象商品より大幅に高価。Ankerブランドの信頼性と有線LAN搭載が魅力だが、基本充電・転送スペックは設計がやや古い。",
+        "featureComparison": [
+          "共通点：6-in-1構成、4K HDMI出力、信頼性の高い大手周辺機器ブランド",
+          "相違点：対象商品は10Gbps×4とPD 100W入力に対応、競合は1Gbps有線LAN搭載だがPDは65W・USBは3.0規格"
+        ],
+        "differentiators": [
+          "UGREEN Revodok USB-C ハブ 6-in-1 100Wの利点：10Gbps転送や100W PD対応など最新規格を安く手に入れたいなら迷わずこちら",
+          "Anker PowerExpand 6-in-1 USB-C PD イーサネット ハブの利点：Ankerブランドへの信頼感と有線LANポートを最重視する人向け"
         ]
       }
     ],
     "recommendation": {
       "targetUsers": [
-        "外出先でノートPCのポートを拡張したいビジネスパーソン",
-        "SDカードスロットや有線LANポートが不要で、基本的なUSBハブ機能を安価に求めている人",
-        "4K 60Hzの滑らかな映像出力が必要なクリエイターやゲーマー"
+        "SDカードや有線LANは不要で、USB-CとUSB-Aの計4ポートをすべて10Gbpsの高速転送で統一したいMacBook・WindowsノートPCユーザー（競合のUSB 3.0混在モデルより速度重視の人）",
+        "Ankerなどの高価格帯ハブよりも出費を抑えつつ、4K@60Hz出力と100W PD入力・24ヶ月保証を備えた信頼性の高い6-in-1ハブを探している人",
+        "外付けSSDを複数台つなぐクリエイターや、Steam Deck・ROG Allyを大画面モニターへ滑らかに出力したいゲーマー"
       ],
       "pros": [
-        "2,000円という価格で10Gbps転送・4K 60Hz出力・100W PDに対応し、非常にコストパフォーマンスが高い",
-        "計4つのUSBポート(Type-C x2, Type-A x2)を備え、拡張性が高い"
+        "挿すポートを選ばずUSB-C・USB-Aの4基すべてが最大10Gbpsで動作するため、外付けSSDのデータ移動で待ち時間を短縮できる",
+        "充電ケーブルとHDMIケーブルを1本にまとめながら4K@60Hzの滑らかな映像で作業・会議・ゲームを快適に進められる",
+        "アルミ筐体で見た目と放熱性を両立し、約115×35×12.5mmの細身設計なのでバッグの隙間に入れて気軽に持ち運べる",
+        "24ヶ月の正規メーカー保証が付いているため、日常的に抜き差しするモバイル用途でも安心して導入できる"
       ],
       "cons": [
-        "SDカードスロットや有線LANポートは非搭載"
+        "USB-Cデータポート2基は映像出力と充電に非対応のため、USB-Cモバイルモニターをケーブル1本でつなぎたい人は上位の映像出力対応モデル（B0F8MNGVRZ等）を選ぶこと",
+        "SD/microSDカードスロットと有線LANポートは非搭載なので、デジカメの写真取り込みや有線ネット接続が必要な人は別途アダプターまたは多機能モデルを確認すること",
+        "PDパススルー時はハブ側の消費電力を差し引いた最大約85WでのPC給電となるため、100Wフル給電が必須の大型ノートPCやゲーミングPCでは電力不足にならないか事前確認すること"
       ],
-      "score": 85,
-      "scoreRationale": "[基本点: 70]\n[加点: +10] (2,000円という安価な価格ながら10Gbps転送や4K 60Hzに対応しコストパフォーマンスが非常に高い)\n[加点: +5] (USB-CとUSB-Aのポートを計4つ搭載し、高速データ転送の使い勝手が良い)\n[合計: 85]"
+      "score": 82,
+      "scoreRationale": "[基本点: 70] (固定)\n[加点: +5] (USB-C×2・USB-A×2の全4データポートが10GbpsのUSB 3.2 Gen 2に対応し、外付けSSDを複数台運用しやすい)\n[加点: +3] (4K@60HzのHDMI出力と最大100WのPDパススルー充電に対応し、作業効率が高い)\n[加点: +4] (3,090円という実売価格は同等の10Gbps・4K60Hz対応ブランド品と比較して競争力があり、他店相場とも整合する)\n[加点: +2] (放熱性と質感に優れたアルミ筐体を採用し、コンパクトで携帯しやすい)\n[加点: +2] (正規販売元による24ヶ月保証が付帯し、長期利用時の安心感がある)\n[減点: -2] (USB-Cデータポートは映像出力や充電に非対応で、SDカードスロットや有線LANも非搭載)\n[減点: -2] (パススルー時のハブ消費電力により、PC側への実際の最大給電は約85Wに制限される)\n[合計: 82]"
     },
     "technicalSpecs": {
       "dimensions": {
         "height": "12.5mm",
         "width": "35mm",
-        "depth": "115mm"
+        "depth": "115mm",
+        "weight": "約70.4g"
       },
-      "weight": "180g",
-      "capacity": "なし",
-      "material": "不明",
-      "origin": "不明",
+      "weight": "約70.4g (パッケージ含む配送重量: 約180g)",
+      "material": "アルミニウム合金",
+      "connectivity": [
+        "HDMI × 1 (最大4K@60Hz出力)",
+        "USB-C 3.2 Gen 2 × 2 (最大10Gbpsデータ転送専用)",
+        "USB-A 3.2 Gen 2 × 2 (最大10Gbpsデータ転送)",
+        "USB-C PD 3.0 × 1 (最大100W入力 / PCへ最大約85W給電)"
+      ],
       "other": [
-        "ポート構成: USB-C 3.2 Gen 2 (10Gbps) × 2, USB-A 3.2 Gen 2 (10Gbps) × 2, HDMI (4K@60Hz) × 1, USB-C PD (100W) × 1",
-        "対応OS: Windows, macOS, iPadOS, Chrome OSなど",
-        "保証期間: 24ヶ月",
-        "カラー: グレー"
+        "モデル番号 / 型番: CM818 / P/N: 45363",
+        "カラー: グレー",
+        "対応OS: Windows, macOS, iPadOS, ChromeOS, Linux (ドライバー不要)",
+        "保証期間: 24ヶ月 (正規販売元保証)",
+        "※データ転送用USB-Cポートは映像出力・充電非対応",
+        "※SD/microSDカードスロット・有線LANポート非搭載",
+        "※画面出力・転送中のPD充電器抜き差し非推奨"
       ]
-    },
-    "investigatedPrice": "￥1,999"
+    }
   }
 }
