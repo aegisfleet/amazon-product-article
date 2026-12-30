@@ -1,181 +1,225 @@
 {
   "analysis": {
-    "productName": "SUMPK USB4 Type-C ケーブル 1m",
-    "parentAsin": "B0CCMC9548",
-    "productDescription": "最大240Wの急速充電と40Gbpsの高速データ転送、8K映像出力に対応したUSB4 Type-Cケーブル。",
+    "productName": "SUMPK USB4 ケーブル 1m (240W / 40Gbps)",
+    "parentAsin": "B0HBF3YXSM",
+    "productDescription": "最大240WのPD 3.1急速充電、40Gbpsの高速データ転送、単8K@60Hzまたはデュアル4K@60Hzの映像出力に対応した1mのUSB4 Type-Cケーブル。",
     "productUsage": [
-      "ノートパソコンやスマートフォンの急速充電",
-      "大容量データの高速転送",
-      "8K対応モニターへの映像出力"
+      "ノートPCやタブレット、スマートフォンへの高出力急速充電",
+      "外付けSSDやドッキングステーションとの高速データ転送",
+      "DP Altモード対応機器からの高解像度ディスプレイ出力"
     ],
     "positivePoints": [
-      "最大240Wの高出力充電に対応",
-      "40Gbpsの超高速データ転送",
-      "単8K/デュアル4Kの高解像度映像出力",
-      "E-markerチップ内蔵による安全な充電",
-      "コストパフォーマンスが非常に高い"
+      "最大240W（48V/5A）のPD急速充電に対応し、140W/100W/60W機器とも下位互換がある",
+      "最大40Gbpsのデータ転送速度に対応し、Thunderbolt 4・Thunderbolt 3との互換性を謳っている",
+      "単8K@60Hzおよびデュアル4K@60Hzの映像出力（DP Altモード対応機器向け）をサポートする",
+      "E-Markerチップ（商品ページ上は電子タグチップ表記）を内蔵し、電力・データ制御に対応する",
+      "競合の1m USB4ケーブル相場（￥1,140～￥4,490）の中で￥999と最安クラスの価格設定であり、異常な割引率による二重価格表示は見られない"
     ],
     "negativePoints": [
-      "耐久性やケーブルの素材に関する詳細な記載がない"
+      "USB-IF認証やIntel Thunderbolt認証の取得に関する記載がない",
+      "ケーブル外装素材（編組ナイロン／PVC等）、コネクタ材質、寸法・重量、折り曲げ耐性回数などの詳細仕様が公式情報に記載されていない",
+      "商品タイトル・説明文に「雷電4号ケーブル」「Thunderbold 3」「二重4K@60Hz」などの不自然な直訳・誤記が見られる",
+      "Amazon直販ではなくサードパーティ出品（SUMPK Official）であり、国内サポート体制の実績や手順が確認できない"
     ],
     "useCases": [
-      "大容量の動画ファイルを短時間でPCに転送する",
-      "MacBookを外部の4K/8Kディスプレイに接続して作業領域を広げる",
-      "出張先やカフェでノートパソコンを素早く充電する"
+      "デスク周りでノートPCと4K/8K外部モニターを1本のケーブルで接続し、映像出力と給電を同時に行う",
+      "高速な外付けNVMe SSDとPCを接続し、大容量の動画ファイルやプロジェクトデータを転送する",
+      "外出先や職場用のサブケーブルとして、低コストで240W/40Gbps対応ケーブルを備える"
     ],
     "userStories": [],
-    "userImpression": "非常に安価でありながら240W/40Gbps/8K出力といった最新スペックを満たすコストパフォーマンスの高いケーブル。",
+    "userImpression": "240W給電・40Gbps転送・8K映像出力というUSB4フルスペックを￥999で備えるコストパフォーマンス重視のケーブル。価格差が小さいAmazonベーシック（USB-IF認証取得済み・￥1,140）やCable Mattersなどの認証済み製品と比較すると、認証未記載や説明文の粗さ、素材情報の不足が判断の分かれ目となる。予備用や検証用として割り切って安く入手したいユーザーには適しているが、高出力機器や業務用途で確実な適合性・サポートを求めるユーザーは認証取得済みブランドを選ぶ傾向にある。",
     "sources": [
       {
         "id": "src-1",
-        "name": "Amazon商品ページ",
+        "name": "Amazon商品ページ (SUMPK USB4 ケーブル 1m B0CZNG4VCL)",
         "url": "https://www.amazon.co.jp/dp/B0CZNG4VCL",
         "tier": "medium",
         "evidenceType": "primary",
-        "publishedAt": "2026-06-18",
-        "author": "SUMPK",
+        "publishedAt": "2026-12-30",
+        "author": "SUMPK Official",
         "conflictOfInterest": "possible",
-        "notes": "製品スペック、価格、機能説明を確認"
+        "notes": "価格￥999、親ASIN B0HBF3YXSM、240W(48V/5A)・40Gbps・単8K@60Hz/デュアル4K@60Hz・E-Markerチップ内蔵・長さ1m・カラー灰色・SUMPK生涯技術サポート表記を確認"
       }
     ],
     "claims": [
       {
-        "claim": "240Wの急速充電に対応している",
+        "claim": "最大240W（48V/5A）のPD急速充電および140W/100W/60W機器との下位互換に対応する",
         "category": "quality",
-        "confidence": "high",
+        "confidence": "medium",
         "supportingSourceIds": [
           "src-1"
         ],
         "crossChecked": false,
-        "notes": "公式スペックに記載あり"
+        "notes": "Amazon公式商品仕様に記載あり。ただしUSB-IF認証等の第三者機関による試験証明の記載はない"
       },
       {
-        "claim": "40Gbpsのデータ転送に対応している",
+        "claim": "最大40Gbpsのデータ転送速度およびThunderbolt 4/3互換に対応する",
         "category": "quality",
-        "confidence": "high",
+        "confidence": "medium",
         "supportingSourceIds": [
           "src-1"
         ],
         "crossChecked": false,
-        "notes": "公式スペックに記載あり"
+        "notes": "Amazon公式商品仕様に記載あり。Intel Thunderbolt認証やUSB-IF認証の記載は確認できず、実効速度の独立検証データは未確認"
       },
       {
-        "claim": "8K@60Hzおよびデュアル4K@60Hzの映像出力に対応している",
+        "claim": "単8K@60Hzおよびデュアル4K@60Hzの映像出力に対応する",
         "category": "quality",
-        "confidence": "high",
+        "confidence": "medium",
         "supportingSourceIds": [
           "src-1"
         ],
         "crossChecked": false,
-        "notes": "公式スペックに記載あり"
+        "notes": "Amazon公式商品仕様に記載あり。映像出力には接続機器側のDP Altモード対応が必要と注記されている"
       }
     ],
-    "lastInvestigated": "2026-06-18",
+    "lastInvestigated": "2026-12-31",
+    "investigatedPrice": "￥999",
     "competitiveAnalysis": [
       {
-        "name": "Amazonベーシック USB-C - USB-C 4 ケーブル",
+        "name": "Amazonベーシック USB4ケーブル USB-C - USB-C 240W 40Gbps 1m",
         "asin": "B0C93G2M83",
-        "priceComparison": "対象商品の方が安い。",
+        "priceComparison": "対象商品よりやや高いが、USB-IF認証取得済みでAmazonブランドという安心感を考慮すると十分に納得できる価格差である。",
         "featureComparison": [
-          "共通点：240W充電、40Gbps転送、8K出力対応",
-          "相違点：AmazonベーシックはUSB-IF認証を取得している"
+          "共通点：1m長、最大240W充電、最大40Gbps転送、8K映像出力、Thunderbolt 3/4対応",
+          "相違点：AmazonベーシックはUSB-IF認証取得を明記し、Amazonブランドとして販売されているのに対し、対象商品は認証記載がない"
         ],
         "differentiators": [
-          "SUMPK USB4 Type-C ケーブル 1mの利点：価格がより安い",
-          "Amazonベーシック USB-C - USB-C 4 ケーブルの利点：USB-IF認証取得済みで信頼性が高い"
+          "SUMPK USB4 ケーブル 1m (240W / 40Gbps)の利点：初期費用をわずかにでも抑えたいならこちらが有利",
+          "Amazonベーシック USB4ケーブル USB-C - USB-C 240W 40Gbps 1mの利点：わずかな差額でUSB-IF認証の適合性とAmazonブランドの安心感を得たいなら迷わずこちら"
         ]
       },
       {
-        "name": "Anker 515 USB-C & USB-C ケーブル",
-        "asin": "B09YPQFPJD",
-        "priceComparison": "対象商品の方が大幅に安い。Ankerはブランド力が価格に反映されている。",
+        "name": "Popolier Thunderbolt 4 ケーブル 1m (USB-IF認証 / 240W / 40Gbps)",
+        "asin": "B0C4DLSTP2",
+        "priceComparison": "対象商品より明確に高いが、USB-IF認証取得と高耐久PVC素材の明記に対する対価として一定の合理性がある。",
         "featureComparison": [
-          "共通点：240W充電、40Gbps転送、8K出力対応",
-          "相違点：Ankerは5000回の折り曲げ耐性など耐久性をアピールしており、保証も充実している"
+          "共通点：1m長、最大240W出力、40Gbps高速転送、8K@60Hz映像出力、Thunderbolt 4互換",
+          "相違点：PopolierはUSB-IF認証取得と高耐久PVC素材を明記し、適格請求書発行対応メーカー表記がある"
         ],
         "differentiators": [
-          "SUMPK USB4 Type-C ケーブル 1mの利点：圧倒的に安い",
-          "Anker 515 USB-C & USB-C ケーブルの利点：大手ブランドの安心感と充実したサポート"
+          "SUMPK USB4 ケーブル 1m (240W / 40Gbps)の利点：予算を1,000円以下に抑えて予備ケーブルを確保したい場合はこちら",
+          "Popolier Thunderbolt 4 ケーブル 1m (USB-IF認証 / 240W / 40Gbps)の利点：USB-IF認証や素材情報の明記、請求書対応を重視するならこちら"
         ]
       },
       {
-        "name": "KHkuahai Thunderbolt 4 ケーブル",
-        "asin": "B0FYYKZDH1",
-        "priceComparison": "対象商品の方が安い。",
+        "name": "Cable Matters 40Gbps USB4ケーブル 1m ホワイト (USB-IF認証)",
+        "asin": "B0D559VR24",
+        "priceComparison": "対象商品より高いが、USB-IF認証に加えてThunderbolt 5対応や4K@240Hz映像出力までカバーしており価格差相応の価値がある。",
         "featureComparison": [
-          "共通点：240W充電、40Gbps転送、8K出力対応",
-          "相違点：KHkuahaiはナイロン編組ケーブルを採用している可能性がある"
+          "共通点：1m長、240W充電、40Gbpsデータ転送、8K@60Hz映像出力対応",
+          "相違点：Cable MattersはUSB-IF認証取得、Thunderbolt 5/4対応、4K@240Hz映像出力を明記している"
         ],
         "differentiators": [
-          "SUMPK USB4 Type-C ケーブル 1mの利点：価格が安い",
-          "KHkuahai Thunderbolt 4 ケーブルの利点：幅広い機器との互換性をアピール"
+          "SUMPK USB4 ケーブル 1m (240W / 40Gbps)の利点：4K@240HzやThunderbolt 5が不要で、とにかく導入コストを抑えたいならこちら",
+          "Cable Matters 40Gbps USB4ケーブル 1m ホワイト (USB-IF認証)の利点：認証済みの信頼性と将来のThunderbolt 5環境・高リフレッシュレート出力まで見据えるならこちら"
         ]
       },
       {
-        "name": "Cable Matters 40Gbps USB4 延長ケーブル",
-        "asin": "B0CNY9NJ4B",
-        "priceComparison": "対象商品の方が安いが、こちらは延長用ケーブルであるため用途が異なる。",
+        "name": "Wenlian 40Gbps USB4 ケーブル 1m (240W / ナイロン編組)",
+        "asin": "B0HGF174CQ",
+        "priceComparison": "対象商品より約2倍の価格帯であるが、高耐久ナイロン編組外装と4K@120Hz対応を明記している。",
         "featureComparison": [
-          "共通点：240W充電、40Gbps転送対応",
-          "相違点：対象商品はオス-オス、競合はオス-メスの延長ケーブル"
+          "共通点：1m長、40Gbps転送、240W急速充電、8K@60Hz映像出力、Thunderbolt 4/3互換",
+          "相違点：Wenlianは高耐久ナイロン編組と4K@120Hz出力を明記しているのに対し、対象商品は外装素材の記載がない"
         ],
         "differentiators": [
-          "SUMPK USB4 Type-C ケーブル 1mの利点：通常のデバイス間接続に最適で安価",
-          "Cable Matters 40Gbps USB4 延長ケーブルの利点：既存のケーブルを延長できる"
+          "SUMPK USB4 ケーブル 1m (240W / 40Gbps)の利点：出費を抑えて基本的なUSB4スペックを満たすケーブルが欲しいならこちら",
+          "Wenlian 40Gbps USB4 ケーブル 1m (240W / ナイロン編組)の利点：ナイロン編組による耐摩耗性の明記や4K@120Hz対応を求めるならこちら"
         ]
       },
       {
-        "name": "surola USB-C & USB-C ケーブル 1M",
-        "asin": "B0BKG67652",
-        "priceComparison": "対象商品とほぼ同等の価格帯。",
+        "name": "UGREEN USB4 ケーブル 1m (240W / 40Gbps / ナイロン編み)",
+        "asin": "B0DZP21RXY",
+        "priceComparison": "対象商品より高いが、実績ある大手周辺機器ブランドであり、高耐久ナイロン編み外装の品質を考慮すると妥当な価格差である。",
         "featureComparison": [
-          "共通点：240W充電、40Gbps転送、8K出力対応",
-          "相違点：surolaは高耐久ナイロン編組を明記している"
+          "共通点：1m長、240W PD 3.1急速充電、40Gbps転送、8K映像出力、E-Markerチップ内蔵",
+          "相違点：UGREENは知名度の高い専業ブランドで高耐久ナイロン編み構造を明記している"
         ],
         "differentiators": [
-          "SUMPK USB4 Type-C ケーブル 1mの利点：わずかに価格が安い場合がある",
-          "surola USB-C & USB-C ケーブル 1Mの利点：ナイロン編組で耐久性が高い"
+          "SUMPK USB4 ケーブル 1m (240W / 40Gbps)の利点：ブランド料を省き、1本あたりの単価を最優先するならこちら",
+          "UGREEN USB4 ケーブル 1m (240W / 40Gbps / ナイロン編み)の利点：ブランド実績やナイロン編みのしっかりした作り、メイン環境での長期利用を重視するならこちら"
         ]
       },
       {
-        "name": "XAOSUN USB4 ケーブル L字",
-        "asin": "B0BF9T8LX1",
-        "priceComparison": "対象商品の方が安い。",
+        "name": "Cable Matters 80Gbps 編組 USB4 ケーブル 1m (Thunderbolt 5対応)",
+        "asin": "B0FQBV9VDS",
+        "priceComparison": "対象商品より高いが、帯域幅が2倍の80Gbpsや8K@120Hz/4K@480Hzに対応した上位規格品であり価格差は十分正当化される。",
         "featureComparison": [
-          "共通点：240W充電、40Gbps転送、8K出力対応",
-          "相違点：XAOSUNは片側のコネクタがL字型になっている"
+          "共通点：1m長、240W急速充電、Thunderbolt 4互換、USB-Cオス-オス",
+          "相違点：Cable Mattersは80Gbpsデータ転送、Thunderbolt 5対応、編組外装を採用した上位世代の仕様である"
         ],
         "differentiators": [
-          "SUMPK USB4 Type-C ケーブル 1mの利点：価格が安い",
-          "XAOSUN USB4 ケーブル L字の利点：L字型コネクタで取り回しが良い"
+          "SUMPK USB4 ケーブル 1m (240W / 40Gbps)の利点：現行の40Gbps機器までで十分であり、予算を抑えたいならこちら",
+          "Cable Matters 80Gbps 編組 USB4 ケーブル 1m (Thunderbolt 5対応)の利点：Thunderbolt 5や80Gbps対応の最新ワークステーション環境で性能上限まで引き出したいならこちら"
+        ]
+      },
+      {
+        "name": "IVANKY Thunderbolt 4 ケーブル 1.5m (インテル認証 / 240W / 40Gbps)",
+        "asin": "B0D31HRB8X",
+        "priceComparison": "対象商品より大幅に高いが、1.5mの長さで40Gbps/240Wを維持しつつインテル公式認証を取得している点に高い価値がある。",
+        "featureComparison": [
+          "共通点：240W急速充電、40Gbps高速転送、8K映像出力対応",
+          "相違点：IVANKYはケーブル長が1.5mと長く、インテルのThunderbolt 4認証を取得している"
+        ],
+        "differentiators": [
+          "SUMPK USB4 ケーブル 1m (240W / 40Gbps)の利点：1mで足りる配線距離で、価格の安さを最優先するならこちら",
+          "IVANKY Thunderbolt 4 ケーブル 1.5m (インテル認証 / 240W / 40Gbps)の利点：1.5mの取り回しとインテル公式認証による高い互換性保証を求めるならこちら"
+        ]
+      },
+      {
+        "name": "Anker Prime USB-C & USB-C ケーブル Thunderbolt 4 1.0m",
+        "asin": "B0DGTHLFXF",
+        "priceComparison": "対象商品より大幅に高いプレミアム価格帯であり、大手ブランドの信頼性・サポートと品質基準に対する投資となる。",
+        "featureComparison": [
+          "共通点：1.0m長、最大240W充電、最大40Gbps転送、8K映像出力対応",
+          "相違点：Anker Primeは国内サポート実績が厚い大手ブランドのフラッグシップシリーズである"
+        ],
+        "differentiators": [
+          "SUMPK USB4 ケーブル 1m (240W / 40Gbps)の利点：高価格なプレミアムケーブルを避け、低コストで同等のカタログ仕様を揃えたいならこちら",
+          "Anker Prime USB-C & USB-C ケーブル Thunderbolt 4 1.0mの利点：高価なPCやモニター接続でトラブルリスクを極力避け、手厚いサポート体制を求めるならこちら"
         ]
       }
     ],
     "recommendation": {
       "targetUsers": [
-        "コストパフォーマンスを重視するユーザー",
-        "最新スペック(240W/40Gbps)のケーブルを安価に試したいユーザー"
+        "1,000円以下で240W/40Gbps対応の1m USB4ケーブルを予備・検証用として安く揃えたい人（認証やブランド実績よりも初期コスト最小化を優先する人）",
+        "自宅や職場でサブ用の充電・データ転送ケーブルを追加したいが、UGREENやCable Mattersなどの2,000円前後クラスには予算をかけたくない人"
       ],
       "pros": [
-        "非常に安価",
-        "最高クラスのスペック（240W充電、40Gbps転送、8K出力）"
+        "1,000円を下回る出費で240W給電・40Gbps転送・8K映像出力まで1本でカバーできるため、複数本の予備を揃える際の負担を抑えられる",
+        "PD 140W/100W/60W機器への下位互換とE-Markerチップ内蔵を謳っており、ノートPCからスマホまで使い回ししやすい",
+        "異常な割引率による見せ金価格ではなく、競合相場に対して素直に安価な実売価格で購入できる"
       ],
       "cons": [
-        "ブランドの知名度が低く、耐久性に懸念が残る"
+        "USB-IF認証やIntel Thunderbolt認証の記載がないため、高価なワークステーションや業務用ドックのメインケーブルとして使う前に互換性・安定性リスクを考慮する必要がある",
+        "わずかな価格差でUSB-IF認証取得済みのAmazonベーシック（B0C93G2M83）が買えるため、認証重視の人は比較検討した上で選ぶこと",
+        "ケーブル外装の素材や太さ・硬さ、寸法・重量が公開されていないため、柔軟性や耐久性を重視する人は購入前に注意が必要",
+        "説明文に不自然な直訳表現が見られ、サードパーティ出品のため国内での問い合わせ・保証対応が円滑に受けられるかは事前確認が必要"
       ],
-      "score": 90,
-      "scoreRationale": "[基本点: 70]\n[加点: +10] (同スペックの競合製品と比較して圧倒的に価格が安く、コストパフォーマンスが高い)\n[加点: +10] (240W、40Gbps、8K出力という最高クラスの性能を備えている)\n[合計: 90]"
+      "score": 74,
+      "scoreRationale": "[基本点: 70] (固定)\n[加点: +8] (240W PD 3.1・40Gbps転送・単8K@60Hz/デュアル4K@60Hz出力・E-Markerチップ内蔵というUSB4フルスペックを1本で備えている)\n[加点: +8] (1m USB4ケーブルの競合相場￥1,140～￥4,490の中で￥999と最安クラスであり、異常割引による二重価格表示も見られない)\n[減点: -5] (USB-IF認証やIntel Thunderbolt認証の取得記載がなく、第三者機関による規格適合性・安全性の客観的裏付けが不足している)\n[減点: -4] (新興ブランドかつサードパーティ出品で国内サポート実績が不透明であり、商品タイトル・説明文にも機械翻訳調の誤記が散見される)\n[減点: -3] (ケーブル外装素材・コネクタ材質・寸法・重量・折り曲げ耐性などの詳細仕様が開示されていない)\n[合計: 74]"
     },
     "technicalSpecs": {
-      "length": "1m",
-      "powerDelivery": "最大240W (48V/5A)",
-      "dataTransferSpeed": "最大40Gbps",
-      "videoOutput": "単8K@60Hz / デュアル4K@60Hz",
-      "features": [
-        "E-markerチップ内蔵",
-        "DP Altモード対応"
+      "dimensions": {
+        "length": "1m"
+      },
+      "material": "未記載（公式仕様に外装・コネクタ材質の詳細表記なし）",
+      "connectivity": [
+        "USB Type-C (オス) - USB Type-C (オス)",
+        "USB4 (最大40Gbps)",
+        "Thunderbolt 4 / Thunderbolt 3 互換表記",
+        "USB PD 3.1 最大240W (48V/5A、140W/100W/60W下位互換)",
+        "DisplayPort Alt Mode (単8K@60Hz / デュアル4K@60Hz映像出力)"
+      ],
+      "other": [
+        "E-Markerチップ内蔵（公式表記: 電子タグチップ）",
+        "カラー: グレー（公式表記: はいいろ）",
+        "セット内容: ケーブル本体 1本",
+        "メーカー表記: SUMPK生涯技術サポート",
+        "※映像出力は接続デバイス側のDP Altモード対応が必要",
+        "※USB-IF認証・Intel Thunderbolt認証の記載なし"
       ]
-    },
-    "investigatedPrice": "￥949"
+    }
   }
 }
