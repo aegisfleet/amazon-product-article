@@ -1,4 +1,5 @@
-name: Uncovered Deals Investigation
+name: 未カバーセール品調査
+run-name: "${{ github.event_name == 'schedule' && '未カバーセール品調査 (定時・5件)' || '未カバーセール品調査 (手動・5件)' }}"
 
 on:
   schedule:

@@ -1,4 +1,5 @@
-name: IndexNow Batch Notification
+name: IndexNow更新通知
+run-name: "${{ github.event_name == 'schedule' && 'IndexNow更新通知 (定時・過去13時間)' || format('IndexNow更新通知 (手動・過去{0}時間{1})', inputs.hours, inputs.dry_run && '・ドライラン' || '') }}"
 
 on:
   schedule:

@@ -1,4 +1,5 @@
-name: Biome Check
+name: Biomeチェック・自動修正
+run-name: "Biomeチェック・自動修正 (PR #${{ github.event.pull_request.number }}: ${{ github.event.pull_request.title }})"
 
 permissions:
   contents: write
