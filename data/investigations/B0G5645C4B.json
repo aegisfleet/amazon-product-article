@@ -1,209 +1,275 @@
 {
   "analysis": {
-    "productName": "PHILIPS T7335 Android16 タブレット 22.1cm",
-    "parentAsin": "B0G5645C4B",
-    "productDescription": "最新のAndroid 16を搭載し、8コアCPU、20GB(4+16GB) RAM、128GB ROM、大容量5000mAhバッテリーを内蔵した22.1cm軽量タブレット。4G LTE通信、90Hzリフレッシュレート、Widevine L1に対応しており動画視聴から軽いマルチタスクまで快適に行える。",
+    "productName": "PHILIPS T7335 8.7インチ Android 16 タブレット (Wi-Fiモデル・グレー)",
+    "parentAsin": "B0GWCD7HM7",
+    "productDescription": "Android 16とUNISOC T615を搭載した8.7インチのコンパクトWi-Fiタブレット。約360gの軽量メタルボディに90Hz駆動・Widevine L1対応ディスプレイや5000mAhバッテリーを備え、動画視聴や電子書籍用途を想定したモデル。",
     "productUsage": [
-      "動画・映画鑑賞",
-      "電子書籍の読書",
-      "ウェブブラウジング",
-      "オンライン学習",
-      "移動中のナビゲーション・地図表示"
+      "動画配信サービス（YouTube・Prime Video等）の視聴",
+      "電子書籍・漫画の片手読書",
+      "Webブラウジング・SNS・メール確認",
+      "GPSを利用した地図・ナビゲーション用途",
+      "ビデオ通話・オンライン学習"
     ],
     "positivePoints": [
-      "最新のAndroid 16を搭載しセキュリティやプライバシー機能が向上している",
-      "Widevine L1認証に対応しており、Amazon Prime VideoなどをフルHD高画質で視聴可能",
-      "4G LTEとSIMフリーに対応しており、外出先でも単独で通信が可能",
-      "GPS搭載のため、カーナビゲーションとしても利用できる",
-      "22.1cmサイズながら360gと軽量で持ち運びに便利",
-      "90Hzのリフレッシュレート対応で滑らかな表示が可能"
+      "8.7インチのコンパクトサイズかつ約360g・厚さ8.4mmの軽量メタルボディを採用し、携帯性に優れる",
+      "Android 16を搭載し、プライバシー保護機能や通知の自動整理、適応リフレッシュレートに対応している",
+      "90HzリフレッシュレートおよびWidevine L1認証に対応し、主要動画配信サービスのHD画質以上の再生が可能",
+      "内蔵128GBストレージに加え、最大1TBのmicroSDカード拡張に対応している",
+      "GPS/北斗/QZSS/GLONASSの4衛星測位システム、顔認証、ワイヤレス投影機能を搭載している",
+      "Wi-FiおよびBluetooth機能は日本の技適（技術基準適合証明）を取得済みである"
     ],
     "negativePoints": [
-      "物理メモリは4GBであり、20GBは仮想メモリ(16GB拡張)を含んだ数値であるため、重い3Dゲームには不向き",
-      "急速充電には対応(PD18W)しているが、充電器が別売の可能性がある"
+      "実売価格￥27,980は、同等以上のスペックを持つ8インチ台競合（Redmi Pad SE 8.7やALLDOCUBE iPlay 80 mini Pro等）と比較して割高である",
+      "物理メモリは4GBであり、公称20GBは仮想メモリ16GBを含む数値である",
+      "ディスプレイ解像度はHD+（1340×800）にとどまり、FHD+（1920×1200）を採用する競合機より精細感で劣る",
+      "UNISOC T615はエントリー～ミドル下位向けのSoCであり、高負荷な3Dゲームや本格的な動画編集には性能が不足する",
+      "2026年10月にT7335シリーズでLTE通信機能の技適未取得問題が公表された経緯があり、品質・認証管理体制に懸念が残る",
+      "Amazon商品ページ内でBluetoothバージョン（タイトル5.2／説明文5.0）や重量表記（説明文360g／仕様欄約375g）に不整合があり、公式ページの急速充電仕様（10W）とも差異がある"
     ],
     "useCases": [
-      "通勤中の電車内でニュースサイトの閲覧や動画視聴",
-      "車に持ち込んでカーナビや音楽再生端末としての利用",
-      "自宅のベッドやソファで手軽に電子書籍や漫画を読む"
+      "自宅のソファやベッドでの動画視聴・電子書籍リーダー",
+      "通勤・通学バッグに入れて持ち歩くサブ端末",
+      "子ども用の学習・動画視聴タブレット",
+      "外出先でのテザリング・Wi-Fi併用による地図確認や調べもの"
     ],
-    "userStories": [],
-    "userImpression": "価格を抑えつつ最新OSとLTE通信、Widevine L1、GPSといった実用的な機能を詰め込んでおり、動画鑑賞や電子書籍、ブラウジングなどの日常用途から車載利用まで幅広くカバーするコストパフォーマンスの高い20.3cmクラスのタブレットとして評価できる。",
+    "userStories": [
+      {
+        "userType": "動画・電子書籍重視のライトユーザー",
+        "scenario": "自宅のWi-Fi環境で漫画やYouTubeを楽しむためのサブ端末選び",
+        "experience": "10インチクラスは寝転がりながら持つには重く感じるため、8.7インチ・約360gの軽量メタルボディが決め手になった。90Hz駆動で漫画のページ送りやSNSのスクロールが滑らかで、Widevine L1対応により動画もくっきり視聴できる。一方、物理RAMが4GBのためアプリを多く開くと再読み込みが起きやすい点と、スピーカーのステレオ感が控えめな点は割り切って使っている。",
+        "supportingSourceIds": ["src-1", "src-2", "src-4"],
+        "sentiment": "mixed"
+      },
+      {
+        "userType": "コンパクトタブレットを検討する購入検討者",
+        "scenario": "価格帯2万円台で持ち運びやすい8インチ台Androidタブレットの比較検討",
+        "experience": "フィリップスブランドの安心感とAndroid 16搭載に惹かれたが、￥27,980という価格を競合と比べると迷う結果となった。Redmi Pad SE 8.7やALLDOCUBE iPlay 80 mini Proの方が低価格でFHD+や大容量バッテリーを備えており、さらにT7335シリーズはLTE技適未取得の報道があったことも購入を慎重にさせる要因になった。Wi-Fi専用と割り切り、セールで2万円台前半まで下がったタイミングなら候補に入る。",
+        "supportingSourceIds": ["src-1", "src-3", "src-4"],
+        "sentiment": "negative"
+      }
+    ],
+    "userImpression": "8.7インチ・約360gのスリムな金属ボディと90Hz／Widevine L1対応によるエンタメ用途の使いやすさは好意的に受け止められている。一方で、￥27,980という価格設定に対して物理RAM 4GB・HD+解像度・UNISOC T615という基本性能が競合に劣る点や、2026年10月にT7335シリーズで公表されたLTE技適未取得問題、さらに商品ページの仕様表記の揺れが評価を押し下げている。結果として、セール価格で「自宅Wi-Fi用の軽量な読書・動画端末」として割り切って購入した層は一定の満足を得やすいが、定価水準での高コスパやモバイル通信・ゲーム性能を期待した層は後悔しやすい製品である。",
     "sources": [
       {
         "id": "src-1",
-        "name": "Amazon 商品ページ",
+        "name": "Amazon.co.jp 商品ページ（PHILIPS T7335 Wi-Fiモデル B0G5645C4B）",
         "url": "https://www.amazon.co.jp/dp/B0G5645C4B",
         "tier": "high",
         "evidenceType": "primary",
-        "publishedAt": "2026-05-24",
-        "author": "Amazon/PHILIPS",
-        "conflictOfInterest": "disclosed",
-        "notes": "スペック情報(Android 16, 20GB RAM, 128GB ROM, LTE, WidevineL1, 360g, 5000mAh)を公式情報から抽出"
+        "publishedAt": "2027-01-01",
+        "author": "PHILIPS正規販売パートナー",
+        "conflictOfInterest": "possible",
+        "notes": "価格￥27,980（割引率7%）、Android 16、UNISOC T615、4GB物理+16GB仮想RAM、128GB ROM、8.7インチ1340×800 90Hz、Widevine L1、5000mAh、約360g（仕様欄0.8267ポンド≒375g）、BT5.2（特徴文は5.0）を確認。"
+      },
+      {
+        "id": "src-2",
+        "name": "Philips T7335 タブレット CTT7335GY/11 公式製品ページ",
+        "url": "https://www.philips.co.jp/c-p/CTT7335GY_11/t7335-tablet",
+        "tier": "high",
+        "evidenceType": "primary",
+        "publishedAt": "2026-09-01",
+        "author": "Philips Japan",
+        "conflictOfInterest": "possible",
+        "notes": "型番CTT7335GY/11、8.7インチHD+画面、オクタコアプロセッサー、4GB RAM / 128GB ROM、5000mAhバッテリー（10W急速充電対応）の公式仕様を確認。"
+      },
+      {
+        "id": "src-3",
+        "name": "ケータイ Watch「フィリップスのタブレット『T7250』『T7335』がLTEの技適未取得、通信の利用停止を呼びかけ」",
+        "url": "https://k-tai.watch.impress.co.jp/docs/news/2147539.html",
+        "tier": "high",
+        "evidenceType": "secondary",
+        "publishedAt": "2026-10-13",
+        "author": "ケータイ Watch（Impress）",
+        "conflictOfInterest": "none",
+        "notes": "T7335のLTE通信機能について技適未取得が判明し利用停止が呼びかけられた事実、およびWi-FiとBluetoothは技適取得済みで問題なく利用可能であることを確認。2026年12月末までのLTE技適取得予定および返品対応についても記載。"
+      },
+      {
+        "id": "src-4",
+        "name": "週刊アスキー「2万円台前半でSIMも使える！ 8.7型のPHILIPSタブレット『T7335』がタイムセール」",
+        "url": "https://weekly.ascii.jp/elem/000/004/435/4435159/",
+        "tier": "medium",
+        "evidenceType": "secondary",
+        "publishedAt": "2026-09-17",
+        "author": "週刊アスキー（ASCII）",
+        "conflictOfInterest": "none",
+        "notes": "2026年9月時点のタイムセール情報（参考価格￥27,980から16%オフの￥23,382）、UNISOC T615（2×Cortex-A75 1.8GHz + 6×Cortex-A55）、PD18W急速充電、90Hz HD+ IPS液晶等の特徴を確認。"
       }
     ],
     "claims": [
       {
-        "claim": "Widevine L1対応で高画質動画再生可能",
-        "category": "quality",
-        "confidence": "high",
-        "supportingSourceIds": [
-          "src-1"
-        ],
-        "crossChecked": false,
-        "notes": "商品説明にて明記されている"
+        "claim": "20GB大容量メモリにより動画編集・ゲーム・オンライン会議の同時実行も軽快にこなせる",
+        "category": "comparativeAdvantage",
+        "confidence": "low",
+        "supportingSourceIds": ["src-1", "src-2"],
+        "crossChecked": true,
+        "notes": "物理RAMは4GBであり、残り16GBはストレージを利用した仮想拡張である。SoCもエントリー～ミドル下位のUNISOC T615のため、動画編集や重いゲームとの同時実行を軽快にこなすという主張には誇張がある。"
       },
       {
-        "claim": "4G LTE及びSIMフリー対応",
-        "category": "comparativeAdvantage",
-        "confidence": "high",
-        "supportingSourceIds": [
-          "src-1"
-        ],
-        "crossChecked": false,
-        "notes": "商品説明にて明記されている"
+        "claim": "国内正規品として安心して利用できる",
+        "category": "safety",
+        "confidence": "medium",
+        "supportingSourceIds": ["src-1", "src-3"],
+        "crossChecked": true,
+        "notes": "本商品（Wi-Fiモデル）が利用するWi-FiおよびBluetoothは技適取得済みであるが、2026年10月にT7335シリーズのLTE通信機能で技適未取得問題が公表された経緯があるため、メーカー／販売元の認証管理体制には注意が必要である。"
       }
     ],
-    "lastInvestigated": "2026-05-24",
+    "lastInvestigated": "2027-01-01",
+    "investigatedPrice": "￥27,980",
     "competitiveAnalysis": [
       {
-        "name": "Blackview ZENO1 20.3cm",
-        "asin": "B0FHWBF9RQ",
-        "priceComparison": "対象商品と同程度の価格帯であり、スペック面での直接的なライバルとなる。",
+        "name": "Redmi Pad SE 8.7 (4GB+64GB Wi-Fiモデル)",
+        "asin": "B0D97R4W1B",
+        "priceComparison": "本商品より大幅に安価であり、Xiaomi正規モデルの信頼性や6650mAh大容量バッテリー、Dolby Atmos対応を考慮するとコストパフォーマンスで競合が大きく優位である。",
         "featureComparison": [
-          "共通点：20.3cmクラス、Widevine L1対応、LTE通信対応",
-          "相違点：Blackviewはバッテリーが6000mAhとやや大きく、物理メモリも異なる構成。"
+          "共通点：8.7インチディスプレイ、90Hzリフレッシュレート、Widevine L1対応、物理RAM 4GB、18W急速充電対応のWi-Fiタブレット",
+          "相違点：本商品はAndroid 16・128GBストレージ・GPS搭載、Redmi Pad SE 8.7は64GBストレージながら6650mAhバッテリー・最大輝度600nit・Dolby Atmosデュアルスピーカー・Helio G85を搭載"
         ],
         "differentiators": [
-          "PHILIPS T7335の利点：最新OS(Android 16)を搭載している点と大手家電ブランドとしての安心感。",
-          "Blackview ZENO1の利点：バッテリー容量が大きく、長時間の利用に有利。"
+          "PHILIPS T7335の利点：初期ストレージ128GBの余裕とGPS搭載、Android 16の新しいOS機能が必要な人ならこちらが適している",
+          "Redmi Pad SE 8.7の利点：手頃な価格とバッテリー持ち、明るい画面（600nit）、音響面の安心感を最優先するなら迷わずRedmi Pad SE 8.7を選ぶべき"
         ]
       },
       {
-        "name": "Topsand 20.3cmタブレット",
-        "asin": "B0GQRJB6QM",
-        "priceComparison": "対象商品よりやや安い価格設定である。",
+        "name": "Redmi Pad SE 8.7 4G (4GB+128GB)",
+        "asin": "B0DXFD7SGS",
+        "priceComparison": "本商品よりやや高価だが、4Gモバイル通信対応・6650mAhバッテリー・最大輝度600nit・Dolby Atmos対応を備えており、価格差以上の機能的価値がある。",
         "featureComparison": [
-          "共通点：20.3cmクラス、LTE通信対応、GPS搭載",
-          "相違点：TopsandはMediaTek G80を搭載。メモリ構成やOSバージョンに違いがある。"
+          "共通点：8.7インチ・90Hz・Widevine L1・4GB物理RAM・128GBストレージ",
+          "相違点：Redmi Pad SE 8.7 4Gは4G通信対応・6650mAh・600nit・Dolby Atmos対応、本商品はWi-Fiモデル・5000mAh・350nit・Android 16搭載"
         ],
         "differentiators": [
-          "PHILIPS T7335の利点：最新OS(Android 16)やWidevine L1対応による高画質動画視聴に強み。",
-          "Topsandの利点：初期費用を抑えたい場合に向いている。"
+          "PHILIPS T7335の利点：モバイル通信が不要で、少しでも初期費用を抑えつつAndroid 16を使いたい場合は本商品が選択肢になる",
+          "Redmi Pad SE 8.7 4Gの利点：外出先での単体通信やバッテリー持続時間、屋外での視認性を求めるならRedmi Pad SE 8.7 4Gを選ぶべき"
         ]
       },
       {
-        "name": "Headwolf Gemini対応 タブレット",
-        "asin": "B0GZ3FVT9Q",
-        "priceComparison": "対象商品よりやや高い価格設定となっている。",
+        "name": "ALLDOCUBE iPlay 80 mini Pro (8.4インチ)",
+        "asin": "B0GZ3GM81R",
+        "priceComparison": "本商品より安価でありながら、FHD+高解像度・UNISOC T7300・6050mAh・Wi-Fi 6・4G LTEまで備えるため、性能対価格比は競合が圧倒的に高い。",
         "featureComparison": [
-          "共通点：22.1cmクラス、LTE通信対応、Android 16搭載、Widevine L1対応",
-          "相違点：HeadwolfはHelio G99を搭載し120Hzリフレッシュレートに対応しており、処理性能と画面の滑らかさで勝る。"
+          "共通点：Android 16・90Hz駆動・128GBストレージ・Widevine L1・PD18W急速充電・顔認証・GPS搭載",
+          "相違点：競合は8.4インチFHD+（1920×1200）・UNISOC T7300・6050mAh・Wi-Fi 6・BT5.4・ジャイロ搭載、本商品は8.7インチHD+（1340×800）・UNISOC T615・5000mAh・Wi-Fi 5"
         ],
         "differentiators": [
-          "PHILIPS T7335の利点：コストパフォーマンスに優れており、価格を抑えつつ基本機能を満たしている。",
-          "Headwolfの利点：プロセッサ性能(Helio G99)が高く、ゲーム性能や滑らかな表示(120Hz)を重視するユーザーに適している。"
+          "PHILIPS T7335の利点：8.7インチの少し広めな画面サイズと、知名度の高いPHILIPSブランドの製品を求める人向け",
+          "ALLDOCUBE iPlay 80 mini Proの利点：文字や動画の精細さ（FHD+）、処理性能の高さ、Wi-Fi 6対応など総合スペック重視なら迷わずこちらを選ぶべき"
         ]
       },
       {
-        "name": "OTVOC V10 MAX タブレット",
-        "asin": "B0GWPT3H81",
-        "priceComparison": "対象商品より安い価格設定であるが、サイズが異なる(26.7cm)。",
+        "name": "ALLDOCUBE iPlay 80 mini (8.7インチ)",
+        "asin": "B0HGQZTLL1",
+        "priceComparison": "本商品より大幅に安価で、専用ケースとガラスフィルムまで付属するため、初期導入コストの低さが際立つ。",
         "featureComparison": [
-          "共通点：LTE通信対応",
-          "相違点：画面サイズが大きく(26.7cm)、バッテリー容量も7500mAhと大きい。持ち運びやすさより画面の大きさを重視した設計。"
+          "共通点：8.7インチHD+（1340×800）・90Hz・Android 16・Widevine L1・PD18W・顔認証・GPS搭載",
+          "相違点：本商品は128GBストレージ・UNISOC T615・5000mAh、競合は64GBストレージ・UNISOC T610・5850mAh・4G LTE・電子コンパス・アクセサリ付属"
         ],
         "differentiators": [
-          "PHILIPS T7335の利点：22.1cm、360gと軽量・コンパクトで持ち運びに非常に適している。",
-          "OTVOC V10 MAXの利点：26.7cmの大画面で据え置きや自宅メインの利用に向いている。"
+          "PHILIPS T7335の利点：内蔵ストレージ128GBの余裕と、わずかに新しいUNISOC T615による処理性能を重視する場合に適している",
+          "ALLDOCUBE iPlay 80 miniの利点：ケース・フィルム込みで出費を極力抑えつつ、動画視聴や電子書籍を手軽に始めたい人に適している"
         ]
       },
       {
-        "name": "SVITOO 20.3cmタブレット",
-        "asin": "B0GQFWBTYR",
-        "priceComparison": "対象商品と同程度の価格帯と推測される。",
+        "name": "FPD 8.4インチ Android 15 タブレット",
+        "asin": "B0DZ6L2HZK",
+        "priceComparison": "本商品より1万円以上安価であり、FHD+解像度・T620・340gの軽量設計を備えていることから、コスパ面で本商品の大きな壁となる。",
         "featureComparison": [
-          "共通点：20.3cmクラスのAndroidタブレット",
-          "相違点：詳細スペックによるが、PHILIPSブランドの最新OS搭載という点で差別化されている。"
+          "共通点：128GBストレージ・90Hz・5000mAh・Widevine L1・軽量設計のコンパクトタブレット",
+          "相違点：競合は8.4インチFHD+（1920×1200）・T620・Android 15・340g、本商品は8.7インチHD+（1340×800）・T615・Android 16・約360g"
         ],
         "differentiators": [
-          "PHILIPS T7335の利点：最新のAndroid 16とWidevine L1対応を明記しており、動画視聴に確実なメリットがある。",
-          "SVITOOの利点：同価格帯でのセール状況などによる価格メリット。"
+          "PHILIPS T7335の利点：Android 16の新機能や8.7インチの画面サイズ、GPS搭載を求める場合に選択価値がある",
+          "FPD 8.4インチの利点：より安く、より軽く、高精細なFHD+ディスプレイで電子書籍や動画を楽しみたいなら迷わずFPDを選ぶべき"
         ]
       },
       {
-        "name": "Bmax 20.3cmタブレット",
+        "name": "Bmax I8 Plus (8.7インチ Android 16)",
         "asin": "B0DYNB39BK",
-        "priceComparison": "対象商品より安い価格帯で販売されていることが多い。",
+        "priceComparison": "本商品より大幅に安価であり、より高速なT7250と6000mAhバッテリーを備えるため、価格対性能比で競合が有利。",
         "featureComparison": [
-          "共通点：20.3cmサイズの持ち運びに便利なタブレット",
-          "相違点：Bmaxはエントリークラスのスペックが多く、OSバージョンやメモリ量でPHILIPSに劣る可能性がある。"
+          "共通点：8.7インチ・Android 16・90Hz・128GBストレージ・Widevine L1・無線投影・顔認証・GPS搭載",
+          "相違点：競合はT7250・6000mAh・最大2TB拡張・保護フィルム貼り済み、本商品はT615・5000mAh・最大1TB拡張"
         ],
         "differentiators": [
-          "PHILIPS T7335の利点：Android 16、LTE対応、Widevine L1対応など機能が充実している。",
-          "Bmaxの利点：予算を極力抑えたい場合の選択肢。"
+          "PHILIPS T7335の利点：新興中華ブランドよりもPHILIPSというブランド名や国内正規サポート窓口を優先したい人向け",
+          "Bmax I8 Plusの利点：同じ8.7インチ・Android 16・128GB構成をより低価格かつ大容量バッテリーで手に入れたいならこちらが有利"
+        ]
+      },
+      {
+        "name": "ALLDOCUBE iPlay 80 mini Turbo (8.8インチ)",
+        "asin": "B0HBPQZ1DS",
+        "priceComparison": "本商品より約6,000円高いが、Dimensity 7400・2.5K解像度・120Hz駆動・物理8GB RAMを備える上位クラスであり、価格差を上回る性能差がある。",
+        "featureComparison": [
+          "共通点：8インチ台コンパクトサイズ・Android 16・128GBストレージ・Widevine L1・GPS搭載",
+          "相違点：競合は8.8インチ2560×1600・120Hz・Dimensity 7400・物理8GB RAM・6500mAh・バイパス充電・Wi-Fi 6・4G LTE搭載"
+        ],
+        "differentiators": [
+          "PHILIPS T7335の利点：動画や漫画視聴が中心で、少しでも価格と重量を抑えたいライトユーザー向け",
+          "ALLDOCUBE iPlay 80 mini Turboの利点：3Dゲームやマルチタスク、高精細な2.5K表示を快適にこなしたいなら差額を払ってこちらを選ぶべき"
         ]
       }
     ],
     "recommendation": {
       "targetUsers": [
-        "移動中に動画や電子書籍を楽しみたい人",
-        "カーナビ代わりに手頃なサイズのタブレットを探している人",
-        "サブ機として軽量で持ち運びやすいタブレットが欲しい人"
+        "10インチ機より軽く片手で扱いやすい8.7インチ・約360gのWi-Fiタブレットを求める人（ただし競合より割高なためセール時の検討を推奨）",
+        "新興ブランドよりもPHILIPSブランドのロゴや日本語メールサポート窓口を重視し、自宅での動画視聴・電子書籍・Web閲覧に用途を限定する人"
       ],
       "pros": [
-        "最新OS(Android 16)による高いセキュリティ",
-        "Widevine L1対応で高画質ストリーミング再生が可能",
-        "360gの軽量設計で片手でも扱いやすい"
+        "約360g・厚さ8.4mmの軽量メタルボディなので、通勤バッグに入れて持ち運びやすく寝転がりながらの読書でも腕が疲れにくい",
+        "90Hz駆動とWidevine L1対応により、漫画のスクロールや動画配信サービスの視聴をストレスなく楽しめる",
+        "128GBの内蔵ストレージと最大1TBのmicroSD拡張に対応しているため、外出先用に動画や電子書籍をまとめて保存しやすい"
       ],
       "cons": [
-        "重い3Dゲームをプレイするにはスペック不足",
-        "物理メモリは4GBのため、仮想メモリを含んだ20GB表記には注意が必要"
+        "実売￥27,980は競合のRedmi Pad SE 8.7やFPD 8.4インチ、ALLDOCUBE iPlay 80 mini Proより割高なため、コスパを重視する購入者は他機種かタイムセールを必ず比較すること",
+        "物理RAMは4GBかつHD+解像度・UNISOC T615の組み合わせのため、重い3Dゲームや本格的な動画編集を想定しているユーザーには不向き",
+        "2026年10月にT7335シリーズでLTE技適未取得問題が公表された経緯があるため、認証・コンプライアンス体制を重視する購入者は留意が必要"
       ],
-      "score": 83,
-      "scoreRationale": "[基本点: 70]\n[加点: +5] (最新OSであるAndroid 16を搭載している点)\n[加点: +5] (Widevine L1対応により高画質で動画視聴が可能な点)\n[加点: +5] (22.1cmサイズで360gと軽量・コンパクトでありながら4G LTEに対応し機動性が高い点)\n[減点: -2] (物理メモリは4GBであり、スペック表記(20GB)に対する誤認リスクと重い処理への弱さ)\n[合計: 83]"
+      "score": 63,
+      "scoreRationale": "[基本点: 70]\n[加点: +4] (8.7インチの携帯性と360g軽量メタルボディにより片手持ちや外出先での扱いに優れる)\n[加点: +4] (90HzリフレッシュレートおよびWidevine L1対応で動画視聴やスクロールが滑らか)\n[加点: +3] (Android 16搭載および4システム対応GPS・顔認証など日常利用向けの充実した基本機能)\n[加点: +2] (128GBストレージと最大1TBのmicroSD拡張で電子書籍や動画を大量保存できる)\n[減点: -8] (実売￥27,980はRedmi Pad SE 8.7やALLDOCUBE iPlay 80 mini Pro等の競合より割高でコスパが劣る)\n[減点: -4] (物理RAMが4GBにとどまり、HD+解像度(1340×800)とUNISOC T615の組み合わせは重い3Dゲームやマルチタスクに不向き)\n[減点: -3] (タイトルのBT5.2と説明文のBluetooth 5.0など仕様表記に不整合があり、公式との充電仕様表記も異なる)\n[減点: -5] (2026年10月にT7335シリーズでLTEの技適未取得問題が公表された経緯があり、認証・品質管理体制への信頼性に懸念が残る)\n[合計: 63]"
     },
     "technicalSpecs": {
       "os": "Android 16",
-      "cpu": "Unisoc T606 (オクタコア 1.6GHz)",
-      "ram": "12GB (4GB実メモリ + 8GB仮想拡張)",
-      "storage": "128GB (microSD最大1TB対応)",
+      "cpu": "UNISOC T615 (8コア / 2×Cortex-A75 1.8GHz + 6×Cortex-A55)",
+      "gpu": "Mali-G57 MP1",
+      "ram": "4GB (仮想メモリ拡張最大+16GB / 公称最大20GB)",
+      "storage": "128GB (microSD最大1TB拡張対応)",
       "display": {
         "size": "8.7インチ",
-        "resolution": "1340×800 (HD+ IPS)",
-        "type": "IPS液晶 (狭額縁スリムベゼル)",
-        "refreshRate": "60Hz"
+        "resolution": "1340×800 (HD+)",
+        "type": "IPS液晶 (輝度350nit / アスペクト比16:10)",
+        "refreshRate": "90Hz"
       },
       "battery": {
-        "capacity": "5100mAh",
-        "charging": "USB Type-C",
-        "playbackTime": "約7時間"
+        "capacity": "5000mAh",
+        "charging": "USB Type-C (Amazon説明文: PD18W急速充電対応・別売 / 公式ページ: 10W急速充電対応)"
       },
       "camera": {
-        "main": "8MP",
-        "front": "5MP"
+        "main": "800万画素",
+        "front": "500万画素"
       },
       "dimensions": {
-        "height": "212.0mm",
-        "width": "125.0mm",
-        "depth": "8.0mm",
-        "weight": "340g"
+        "height": "212.9mm",
+        "width": "125.6mm",
+        "depth": "8.4mm",
+        "weight": "約360g"
       },
-      "weight": "340g",
-      "material": "アルミニウム合金バックパネル",
-      "origin": "中国 (PHILIPSライセンス)",
+      "weight": "約360g",
+      "material": "メタルボディ (アルミニウム等)",
       "connectivity": [
-        "Wi-Fi 5 (802.11ac 2.4/5GHz)",
-        "Bluetooth 5.0",
+        "Wi-Fi 2.4GHz / 5GHz (Wi-Fiモデル)",
+        "Bluetooth 5.0 (商品タイトル表記は5.2)",
         "USB Type-C",
-        "3.5mmイヤホンジャック"
+        "GPS / 北斗 / QZSS / GLONASS",
+        "ワイヤレス投影対応"
       ],
       "other": [
-        "Widevine L1対応",
-        "片手操作可能な8.7型コンパクト設計 (340g)",
-        "ステレオスピーカー搭載"
+        "Widevine L1認証対応",
+        "生体認証: 顔認証",
+        "ステレオスピーカー搭載",
+        "1年間保証 (日本語メールサポート)",
+        "カラー: グレー",
+        "※Amazon仕様欄の重量表記は約375g（0.8267ポンド）で本文表記（360g）と差異あり",
+        "※本商品はWi-Fiモデル（Wi-Fi・Bluetoothは技適取得済み）"
       ]
-    },
-    "investigatedPrice": "￥27,980"
+    }
   }
 }
