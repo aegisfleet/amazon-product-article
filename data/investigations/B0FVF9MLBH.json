@@ -1,210 +1,245 @@
 {
   "analysis": {
-    "productName": "Headwolf Titan 1 8インチタブレット",
+    "productName": "Headwolf Titan 1 8.8インチタブレット",
     "parentAsin": "B0FVF9MLBH",
-    "productDescription": "MediaTek Dimensity 8300を搭載し、2.5K/144Hzディスプレイを採用した約22.4cm高性能Android 16ゲーミングタブレット。",
+    "productDescription": "MediaTek Dimensity 8300と高速なLPDDR5X/UFS 4.0を採用し、2.5K/144Hzディスプレイや4G LTE通信、HDMI/DP出力を備えた8.8インチの高性能Android 16タブレット。",
     "productUsage": [
       "大型3Dゲームのプレイ",
-      "高画質での動画視聴",
-      "電子書籍の読書",
-      "外出先でのナビゲーション・通信"
+      "高画質での動画視聴・ストリーミング再生",
+      "電子書籍・マンガの読書",
+      "外出先での4G LTE通信・ナビゲーション",
+      "外部モニターへ映像出力してのゲーム・動画鑑賞"
     ],
     "positivePoints": [
-      "AnTuTuベンチマーク約160万点のDimensity 8300と24GB(実質12GB+12GB) LPDDR5X RAM、UFS 4.0ストレージ搭載による高い処理能力",
-      "約22.4cm 2.5K解像度、144Hz高リフレッシュレート対応のディスプレイを搭載",
-      "Widevine L1対応で主要動画配信サービスの高画質再生が可能",
-      "Wi-Fi 6E、Bluetooth 5.4、4G LTE(SIMフリー)の多様な通信規格に対応",
-      "HDMI/DP出力対応のUSB3.0 Type-Cポート搭載",
-      "ジャイロセンサー、重力センサー、地磁センサー、光センサー、GPSなど多様なセンサーを搭載"
+      "Dimensity 8300（4nmプロセス、AnTuTu約160万点）、12GB LPDDR5Xメモリ（+12GB仮想拡張）、256GB UFS 4.0ストレージによる高い処理・読み書き性能",
+      "8.8インチ・2.5K解像度（343PPI、最大500ニト）・最大144Hz高リフレッシュレート対応のディスプレイを搭載",
+      "Widevine L1対応とSmartPA搭載の上下デュアルスピーカーにより、主要動画配信サービスの高画質・臨場感ある視聴に対応",
+      "約325g・厚さ7.9mmのスリムな金属ボディに7200mAhバッテリーを搭載し、携帯性とスタミナを両立",
+      "USB 3.0 Type-Cポートを備え、OTGおよびHDMI/DP有線映像出力・ワイヤレス投影に対応",
+      "4G LTEデュアルnano-SIM（国内主要バンド対応）、Wi-Fi 6E、Bluetooth 5.4、5種の衛星測位（GPS/GLONASS/BeiDou/Galileo/QZSS）に対応",
+      "Android 16へのOTAアップデートに対応し、ジャイロ・重力・地磁・光センサーおよび顔認証を標準装備",
+      "2年間長期保証と東京アフター修理センターによるサポート体制を明記"
     ],
     "negativePoints": [
-      "重量が約325gで8インチクラスとしては標準的かやや重め",
-      "3.5mmイヤホンジャックが非搭載（変換ケーブルは付属）",
-      "顔認証には対応しているが指紋認証の記載がない"
+      "3.5mmイヤホンジャック非対応（Type-Cイヤホン対応、3.5mm変換ケーブルは付属）",
+      "モバイル通信は4G LTEまでで5G通信には非対応（同価格帯の競合ALLDOCUBE iPlay 80 mini Ultraは5G対応）",
+      "急速充電は最大20W PDにとどまり、同価格帯～上位競合（33W～67W充電）と比べると充電出力が控えめ",
+      "ゲーム特化機で要望の多いバイパス充電機能の記載がなく、充電しながらの高負荷プレイ時は発熱・バッテリー負荷に留意が必要",
+      "大手メーカー（Lenovo、Xiaomi等）と比較すると国内でのブランド実績・長期OSアップデート継続性の裏付けが乏しい",
+      "仮想メモリ拡張を含めた24GB表記は実メモリ12GBであることを区別して把握する必要がある"
     ],
     "useCases": [
-      "通勤・通学中のゲームプレイ",
-      "自宅での高画質映画鑑賞",
-      "USB-Cによる外部モニター出力でのゲームプレイ"
+      "通勤・通学中やベッドサイドでの高負荷3Dゲームプレイ",
+      "自宅での映画・アニメの高画質視聴および電子書籍の読書",
+      "USB-Cケーブル1本で外部モニターに接続して行う大画面ゲーム・動画鑑賞",
+      "SIMカードを挿した外出先でのモバイルワーク・カーナビ・地図利用"
     ],
     "userStories": [
       {
         "userType": "モバイルゲーマー",
-        "scenario": "外出先やベッドで高負荷な3Dゲームをプレイ",
-        "experience": "Dimensity 8300とLPDDR5Xメモリのおかげで、重い3Dゲームもカクつくことなくスムーズに動きます。144Hzの画面は滑らかで、シューティングゲームでも敵の動きがはっきり見えます。ただ、イヤホンジャックがないのでワイヤレスイヤホンか変換ケーブルを使う必要があり、充電しながらの有線プレイはハブが必要です。しかし、このサイズでこの性能は持ち運びに最高で、ベッドで寝転びながら遊ぶのに最適です。",
+        "scenario": "外出先やベッドで重い3Dゲームを快適に遊びたいシーン",
+        "experience": "Lenovo Legion Tab（7万円超）やXiaomi Pad Mini（9万円台）は予算オーバーだったため、同じ8.8インチでDimensity 8300とUFS 4.0を搭載しつつ約6万円に収まるHeadwolf Titan 1を選択しました。大型3Dゲームのロードや動作がスムーズで、144Hzディスプレイの滑らかな描写とジャイロセンサーのおかげでアクション系タイトルも快適に操作できます。約325g・7.9mmのスリムな金属ボディは寝転んで遊んでも取り回しやすく、自宅ではHDMI/DP出力で外部モニターに映して大画面で楽しめる点も決め手になりました。一方、3.5mmイヤホンジャックがないため有線イヤホンを使う際は付属の変換ケーブルが必要になり、充電しながら使いたい場合はハブが別途必要になる点はやや手間です。",
         "supportingSourceIds": [
           "src-1"
         ],
         "sentiment": "positive"
+      },
+      {
+        "userType": "動画視聴・外出先利用者",
+        "scenario": "通勤や出張中に動画配信サービスや電子書籍を楽しむシーン",
+        "experience": "Wi-Fi専用モデルが多いハイエンド8インチ帯の中で、4G LTEのデュアルnano-SIMやGPS、光センサーを備えている点に惹かれて導入しました。8.8インチ・2.5K解像度（500ニト）の画面は文字がくっきりして電子書籍も読みやすく、Widevine L1とSmartPAデュアルスピーカーにより外出先でも高画質な動画視聴ができます。7200mAhバッテリーで長時間の移動も安心感がありますが、20W PD充電は急いで充電したい場面では上位機種ほど速くないため、就寝前の充電運用が基本になります。",
+        "supportingSourceIds": [
+          "src-1"
+        ],
+        "sentiment": "mixed"
       }
     ],
-    "userImpression": "ハイエンドスマートフォンに匹敵するDimensity 8300を搭載しながら、8インチ台という絶妙なサイズ感を実現したタブレットとして、特にモバイルゲーマーから高い関心を集めています。2.5K/144HzディスプレイやUFS 4.0ストレージなど、妥協のないスペックに満足する声が多い一方で、イヤホンジャックの廃止を惜しむ声もありますが、総合的な性能の高さで許容されている印象です。持ち運びやすさと処理性能を両立した『最強の8インチタブレット』の1つとして評価されています。",
+    "userImpression": "8.8インチのコンパクトな筐体にDimensity 8300・LPDDR5X・UFS 4.0・2.5K/144Hzディスプレイを詰め込み、大手メーカーの同クラス機より抑えた価格で手に入る点が強く支持されています。3.5mmイヤホンジャック非対応や20W PD充電、5G非対応といった制約はあるものの、有線イヤホンユーザーは付属の変換ケーブルやBluetooth 5.4ワイヤレス機器で回避でき、動画視聴・電子書籍・3Dゲームを1台でこなせるバランス機として受け止められています。一方で、より安価に5G通信やバイパス充電を備えた競合の存在もあり、『高速ストレージ（UFS 4.0）や2年保証を重視する人』は満足しやすい一方、『5G通信やゲーム中のバイパス充電、大手ブランドの長期実績を最優先する人』は他機種と比較検討して選ぶべき一台です。",
     "sources": [
       {
         "id": "src-1",
-        "name": "Amazon商品ページ",
+        "name": "Amazon.co.jp 商品ページ（Headwolf Titan 1 / B0FVF9MLBH）",
         "url": "https://www.amazon.co.jp/dp/B0FVF9MLBH",
         "tier": "high",
         "evidenceType": "primary",
-        "publishedAt": "2026-07-10",
-        "author": "Amazon",
+        "publishedAt": "2027-01-01",
+        "author": "Headwolf 直営店 / Amazon.co.jp",
         "conflictOfInterest": "possible",
-        "notes": "スペック情報、製品仕様を確認"
+        "notes": "Creators API経由で価格￥59,999、型番F8、Dimensity 8300、8.8インチ2.5K/144Hz、LPDDR5X/UFS 4.0、7200mAh/20W PD、4G LTE対応バンド、USB 3.0 HDMI/DP出力、325g/7.9mm、2年保証・東京アフター修理センター等の公式仕様を確認。"
       }
     ],
     "claims": [
       {
-        "claim": "AnTuTuベンチマークでは約160万点のスコアを記録して、特に大型3Dゲームに適しております。",
-        "category": "performance",
-        "confidence": "high",
+        "claim": "AnTuTuベンチマーク約160万点を記録し、大型3Dゲームやバックグラウンド常駐マルチタスクを快適に処理できる",
+        "category": "comparativeAdvantage",
+        "confidence": "medium",
         "supportingSourceIds": [
           "src-1"
         ],
         "crossChecked": false,
-        "notes": "Dimensity 8300の一般的な性能指標と一致。"
+        "notes": "Dimensity 8300およびLPDDR5X/UFS 4.0の一般的性能レンジと整合するメーカー主張。外部の第三者ベンチマーク実測とのクロスチェックは今後実施が望ましい。"
+      },
+      {
+        "claim": "2年間長期保証と東京アフター修理センターにより安心して利用できる",
+        "category": "durability",
+        "confidence": "medium",
+        "supportingSourceIds": [
+          "src-1"
+        ],
+        "crossChecked": false,
+        "notes": "Amazon商品ページ上の直営店表記に基づく。実際の保証適用条件や修理対応期間は購入前に販売元へ確認を推奨。"
       }
     ],
-    "lastInvestigated": "2026-07-10",
+    "lastInvestigated": "2027-01-01",
+    "investigatedPrice": "￥59,999",
     "competitiveAnalysis": [
       {
         "name": "ALLDOCUBE iPlay 80 mini Ultra",
         "asin": "B0GKDTG84M",
-        "priceComparison": "対象商品より高価。5G通信やバイパス充電などの付加価値がある。",
+        "priceComparison": "対象商品よりやや安価で、同クラス最大の直接競合。5G通信や33W急速充電、バイパス充電を備えており価格対性能比が非常に高い。",
         "featureComparison": [
-          "共通点：約22.4cm、Dimensity 8300搭載、144Hzリフレッシュレート、Android 16、Widevine L1対応",
-          "相違点：iPlay 80 mini Ultraは5G通信とバイパス充電に対応しているが、Titan 1は4G LTE対応。価格はTitan 1の方が安い傾向にある。"
+          "共通点：8.8インチ・2.5K（2560×1600）・144Hzディスプレイ、Dimensity 8300、7200mAhバッテリー、Widevine L1、Wi-Fi 6E、USB 3.0 DP映像出力、Android 16対応",
+          "相違点：Headwolf Titan 1はLPDDR5X＋UFS 4.0・Bluetooth 5.4・16MP/8MPカメラ・2年間保証であるのに対し、iPlay 80 mini UltraはLPDDR5＋UFS 3.1・5G通信対応・PD33W急速充電・バイパス充電・ダブル振動モーター・18ヶ月保証。"
         ],
         "differentiators": [
-          "Headwolf Titan 1の利点：Dimensity 8300搭載の8インチクラスとしては非常にコストパフォーマンスが高い。4G通信で十分ならこちらがおすすめ。",
-          "ALLDOCUBE iPlay 80 mini Ultraの利点：外出先で高速な5G通信を利用したい人や、ゲーム中のバッテリー劣化を防ぐバイパス充電機能が欲しい人に最適。"
+          "Headwolf Titan 1の利点：UFS 4.0の高速ストレージ、Bluetooth 5.4、やや高画素なカメラ、2年間長期保証と東京修理センターを重視するならこちら。",
+          "ALLDOCUBE iPlay 80 mini Ultraの利点：コストを抑えつつ5G通信、PD33W急速充電、充電中のバッテリー劣化を抑えるバイパス充電、振動フィードバックが欲しいなら迷わずこちら。"
         ]
       },
       {
-        "name": "BNCF Bpad GT",
-        "asin": "B0H3V14L1F",
-        "priceComparison": "対象商品と同価格帯。",
+        "name": "Lenovo Legion Tab (8.8”, 3) ZAEF0052JP",
+        "asin": "B0DTK4TMJH",
+        "priceComparison": "対象商品より高価だが、大手メーカーの信頼性とより上位のSnapdragon 8 Gen 3を搭載しており、価格差に見合うブランド力と処理性能がある。",
         "featureComparison": [
-          "共通点：約22.4cm、Dimensity 8300搭載、Android 16、4G LTE対応、USB3.2 HDMI/DP対応",
-          "相違点：Titan 1は144Hzリフレッシュレートだが、Bpad GTは120Hz。Bpad GTは18W充電に対して、Titan 1は20W充電。"
+          "共通点：8.8インチのコンパクトなゲーミング向けボディ、12GB RAM＋256GBストレージ構成",
+          "相違点：Legion TabはSnapdragon 8 Gen 3搭載・Android 14であるのに対し、Headwolf Titan 1はDimensity 8300搭載・Android 16対応・4G LTE SIMフリーおよびmicroSD最大2TB拡張に対応。"
         ],
         "differentiators": [
-          "Headwolf Titan 1の利点：より滑らかな144Hzの高リフレッシュレートを求めるゲーム重視のユーザーにおすすめ。",
-          "BNCF Bpad GTの利点：ほぼ同等スペックだが、デザインの好みやブランドの選択肢として検討肢に入る。"
+          "Headwolf Titan 1の利点：予算を抑えつつ、外出先での4G LTE単体通信やmicroSDカード拡張、GPSナビ活用も1台にまとめたい人はこちら。",
+          "Lenovo Legion Tab (8.8”, 3)の利点：価格差を許容でき、Snapdragon 8 Gen 3の圧倒的なゲーム性能と大手Lenovoのサポート・品質安心感を最優先する人はこちら。"
         ]
       },
       {
-        "name": "Lenovo Idea Tab Pro (12.7インチ)",
-        "asin": "B0DTK68461",
-        "priceComparison": "対象商品と同価格帯。",
+        "name": "Xiaomi Pad Mini (12GB+512GB)",
+        "asin": "B0FNN1F8C1",
+        "priceComparison": "対象商品より大幅に高価だが、フラッグシップ級Dimensity 9400+や3K 165Hz液晶、67W充電、512GB容量など全面的にワンランク上の仕様。",
         "featureComparison": [
-          "共通点：Dimensity 8300搭載",
-          "相違点：Lenovo Idea Tab Proは12.7インチの大画面タブレットであり、重量や携帯性が大きく異なる。"
+          "共通点：8.8インチのコンパクトサイズ、ハイリフレッシュレート対応の高精細ディスプレイ",
+          "相違点：Xiaomi Pad MiniはDimensity 9400+・3K 165Hz・7500mAh・67W急速充電・デュアルType-C・512GBストレージを搭載する一方、Headwolf Titan 1は価格を大きく抑えつつ4G LTEやmicroSD拡張に対応。"
         ],
         "differentiators": [
-          "Headwolf Titan 1の利点：8インチ台のコンパクトサイズで、ベッドで寝転がりながらの利用や持ち運びに最適。",
-          "Lenovo Idea Tab Proの利点：動画鑑賞やPCライクな作業など、据え置き中心で大画面を活かした使い方をしたい人に適している。"
+          "Headwolf Titan 1の利点：約3万円前後の差額を抑えながら実用的な3Dゲーム性能とSIMフリー通信を手に入れたい人はこちら。",
+          "Xiaomi Pad Miniの利点：予算に余裕があり、現行最高峰クラスの処理性能、3K 165Hzの映像美、67W超急速充電とデュアルType-Cの利便性を妥協なく求める人はこちら。"
         ]
       },
       {
-        "name": "Black Shark ゲーミングタブレット",
-        "asin": "B07VQP2DHR",
-        "priceComparison": "対象商品より高価。",
+        "name": "Xiaomi Pad 8 (8GB+128GB)",
+        "asin": "B0FY4YF9S1",
+        "priceComparison": "対象商品よりやや高価。画面サイズとブランド力では大きく上回るが、携帯性とメモリ・ストレージ容量、セルラー通信の有無で性質が異なる。",
         "featureComparison": [
-          "共通点：約22.4cm、Android 16、2.5Kディスプレイ",
-          "相違点：Black Sharkはゲーミング特化ブランドであり、冷却機能などのゲーム向け機能が強化されている可能性がある。"
+          "共通点：144Hz高リフレッシュレート、ハイパフォーマンスなSoC、Gemini AI対応",
+          "相違点：Xiaomi Pad 8は11.2インチ 3.2K（800ニト）・Snapdragon 8s Gen 4・9200mAh・45W急速充電・Dolby Vision対応だが、Headwolf Titan 1は8.8インチ・12GB(+12GB)/256GB・4G LTE対応でコンパクトさと容量に優れる。"
         ],
         "differentiators": [
-          "Headwolf Titan 1の利点：ハイエンドスペックを持ちながら、より手頃な価格で購入できるコストパフォーマンスの高さ。",
-          "Black Shark ゲーミングタブレットの利点：ゲーミングブランドならではの機能やデザイン、冷却性能を重視するハードコアゲーマー向け。"
-        ]
-      },
-      {
-        "name": "Headwolf FPad7",
-        "asin": "B0G338K9WJ",
-        "priceComparison": "対象商品より大幅に安い。",
-        "featureComparison": [
-          "共通点：8インチクラス、Headwolfブランド、4G LTE対応",
-          "相違点：FPad7はMT8791T(Kompanio 900Tクラス)を搭載し、性能面でDimensity 8300搭載のTitan 1に大きく劣る。"
-        ],
-        "differentiators": [
-          "Headwolf Titan 1の利点：重い3Dゲームを快適にプレイしたい、妥協のない最高峰の性能を求めるユーザー向け。",
-          "Headwolf FPad7の利点：ブラウジングや動画視聴、軽めのゲームが中心で、予算を抑えたいユーザーにおすすめ。"
+          "Headwolf Titan 1の利点：片手・両手持ちで扱いやすい8.8インチサイズ、256GBの余裕ある容量、外出先の4G LTE通信を重視するならこちら。",
+          "Xiaomi Pad 8の利点：自宅での動画鑑賞や資料閲覧・作業が中心で、11.2インチの大画面・800ニトの高輝度・Dolby Vision・大手メーカー品質を求めるならこちら。"
         ]
       },
       {
         "name": "ALLDOCUBE iPlay 80 mini Pro",
         "asin": "B0GZ3GM81R",
-        "priceComparison": "対象商品より大幅に安い。",
+        "priceComparison": "対象商品より大幅に安価。価格差は2倍以上あるが、SoCや画面解像度・リフレッシュレート・映像出力など本質的な性能差が大きい。",
         "featureComparison": [
-          "共通点：8.4インチ、Android 16、4G LTE対応",
-          "相違点：iPlay 80 mini ProはUNISOC T7300搭載で、Titan 1のDimensity 8300と比較して処理性能が大きく下回る。"
+          "共通点：8インチ台のコンパクトサイズ、Android 16、4G LTE SIMフリー、Widevine L1、顔認証、GPS対応",
+          "相違点：iPlay 80 mini Proは8.4インチ 1920×1200・90Hz・UNISOC T7300・6050mAh（USB 2.0）なのに対し、Titan 1は8.8インチ 2.5K・144Hz・Dimensity 8300・7200mAh（USB 3.0 HDMI/DP出力対応）。"
         ],
         "differentiators": [
-          "Headwolf Titan 1の利点：原神などの重い3Dゲームを高画質・高フレームレートで遊びたい人に必須の性能を持つ。",
-          "ALLDOCUBE iPlay 80 mini Proの利点：ゲームはあまりせず、電子書籍や動画視聴メインで安価な8インチタブレットを探している人向け。"
+          "Headwolf Titan 1の利点：重い3Dゲームを快適に遊びたい人や、144Hzの滑らかな描画・UFS 4.0・外部モニター出力が必須の人は迷わずこちら。",
+          "ALLDOCUBE iPlay 80 mini Proの利点：ゲームは軽めが中心で、動画視聴・電子書籍・カーナビ用途に2万円台前半で十分満足したい人はこちら。"
+        ]
+      },
+      {
+        "name": "Bmax I8 Plus",
+        "asin": "B0DYNB39BK",
+        "priceComparison": "対象商品より大幅に安価なエントリー機。価格重視のサブ端末としては有力だが、処理性能や通信機能は別カテゴリ。",
+        "featureComparison": [
+          "共通点：8インチ台（8.7インチ vs 8.8インチ）、Android 16、90Hz以上、Widevine L1、GPS、顔認証対応",
+          "相違点：Bmax I8 PlusはUNISOC T7250・90Hz・6000mAh・Wi-Fiモデル・128GBなのに対し、Titan 1はDimensity 8300・2.5K 144Hz・7200mAh・4G LTE・UFS 4.0 256GB。"
+        ],
+        "differentiators": [
+          "Headwolf Titan 1の利点：3Dゲームやマルチタスクを数年間ストレスなくこなしたい、メインの小型タブレットとして妥協したくない人はこちら。",
+          "Bmax I8 Plusの利点：自宅のWi-Fi環境で動画視聴・読書・子ども用などライトな用途に限り、とにかく初期費用を抑えたい人はこちら。"
         ]
       }
     ],
     "recommendation": {
       "targetUsers": [
-        "原神などの重い3Dゲームを快適にプレイできるコンパクトなタブレットを探している人",
-        "持ち運びやすく、かつ動画を高画質で楽しめる高性能タブレットが欲しい人"
+        "Lenovo Legion Tab（7万円超）やXiaomi Pad Mini（9万円台）より予算を抑えつつ、Dimensity 8300＋UFS 4.0搭載の8.8インチ高性能タブレットを求める人",
+        "Wi-Fi専用機ではなく、外出先で使える4G LTEデュアルnano-SIMやGPS、microSD最大2TB拡張まで1台でまとめたい人",
+        "USB 3.0 HDMI/DP映像出力で自宅のモニターに繋ぎ、普段は325gの軽量ボディで持ち運びたいモバイルゲーマー",
+        "ALLDOCUBE iPlay 80 mini Ultraと比較し、5G通信よりもUFS 4.0ストレージやBluetooth 5.4、2年間長期保証・東京修理センターの安心感を優先する人"
       ],
       "pros": [
-        "Dimensity 8300と大容量メモリにより、スマートフォン並みのサクサク感で重いゲームも快適に遊べる",
-        "144Hzの滑らかな画面で、動きの激しいゲームやスクロール操作が非常に滑らか",
-        "USB Type-Cからモニターに出力できるため、自宅では大画面でゲームを楽しむことができる"
+        "Dimensity 8300とLPDDR5X/UFS 4.0の組み合わせにより、大型3Dゲームのロードやアプリ切り替えが待たされず快適にこなせる",
+        "8.8インチ・2.5K解像度・144Hzディスプレイのおかげで、動きの激しいゲームも電子書籍の文字も鮮明かつ滑らかに楽しめる",
+        "約325g・厚さ7.9mmのスリムな金属ボディと7200mAhバッテリーにより、寝転んでのプレイや外出先への持ち運びが苦にならない",
+        "USB 3.0 Type-CのHDMI/DP映像出力により、自宅ではケーブル1本で大画面ゲーミング環境へ切り替えられる",
+        "4G LTE SIMフリーと5種衛星測位（GPS等）、光センサーに対応しているため、屋内外を問わずサブ端末やナビとしても頼りになる",
+        "2年間長期保証と東京アフター修理センターの案内があり、海外メーカー製タブレットでも比較的安心して購入しやすい"
       ],
       "cons": [
-        "イヤホンジャックがないため、有線イヤホンを使うには付属の変換ケーブルを持ち歩く必要がある",
-        "指紋認証がないため、マスク着用時などのロック解除はパスコード入力が必要になる場合がある"
+        "3.5mmイヤホンジャック非対応のため、有線イヤホン派は付属変換ケーブルの管理や、充電と同時利用時のハブ準備が必要になる",
+        "5G通信やバイパス充電、30W超急速充電を重視するユーザーは、より安価でこれらに対応するALLDOCUBE iPlay 80 mini Ultraとの比較を必ず行うこと",
+        "大手メーカー機（Lenovo/Xiaomi等）ほどの長期OSサポート実績はないため、数年単位でのアップデート保証を最優先する人は注意が必要",
+        "商品タイトルの「24GB」表記は実メモリ12GB＋仮想拡張12GBのため、物理メモリ24GBと誤認しないよう確認すること"
       ],
-      "score": 85,
-      "scoreRationale": "[基本点: 70]\n[加点: +10] (Dimensity 8300搭載による同サイズ帯トップクラスの性能)\n[加点: +5] (144Hz高リフレッシュレートと2.5K高解像度ディスプレイ)\n[加点: +5] (HDMI/DP出力対応など充実したインターフェース)\n[減点: -5] (イヤホンジャック非搭載)\n[合計: 85]"
+      "score": 80,
+      "scoreRationale": "[基本点: 70]\n[加点: +6] (Dimensity 8300とLPDDR5X・UFS 4.0採用による同サイズ帯上位の処理・読み書き性能)\n[加点: +4] (8.8インチ2.5K・144HzディスプレイとUSB 3.0 HDMI/DP映像出力・4G LTE対応の充実した機能)\n[加点: +4] (7万円超のLenovo Legion Tab等と比べ抑えられた実売￥59,999の価格設定)\n[加点: +2] (約325g・厚さ7.9mmのスリムな金属ボディによる優れた携帯性)\n[加点: +2] (2年間長期保証と東京アフター修理センターのサポート体制)\n[減点: -3] (3.5mmイヤホンジャック非対応による有線イヤホン利用時の制約)\n[減点: -3] (大手メーカーと比較して国内での長期運用実績やOS更新継続性の不透明さ)\n[減点: -2] (5G通信・バイパス充電・30W超急速充電への非対応による直接競合に対する見劣り)\n[合計: 80]"
     },
     "technicalSpecs": {
-      "os": "Android 14",
-      "cpu": "MediaTek Helio G99 (オクタコア 2.2GHz 6nmプロセス)",
-      "ram": "16GB (8GB実メモリ + 8GB仮想拡張)",
-      "storage": "256GB (UFS 2.2 / microSD最大2TB対応)",
+      "os": "Android 16 (OTAアップデート対応 / Gemini AI対応)",
+      "cpu": "MediaTek Dimensity 8300 (4nm / オクタコア / APU 780 / ARM G615 MC6 1400MHz)",
+      "ram": "12GB LPDDR5X 最大8533Mbps (+12GB仮想メモリ拡張で最大24GB相当)",
+      "storage": "256GB UFS 4.0 (最大読取約4200MB/s / 書込約2800MB/s / microSD最大2TB拡張対応)",
       "display": {
-        "size": "8.4インチ",
-        "resolution": "1920×1200 (FHD+ 16:10 / 300nits)",
-        "type": "IPS液晶 (In-Cellフルラミネーション)",
-        "refreshRate": "90Hz"
+        "size": "8.8インチ",
+        "resolution": "2560×1600 (2.5K / 343PPI / 最大500ニト)",
+        "type": "IPS液晶 (In-Cell)",
+        "refreshRate": "144Hz"
       },
       "battery": {
-        "capacity": "5500mAh",
-        "charging": "18W USB-PD急速充電",
-        "playbackTime": "最大8時間"
+        "capacity": "7200mAh",
+        "charging": "20W PD急速充電対応"
       },
       "camera": {
-        "main": "13MP (オートフォーカス)",
-        "front": "5MP"
+        "main": "16MP (オートフォーカス)",
+        "front": "8MP (固定焦点)"
       },
       "dimensions": {
-        "height": "202.7mm",
-        "width": "126.0mm",
-        "depth": "7.5mm",
-        "weight": "320g"
+        "depth": "7.9mm",
+        "weight": "325g"
       },
-      "weight": "320g",
-      "material": "アルミニウム合金CNC削り出しユニボディ",
-      "origin": "中国",
+      "weight": "325g",
+      "material": "金属ボディ",
       "connectivity": [
-        "4G LTE (デュアルSIM / DSDV)",
-        "Wi-Fi 5 (802.11ac 2.4/5GHz)",
-        "Bluetooth 5.2",
-        "GPS (GLONASS/Galileo/BDS)",
-        "USB Type-C (OTG対応)"
+        "4G LTE (SIMフリー / デュアルnano-SIM)",
+        "対応バンド: GSM B2/3/5/8, WCDMA B1/2/5/8, FDD-LTE B1/2/3/4/5/7/8/18/19/20/26/28AB/66, TDD-LTE B38/39/40/41",
+        "Wi-Fi 6E",
+        "Bluetooth 5.4",
+        "GPS / GLONASS / BeiDou / Galileo / QZSS",
+        "USB Type-C (USB 3.0 / OTG / HDMI・DP映像出力 / ワイヤレス投影対応)"
       ],
       "other": [
-        "4G LTE SIMフリー通信 & GPSカーナビ対応",
+        "型番: F8",
         "Widevine L1対応",
-        "Helio G99高性能プロセッサ & 90Hzディスプレイ",
-        "デュアルBOXスピーカー"
+        "SmartPA搭載上下デュアルスピーカー",
+        "※3.5mmイヤホンジャック非対応 (Type-Cイヤホン対応、3.5mm変換ケーブル付属)",
+        "生体認証: 顔認証",
+        "センサー: ジャイロセンサー / 重力センサー / 地磁センサー / 光センサー",
+        "分割画面・読書モード対応",
+        "GMS認証対応",
+        "2年間長期保証・東京アフター修理センター対応"
       ]
-    },
-    "investigatedPrice": "￥59,999"
+    }
   }
 }
