@@ -1,4 +1,5 @@
-name: Today's Recommendations Investigation
+name: 今日のおすすめ選定調査
+run-name: "${{ github.event_name == 'schedule' && '今日のおすすめ選定調査 (定時)' || '今日のおすすめ選定調査 (手動)' }}"
 
 on:
   schedule:

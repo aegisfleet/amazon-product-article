@@ -1,4 +1,5 @@
-name: Deploy Articles
+name: 記事生成・デプロイ
+run-name: "${{ github.event_name == 'workflow_dispatch' && '記事生成・デプロイ (手動/PR連携)' || format('記事生成・デプロイ (push: {0})', github.ref_name) }}"
 
 on:
   push:

@@ -1,4 +1,5 @@
-name: User Requests Investigation
+name: 読者リクエスト調査
+run-name: "${{ github.event_name == 'schedule' && '読者リクエスト調査 (定時・最大9件)' || format('読者リクエスト調査 (手動・最大{0}件)', inputs.max_products) }}"
 
 on:
   schedule:

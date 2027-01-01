@@ -57,9 +57,12 @@ flowchart TD
 |---|---|---|
 | **`product-research.yml`** | 毎日 09:17 JST | 各種カテゴリ（家電、日用品、コスメ等）のキーワード検索を実行し、注目の未調査商品を抽出して調査を依頼する。 |
 | **`investigate-uncovered-deals.yml`** | 毎日 11:17 JST | 現在セール対象となっている商品のうち、まだ調査記事が存在しないもの、または古い記事を優先的に検出して調査を依頼する。 |
-| **`maintenance.yml`** | 毎日 13:17 JST | 最も過去に調査された古い記事（`maintenance-find-oldest.ts`）を特定し、最新情報にリフレッシュするための再調査を実施する。 |
-| **`investigate-price-discrepancy.yml`** | 毎日 07:17 JST | 同一商品のバリエーション間（カラー・サイズ違い等）で価格や評価スコアの乖離が発生している商品を検知し、再調査を依頼する。 |
+| **`maintenance.yml`** | 毎日 05:17 / 13:17 / 21:17 JST（1日3回） | 最も過去に調査された古い記事（`maintenance-find-oldest.ts`）を特定し、最新情報にリフレッシュするための再調査を実施する。 |
+| **`investigate-price-discrepancy.yml`** | 毎日 07:17 / 15:17 / 23:17 JST（1日3回） | 同一商品のバリエーション間（カラー・サイズ違い等）で価格や評価スコアの乖離が発生している商品を検知し、再調査を依頼する。 |
 | **`investigate-user-requests.yml`** | 8時間ごと（02:47 / 10:47 / 18:47 JST、1日3回） | 読者から寄せられた調査リクエスト（Google Forms / GAS連携）をキューから取り出し、自動調査に投入する。 |
+
+> [!NOTE]
+> スコア異常調査・今日のおすすめ選定・IndexNow通知・CI/セキュリティ検査を含む全16ワークフローの一覧、日本語名、`run-name` 設計については **[GitHub Actions ワークフロー一覧・設計](github-actions-workflows.md)** を参照。
 
 ---
 
