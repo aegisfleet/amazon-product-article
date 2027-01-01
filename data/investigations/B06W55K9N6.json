@@ -1,126 +1,262 @@
 {
   "analysis": {
-    "productName": "WD Elements Portable 2TB (WDBU6Y0020BBK-WESN)",
-    "parentAsin": "B06W55K9N6",
-    "productDescription": "Western Digitalの信頼性の高い2.5インチポータブルHDD(2TBモデル)。シンプルでコンパクトな設計とUSB3.0の高速転送に対応。",
+    "productName": "WD Elements Portable 2TB WDBU6Y0020BBK-WESN",
+    "parentAsin": "B0F2HX3QSK",
+    "productDescription": "Western Digital製のシンプルな2TBポータブル外付けHDD。USB 3.0（USB 3.2 Gen 1互換）のバスパワー駆動とファンレス設計により、外部電源不要で静かに持ち運べる定番モデル。",
     "productUsage": [
-      "パソコンのデータバックアップ",
-      "大容量の動画・写真データの持ち運び"
+      "Windows PCやMacの容量拡張・定期バックアップ",
+      "写真・動画・ドキュメントなどのアーカイブ保存",
+      "外出先や職場への大容量データの持ち運び"
     ],
     "positivePoints": [
-      "重量約132g、厚さ約15mmの軽量コンパクト設計",
-      "グローバルストレージブランドWestern Digitalによる高い信頼性",
-      "USB 3.0対応で大容量データもスムーズに転送可能",
-      "安心のメーカー2年保証付き"
+      "容量2TBのWD純正ドライブを約110.5×82.0×15.0mm・約130g（API表記約131.5g）のコンパクトな筐体に収めた設計",
+      "USBバスパワー駆動かつファンレス構造で、外部ACアダプタ不要・動作音が静かな仕様",
+      "USB 3.0（USB 3.2 Gen 1 / USB 3.1 Gen 1）対応で、USB 2.0との下位互換も確保",
+      "Windows向けにNTFSフォーマット済みで、購入後すぐ接続して利用可能（Macは再フォーマットで対応）",
+      "価格.comレビュー評価4.59点（24件）を獲得するロングセラーモデルとしての実績とブランド信頼性"
     ],
     "negativePoints": [
-      "ハードウェア暗号化機能やパスワード保護機能は非搭載",
-      "Macで使用する場合は再フォーマットが必要（初期出荷時はWindows用NTFS）",
-      "接続端子がType-CではなくType-A (Micro B側)"
+      "2017年3月発売の旧設計モデルであり、本体側端子がUSB Micro-B（付属ケーブルはUSB-A to Micro-B・長さ46cm）のみ",
+      "現在の販売価格￥30,610は、同社のUSB Type-C版・3年保証モデルや他社2TBポータブルHDDの実売相場と比べて割高",
+      "Amazon.co.jpでの販売元がAmazon Global Store（Amazon直販ではない）となっており、国内正規2年保証の適用経路確認が必要",
+      "SSDではなく機械式HDDであるため、大容量データの初期転送速度はSSD製品に及ばない",
+      "Windows向けNTFSフォーマット出荷のため、MacでTime Machine等を使う場合は初期の再フォーマット作業が必要"
     ],
     "useCases": [
-      "外出先への大容量データの持ち出し",
-      "ノートパソコンの容量不足解消"
+      "ノートPCの空き容量不足を補うサブストレージとしての日常利用",
+      "3.5インチ外付けHDDのように電源ケーブルや設置スペースを気にせず行うデスク上のバックアップ",
+      "パーティションを分割してWindowsとMacの双方でデータを受け渡す運用"
     ],
     "userStories": [
       {
-        "userType": "ビジネスパーソン",
-        "scenario": "ノートパソコンのバックアップ用",
-        "experience": "シンプルにUSBケーブルを繋ぐだけで認識し、余計な設定ソフトが不要なためすぐに使い始められました。約130gと非常に軽量なので、カバンに入れて持ち歩いても全く負担になりません。暗号化などの複雑な機能がない分、トラブルが少なく純粋なデータ置き場として重宝しています。",
-        "supportingSourceIds": [
-          "amazon-official"
-        ],
+        "userType": "Mac・Windows併用ユーザー（ブロガー・個人利用）",
+        "scenario": "PC内のデータ整理と定期バックアップ用に信頼できる大容量ポータブルHDDを導入",
+        "experience": "他社へOEM供給も行う老舗HDDメーカーとしての信頼感と実績を決め手にWD Elements Portable 2TBを選択。以前使っていた外部電源付きのファン搭載3.5インチHDDと比べて、2.5インチのUSBバスパワー駆動でケーブル1本のみで使えるため収納や持ち運びが大幅に楽になり、ファンレス構造で動作音も静かで作業を妨げない点に満足している。パーティションを3つに分けてMac用データ・Time Machine・Windows/Mac共用領域として活用でき、割高になりがちなMac専用モデルを買わずに済んだ。",
+        "supportingSourceIds": ["src-3"],
         "sentiment": "positive"
+      },
+      {
+        "userType": "一般PCユーザー（価格.comレビュー層）",
+        "scenario": "ロングセラー定番モデルとしての基本品質・使い勝手の評価",
+        "experience": "余計な専用ソフトを省いたシンプルな構成とコンパクトなサイズ感、静かな動作音が高く評価されており、価格.comでは24件のレビューで平均4.59点と安定した満足度を維持している。一方で2017年発売のロングセラー品であるため、現在の流通在庫における価格高騰や旧世代のUSB Micro-B端子の取り回しを含めて他社製品や後継モデルと比較検討される状況になっている。",
+        "supportingSourceIds": ["src-2"],
+        "sentiment": "mixed"
       }
     ],
-    "userImpression": "特別な機能はないものの、「繋ぐだけで確実に動く」という基本性能の高さとWestern Digitalブランドの安心感が評価されている。暗号化やUSB Type-Cなど最新規格を求めないユーザーにとって、手堅い選択肢として支持を集めている。",
+    "userImpression": "製品自体の基本品質・静音性・コンパクトさは非常に高く評価されており、外部電源不要のシンプルで扱いやすい2TBポータブルHDDとして長年の支持を集めている。一方で2017年発売モデルゆえのUSB Micro-B端子や再フォーマットの手間はユーザー側で許容・工夫されているものの、現在の￥30,610という価格水準とAmazon Global Store販売という流通形態については不満・懸念が大きい。過去に手頃な価格で購入した層は高い満足度を得ている一方、現時点の価格で新規購入すると同社のUSB Type-C後継品やMy Passportシリーズ等を選んだ方が満足度が高くなりやすい。",
     "sources": [
       {
-        "id": "amazon-official",
-        "name": "Amazon公式商品ページ",
+        "id": "src-1",
+        "name": "Western Digital 公式製品ページ (WD Elements Portable 2TB / WDBU6Y0020BBK-WESN)",
+        "url": "https://www.westerndigital.com/products/portable-drives/wd-elements-portable-usb-3-0-hdd?sku=WDBU6Y0020BBK-WESN",
+        "tier": "high",
+        "evidenceType": "primary",
+        "publishedAt": "2027-01-01",
+        "author": "Western Digital",
+        "conflictOfInterest": "possible",
+        "notes": "公式仕様を確認。容量2TB、インターフェースUSB 3.2 Gen 1 / USB 3.0（USB 2.0互換）、コネクタMicro-B、寸法約110.5×82.0×15.0mm、重量約0.13kg（130g）、動作温度5～35℃、非動作温度-20～65℃、再生プラスチック50%以上使用、2年限定保証。"
+      },
+      {
+        "id": "src-2",
+        "name": "価格.com - WESTERN DIGITAL WD Elements Portable WDBU6Y0020BBK-WESN",
+        "url": "https://kakaku.com/item/K0000964860/",
+        "tier": "high",
+        "evidenceType": "secondary",
+        "publishedAt": "2027-01-01",
+        "author": "価格.com",
+        "conflictOfInterest": "none",
+        "notes": "2017年3月発売。2027年1月1日確認時点で最安価格30,574円、売れ筋ランキング256位（6,093製品中）、レビュー評価4.59点（24件）、クチコミ10件を確認。"
+      },
+      {
+        "id": "src-3",
+        "name": "ディライトモード DelightMode - ポータブルハードディスク「WD Elements」レビュー",
+        "url": "https://delightmode.com/portable-hdd-wd-elements/",
+        "tier": "medium",
+        "evidenceType": "secondary",
+        "publishedAt": "2018-08-18",
+        "author": "Mori2nd",
+        "conflictOfInterest": "disclosed",
+        "notes": "WDBU6Y0020BBK-WESN（B06W55K9N6）の実機使用レビュー。2.5インチ・バスパワー駆動による携行性と収納性、ファンレスによる静音性、Windows/Macでのパーティション分割運用を確認。"
+      },
+      {
+        "id": "src-4",
+        "name": "Amazon.co.jp 商品ページ (B06W55K9N6)",
         "url": "https://www.amazon.co.jp/dp/B06W55K9N6",
         "tier": "high",
         "evidenceType": "primary",
-        "publishedAt": "2026-10-01",
-        "author": "Western Digital",
-        "conflictOfInterest": "none",
-        "notes": "寸法、重量、仕様（USB3.0、2TB、2年保証）および対応OSを確認"
+        "publishedAt": "2027-01-01",
+        "author": "Amazon.co.jp / Western Digital",
+        "conflictOfInterest": "possible",
+        "notes": "調査時点価格￥30,610、販売元Amazon Global Store（Amazon直販外）。容量2TB、USB 3.0（USB 3.2 Gen 1 / 3.1 Gen 1 / 2.0互換）、USBバスパワー、付属品USBケーブル（A-Micro B: 長さ46cm）を確認。"
       }
     ],
     "claims": [
       {
-        "claim": "メーカー2年保証",
-        "category": "durability",
+        "claim": "WD純正ドライブを採用したコンパクト・静音設計で、信頼性の高いポータブルバックアップを実現する",
+        "category": "quality",
         "confidence": "high",
-        "supportingSourceIds": [
-          "amazon-official"
-        ],
+        "supportingSourceIds": ["src-1", "src-2", "src-3"],
         "crossChecked": true,
-        "notes": "メーカー公式の保証規定により裏付けあり"
+        "notes": "価格.comレビュー評価4.59点（24件）および実機レビューのファンレス静音・コンパクト評価と一致。"
+      },
+      {
+        "claim": "USB 3.0対応かつ外部電源不要のバスパワー駆動で手軽に大容量データを持ち運べる",
+        "category": "comparativeAdvantage",
+        "confidence": "high",
+        "supportingSourceIds": ["src-1", "src-3", "src-4"],
+        "crossChecked": true,
+        "notes": "3.5インチ据え置き型HDDと比較した際の取り回し・収納性の優位性を実機レビューで確認。"
+      },
+      {
+        "claim": "現在の価格水準（￥30,610）が同クラス2TBポータブルHDDの中でコストパフォーマンスに優れるか",
+        "category": "comparativeAdvantage",
+        "confidence": "low",
+        "supportingSourceIds": ["src-2", "src-4"],
+        "crossChecked": true,
+        "notes": "価格.com最安（30,574円）とAmazon現在価格（￥30,610）はいずれも高水準であり、同社のUSB Type-C版（￥24,800）や他社2TB製品（￥17,500～￥28,077）と比べ割高。"
       }
     ],
-    "lastInvestigated": "2026-10-01",
-    "investigatedPrice": "￥19,980",
+    "lastInvestigated": "2027-01-01",
+    "investigatedPrice": "￥30,610",
     "competitiveAnalysis": [
       {
-        "name": "I-O DATA カクうす Lite HDPH-UTV2K",
-        "asin": "B0G3T1KN6V",
-        "priceComparison": "対象商品より安価（約17,000円前後）",
+        "name": "WD Elements Portable Type-C 2TB (WDBDTV0020BBK-WESN)",
+        "asin": "B0H2G6V8KQ",
+        "priceComparison": "対象商品より安く購入でき、しかもUSB Type-C端子・メーカー3年保証を備えた最新仕様のため、コストパフォーマンス面で競合が圧倒的に有利。",
         "featureComparison": [
-          "共通点：2TBの容量、USB 3.0(USB 3.2 Gen1)接続のポータブルHDD",
-          "相違点：I-O DATA製は国内メーカーのサポートが強み。一方WD製はグローバルでの実績と2年保証がある。"
+          "共通点：同じWestern Digital製のWD Elements Portableシリーズ（容量2TB・USB 3.2 Gen 1対応）",
+          "相違点：対象商品はUSB Micro-B接続・2年保証の2017年発売モデル、競合はUSB Type-C接続・3年保証の新モデル"
         ],
         "differentiators": [
-          "WD Elements Portable 2TBの利点：世界的なHDD製造メーカー純正の安心感と、シンプルな基本性能を重視するならこちら",
-          "I-O DATA カクうす Liteの利点：価格の安さと国内メーカー特有の手厚いサポート、テレビ録画用途での動作確認済みの安心感を求めるならこちら"
+          "WD Elements Portable 2TB WDBU6Y0020BBK-WESNの利点：既存のUSB-A to Micro-Bケーブル資産をそのまま流用したい場合に限定して選択肢に入る",
+          "WD Elements Portable Type-C 2TB (WDBDTV0020BBK-WESN)の利点：同じWD Elementsを安く長く（3年保証）使いたい人、最新のUSB Type-Cポート搭載PC/Macに接続したい人なら迷わずこちら"
         ]
       },
       {
-        "name": "BUFFALO HD-TPA2U3-B",
-        "asin": "B07XNR7TH4",
-        "priceComparison": "対象商品とほぼ同等かやや安価",
+        "name": "WD My Passport for Mac 2TB (WDBA2D0020BBL-WESN)",
+        "asin": "B07VSPL8FJ",
+        "priceComparison": "対象商品より大幅に安く、ハードウェア暗号化やパスワード保護・3年保証まで備えているため、価格・機能の両面で競合が優位。",
         "featureComparison": [
-          "共通点：2TB容量、USB 3.0対応のスタンダードモデル",
-          "相違点：BUFFALO製は中身に東芝製ドライブ(Canvio)を採用。WD製は自社製造ドライブを採用している。"
+          "共通点：Western Digital製の2TBポータブルHDD（USB 3.0対応・バスパワー駆動）",
+          "相違点：対象商品はWindows向けNTFS出荷・シンプル設計・2年保証、競合はMac向けTime Machine対応・暗号化/パスワード保護付き・3年保証"
         ],
         "differentiators": [
-          "WD Elements Portable 2TBの利点：WD製ドライブ指名買いや、外付けHDDの世界シェアトップクラスの実績を信頼するならこちら",
-          "BUFFALO HD-TPA2U3-Bの利点：東芝製ドライブへの信頼や、バッファローのデータ復旧サービス等の付加価値を求めるならこちら"
+          "WD Elements Portable 2TB WDBU6Y0020BBK-WESNの利点：Windows環境へ買ってすぐ再フォーマットなしで使いたいシンプル志向のユーザー向け",
+          "WD My Passport for Mac 2TB (WDBA2D0020BBL-WESN)の利点：Macユーザーや持ち運び時のセキュリティ（暗号化・パスワード保護）と3年保証を重視するなら迷わずこちら"
+        ]
+      },
+      {
+        "name": "アイ・オー・データ カクうす Lite 2TB (HDPH-UT2DKR)",
+        "asin": "B07L992ZFX",
+        "priceComparison": "対象商品より大幅に安価で、国内メーカー製の2TBポータブルHDDとして価格面でのメリットが大きい。",
+        "featureComparison": [
+          "共通点：容量2TB・USB 3.1 Gen 1（USB 3.0互換）・バスパワー駆動のシンプル系ポータブルHDD",
+          "相違点：対象商品はWD純正ドライブ採用のグローバル定番品、競合は日本メーカー製で国内サポート体制に強み"
+        ],
+        "differentiators": [
+          "WD Elements Portable 2TB WDBU6Y0020BBK-WESNの利点：どうしてもWestern DigitalブランドおよびWD純正ドライブのロングセラー実績にこだわりたい人向け",
+          "アイ・オー・データ カクうす Lite 2TB (HDPH-UT2DKR)の利点：2TBのポータブルHDDをとにかく予算を抑えて国内メーカー品で揃えたい人ならこちら"
+        ]
+      },
+      {
+        "name": "アイ・オー・データ カクうす 2TB アルミボディ (HDPX-UTS2K)",
+        "asin": "B078D674SY",
+        "priceComparison": "対象商品より大幅に安く、アルミボディ採用の日本製モデルとして高いコストパフォーマンスを持つ。",
+        "featureComparison": [
+          "共通点：容量2TB・バスパワー駆動の2.5インチポータブルHDD",
+          "相違点：対象商品は樹脂筐体（再生プラスチック利用）、競合は超薄型アルミボディ・日本製・Mac Time Machine対応"
+        ],
+        "differentiators": [
+          "WD Elements Portable 2TB WDBU6Y0020BBK-WESNの利点：軽量な樹脂筐体とWD純正ドライブの実績を好むユーザー向け",
+          "アイ・オー・データ カクうす 2TB アルミボディ (HDPX-UTS2K)の利点：質感の高い超薄型アルミボディと国内製造の安心感を求めるならこちら"
+        ]
+      },
+      {
+        "name": "バッファロー ポータブルHDD 2TB (HD-PCG2.0U3-GBA)",
+        "asin": "B07D78MM2Z",
+        "priceComparison": "対象商品より安く購入でき、国内サポートや故障予測機能まで含めた総合的なコスパで競合が有利。",
+        "featureComparison": [
+          "共通点：容量2TB・ブラックのスタンダードモデル・USB 3.1 Gen 1（USB 3.0互換）バスパワー駆動",
+          "相違点：対象商品はソフトレスのシンプル設計、競合は国内メーカーによるサポート・スタンダード保護設計が特徴"
+        ],
+        "differentiators": [
+          "WD Elements Portable 2TB WDBU6Y0020BBK-WESNの利点：海外大手WDブランドのミニマル設計を好む人向け",
+          "バッファロー ポータブルHDD 2TB (HD-PCG2.0U3-GBA)の利点：国内メーカーの手厚いサポートと安心感のある定番モデルをより安く買いたいならこちら"
+        ]
+      },
+      {
+        "name": "バッファロー ポータブルHDD 2TB コンパクト (HD-PAD2.0U3-BA)",
+        "asin": "B0HQ3MC35X",
+        "priceComparison": "対象商品より安く、最新のWindows/Mac/ChromeOS対応および故障予測機能を備えておりコスパ良好。",
+        "featureComparison": [
+          "共通点：容量2TB・USB 3.2 Gen 1（USB 3.0互換）・NTFSフォーマット出荷のコンパクトHDD",
+          "相違点：対象商品は基本機能に特化、競合は故障予測機能やChromeOS含む幅広いOS対応を明記"
+        ],
+        "differentiators": [
+          "WD Elements Portable 2TB WDBU6Y0020BBK-WESNの利点：長年のレビュー実績があるWD Elementsシリーズで統一したいユーザー向け",
+          "バッファロー ポータブルHDD 2TB コンパクト (HD-PAD2.0U3-BA)の利点：故障予測機能や国内メーカーサポートを重視しつつ価格を抑えたいならこちら"
+        ]
+      },
+      {
+        "name": "東芝 Canvio 2TB (HD-TPA2U3-B/N)",
+        "asin": "B07SGNVKCJ",
+        "priceComparison": "対象商品より安価で、テレビ録画対応やバッファローサポートなど付加価値も高い。",
+        "featureComparison": [
+          "共通点：容量2TB・ブラック・USB 3.2 Gen 1（USB 3.0互換）バスパワー駆動",
+          "相違点：対象商品はPCバックアップ向け、競合はPCだけでなくテレビ録画にも対応し故障予測・バッファローサポート付き"
+        ],
+        "differentiators": [
+          "WD Elements Portable 2TB WDBU6Y0020BBK-WESNの利点：PC専用のシンプルなストレージとしてWD製を選びたい人向け",
+          "東芝 Canvio 2TB (HD-TPA2U3-B/N)の利点：PCバックアップだけでなくテレビ録画にも兼用したい人や国内サポート重視ならこちら"
         ]
       }
     ],
     "recommendation": {
       "targetUsers": [
-        "複雑な付加機能よりも、シンプルで確実なデータ保存を求める人",
-        "Western Digitalのブランド力を信頼している人"
+        "既存のUSB-A to Micro-Bケーブル環境やWD Elementsシリーズでの統一を強く望むWindowsユーザー（価格差を許容できる人）",
+        "今後価格が下落したタイミングやセール時に、ファンレスで静かな定番WD製2TBポータブルHDDを狙う人"
       ],
       "pros": [
-        "世界トップクラスのHDDメーカー純正という高い信頼性により、大切なデータを安心して預けられる",
-        "約130gの軽量ボディで、持ち運びの際もかさばらない"
+        "ACアダプタ不要のバスパワー駆動と約130gの軽量コンパクト設計で、デスクでも外出先でもケーブル1本で手軽にバックアップできる",
+        "ファンレス構造のため稼働音が静かで、作業中や動画視聴中でも駆動音が気になりにくい",
+        "Windowsなら接続してすぐ使えるシンプル構成で、余計な常駐ソフトを嫌う人にも扱いやすい",
+        "長年のロングセラーとして高い評価実績を持つWD純正ドライブの安心感がある"
       ],
       "cons": [
-        "暗号化やパスワード保護機能がないため、機密性の高いビジネスデータの持ち歩きには注意が必要",
-        "競合の国内メーカー品と比較すると価格がやや割高である"
+        "現時点の価格￥30,610では、同社のUSB Type-C版・3年保証モデル（WDBDTV0020BBK-WESN）や他社2TB製品と比べて大きく割高なため、価格重視の購入者はまず後継品・競合と比較すること",
+        "本体端子が旧世代のUSB Micro-Bで付属ケーブルもUSB-A（46cm）のため、USB Type-CポートのみのノートPCやMacユーザーは別途変換アダプタやケーブルを用意する必要がある",
+        "現在の販売元がAmazon Global Store（Amazon直販ではない）のため、国内正規代理店保証の適用条件やサポート窓口を購入前に必ず確認すること",
+        "MacでTime Machine等を利用する場合は初期状態でNTFSのため再フォーマット作業が必要になる"
       ],
-      "score": 75,
-      "scoreRationale": "[基本点: 70]\n[加点: +3] (世界トップクラスのHDDメーカー純正の高い信頼性)\n[加点: +2] (約132gの軽量コンパクト設計)\n[加点: +2] (安心のメーカー2年保証)\n[減点: -2] (国内競合メーカーの同等スペック品と比較して価格がやや割高)\n[合計: 75]"
+      "score": 68,
+      "scoreRationale": "[基本点: 70] (固定)\n[加点: +4] (USBバスパワー駆動・ファンレス設計による静音性と約110.5×82.0×15.0mm・約130gの携行性の高さ)\n[加点: +2] (余計な装飾や付属ソフトを省いたシンプルで実用的な筐体デザイン)\n[加点: +6] (Western Digital純正ドライブ採用と価格.comレビュー4.59点（24件）の長年の実績)\n[減点: -10] (￥30,610の販売価格は同社のUSB Type-C版・3年保証モデル￥24,800や他社2TB製品￥17,500～￥28,077と比べて大幅に割高)\n[減点: -2] (2017年発売の旧設計で接続端子がUSB Micro-B・付属ケーブルがUSB-A 46cmに限られる点)\n[減点: -2] (現在の販売元がAmazon Global Storeのため国内サポート・2年保証の適用経路確認が必要な点)\n[合計: 68]"
     },
     "technicalSpecs": {
-      "storage": "2TB",
+      "storage": "2TB (ポータブルHDD)",
       "dimensions": {
-        "height": "110.5mm",
-        "width": "82mm",
-        "depth": "15mm",
-        "weight": "132g"
+        "height": "15.0mm",
+        "width": "82.0mm",
+        "depth": "110.5mm",
+        "weight": "130g"
       },
-      "weight": "132g",
+      "weight": "130g (Amazon API表記: 約131.5g)",
+      "material": "プラスチック (再生プラスチック50%以上使用)",
       "connectivity": [
-        "USB 3.0 (USB 2.0下位互換あり)"
+        "USB 3.0 (USB 3.2 Gen 1 / USB 3.1 Gen 1互換)",
+        "USB 2.0 下位互換",
+        "本体側コネクタ: USB Micro-B"
       ],
       "other": [
-        "電源: USBバスパワー",
-        "対応OS: Windows 10/8.1/8 (Macで使用する場合は再フォーマットが必要)",
-        "付属ケーブル長: 約46cm"
+        "型番: WDBU6Y0020BBK-WESN",
+        "カラー: ブラック",
+        "電源: USBバスパワー (外部ACアダプタ不要)",
+        "初期フォーマット: NTFS (Windows向け、Macは再フォーマットで対応)",
+        "対応OS: Windows 10 / 8.1 / 8 (Mac OS X以降は再フォーマットで対応)",
+        "付属品: USBケーブル (USB-A to Micro-B、長さ46cm)",
+        "冷却方式: ファンレス",
+        "動作温度: 5℃～35℃ / 非動作温度: -20℃～65℃",
+        "メーカー保証: 2年限定保証",
+        "発売時期: 2017年3月"
       ]
     }
   }
