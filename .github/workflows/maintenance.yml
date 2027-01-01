@@ -1,4 +1,5 @@
-name: Daily Maintenance
+name: 最古記事リフレッシュ調査
+run-name: "${{ github.event_name == 'schedule' && '最古記事リフレッシュ調査 (定時・5件)' || '最古記事リフレッシュ調査 (手動・5件)' }}"
 
 on:
   schedule:

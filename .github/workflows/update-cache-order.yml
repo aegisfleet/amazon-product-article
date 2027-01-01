@@ -1,4 +1,5 @@
-name: Update Cache Order & Prune Stale Products
+name: キャッシュ整列・在庫切れ整理
+run-name: "${{ github.event_name == 'schedule' && 'キャッシュ整列・在庫切れ整理 (定時)' || 'キャッシュ整列・在庫切れ整理 (手動)' }}"
 
 on:
   schedule:

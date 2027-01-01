@@ -1,4 +1,5 @@
-name: Product Research Pipeline
+name: 商品探索・新規調査
+run-name: "${{ github.event_name == 'schedule' && '商品探索・新規調査 (定時・5件)' || (inputs.asins != '' && format('商品探索・新規調査 (ASIN指定: {0})', inputs.asins) || format('商品探索・新規調査 (カテゴリ: {0}, 最大{1}件)', inputs.categories, inputs.max_results)) }}"
 
 on:
   schedule:

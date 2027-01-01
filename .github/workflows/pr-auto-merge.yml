@@ -1,4 +1,5 @@
-name: Auto-Merge PRs
+name: PR検証・自動マージ
+run-name: "PR検証・自動マージ (#${{ github.event.pull_request.number }}: ${{ github.event.pull_request.title }})"
 
 on:
   pull_request:
