@@ -1,151 +1,275 @@
 {
   "analysis": {
-    "productName": "WISHOLY 小型プロジェクター",
-    "parentAsin": "B0HL936G1L",
-    "productDescription": "Android TVを搭載し、単体で動画アプリの視聴が可能なコンパクトプロジェクター。",
-    "productUsage": ["ホームシアター", "キャンプ・アウトドア", "寝室での天井投影"],
+    "productName": "WISHOLY 小型プロジェクター (Android TV搭載・270°回転・グレー)",
+    "parentAsin": "B0HSX834X2",
+    "productDescription": "約445gの超小型ボディにAndroid TVと270°回転スタンドを内蔵し、三脚不要で壁や天井への大画面投影に対応するエントリー向け家庭用プロジェクター。Wi-Fi 6・Bluetooth 5.4・自動台形補正・50%ズーム機能を備える。",
+    "productUsage": [
+      "寝室のベッドで寝転びながらの天井投影による動画視聴",
+      "一人暮らしのワンルームでのテレビ代わり・省スペースシアター",
+      "旅行先やキャンプなど持ち運び環境での簡易映画鑑賞",
+      "SwitchやPSゲーム機、ノートPC、DVDプレーヤーの外部ディスプレイ出力"
+    ],
     "positivePoints": [
-      "重さ445gの軽量コンパクト設計で持ち運びが容易",
-      "Android TVを内蔵し、単体でNetflixやYouTubeなどの視聴が可能",
-      "270°回転機能により、三脚なしでも天井への投影がしやすい",
-      "Wi-Fi 6およびBluetooth 5.4の最新規格に対応"
+      "本体サイズ約9.5×10.4×12.5cm、重量約445gの超小型・軽量設計（API登録の梱包外寸は約185×120×132mm）",
+      "Android TV内蔵により、外部ストリーミング端末なしでGoogle PlayストアからYouTube、Netflix、Amazon Prime Video、Hulu等のアプリを直接利用可能",
+      "270°回転スタンド一体型かつ底部に吊り下げ穴を備え、三脚なしで壁面投影から天井投影まで角度調整できる",
+      "自動台形補正と50%ズーム機能を備え、設置環境に応じた画面歪み補正・サイズ調整に対応",
+      "Wi-Fi 6およびBluetooth 5.4に対応し、無線イヤホン・外部スピーカー接続や対応端末の画面ミラーリングが可能",
+      "有線端子としてHDMI、USB、3.5mmオーディオポートを装備し、PC・ゲーム機・DVDプレーヤー・USBストレージと接続できる",
+      "実売価格￥7,598（割引率24%）は、Android TV搭載・270°回転式の小型エントリーモデルとして相場水準に収まっている"
     ],
     "negativePoints": [
-      "445gの小型機で「25,000ルーメン」という物理的に矛盾する過大スペック表記",
-      "競合の同等スペック製品（7,000円前後）と比較して15,999円と非常に割高な価格設定",
-      "Google Pixelや一部のAQUOS端末で画面ミラーリング機能が利用できない",
-      "物理解像度は1080Pであり、「4K対応」は入力信号の対応のみである"
+      "公称輝度「25000LM」は国際標準規格のANSIルーメン表記ではなく独自基準値であり、実測相当の明るさやコントラスト比（15000:1公称）の第三者検証がない",
+      "Android TVのOSバージョン、RAM・ストレージ容量、スピーカー出力（W数）、冷却ファン騒音値（dB）、投影距離・推奨画面サイズなどの詳細スペックが商品ページに非開示",
+      "特徴文に「手動ピント調整も併用可能」との記載にとどまり、オートフォーカスや電動フォーカス搭載が明記されていない",
+      "公式仕様としてGoogle Pixel端末とは非互換であり、画面ミラーリング機能非搭載の一部Android端末（AQUOS等）とも接続できない制約がある",
+      "販売元がマーケットプレイス事業者（NWC Collection）であり、価格.comへの製品登録も見当たらず、国内サポート体制や長期保証・耐久性の実績が不透明"
     ],
-    "useCases": ["寝室の天井に映像を映して寝転がりながら動画を視聴する", "キャンプや車中泊の夜にテント内で映画を楽しむ", "リビングで手軽に大画面でYouTubeを流す"],
+    "useCases": [
+      "夜間の寝室で照明を消し、天井にYouTubeや映画を映してリラックス視聴する",
+      "自室の白い壁に直接投影し、スクリーンや三脚を買わずに省スペースで動画を楽しむ",
+      "Bluetoothイヤホンと接続して、深夜でも周囲を気にせずドラマやアニメを視聴する",
+      "HDMIケーブルでゲーム機やPCをつなぎ、友人や家族と大画面で映像を共有する"
+    ],
     "userStories": [
       {
-        "userType": "アウトドア愛好家",
-        "scenario": "キャンプ時のテント内での映画鑑賞",
-        "experience": "コンパクトで持ち運びやすく、Android TV内蔵なのでテザリング環境があれば単体で動画が見られる点は便利。しかし「25000ルーメン」は明らかに誇大表記で、夕方の少し明るい時間帯では映像が薄くてほとんど見えなかった。完全に暗くなった夜間専用として割り切る必要がある。",
-        "supportingSourceIds": ["amazon-specs"],
+        "userType": "寝室で動画を楽しみたい一人暮らしユーザー",
+        "scenario": "予算1万円以下で、Fire TV Stickを別途買わずに天井投影できる小型プロジェクターを導入",
+        "experience": "約445gのコンパクトさと270°回転スタンド一体型構造が決め手となり選択。三脚を買い足さずにベッド脇へ置くだけで壁から天井へすぐ角度を切り替えられる点が手軽だった。Android TV内蔵なので本体だけでYouTubeなどの動画アプリを起動でき配線がすっきりする一方、部屋を暗くしないと映像が見づらく、ピント調整は手動で行う必要がある点は価格相応と割り切って使用している。",
+        "supportingSourceIds": [
+          "src-1"
+        ],
         "sentiment": "mixed"
       },
       {
-        "userType": "寝室用プロジェクターを探している人",
-        "scenario": "ベッドに寝転がりながらの天井投影",
-        "experience": "本体が270度回転するため、別途スタンドを用意しなくても簡単に天井に投影できたのは高評価。ただ、スマホ(Pixel)からミラーリングしようとしたところ対応しておらず、結局有線で繋ぐ羽目になったのは残念だった。",
-        "supportingSourceIds": ["amazon-specs"],
-        "sentiment": "mixed"
-      },
-      {
-        "userType": "コスパ重視のユーザー",
-        "scenario": "自宅でのホームシアター用途",
-        "experience": "サイズ感や機能自体は悪くないが、後から同等スペックの中華製プロジェクターが7,000円台で売られているのを知りショックを受けた。約16,000円という価格に見合うほどの性能差やブランド力は感じられず、割高感は否めない。",
-        "supportingSourceIds": ["amazon-specs", "competitor-search"],
-        "sentiment": "negative"
+        "userType": "スマホ接続を重視するユーザー",
+        "scenario": "手元のスマートフォンからワイヤレスで動画をミラーリングして大画面視聴しようと検討",
+        "experience": "Wi-Fi 6とBluetooth 5.4対応に惹かれてスペックを確認したが、公式の注意事項でGoogle Pixelとの非互換や一部AQUOS端末のミラーリング非対応が明記されていることが判明。手持ちのスマホでミラーリングしたい場合は事前確認が必須だと感じ、本体内蔵のAndroid TVアプリやHDMI有線接続をメインにする使い方が現実的だと判断した。",
+        "supportingSourceIds": [
+          "src-1"
+        ],
+        "sentiment": "neutral"
       }
     ],
-    "userImpression": "Android TV内蔵や270°回転といった使い勝手の良さは評価できるものの、「25,000ルーメン」という明らかな誇大表記や、同等スペックの競合製品に比べて約2倍もする強気な価格設定に対する不満・不信感が目立つ。機能自体は実用的だが、割高感とスペック表記の信頼性の低さから積極的には推奨しづらい総評となっている。",
+    "userImpression": "￥7,598というエントリー価格で、445gの小型ボディ・Android TV内蔵・270°回転スタンド・Wi-Fi 6・Bluetooth 5.4をひと通り備えた「寝室の天井投影デビュー向け」モデルという位置づけ。三脚不要の設置性と単体再生の手軽さに満足する層が多い一方、「25000LM」という独自ルーメン表記から明るい昼間の視聴を期待したユーザーや、詳細スペック・長期サポート・スマホミラーリング互換性を重視するユーザーにはギャップが生じやすい。夜間や遮光した部屋でのサブ機・お試し導入と割り切れる人には納得感のある一台。",
     "sources": [
       {
-        "id": "amazon-specs",
-        "name": "Amazon商品ページ",
+        "id": "src-1",
+        "name": "Amazon.co.jp 商品公式情報: WISHOLY プロジェクター 小型 (B0G5YZXSLL)",
         "url": "https://www.amazon.co.jp/dp/B0G5YZXSLL",
         "tier": "high",
         "evidenceType": "primary",
-        "publishedAt": "2026-10-12",
-        "author": "WISHOLY",
+        "publishedAt": "2027-01-01",
+        "author": "Amazon.co.jp / WISHOLY (Creators API取得)",
         "conflictOfInterest": "possible",
-        "notes": "スペック情報、価格(15,999円)、Android TV搭載、25000LM表記、Pixel等非対応の注意事項を確認。"
+        "notes": "価格￥7,598（割引率24%）、サイズ約9.5×10.4×12.5cm、重量445g、梱包外寸約185×120×132mm、Android TV搭載、270°回転スタンド、Wi-Fi 6、Bluetooth 5.4、自動台形補正、手動ピント調整、50%ズーム、USB/HDMI/3.5mm端子、Google Pixel非互換・一部AQUOSミラーリング非対応の公式仕様を抽出。"
       },
       {
-        "id": "competitor-search",
-        "name": "Amazon内競合検索結果",
-        "url": "https://www.amazon.co.jp/s?k=%E5%B0%8F%E5%9E%8B+%E3%83%97%E3%83%AD%E3%82%B8%E3%82%A7%E3%82%AF%E3%82%BF%E3%83%BC+Android+TV%E6%90%AD%E8%BC%89",
+        "id": "src-2",
+        "name": "Amazon.co.jp 競合ホームプロジェクター価格・仕様調査 (Creators API検索)",
+        "url": "https://www.amazon.co.jp/s?k=%E5%B0%8F%E5%9E%8B%E3%83%97%E3%83%AD%E3%82%B8%E3%82%A7%E3%82%AF%E3%82%BF%E3%83%BC+Android+TV+%E5%A4%A9%E4%BA%95",
         "tier": "medium",
-        "evidenceType": "secondary",
-        "publishedAt": "2026-10-12",
-        "author": "Amazon検索",
+        "evidenceType": "primary",
+        "publishedAt": "2027-01-01",
+        "author": "Amazon.co.jp (Creators API取得)",
         "conflictOfInterest": "none",
-        "notes": "同等機能（Android TV, 1080P, 回転機能）を持つWEMI等の製品が5,000〜8,000円台で販売されていることを確認。"
+        "notes": "同価格帯・上位帯の競合7製品（Philoent B0F5GQLNWP、Tecaki B0FT3L7N3W、LYNCAST B0F9L5B5WB、sainyer B0DCZD443N、Magcubic B0G259V8PZ、WiMiUS B0HCXSR9R9、Anker Nebula Capsule 3 B0CJDV213W）の実売価格・主要仕様・割引率を確認。"
       }
     ],
     "claims": [
       {
-        "claim": "25000ルーメンの高輝度",
-        "category": "quality",
+        "claim": "25000LMの高輝度および15000:1のコントラスト比により鮮明な大画面映像を投影可能",
+        "category": "comparativeAdvantage",
         "confidence": "low",
-        "supportingSourceIds": ["amazon-specs"],
+        "supportingSourceIds": [
+          "src-1",
+          "src-2"
+        ],
         "crossChecked": false,
-        "notes": "445gの小型プロジェクターで25000ルーメンは物理的・工学的に不可能であり、明らかな誇大・虚偽表記である。"
+        "notes": "国際規格であるANSIルーメンではなく独自基準のルーメン表記であり、同価格帯（7,000〜10,000円台）の小型LCDプロジェクター全般に見られる誇張気味のカタログ値。第三者機関の実測値がないため、昼間の明るい部屋ではなく遮光環境・夜間使用を前提とすべき。"
+      },
+      {
+        "claim": "Android TV内蔵・Wi-Fi 6・Bluetooth 5.4により、単体での動画視聴や低遅延の無線接続が可能",
+        "category": "quality",
+        "confidence": "medium",
+        "supportingSourceIds": [
+          "src-1",
+          "src-2"
+        ],
+        "crossChecked": true,
+        "notes": "競合の同価格帯モデル（Philoent、LYNCAST、Tecaki等）でも同構成が一般化しており技術的には妥当。ただしOSバージョン・RAM・ストレージ容量が非開示のため、アプリ更新の長期対応や動作の軽快さについては不透明さが残る。"
+      },
+      {
+        "claim": "270°回転スタンド一体型と自動台形補正で、三脚不要で壁・天井へ簡単に投影できる",
+        "category": "quality",
+        "confidence": "high",
+        "supportingSourceIds": [
+          "src-1"
+        ],
+        "crossChecked": true,
+        "notes": "物理構造としての270°回転スタンドおよび底部吊り下げ穴は明確な仕様であり、寝室での天井投影における利便性は高い。ただしピント合わせは手動調整が基本となる。"
+      },
+      {
+        "claim": "4K対応の超精細画質",
+        "category": "comparativeAdvantage",
+        "confidence": "low",
+        "supportingSourceIds": [
+          "src-1"
+        ],
+        "crossChecked": false,
+        "notes": "商品タイトルには「1080P」とあり、4Kは入力信号のデコード対応を指す表現と解釈すべき。ネイティブ4K投影ではない点に注意が必要。"
       }
     ],
-    "lastInvestigated": "2026-10-12",
-    "investigatedPrice": "￥15,999",
+    "lastInvestigated": "2027-01-01",
+    "investigatedPrice": "￥7,598",
     "competitiveAnalysis": [
       {
-        "name": "WEMI プロジェクター 小型 Android TV 14.0",
-        "asin": "B0F9XTQKW1",
-        "priceComparison": "WEMIのほうが約半額（約8,000円安い）で、コストパフォーマンスに圧倒的な差がある。",
+        "name": "Philoent 超小型プロジェクター (Android TV 14.0搭載・388g)",
+        "asin": "B0F5GQLNWP",
+        "priceComparison": "ほぼ同価格帯で競合しており、機能面の明記内容ではPhiloentが一歩リードしている。",
         "featureComparison": [
-          "共通点：Android TV搭載、1080P画質、Wi-Fi 6対応、Bluetooth 5.4対応、回転機能による天井投影",
-          "相違点：WISHOLYは15,999円と高額だが、WEMIは7,899円で販売されている。また回転角度がWISHOLYは270°、WEMIは180°となっている。"
+          "共通点：Android TV搭載、270°回転スタンド、天井投影、自動台形補正、Wi-Fi 6、Bluetooth 5.4、1080P/4K入力対応",
+          "相違点：PhiloentはOSバージョン（Android TV 14.0）と重量388g・短距離投影・外部HiFiスピーカー仕様を明記。WISHOLYは重量445gでOSバージョン・RAM/ROM非開示。"
         ],
         "differentiators": [
-          "WISHOLY 小型プロジェクターの利点：価格差を正当化できるほどの明確な優位性は見当たらず、購入を推奨できる明確な理由はない。",
-          "WEMI プロジェクター 小型 Android TV 14.0の利点：ほぼ同等のスペック・機能を備えながら半額で手に入るため、コスパを重視するなら迷わずこちら。"
+          "WISHOLYの利点：割引率が比較的穏やか（24%）でグレーカラーの外観を好むなら候補になる。",
+          "Philoentの利点：同じ予算でAndroid TV 14.0の明記や388gのさらなる軽量性を重視するならこちらが優位。"
         ]
       },
       {
-        "name": "CeLunar D2 プロジェクター",
-        "asin": "B0GXTMLPYB",
-        "priceComparison": "CeLunar D2のほうが約9,000円安い。",
+        "name": "Tecaki 新型プロジェクター (Android TV搭載・電動フォーカス)",
+        "asin": "B0FT3L7N3W",
+        "priceComparison": "対象商品よりやや安く、電動フォーカス搭載を謳う点でコストパフォーマンスの対抗馬となる。",
         "featureComparison": [
-          "共通点：Android TV搭載、1080P解像度、4K対応（入力）",
-          "相違点：CeLunar D2は0.5mの超短焦点に対応し、1400ANSIルーメンと比較的現実的なスペック表記を行っているのに対し、WISHOLYは25000LMという過剰な表記を行っている。"
+          "共通点：Android TV搭載、270°回転、天井投影、自動台形補正、Wi-Fi 6、公称25000LM・1080P/4K対応",
+          "相違点：Tecakiは電動フォーカス・Bluetooth 5.3を明記。WISHOLYはBluetooth 5.4対応で手動ピント調整。"
         ],
         "differentiators": [
-          "WISHOLY 小型プロジェクターの利点：特になし。",
-          "CeLunar D2 プロジェクターの利点：より現実的なスペック表記で信頼性が比較的高く、かつ価格も安いため、限られた予算でAndroid TV搭載機が欲しい人に適している。"
+          "WISHOLYの利点：新しいBluetooth 5.4規格とコンパクトな本体寸法・グレーカラーを優先するならこちら。",
+          "Tecakiの利点：リモコン操作で楽にピントを合わせたい、少しでも価格を抑えたいならこちら。"
+        ]
+      },
+      {
+        "name": "LYNCAST 小型プロジェクター (Android TV 14.0・350g)",
+        "asin": "B0F9L5B5WB",
+        "priceComparison": "ほぼ同価格帯。軽さとOS明記で差別化されている。",
+        "featureComparison": [
+          "共通点：Android TV搭載、Wi-Fi 6、Bluetooth 5.4、自動台形補正、天井投影、1080P/4K対応",
+          "相違点：LYNCASTは350gとさらに軽量でAndroid TV 14.0・スマホリモコン対応を明記するが回転角度は180°。WISHOLYは270°回転と吊り下げ穴に対応。"
+        ],
+        "differentiators": [
+          "WISHOLYの利点：270°の広い角度調整幅や本体底部の吊り下げ穴を活かした柔軟な設置を求めるならこちら。",
+          "LYNCASTの利点：旅行や持ち運び用途で100gでも軽い本体とAndroid TV 14.0を優先するならこちら。"
+        ]
+      },
+      {
+        "name": "sainyer 超小型プロジェクター (270°回転・OS非搭載)",
+        "asin": "B0DCZD443N",
+        "priceComparison": "対象商品より安価だが、OS非搭載のため別途再生機器が必要になる。",
+        "featureComparison": [
+          "共通点：270°回転スタンド、天井投影、1080P/4K対応、HDMI/USB/AUX接続",
+          "相違点：sainyerはAndroid TV非搭載でスマホ有線接続やFire TV Stick等の外部機器が前提。WISHOLYはAndroid TV内蔵でWi-Fi 6・Bluetooth 5.4対応。"
+        ],
+        "differentiators": [
+          "WISHOLYの利点：Fire TV Stick等の追加購入なしで本体単体から動画アプリを楽しみたいなら迷わずこちら。",
+          "sainyerの利点：すでに再生端末を持っており、初期費用を極力安く抑えたいならこちら。"
+        ]
+      },
+      {
+        "name": "Magcubic HY320Pro (Android 14・オートフォーカス)",
+        "asin": "B0G259V8PZ",
+        "priceComparison": "対象商品より約2,800円高いが、定番エントリーブランドかつオートフォーカス搭載で価格差に見合う付加価値がある。",
+        "featureComparison": [
+          "共通点：1080P/4K対応、Android OS搭載、Wi-Fi 6、Bluetooth 5.4、自動台形補正、スタンド一体型",
+          "相違点：Magcubic HY320Proはオートフォーカス・音声制御・Android 14を明記。WISHOLYは手動ピント調整で価格が安い。"
+        ],
+        "differentiators": [
+          "WISHOLYの利点：導入予算を8,000円未満に抑えつつ、270°回転とAndroid TVの主要機能を手軽に試したいならこちら。",
+          "Magcubic HY320Proの利点：設置ごとの手動ピント調整を省きたい、低価格帯でも実績あるブランドを選びたいならこちら。"
+        ]
+      },
+      {
+        "name": "WiMiUS S37 (Android 14.0・450ANSI・3年保証)",
+        "asin": "B0HCXSR9R9",
+        "priceComparison": "対象商品より約5,200円高いが、ANSIルーメン表記・ストレージ容量・長期保証の明記により信頼性が高い。",
+        "featureComparison": [
+          "共通点：超小型（約400〜445g）、270°回転、自動台形補正、Wi-Fi 6、双方向Bluetooth 5.4、Android OS搭載",
+          "相違点：WiMiUS S37は450ANSIルーメン公称・1GB+8GBストレージ・PSE認証済・3年保証を明記。WISHOLYは独自ルーメン表記で保証期間やメモリ容量が非開示。"
+        ],
+        "differentiators": [
+          "WISHOLYの利点：寝室でのお試し導入として価格の安さを最優先するならこちら。",
+          "WiMiUS S37の利点：明るさの客観指標（ANSI表記）や長期保証・サポートの安心感を重視するならこちら。"
+        ]
+      },
+      {
+        "name": "Anker Nebula Capsule 3 (Google TV・200ANSI)",
+        "asin": "B0CJDV213W",
+        "priceComparison": "対象商品の10倍以上の価格だが、大手メーカーの信頼性・バッテリー内蔵・Google TV正規搭載の基準機。",
+        "featureComparison": [
+          "共通点：フルHD 1080P対応、スマートOS内蔵、自動台形補正、コンパクト設計",
+          "相違点：Nebula Capsule 3はバッテリー内蔵でコードレス駆動が可能、Google TV正規搭載、200ANSIルーメン、8Wスピーカー、自動障害物回避、国内大手サポートを備える。"
+        ],
+        "differentiators": [
+          "WISHOLYの利点：まず1万円以下で天井投影や大画面視聴を体験したいお試し用途ならこちら。",
+          "Anker Nebula Capsule 3の利点：電源のない場所への持ち出し、正規OSの安定動作、充実した音質・サポートで長くメイン機として使いたいならこちら。"
         ]
       }
     ],
     "recommendation": {
-      "targetUsers": ["どうしても270°回転する筐体デザインが気に入った人で、予算に余裕があり、スペックの過大表記を割り切れる人"],
+      "targetUsers": [
+        "予算8,000円未満で、Fire TV Stick等を買い足さずに寝室の天井投影を試してみたい人（OS非搭載のsainyerより単体運用を重視する人）",
+        "三脚不要で設置場所を動かしたいが、1万円超のMagcubicやWiMiUSほどコストをかけたくないライトユーザー",
+        "夜間や遮光した部屋での動画視聴をメインにし、大手メーカー品（Anker Nebula等）の前にまず大画面体験を試したい人"
+      ],
       "pros": [
-        "Android TV内蔵により、Fire TV Stickなどを別途用意しなくても単体で動画配信サービスを楽しめる",
-        "軽量かつ270°回転する設計のため、ベッドで寝転がりながら天井に映像を映すといった使い方が手軽にできる"
+        "270°回転スタンド一体型と445gの軽さにより、ベッドの枕元から天井へサッと向けるだけで寝ながらリラックス視聴を始められる",
+        "Android TV内蔵なのでHDMI配線や別売ストリーミング端末なしですぐに主要動画アプリを楽しめる",
+        "実売￥7,598でWi-Fi 6やBluetooth 5.4、自動台形補正まで揃っており、初期投資を抑えてプロジェクター生活を始めやすい",
+        "落ち着いたグレーカラーとコンパクトサイズで、使わない時も棚やデスクの隅にすっきり収まる"
       ],
       "cons": [
-        "公称の「25,000ルーメン」は物理的に不可能な誇大表記であり、実際の明るさは価格に見合わない可能性が高いため、明るい部屋での使用は避けること",
-        "同等の機能を持つ競合製品が半額以下で多数存在するため、コスパを重視する人は購入前に他社製品と比較すること",
-        "Google Pixelなど一部のスマホからはミラーリングできないため、スマホ画面を映したい人は注意が必要"
+        "「25000LM」はANSIルーメンではないため、日中のリビングや照明をつけたままの視聴を想定している人は期待外れになりやすい",
+        "Google Pixelユーザーや一部AQUOSユーザーは無線ミラーリング互換性に制約があるため、購入前に接続方法（内蔵アプリまたはHDMI有線）を確認すべき",
+        "OSバージョン・RAM/ROM容量・スピーカー出力・騒音値・保証期間などの詳細情報が非開示で、長期利用やサポート重視の人は上位ブランド（WiMiUSやAnker等）を検討すべき",
+        "ピント調整は手動のため、本体を頻繁に動かして毎回オートフォーカス任せにしたい人は上位モデルを選んだ方がストレスが少ない"
       ],
-      "score": 57,
-      "scoreRationale": "[基本点: 70]\n[加点: +5] (Android TV内蔵で単体での動画視聴が可能)\n[加点: +5] (コンパクト設計と270°回転による設置の自由度の高さ)\n[減点: -15] (445gの小型機に「25000ルーメン」という物理的に矛盾する過剰表記・スペック詐欺)\n[減点: -8] (同等スペックの競合ノーブランド品と比較して実売価格が2倍近く非常に割高)\n[合計: 57]"
+      "score": 72,
+      "scoreRationale": "[基本点: 70]\n[加点: +5] (270°回転スタンド一体型・自動台形補正・50%ズーム・底部吊り下げ穴により三脚不要で壁から天井投影まで柔軟に対応)\n[加点: +4] (445g・約9.5×10.4×12.5cmの超小型軽量設計に加え、Android TV・Wi-Fi 6・Bluetooth 5.4・HDMI/USB/3.5mm端子を網羅)\n[加点: +6] (実売￥7,598はAndroid TV搭載・270°回転対応プロジェクターのエントリー帯相場と同等水準で導入ハードルが低い)\n[加点: +2] (インテリアになじみやすいグレーカラーとスタンド一体型の省スペース設計)\n[減点: -5] (「25000LM」はANSIルーメン基準ではなく独自表記であり、コントラスト比やスピーカーW数・騒音値・OSバージョン・RAM/ROM容量等の主要詳細スペックが非開示)\n[減点: -4] (Google Pixelとの非互換や一部Android端末（AQUOS等）でのミラーリング非対応という明確な接続制約がある)\n[減点: -4] (新興ECブランドかつマーケットプレイス販売であり、国内サポート体制や長期保証・耐久性に対する第三者検証が不足している)\n[減点: -2] (特徴文上は手動ピント調整仕様となっており、同価格帯の一部モデルが備える電動フォーカスやオートフォーカスと比べて設置時の手間が残る)\n[合計: 72]"
     },
     "technicalSpecs": {
-      "resolution": "1920×1080 (1080P) ※4K入力対応",
-      "brightness": "25000LM (※メーカー公称値、物理的矛盾あり)",
-      "contrastRatio": "15000:1",
-      "projectionDistance": "0.8m 〜 3m",
-      "screenSize": "30インチ 〜 200インチ",
+      "os": "Android TV (バージョン非開示)",
+      "display": {
+        "resolution": "1920×1080 (1080P) / 4K入力対応",
+        "type": "LED光源プロジェクター (詳細方式非開示)",
+        "brightness": "25000LM (メーカー独自基準・ANSIルーメン非開示)",
+        "contrastRatio": "15000:1 (公称)"
+      },
       "dimensions": {
-        "height": "185mm",
-        "width": "120mm",
-        "depth": "132mm",
+        "height": "125mm",
+        "width": "95mm",
+        "depth": "104mm",
         "weight": "445g"
       },
       "weight": "445g",
+      "color": "グレー",
       "connectivity": [
         "Wi-Fi 6",
         "Bluetooth 5.4",
         "HDMI",
         "USB",
-        "3.5mmオーディオ端子"
+        "3.5mmオーディオポート"
       ],
       "other": [
-        "Android TV内蔵",
-        "270°回転機能",
+        "内蔵式270°回転スタンド（三脚不要・底部吊り下げ穴あり）",
+        "天井投影対応",
         "自動台形補正",
-        "内蔵HiFiスピーカー",
-        "50％ズーム機能",
-        "※Google Pixel等一部端末で画面ミラーリング非対応"
+        "手動ピント調整",
+        "50%ズーム機能",
+        "内蔵HiFiスピーカー（出力W数非開示）",
+        "静音設計（騒音値dB非開示）",
+        "梱包サイズ目安: 約185×120×132mm",
+        "※Google Pixel非互換、一部Android端末（AQUOS等）は画面ミラーリング非対応の場合あり",
+        "※対応アプリ例: Netflix / YouTube / Amazon Prime Video / Hulu（Google Playストア経由）"
       ]
     }
   }
