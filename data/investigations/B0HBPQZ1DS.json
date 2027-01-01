@@ -1,220 +1,308 @@
 {
   "analysis": {
-    "productName": "ALLDOCUBE iPlay80 mini Turbo",
-    "parentAsin": "B0HDN5VKRC",
-    "productDescription": "Dimensity 7400と120Hzリフレッシュレートを搭載し、ゲームや動画視聴に優れた性能を発揮する8.8インチAndroid 16ミニタブレット。",
+    "productName": "ALLDOCUBE iPlay 80 mini Turbo (8GB/128GB)",
+    "parentAsin": "B0HKM2VHB1",
+    "productDescription": "厚さ6.95mm・重さ約295gの超軽量ボディに8.8インチ2.5K/120Hz液晶、MediaTek Dimensity 7400、バイパス充電、国内プラチナバンド対応4G LTEを詰め込んだコンパクトAndroid 16タブレット。",
     "productUsage": [
-      "ゲームプレイ",
-      "動画・映画視聴",
-      "電子書籍の閲覧",
-      "ブラウジング",
-      "カーナビゲーション"
+      "電子書籍・漫画の片手読書",
+      "NetflixやYouTube等の高画質動画視聴",
+      "SNS・Webブラウジング・マルチタスク",
+      "中量級ゲームやクラウドゲーム",
+      "SIMフリー4G LTE＋GPS/電子コンパスを活かしたカーナビ・街歩き"
     ],
     "positivePoints": [
-      "Dimensity 7400プロセッサとMali-G615 GPUを搭載し、AnTuTuスコア85万点以上という8インチクラスにおいて強力なパフォーマンスを実現。",
-      "充電中の発熱を防ぐバイパス充電機能に対応し、長時間のゲームプレイでもパフォーマンスの低下を防ぐ設計。",
-      "120Hzの高リフレッシュレートと2.5K高解像度（400nit輝度）に対応した8.8インチディスプレイを搭載。",
-      "4G LTE対応によるモバイル通信機能、さらにWiFi 6およびBluetooth 5.4の最新規格をサポート。",
-      "Widevine L1認証を取得しており、高画質での動画配信サービスの視聴が可能。"
+      "厚さ6.95mm・重さ約295gという8.8インチクラスでも際立つ薄型軽量設計（ALLDOCUBE史上最薄）",
+      "8.8インチ IPS液晶（2560×1600・343PPI・400nit・インセルフルラミネーション・DC調光）で120HzリフレッシュレートとWidevine L1に対応",
+      "MediaTek Dimensity 7400（4nm・最大2.6GHz）およびMali-G615 MC2 GPUを搭載し、AnTuTuベンチマーク85万点超の実用性能を実現",
+      "6500mAhバッテリー・PD 20W急速充電に加え、電池残量20%閾値および自動再開ロジックを備えたバイパス充電に対応",
+      "国内4大キャリアの主要プラチナバンド（B8/B18/B19/B26）を含む4G LTEデュアルSIM、Wi-Fi 6、Bluetooth 5.4、4モード衛星測位（GPS/Beidou/Galileo/GLONASS）に対応",
+      "ジャイロセンサー・電子コンパス・光センサー・ホールセンサー・振動モーターをフル搭載し、ゲームやナビ用途に適した構成",
+      "ALLDOCUBE直営店による18ヶ月の長期製品保証と3.5mmイヤホン変換アダプターの標準同梱"
     ],
     "negativePoints": [
-      "イヤホンジャックがType-Cポート兼用であり、有線イヤホンを使用しながらの充電には工夫が必要（変換アダプタは同梱）。",
-      "AnTuTu85万点と高性能な反面、3Dグラフィックを多用する超重量級ゲームの最高設定等では、Dimensity 8300等（100万点超）のさらに上位モデルと比べると余裕が少ない可能性がある。",
-      "急速充電はPD 20Wにとどまり、上位の33W以上の充電規格には対応していない。"
+      "USB Type-CポートはUSB 2.0仕様であり、高速データ転送や有線ディスプレイ出力には不向き",
+      "3.5mmイヤホンジャックは本体に非搭載（付属の変換アダプターまたはBluetoothイヤホンが必要）",
+      "ストレージ128GBモデルは同一シリーズの256GB版と価格差が小さく（約2,000円差）、容量単価の優位性が低い",
+      "ハイエンドSoC搭載の上位機種（Snapdragon 7+ Gen 3やDimensity 8300機）と比べると、最重量級3Dゲームの最高設定では余力が限られる",
+      "初回起動時は英語設定スタートのため手動での日本語切替が必要であり、専用ケースは別売り（ASIN: B0HFM4WRL6）",
+      "海外メーカー直営製品につき、国内大手メーカーと比較するとOSアップデート長期保証やサポート拠点の透明性に課題がある"
     ],
     "useCases": [
-      "通勤・通学電車内での片手持ちによる電子書籍や動画の視聴",
-      "発熱を抑えながら長時間の快適なゲームプレイ",
-      "GPSと4G LTEを利用した車載用カーナビ"
+      "通勤・通学電車内での片手漫画閲覧や動画視聴",
+      "ベッドサイドでの軽量プライベートシアター利用",
+      "充電しながらの長時間ゲームプレイ（バイパス充電で発熱・劣化抑制）",
+      "格安SIMを挿した車載カーナビや旅行先でのモバイル端末",
+      "自宅でのサブモニター的な情報チェックやWeb閲覧"
     ],
     "userStories": [
       {
-        "userType": "モバイルゲーマー",
-        "scenario": "外出先や自宅のベッドで手軽にゲームをプレイしたい",
-        "experience": "スマホよりも大きな画面でプレイしたかったが、10インチでは重すぎるため本機を選択。バイパス充電のおかげで、充電しながらでも本体が熱くならず、長時間プレイしてもフレームレートが安定しているのが非常に良い。イヤホンジャックがないのは少し不便だが、付属の変換アダプタで対応できた。",
-        "supportingSourceIds": [
-          "amazon-description"
-        ],
+        "userType": "動画・電子書籍メインのモバイルユーザー",
+        "scenario": "通勤中や就寝前に片手で快適に読める小型タブレットを探してiPlay 80 mini ProやiPad miniと比較検討",
+        "experience": "iPad miniは価格が高すぎて手が出せず、逆に2万円台のエントリー機では90Hz・FHD+止まりでもたつきが懸念されたため本機を選択。厚さ6.95mm・約295gの軽さと2.5K/120Hzの高精細ディスプレイにより、漫画の小さな注釈やスクロールが非常に滑らかに表示され、Widevine L1対応で配信動画も鮮明に楽しめる。一方、専用ケースが別売りのため持ち歩きには追加購入が必要だった。",
+        "supportingSourceIds": ["src-1", "src-2", "src-3"],
         "sentiment": "positive"
       },
       {
-        "userType": "エンタメ重視の通勤者",
-        "scenario": "通勤時間中に高画質で映画やアニメを楽しみたい",
-        "experience": "毎日の電車通勤で使うため、片手で持てる軽さ（295g）が購入の決め手。Widevine L1対応で高画質なのと、120Hzの滑らかな画面が心地よい。デュアルスピーカーで音質もそこそこ良く、映画の世界に入り込める。",
-        "supportingSourceIds": [
-          "amazon-description"
-        ],
-        "sentiment": "positive"
+        "userType": "中量級ゲームとナビ用途を兼ねるガジェットユーザー",
+        "scenario": "外出先でのゲームプレイと車載ナビの兼用機として4G LTE対応コンパクト機を探していたケース",
+        "experience": "バイパス充電と電子コンパス・国内プラチナバンド（B18/B19/B26）を両立している点が決め手となり導入。Dimensity 7400により日常操作や競技系タイトルは快適に動作し、充電中のバイパス給電で本体温度の上昇を抑えられる。ただし、超重量級3Dゲームの最高画質設定では上位のUltraモデルに一歩譲るほか、Type-CがUSB 2.0仕様な点は大容量ファイル転送時に物足りなさを感じる。",
+        "supportingSourceIds": ["src-2", "src-3", "src-4"],
+        "sentiment": "mixed"
       }
     ],
-    "userImpression": "8インチクラスのAndroidタブレットとして、Dimensity 7400による高い処理性能とバイパス充電などのゲーマー向け機能を備え、携帯性とパフォーマンスのバランスを求めるユーザーから高い支持を得ている。特に「重いゲームを遊びたいが、10インチは大きすぎる」というニッチな需要に完璧に応える仕様となっている。一方で、Type-Cポートがイヤホンジャックを兼ねている点や、充電速度がPD 20Wにとどまる点など、運用面での割り切りが必要な部分も見受けられるが、全体としてコストパフォーマンスと携帯性の高さが際立っている。",
+    "userImpression": "3万円台前半という手頃な価格で、2.5K/120Hzディスプレイ・Dimensity 7400・4G LTE・バイパス充電・295gの軽さをすべて揃えた「バランス特化型の8.8インチ機」としてメディア・ユーザー双方から高い評価を得ている。USB 2.0仕様や3.5mm端子非搭載、初期英語設定、最高負荷3Dゲームでの限界といった割り切りポイントはあるものの、価格を考えれば十分許容範囲と受け止められており、変換アダプター同梱や18ヶ月保証でフォローされている。結果として『iPad miniやハイエンド機ほど出せないが、格安エントリー機のもたつきや画質制限は妥協したくない人』が最も満足し、『最重量級ゲームを最高設定で遊び尽くしたい人や128GBだとすぐ一杯になる人（約2,000円差の256GB版推奨）』は注意が必要な一台である。",
     "sources": [
       {
-        "id": "amazon-description",
-        "name": "Amazon商品ページ",
-        "url": "https://www.amazon.co.jp/dp/B0HBPQZ1DS",
+        "id": "src-1",
+        "name": "ALLDOCUBE Japan公式 製品ページ（iPlay 80 mini Turbo）",
+        "url": "https://www.alldocube.com/jp/products/iplay80miniturbo/",
         "tier": "high",
         "evidenceType": "primary",
         "publishedAt": "2026-08-13",
-        "author": "ALLDOCUBE",
+        "author": "ALLDOCUBE Japan",
         "conflictOfInterest": "disclosed",
-        "notes": "製品仕様、機能詳細、バイパス充電やプロセッサ性能の確認"
+        "notes": "厚さ6.95mm、重量295g、Dimensity 7400、AnTuTu 85万点超、400nit輝度、DC調光、Widevine L1、RGB Auraリング、バイパス充電等の公式仕様を確認。"
+      },
+      {
+        "id": "src-2",
+        "name": "ALLDOCUBE Japan公式 仕様表（iPlay 80 mini Turbo）",
+        "url": "https://www.alldocube.com/jp/parm/iplay80miniturbo-parm/",
+        "tier": "high",
+        "evidenceType": "primary",
+        "publishedAt": "2026-08-13",
+        "author": "ALLDOCUBE Japan",
+        "conflictOfInterest": "disclosed",
+        "notes": "寸法208.2×129.2×6.95mm、Android 16、Mali-G615 MC2、カメラ（リア13MP/フロント5MP）、4G LTE対応バンド、USB Type-C (USB 2.0)、6500mAh/PD 20W等の詳細スペックを直接確認。"
+      },
+      {
+        "id": "src-3",
+        "name": "ASCII.jp：高性能なタブレットは高くて手が出せない？ なら、コレで十分だよ──iPlay 80 mini Turbo",
+        "url": "https://ascii.jp/elem/000/004/435/4435558/",
+        "tier": "high",
+        "evidenceType": "secondary",
+        "publishedAt": "2026-09-01",
+        "author": "ASCII.jp",
+        "conflictOfInterest": "none",
+        "notes": "実機レビュー記事。3万円台クラスでの価格対性能比、2.5K/120Hzと軽量ボディの使い勝手、上位モデルとの立ち位置の違いを確認。"
+      },
+      {
+        "id": "src-4",
+        "name": "ASCII.jp：【ALLDOCUBE】8.8インチゲーミングタブレット「iPlay 80 mini Turbo」を8月13日に日本で世界最速発売",
+        "url": "https://ascii.jp/elem/000/004/425/4425640/",
+        "tier": "medium",
+        "evidenceType": "secondary",
+        "publishedAt": "2026-08-06",
+        "author": "ASCII.jp",
+        "conflictOfInterest": "none",
+        "notes": "日本での2026年8月13日発売情報、小型タブレットラインナップ上の位置づけ、ローンチ情報を確認。"
       }
     ],
     "claims": [
       {
-        "claim": "AnTuTuベンチマーク85万点以上という強力なパフォーマンス",
+        "claim": "AnTuTuベンチマーク85万点以上で日常操作からゲームまで快適に動作する",
         "category": "comparativeAdvantage",
         "confidence": "high",
-        "supportingSourceIds": [
-          "amazon-description"
-        ],
-        "crossChecked": false,
-        "notes": "メーカーの公称値。Dimensity 7400の性能水準としては妥当なスコア。"
+        "supportingSourceIds": ["src-1", "src-3"],
+        "crossChecked": true,
+        "notes": "公式のDimensity 7400 (4nm) 社内計測850,000+およびASCII.jpの実機評価で、従来のHelio G100/UNISOC T7300搭載機を大きく上回る実用性能が確認されている。ただし最重量級3Dゲームの最高設定は対象外。"
       },
       {
-        "claim": "高度なバイパス充電に対応しており、充電中の発熱やバッテリーの劣化を防ぎます",
+        "claim": "バイパス充電により充電中の発熱やバッテリー劣化を防げる",
         "category": "durability",
         "confidence": "high",
-        "supportingSourceIds": [
-          "amazon-description"
-        ],
-        "crossChecked": false,
-        "notes": "ゲーミングスマートフォンや一部タブレットで採用されている機能であり、事実として評価可能。"
+        "supportingSourceIds": ["src-1", "src-2", "src-3"],
+        "crossChecked": true,
+        "notes": "公式仕様およびAmazon商品特徴で、電池残量20%閾値での自動オン/オフと前回開始残量を記憶する自動再開ロジックが明記されている。"
+      },
+      {
+        "claim": "国内4大キャリアのプラチナバンドを網羅し、外出先やカーナビでも安定した通信・測位が可能",
+        "category": "quality",
+        "confidence": "high",
+        "supportingSourceIds": ["src-1", "src-2"],
+        "crossChecked": true,
+        "notes": "公式スペック表の対応バンド（FDD B1/3/8/18/19/26等）と電子コンパス・4モード衛星測位（Beidou/Galileo/GLONASS/GPS）の搭載を確認。"
       }
     ],
-    "lastInvestigated": "2026-08-13",
+    "lastInvestigated": "2027-01-01",
+    "investigatedPrice": "￥33,999",
     "competitiveAnalysis": [
       {
-        "name": "ALLDOCUBE iPlay 80 mini Pro",
+        "name": "ALLDOCUBE iPlay 80 mini Turbo (8GB/256GB)",
+        "asin": "B0HGRR9QLH",
+        "priceComparison": "わずかな追加投資でストレージが倍増するため、アプリや動画・漫画を大量にローカル保存するなら256GB版の方が長期的な満足度が高い。",
+        "featureComparison": [
+          "共通点：8.8インチ2.5K/120Hz液晶、Dimensity 7400、バイパス充電、4G LTE、6500mAh、重量約295g、Android 16など基本性能は完全に同一。",
+          "相違点：内蔵ストレージ容量のみ（本機は128GB、競合は256GB）。"
+        ],
+        "differentiators": [
+          "ALLDOCUBE iPlay 80 mini Turbo (128GB)の利点：ストリーミング中心でローカル保存が少なく、1円でも初期費用を抑えたい人ならこちらで十分。",
+          "ALLDOCUBE iPlay 80 mini Turbo (256GB)の利点：大型ゲームを複数インストールしたり動画・電子書籍を大量に持ち歩いたりするなら、迷わず256GB版を選ぶべき。"
+        ]
+      },
+      {
+        "name": "ALLDOCUBE iPlay 80 mini Pro (8.4インチ)",
         "asin": "B0GZ3GM81R",
-        "priceComparison": "対象商品より安価で、SoC性能が控えめなエントリー～ミドルクラスモデル。",
+        "priceComparison": "競合は約1万円安いが、SoC性能・画面解像度・リフレッシュレート・バイパス充電・薄型軽量性の差を考慮すると、価格差以上の体験向上が本機にある。",
         "featureComparison": [
-          "共通点：8インチクラスの画面サイズ（Proは8.4インチ）、4G LTE通信、Widevine L1対応",
-          "相違点：対象商品はDimensity 7400/120Hz/バイパス充電対応。ProはUNISOC T7300/90Hz/PD18W充電。"
+          "共通点：ALLDOCUBE製のAndroid 16搭載コンパクトSIMフリー4G LTEタブレットで、Wi-Fi 6・Bluetooth 5.4・GPS・電子コンパス・ジャイロ・Widevine L1に対応。",
+          "相違点：本機は8.8インチ2.5K/120Hz・Dimensity 7400・6500mAh・バイパス充電対応。競合は8.4インチFHD+ (1920×1200)/90Hz・UNISOC T7300・6050mAh。"
         ],
         "differentiators": [
-          "ALLDOCUBE iPlay80 mini Turboの利点：ゲームなど高い処理性能が必要な用途や、120Hzの滑らかな画面、発熱を抑えるバイパス充電に魅力を感じるなら迷わずこちら。",
-          "ALLDOCUBE iPlay 80 mini Proの利点：ゲームはあまりプレイせず、動画視聴やブラウジングが中心で、価格を抑えたい場合。"
+          "ALLDOCUBE iPlay 80 mini Turbo (128GB)の利点：漫画の精細な表示、120Hzの滑らかなスクロール、ゲーム性能、発熱を抑えるバイパス充電を求めるならこちら。",
+          "ALLDOCUBE iPlay 80 mini Proの利点：動画視聴や読書が中心で、2万円台前半に予算を抑えつつ8.4インチのより小さなフットプリントを重視する人はこちら。"
         ]
       },
       {
-        "name": "ALLDOCUBE iPlay80 mini Ultra",
+        "name": "ALLDOCUBE iPlay 70 mini Ultra (8.8インチ)",
+        "asin": "B0HPSTCR7T",
+        "priceComparison": "競合は約1.8万円高いが、Snapdragon 7+ Gen 3と144Hz液晶の性能差は大きく、重い3Dゲーム用途なら価格差に見合う価値がある。",
+        "featureComparison": [
+          "共通点：ALLDOCUBE製の8.8インチ・2560×1600高解像度コンパクトタブレット。",
+          "相違点：本機はDimensity 7400・120Hz・4G LTE対応・6500mAh・約295g。競合はSnapdragon 7+ Gen 3・144Hz・より高いゲーミング性能重視。"
+        ],
+        "differentiators": [
+          "ALLDOCUBE iPlay 80 mini Turbo (128GB)の利点：3万円台前半の予算感で4G LTE単体通信と295gの軽さ・バイパス充電をバランス良く手に入れたいならこちら。",
+          "ALLDOCUBE iPlay 70 mini Ultraの利点：自宅Wi-Fi環境で重い3Dゲームを少しでも高フレームレートかつ快適に遊びたいなら競合が適している。"
+        ]
+      },
+      {
+        "name": "ALLDOCUBE iPlay 80 mini Ultra (5G対応)",
         "asin": "B0GKDTG84M",
-        "priceComparison": "対象商品より高価。さらなる高性能を求めるハイエンド層向け。",
+        "priceComparison": "競合は2万円以上高額なフラッグシップ帯のため、5G通信や最上位処理性能が必須でないユーザーにとっては本機の方がコスパに優れる。",
         "featureComparison": [
-          "共通点：8.8インチ 2.5K画面、バイパス充電対応",
-          "相違点：対象商品はDimensity 7400/120Hz/4G LTE/20W充電。UltraはDimensity 8300/144Hz/5G通信/33W急速充電。"
+          "共通点：ALLDOCUBE製8.8インチ2.5Kクラスのコンパクトタブレットで、バイパス充電に対応。",
+          "相違点：本機はDimensity 7400・4G LTE・295g・薄さ6.95mm。競合はDimensity 8300搭載で5G通信に対応した上位ゲーミングモデル。"
         ],
         "differentiators": [
-          "ALLDOCUBE iPlay80 mini Turboの利点：十分なゲーム性能を持ちつつ、価格を抑えてコストパフォーマンスを重視したい層向け。",
-          "ALLDOCUBE iPlay80 mini Ultraの利点：超重量級の3Dゲームを最高画質でプレイしたい、あるいは5G通信環境が必要など、妥協のない最高峰のスペックを求めるならこちら。"
+          "ALLDOCUBE iPlay 80 mini Turbo (128GB)の利点：4G LTEで十分な人、予算を3万円台に収めつつ最薄・最軽量クラスの携帯性を重視するならこちら。",
+          "ALLDOCUBE iPlay 80 mini Ultraの利点：屋外での5G高速通信や、重い3Dゲームも快適にこなす上位処理性能を妥協なく求めるなら競合。"
         ]
       },
       {
-        "name": "Headwolf Titan 1",
-        "asin": "B0FVF9MLBH",
-        "priceComparison": "対象商品よりやや高価。",
+        "name": "TECLAST T60Mini (8.8インチ)",
+        "asin": "B09FL63BKG",
+        "priceComparison": "競合は約9,000円安い手頃な価格だが、SoC性能とリフレッシュレート・バイパス充電の有無で明確なグレード差がある。",
         "featureComparison": [
-          "共通点：8.8インチ 2.5K画面、4G LTE",
-          "相違点：対象商品はDimensity 7400/120Hz。Titan 1はDimensity 8300/144Hz/HDMI出力・DP出力対応。"
+          "共通点：8.8インチ2.5K (2560×1600) 解像度・4G LTE SIMフリー対応のコンパクトタブレット。",
+          "相違点：本機はDimensity 7400・120Hz・Android 16・バイパス充電・295g。競合はUNISOC T7300・90Hz・Android 17表記のエントリー寄り構成。"
         ],
         "differentiators": [
-          "ALLDOCUBE iPlay80 mini Turboの利点：コストを重視しつつも、実用十分なゲーム性能とバイパス充電機能を求める場合。",
-          "Headwolf Titan 1の利点：Dimensity 8300による高い処理能力に加え、外部モニターへのHDMI/DP出力機能を使いたい場合。"
+          "ALLDOCUBE iPlay 80 mini Turbo (128GB)の利点：ゲームやマルチタスクでの動作の余裕、120Hz表示、バイパス充電、薄型軽量の持ちやすさを優先するならこちら。",
+          "TECLAST T60Miniの利点：2万円台半ばの予算で2.5K解像度とLTE通信さえあれば十分というコスト最重視層はこちら。"
         ]
       },
       {
-        "name": "PHILIPS T7335",
-        "asin": "B0G5645C4B",
-        "priceComparison": "対象商品より安価。",
+        "name": "Headwolf FPad9 (8.8インチ)",
+        "asin": "B0HF4QYPWH",
+        "priceComparison": "競合は約1万円安いが、Dimensity 7400とUNISOC T7300の処理性能差および120Hz/バイパス充電対応の有無が価格差に直結している。",
         "featureComparison": [
-          "共通点：8.7インチ画面、4G LTE通信",
-          "相違点：対象商品はDimensity 7400/120Hz。PHILIPS T7335はUNISOC T615/90Hz。"
+          "共通点：8.8インチ2.5Kディスプレイ、Android 16、Wi-Fi/4G LTE SIMフリー対応。",
+          "相違点：本機はDimensity 7400・120Hz・6.95mm/295g・バイパス充電・18ヶ月保証。競合はUNISOC T7300採用のコスパ重視エントリー構成。"
         ],
         "differentiators": [
-          "ALLDOCUBE iPlay80 mini Turboの利点：圧倒的な処理性能の差があり、ゲームを快適にプレイしたいならこちら。",
-          "PHILIPS T7335の利点：ゲームプレイは重視せず、動画や読書中心で、名の知れたブランドのタブレットを安価に導入したい場合。"
+          "ALLDOCUBE iPlay 80 mini Turbo (128GB)の利点：操作のサクサク感とゲーム性能、長期保証、充電しながらの安定利用を重視するならこちら。",
+          "Headwolf FPad9の利点：動画・電子書籍・Web閲覧が主用途で、1万円安く8.8インチ2.5Kの画面を手に入れたいなら競合。"
         ]
       },
       {
-        "name": "Headwolf タブレット 8インチ G99",
-        "asin": "B0GZ3FVT9Q",
-        "priceComparison": "対象商品より安価。",
+        "name": "Lenovo Tab One ZAF00177JP (8.7インチ)",
+        "asin": "B0F8VH24JF",
+        "priceComparison": "競合は大手メーカーブランドの安心感があり約9,000円安いが、解像度・RAM・SoCの差が大きく用途が明確に分かれる。",
         "featureComparison": [
-          "共通点：8インチクラス画面、120Hzリフレッシュレート、4G LTE通信",
-          "相違点：対象商品はDimensity 7400（AnTuTu約85万点）/2.5K。Headwolf G99はHelio G99（AnTuTu約40万点）/HD解像度。"
+          "共通点：8インチ台のコンパクトなAndroidタブレットで、日常の読書や動画視聴に向くサイズ感。",
+          "相違点：本機は8.8インチ2.5K/120Hz・Dimensity 7400・8GB RAM・4G LTE対応。競合は8.7インチ・Helio G85・4GB RAMの入門スペック。"
         ],
         "differentiators": [
-          "ALLDOCUBE iPlay80 mini Turboの利点：Helio G99クラスの2倍以上の処理性能を持ち、高解像度ディスプレイによる精細な映像表現を求める場合。",
-          "Headwolf タブレット 8インチ G99の利点：日常用途や軽いゲームが中心で、価格の安さを最優先する場合。"
+          "ALLDOCUBE iPlay 80 mini Turbo (128GB)の利点：高精細ディスプレイ、動作の快適さ、単体SIM通信、ゲーム性能を求めるなら迷わずこちら。",
+          "Lenovo Tab One ZAF00177JPの利点：スペックの高さよりも大手メーカーの国内サポート・ブランド安心感を最優先するライトユーザー向け。"
         ]
       },
       {
-        "name": "TECLAST T50Mini",
-        "asin": "B09FJSJMQP",
-        "priceComparison": "対象商品より安価。",
+        "name": "Xiaomi Pad Mini (8.8インチ 8GB/256GB)",
+        "asin": "B0FNN1F8C7",
+        "priceComparison": "競合は約6万円近く高価なプレミアムモデルであり、性能は上回るものの日常エンタメ用途にはオーバースペックになりやすい。",
         "featureComparison": [
-          "共通点：8.7インチクラス画面、120Hzリフレッシュレート、4G LTE通信",
-          "相違点：対象商品はDimensity 7400/2.5K解像度。TECLAST T50MiniはHelio G99/1340×800解像度。"
+          "共通点：8.8インチサイズの高精細ディスプレイ・8GB RAMを備えたコンパクトAndroidタブレット。",
+          "相違点：本機は2.5K/120Hz・4G LTE・295gの3万円台モデル。競合は3K/165Hz・256GB搭載のハイエンド志向モデル。"
         ],
         "differentiators": [
-          "ALLDOCUBE iPlay80 mini Turboの利点：解像度が高く、圧倒的に高いSoC性能によるスムーズなゲーム体験が必要な場合。",
-          "TECLAST T50Miniの利点：予算を抑えて、動画や電子書籍、ブラウジングを120Hzの滑らかな画面で楽しみたい場合。"
+          "ALLDOCUBE iPlay 80 mini Turbo (128GB)の利点：3万円台前半という現実的な予算で、高画質エンタメ・中量級ゲーム・4G LTE通信をバランス良く満たしたい人はこちら。",
+          "Xiaomi Pad Miniの利点：予算に制限がなく、165Hzの3Kディスプレイやハイエンドクラスのブランド・完成度を求める人はこちら。"
         ]
       }
     ],
     "recommendation": {
       "targetUsers": [
-        "10インチタブレットは重すぎると感じる、片手で持てる軽量デバイスを求める人",
-        "「原神」などのある程度重い3Dゲームを、妥協のないスペックかつ熱を持たせずにプレイしたいゲーマー（エントリー帯のタブレットでは力不足を感じている人）",
-        "通勤中に高画質で映画やアニメ、電子書籍を快適に消費したい人"
+        "iPad miniやハイエンド8.8インチ機は予算オーバーだが、2万円台のUNISOC T7300機（iPlay 80 mini ProやFPad9等）のもたつきや90Hz止まりは避けたい人",
+        "電子書籍・漫画・動画視聴を295gの片手サイズで快適にこなしつつ、外出先での4G LTE単体通信やカーナビ兼用も1台にまとめたい人",
+        "充電しながら中量級ゲームを遊ぶ機会が多く、バッテリー劣化や発熱を抑えられるバイパス充電搭載機を3万円台で探している人"
       ],
       "pros": [
-        "Dimensity 7400による高い処理能力とバイパス充電機能により、バッテリーを気にせず、熱を持たせずに長時間のゲームプレイが可能。",
-        "295gという軽量設計と8.8インチのサイズ感が絶妙で、電車内などスペースが限られた場所でも快適にエンタメを楽しめる。",
-        "120Hzの高リフレッシュレート対応により、日常のブラウジングからゲームまで、指に吸い付くような滑らかな操作感を体験できる。"
+        "6.95mmの薄さと約295gの軽さのおかげで、通勤電車や寝室で長時間片手持ちしても腕が疲れにくく、スマホ感覚で毎日持ち歩ける",
+        "2.5K高解像度×120Hz×Widevine L1の組み合わせで、漫画の小さな文字から映画・ドラマのHD配信まで鮮明かつ滑らかに楽しめる",
+        "Dimensity 7400とバイパス充電により、SNS・動画の快適さはもちろん、充電中の発熱を気にせず長時間ゲームに集中できる",
+        "国内4大キャリアのプラチナバンド対応4G LTEと電子コンパス内蔵で、テザリング不要のカーナビ・外出用サブ機として頼れる"
       ],
       "cons": [
-        "イヤホンジャックがType-Cポートと兼用であるため、有線イヤホンを使いながらの充電にはハブ等が必要になる。",
-        "PD20Wまでの急速充電であるため、大容量バッテリー（6500mAh）を満充電にするにはやや時間がかかる。"
+        "Type-C端子がUSB 2.0仕様で有線映像出力にも非対応なため、PCとの大容量動画転送や外部モニター接続を想定している人は購入前に注意すること",
+        "同一モデルの256GB版（B0HGRR9QLH）との価格差が約2,000円と小さいため、ゲームアプリやオフライン動画を多く保存する予定の人は256GB版の検討を推奨する",
+        "3.5mmイヤホンジャックは本体にないため、有線イヤホン派は付属の変換アダプターを携帯する必要がある（ワイヤレスイヤホン推奨）",
+        "初期設定が英語で始まるため日本語への手動切替が必要であり、持ち運び用の保護ケース（B0HFM4WRL6等）は別途購入が必要"
       ],
-      "score": 87,
-      "scoreRationale": "[基本点: 70]\n[加点: +10] (Dimensity 7400による8インチクラス最高峰クラスのパフォーマンス)\n[加点: +5] (バイパス充電搭載によるゲーマーへの配慮)\n[加点: +5] (120Hz 2.5Kの高品質なディスプレイとWidevine L1対応)\n[減点: -3] (イヤホンジャックが独立していない（Type-C兼用）点)\n[合計: 87]"
+      "score": 80,
+      "scoreRationale": "[基本点: 70] (固定)\n[加点: +4] (8.8インチ2.5K (2560×1600)・120Hz・Widevine L1ディスプレイを搭載)\n[加点: +3] (Dimensity 7400 (4nm) によるAnTuTu 85万点超の実用処理性能)\n[加点: +2] (バイパス充電・国内プラチナバンド対応4G LTE・電子コンパス/ジャイロ搭載)\n[減点: -2] (USB Type-CがUSB 2.0仕様で高速転送に不向き、3.5mmイヤホンジャックも非搭載)\n[加点: +4] (￥33,999の価格帯で2.5K 120Hz・Dimensity 7400・4G LTEを網羅する高いコスパ)\n[減点: -1] (同一シリーズ256GB版との価格差が約2,000円と小さく128GB版の容量単価優位性が低い)\n[加点: +1] (厚さ6.95mm・約295gの薄型軽量金属ボディと直営店18ヶ月保証)\n[減点: -1] (最重量級3Dゲームの最高設定には上位機比でパワー余力が限られる)\n[減点: -1] (海外メーカー直営につき長期OSアップデートや国内サポート網に大手比の不透明さがある)\n[減点: -1] (初期設定時に英語から日本語への手動切替が必要で専用ケースも別売り)\n[加点: +2] (20%閾値・自動再開ロジックを備えたバイパス充電とRGB Auraリングの独自性)\n[合計: 80]"
     },
     "technicalSpecs": {
-      "os": "Android",
-      "cpu": "MediaTek Dimensity 7400",
-      "ram": "8GB (仮想メモリ+8GBで最大16GB)",
-      "storage": "128GB",
+      "os": "Android 16 (Alldocube OS 5.0L)",
+      "cpu": "MediaTek Dimensity 7400 (4nm オクタコア: 4×Cortex-A78@2.6GHz + 4×Cortex-A55@2.0GHz)",
+      "gpu": "Arm Mali-G615 MC2 (1.35GHz)",
+      "ram": "8GB (仮想メモリ+8GBで最大16GB相当)",
+      "storage": "128GB (microSDカード対応)",
       "display": {
         "size": "8.8インチ",
-        "resolution": "2.5K"
+        "resolution": "2560×1600 (2.5K / 343PPI)",
+        "type": "IPS液晶 (インセルフルラミネーション / 400nit / DC調光 / 1670万色 / 1500:1)",
+        "refreshRate": "120Hz"
       },
       "battery": {
-        "capacity": "6500mAh",
-        "charging": "PD 20W急速充電, バイパス充電対応"
+        "capacity": "6500mAh (4.48V ポリマー)",
+        "charging": "PD 20W急速充電 / バイパス充電対応 (20%閾値・自動再開ロジック搭載)"
+      },
+      "camera": {
+        "main": "13MP (オートフォーカス / LEDフラッシュ対応)",
+        "front": "5MP"
       },
       "dimensions": {
-        "height": "20.82cm",
-        "width": "12.92cm",
-        "depth": "0.695cm"
+        "height": "208.2mm",
+        "width": "129.2mm",
+        "depth": "6.95mm",
+        "weight": "295g"
       },
       "weight": "295g",
-      "capacity": "",
-      "material": "",
-      "origin": "",
+      "material": "金属製フラットバックボディ (ブラック)",
+      "origin": "中国",
+      "connectivity": [
+        "4G LTE デュアルSIM (nano SIM×2 / 1スロットmicroSD排他)",
+        "GSM: B2/3/5/8",
+        "WCDMA: B1/2/5/8",
+        "FDD-LTE: B1/2/3/5/7/8/18/19/20/26/28A/28B",
+        "TDD-LTE: B38/40/41 (194M)",
+        "Wi-Fi 6 (802.11 a/b/g/n/ac/ax 2.4GHz+5GHz)",
+        "Bluetooth 5.4",
+        "衛星測位: GPS / Beidou / Galileo / GLONASS",
+        "USB Type-C ×1 (USB 2.0 / 充電・OTG・データ転送・アナログイヤホン出力対応)"
+      ],
       "other": [
-        "リフレッシュレート: 120Hz",
-        "輝度: 400nit",
-        "4G LTE対応",
-        "WiFi 6対応",
-        "Bluetooth 5.4対応",
-        "GPS対応",
         "Widevine L1対応",
-        "デュアルBOXスピーカー"
+        "超リニア対称デュアルBOXスピーカー / マイク×1",
+        "センサー: 重力 / 光 / ジャイロ / バイブレーションモーター / 電子コンパス / ホール",
+        "生体認証: 顔認証",
+        "背面RGB Auraリング (アンビエントライト)",
+        "付属品: 3.5mmイヤホン変換アダプター同梱 (専用ケース別売り: B0HFM4WRL6)",
+        "保証: ALLDOCUBE直営店 18ヶ月保証",
+        "※3.5mmイヤホンジャック非搭載 (Type-C変換アダプター使用)",
+        "※USB 2.0仕様のため高速転送・有線映像出力には非対応"
       ]
-    },
-    "investigatedPrice": "￥33,999"
+    }
   }
 }
