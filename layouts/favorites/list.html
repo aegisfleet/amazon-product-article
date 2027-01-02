@@ -1,35 +1,120 @@
 {{- define "main" -}}
-<div class="container" style="padding-top: var(--spacing-xl); padding-bottom: var(--spacing-2xl);">
+<link rel="stylesheet" href="{{ `css/favorites.css` | relURL }}">
+<div id="fav-page-root" class="container" style="padding-top: var(--spacing-xl); padding-bottom: var(--spacing-2xl);"
+    data-index-url="{{ `index.json` | relURL }}"
+    data-categories-base-url="{{ `categories/` | relURL }}">
     {{- partial "breadcrumb.html" . -}}
 
     <div class="article-header">
         <h1><span class="material-symbols-outlined icon-fav-header" aria-hidden="true">favorite</span> お気に入りリスト</h1>
-        <p class="article-meta">お気に入り登録した商品を一覧で確認できる。登録時からの価格変動も自動でチェックされる。</p>
+        <p class="article-meta">お気に入り登録した商品をリスト分け・絞り込み・並び替えで整理できる。登録時からの価格変動も自動でチェックされる。</p>
     </div>
 
-    {{- /* 操作バー */ -}}
-    <div class="fav-page-toolbar" id="fav-toolbar" style="display:none;">
-        <div class="fav-toolbar-left">
-            <span id="fav-count-label" class="fav-count-label"></span>
-            <span id="fav-discount-badge" class="fav-discount-summary-badge" style="display:none;"></span>
-        </div>
-        <div class="fav-toolbar-actions">
-            <div style="display: flex; align-items: center; gap: var(--spacing-sm);">
-                <label for="fav-sort"
-                    style="font-size: 0.875rem; color: var(--color-text-secondary); font-weight: 600;">並び替え:</label>
-                <select id="fav-sort" class="sort-select"
-                    style="padding: 0.4rem 2rem 0.4rem 0.75rem; border: 1px solid var(--color-border); border-radius: 8px; background-color: var(--color-bg-card); color: var(--color-text-primary); font-size: 0.875rem; cursor: pointer; font-family: inherit;">
-                    <option value="saved-desc">登録が新しい順</option>
-                    <option value="saved-asc">登録が古い順</option>
-                    <option value="discount-desc">値下げ額が大きい順</option>
-                    <option value="discount-rate-desc">値下げ率が高い順</option>
-                    <option value="score-desc">評価の高い順</option>
-                    <option value="price-asc">現在の価格が安い順</option>
-                    <option value="price-desc">現在の価格が高い順</option>
-                </select>
+    {{- /* カスタムリスト タブバー */ -}}
+    <div id="fav-list-tabs-bar" class="fav-list-tabs-bar" style="display:none;">
+        <div id="fav-list-tabs" class="fav-list-tabs-scroll" role="tablist" aria-label="お気に入りリスト"></div>
+        <div class="fav-list-tabs-actions">
+            <button type="button" id="fav-create-list-btn" class="fav-tool-btn fav-tool-btn--primary">
+                <span class="material-symbols-outlined" aria-hidden="true">create_new_folder</span>
+                <span>リスト作成</span>
+            </button>
+            <div id="fav-active-list-actions" class="fav-active-list-actions" style="display:none;">
+                <button type="button" id="fav-rename-list-btn" class="fav-tool-btn" title="選択中リストの名前を変更">
+                    <span class="material-symbols-outlined" aria-hidden="true">edit</span>
+                    <span>名前変更</span>
+                </button>
+                <button type="button" id="fav-delete-list-btn" class="fav-tool-btn fav-tool-btn--danger" title="選択中リストを削除">
+                    <span class="material-symbols-outlined" aria-hidden="true">folder_delete</span>
+                    <span>リスト削除</span>
+                </button>
             </div>
-            <button type="button" class="fav-clear-btn" data-favorites-clear="1">
-                <span class="material-symbols-outlined" aria-hidden="true" style="font-size: 1.1rem; vertical-align: middle;">delete_sweep</span> すべて削除
+        </div>
+    </div>
+
+    {{- /* 操作ツールバー */ -}}
+    <div class="fav-page-toolbar" id="fav-toolbar" style="display:none;">
+        <div class="fav-toolbar-top-row">
+            <div class="fav-toolbar-left">
+                <span id="fav-count-label" class="fav-count-label"></span>
+                <span id="fav-total-price-label" class="fav-total-price-label" style="display:none;"></span>
+                <button type="button" id="fav-discount-badge" class="fav-discount-summary-badge" style="display:none;" title="クリックで値下げ中のみ絞り込み"></button>
+            </div>
+            <div class="fav-toolbar-mode-actions">
+                <button type="button" id="fav-reorder-toggle" class="fav-tool-btn" aria-pressed="false">
+                    <span class="material-symbols-outlined" aria-hidden="true">swap_vert</span>
+                    <span>並び替え</span>
+                </button>
+                <button type="button" id="fav-bulk-toggle" class="fav-tool-btn" aria-pressed="false">
+                    <span class="material-symbols-outlined" aria-hidden="true">checklist</span>
+                    <span>一括選択</span>
+                </button>
+                <button type="button" id="fav-backup-btn" class="fav-tool-btn">
+                    <span class="material-symbols-outlined" aria-hidden="true">sync_alt</span>
+                    <span>バックアップ</span>
+                </button>
+                <button type="button" class="fav-clear-btn" data-favorites-clear="1">
+                    <span class="material-symbols-outlined" aria-hidden="true">delete_sweep</span>
+                    <span>すべて削除</span>
+                </button>
+            </div>
+        </div>
+
+        <div class="fav-toolbar-filter-row">
+            <div class="fav-search-wrap">
+                <span class="material-symbols-outlined fav-search-icon" aria-hidden="true">search</span>
+                <input type="search" id="fav-search-input" class="fav-search-input" placeholder="商品名・カテゴリ・メモで検索" aria-label="お気に入りを検索">
+            </div>
+            <select id="fav-parent-filter" class="fav-select" aria-label="親カテゴリで絞り込み">
+                <option value="">すべてのカテゴリ</option>
+            </select>
+            <select id="fav-sort" class="fav-select" aria-label="並び替え">
+                <option value="saved-desc">登録が新しい順</option>
+                <option value="saved-asc">登録が古い順</option>
+                <option value="custom">カスタム順（手動）</option>
+                <option value="discount-desc">値下げ額が大きい順</option>
+                <option value="discount-rate-desc">値下げ率が高い順</option>
+                <option value="score-desc">評価の高い順</option>
+                <option value="price-asc">現在の価格が安い順</option>
+                <option value="price-desc">現在の価格が高い順</option>
+            </select>
+            <div class="fav-filter-toggles">
+                <button type="button" id="fav-discount-toggle" class="fav-filter-chip" aria-pressed="false">
+                    <span class="material-symbols-outlined" aria-hidden="true">trending_down</span>
+                    <span>値下げ中</span>
+                </button>
+                <button type="button" id="fav-pinned-toggle" class="fav-filter-chip" aria-pressed="false">
+                    <span class="material-symbols-outlined" aria-hidden="true">push_pin</span>
+                    <span>固定のみ</span>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    {{- /* アクティブフィルターチップ */ -}}
+    <div id="fav-active-chips" class="m3-active-chips-container fav-active-chips" style="display:none;"></div>
+
+    {{- /* 並び替えモード案内 */ -}}
+    <div id="fav-reorder-banner" class="fav-reorder-banner" style="display:none;">
+        <span class="material-symbols-outlined" aria-hidden="true">drag_indicator</span>
+        <span>並び替えモードON：カードのドラッグ、または ↑↓ ボタンで順番を変更できます（固定商品は先頭グループ内）。</span>
+    </div>
+
+    {{- /* 一括操作バー */ -}}
+    <div id="fav-bulk-bar" class="fav-bulk-bar" style="display:none;">
+        <span id="fav-bulk-count" class="fav-bulk-count">0件選択中</span>
+        <div class="fav-bulk-actions">
+            <button type="button" id="fav-bulk-select-all-btn" class="fav-tool-btn">表示中を全選択</button>
+            <button type="button" id="fav-bulk-move-btn" class="fav-tool-btn" disabled>
+                <span class="material-symbols-outlined" aria-hidden="true">drive_file_move</span>
+                <span>リストへ移動</span>
+            </button>
+            <button type="button" id="fav-bulk-compare-btn" class="fav-tool-btn fav-tool-btn--primary" disabled>
+                <span class="material-symbols-outlined" aria-hidden="true">compare_arrows</span>
+                <span>比較する (2〜3件)</span>
+            </button>
+            <button type="button" id="fav-bulk-delete-btn" class="fav-tool-btn fav-tool-btn--danger" disabled>
+                <span class="material-symbols-outlined" aria-hidden="true">delete</span>
+                <span>一括削除</span>
             </button>
         </div>
     </div>
@@ -37,16 +122,122 @@
     {{- /* 商品グリッド（JSでレンダリング） */ -}}
     <div id="fav-grid" class="card-grid" style="margin-top: var(--spacing-lg);"></div>
 
-    <!-- 空状態（JSで表示切替） -->
+    {{- /* 絞り込み結果0件 */ -}}
+    <div id="fav-filtered-empty" class="fav-empty-state" style="display:none;">
+        <div class="fav-empty-icon" aria-hidden="true">
+            <span class="material-symbols-outlined fav-empty-symbol">filter_alt_off</span>
+        </div>
+        <h2 class="fav-empty-title">条件に一致する商品がありません</h2>
+        <p class="fav-empty-desc">リストや検索キーワード、絞り込み条件を変更してみてください。</p>
+        <button type="button" id="fav-filtered-reset-btn" class="fav-tool-btn fav-tool-btn--primary" style="margin-top: var(--spacing-md); padding: 0.65rem 1.5rem;">
+            絞り込みをすべて解除
+        </button>
+    </div>
+
+    {{- /* 空状態（登録0件） */ -}}
     <div id="fav-empty" class="fav-empty-state" style="display:none;">
         <div class="fav-empty-icon" aria-hidden="true">
             <span class="material-symbols-outlined fav-empty-symbol">favorite</span>
         </div>
         <h2 class="fav-empty-title">お気に入りがまだありません</h2>
         <p class="fav-empty-desc">気になった商品のハートボタンを押すと、ここに保存されます。</p>
-        <a href="{{ `` | relURL }}" class="btn-amazon-hero fav-empty-btn">
-            <span class="material-symbols-outlined" aria-hidden="true">search</span> 商品を探す
-        </a>
+        <div class="fav-empty-actions">
+            <a href="{{ `` | relURL }}" class="btn-amazon-hero fav-empty-btn">
+                <span class="material-symbols-outlined" aria-hidden="true">search</span> 商品を探す
+            </a>
+            <button type="button" id="fav-empty-backup-btn" class="fav-tool-btn fav-empty-restore-btn">
+                <span class="material-symbols-outlined" aria-hidden="true">upload</span>
+                <span>バックアップから復元</span>
+            </button>
+        </div>
+    </div>
+
+    {{- /* リスト作成・名前変更モーダル */ -}}
+    <div id="fav-list-modal" class="fav-modal-backdrop" role="dialog" aria-modal="true" aria-hidden="true" aria-labelledby="fav-list-modal-title">
+        <div class="fav-modal">
+            <div class="fav-modal-header">
+                <h2 id="fav-list-modal-title" class="fav-modal-title">新しいリストを作成</h2>
+                <button type="button" class="fav-modal-close" data-fav-modal-close="fav-list-modal" aria-label="閉じる">
+                    <span class="material-symbols-outlined" aria-hidden="true">close</span>
+                </button>
+            </div>
+            <form id="fav-list-form">
+                <div class="fav-modal-field">
+                    <label for="fav-list-name-input" class="fav-modal-label">リスト名（30文字以内）</label>
+                    <input type="text" id="fav-list-name-input" class="fav-modal-input" maxlength="30" placeholder="例: 今月買う / プレゼント候補">
+                    <p id="fav-list-modal-error" class="fav-modal-error" role="alert"></p>
+                </div>
+                <div class="fav-modal-footer">
+                    <button type="button" class="fav-tool-btn" data-fav-modal-close="fav-list-modal">キャンセル</button>
+                    <button type="submit" id="fav-list-modal-submit" class="fav-tool-btn fav-tool-btn--primary">作成する</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    {{- /* 一括移動モーダル */ -}}
+    <div id="fav-bulk-move-modal" class="fav-modal-backdrop" role="dialog" aria-modal="true" aria-hidden="true" aria-labelledby="fav-bulk-move-title">
+        <div class="fav-modal">
+            <div class="fav-modal-header">
+                <h2 id="fav-bulk-move-title" class="fav-modal-title">選択した商品を移動</h2>
+                <button type="button" class="fav-modal-close" data-fav-modal-close="fav-bulk-move-modal" aria-label="閉じる">
+                    <span class="material-symbols-outlined" aria-hidden="true">close</span>
+                </button>
+            </div>
+            <div id="fav-bulk-move-options" class="fav-move-options"></div>
+            <p id="fav-bulk-move-error" class="fav-modal-error" role="alert"></p>
+            <div class="fav-modal-footer">
+                <button type="button" class="fav-tool-btn" data-fav-modal-close="fav-bulk-move-modal">閉じる</button>
+            </div>
+        </div>
+    </div>
+
+    {{- /* バックアップ / 復元モーダル */ -}}
+    <div id="fav-backup-modal" class="fav-modal-backdrop" role="dialog" aria-modal="true" aria-hidden="true" aria-labelledby="fav-backup-title">
+        <div class="fav-modal">
+            <div class="fav-modal-header">
+                <h2 id="fav-backup-title" class="fav-modal-title">バックアップ / 復元</h2>
+                <button type="button" class="fav-modal-close" data-fav-modal-close="fav-backup-modal" aria-label="閉じる">
+                    <span class="material-symbols-outlined" aria-hidden="true">close</span>
+                </button>
+            </div>
+            <div class="fav-backup-section">
+                <h3 class="fav-backup-section-title">エクスポート（保存）</h3>
+                <p class="fav-backup-desc">お気に入り商品・カスタムリスト・メモをJSON形式で保存できます。</p>
+                <div class="fav-backup-btn-row">
+                    <button type="button" id="fav-export-json-btn" class="fav-tool-btn fav-tool-btn--primary">
+                        <span class="material-symbols-outlined" aria-hidden="true">download</span>
+                        <span>JSONをダウンロード</span>
+                    </button>
+                    <button type="button" id="fav-copy-json-btn" class="fav-tool-btn">
+                        <span class="material-symbols-outlined" aria-hidden="true">content_copy</span>
+                        <span>コピー</span>
+                    </button>
+                </div>
+            </div>
+            <div class="fav-backup-section">
+                <h3 class="fav-backup-section-title">インポート（復元）</h3>
+                <p class="fav-backup-desc">保存したJSONファイルを選ぶか、下に貼り付けて実行してください。</p>
+                <div class="fav-modal-field">
+                    <input type="file" id="fav-import-file" accept=".json,application/json" aria-label="バックアップJSONファイルを選択">
+                </div>
+                <textarea id="fav-import-textarea" class="fav-modal-textarea" placeholder='{"version":1,"meta":{"lists":[]},"items":[...]}' aria-label="インポートするJSONテキスト"></textarea>
+                <div class="fav-backup-mode-row">
+                    <label><input type="radio" name="fav-import-mode" value="merge" checked> 既存に追加（マージ）</label>
+                    <label><input type="radio" name="fav-import-mode" value="replace"> すべて上書き</label>
+                </div>
+                <div class="fav-backup-btn-row">
+                    <button type="button" id="fav-import-run-btn" class="fav-tool-btn fav-tool-btn--primary">
+                        <span class="material-symbols-outlined" aria-hidden="true">upload</span>
+                        <span>インポートを実行</span>
+                    </button>
+                </div>
+                <p id="fav-backup-status" class="fav-backup-status" role="status"></p>
+            </div>
+            <div class="fav-modal-footer">
+                <button type="button" class="fav-tool-btn" data-fav-modal-close="fav-backup-modal">閉じる</button>
+            </div>
+        </div>
     </div>
 
     {{- $urlMap := dict -}}
@@ -57,648 +248,5 @@
     {{- end -}}
     <script id="category-url-data" type="application/json">{{- $urlMap | jsonify | safeJS -}}</script>
 </div>
-
-<style>
-    /* お気に入りページ固有スタイル */
-    .icon-fav-header {
-        color: #e11d48;
-        font-size: 2rem;
-        vertical-align: middle;
-        margin-right: 0.25rem;
-    }
-
-    .fav-page-toolbar {
-        display: flex;
-        justify-content: space-between;
-        align-items: center;
-        flex-wrap: wrap;
-        gap: var(--spacing-md);
-        margin-bottom: var(--spacing-md);
-        padding: var(--spacing-md) var(--spacing-lg);
-        background: var(--color-bg-card);
-        border: 1px solid var(--color-border);
-        border-radius: 12px;
-    }
-
-    .fav-toolbar-left {
-        display: flex;
-        align-items: center;
-        flex-wrap: wrap;
-        gap: var(--spacing-sm);
-    }
-
-    .fav-count-label {
-        font-size: 0.9rem;
-        color: var(--color-text-secondary);
-        font-weight: 600;
-    }
-
-    .fav-discount-summary-badge {
-        display: inline-flex;
-        align-items: center;
-        gap: 0.25rem;
-        background-color: #dcfce7;
-        color: #15803d;
-        border: 1px solid #86efac;
-        font-size: 0.8125rem;
-        font-weight: 700;
-        padding: 0.25rem 0.625rem;
-        border-radius: 9999px;
-    }
-
-    .fav-discount-summary-badge .material-symbols-outlined {
-        font-size: 1rem;
-        line-height: 1;
-    }
-
-    .fav-toolbar-actions {
-        display: flex;
-        align-items: center;
-        gap: var(--spacing-md);
-        flex-wrap: wrap;
-    }
-
-    .fav-clear-btn {
-        display: inline-flex;
-        align-items: center;
-        gap: 0.35rem;
-        background: transparent;
-        border: 1px solid var(--color-border);
-        border-radius: 8px;
-        padding: 0.4rem 0.875rem;
-        font-size: 0.8125rem;
-        font-weight: 600;
-        color: var(--color-text-secondary);
-        cursor: pointer;
-        font-family: inherit;
-        transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
-    }
-
-    .fav-clear-btn:hover {
-        background: var(--md-sys-color-error-container, #fef2f2);
-        color: var(--md-sys-color-on-error-container, #b91c1c);
-        border-color: var(--md-sys-color-error, #fca5a5);
-    }
-
-    .fav-empty-state {
-        text-align: center;
-        padding: var(--spacing-2xl) var(--spacing-lg);
-    }
-
-    .fav-empty-icon {
-        margin-bottom: var(--spacing-md);
-        line-height: 1;
-    }
-
-    .fav-empty-symbol {
-        font-size: 4rem;
-        color: var(--color-border);
-    }
-
-    .fav-empty-title {
-        font-size: 1.5rem;
-        margin-bottom: var(--spacing-sm);
-        color: var(--color-text-primary);
-    }
-
-    .fav-empty-desc {
-        color: var(--color-text-secondary);
-        font-size: 0.95rem;
-    }
-
-    .fav-empty-btn {
-        display: inline-flex;
-        align-items: center;
-        justify-content: center;
-        gap: var(--spacing-sm);
-        margin-top: var(--spacing-lg);
-        padding: 0.75rem 2.5rem;
-        min-width: 220px;
-        max-width: 100%;
-        box-sizing: border-box;
-        font-size: 1rem;
-        font-weight: 700;
-        text-decoration: none;
-    }
-
-    /* 価格・差額ブロック */
-    .fav-card .meta-main-row {
-        align-items: flex-start;
-    }
-
-    .fav-card .meta-price-block {
-        display: flex;
-        flex-direction: column;
-        align-items: flex-start;
-        gap: 0.15rem;
-        flex: 1;
-        min-width: 0;
-    }
-
-    .fav-card .meta-score-block {
-        margin-top: 0.125rem;
-    }
-
-    .meta-price-main {
-        display: flex;
-        align-items: center;
-        flex-wrap: wrap;
-        gap: 0.375rem;
-        width: 100%;
-        justify-content: flex-start;
-    }
-
-    .m3-badge-price-diff {
-        display: inline-flex;
-        align-items: center;
-        gap: 0.15rem;
-        padding: 0.125rem 0.4rem;
-        border-radius: var(--radius-sm, 6px);
-        font-size: 0.75rem;
-        font-weight: 700;
-        line-height: 1.2;
-    }
-
-    .m3-badge-price-diff .icon-diff {
-        font-size: 0.875rem;
-        line-height: 1;
-    }
-
-    .m3-badge-price-down {
-        background-color: #dcfce7;
-        color: #15803d;
-        border: 1px solid #bbf7d0;
-    }
-
-    .m3-badge-price-up {
-        background-color: var(--md-sys-color-surface-container-low, #f1f5f9);
-        color: var(--color-text-secondary, #64748b);
-        border: 1px solid var(--color-border, #e2e8f0);
-    }
-
-    .card-saved-price {
-        font-size: 0.75rem;
-        color: var(--color-text-secondary, #64748b);
-        line-height: 1.2;
-        margin: 0;
-        padding: 0;
-        text-align: left;
-    }
-
-    .card-saved-price-del {
-        text-decoration: line-through;
-        opacity: 0.85;
-    }
-
-    /* お気に入りカードフッター */
-    .fav-card-footer {
-        display: flex;
-        flex-direction: column;
-        gap: 0.5rem;
-        margin-top: auto;
-        padding-top: 0.625rem;
-        border-top: 1px solid var(--color-border, #f3f4f6);
-    }
-
-    /* 削除ボタン (card-footer-row-sub用: 補助アクション) */
-    .btn-fav-remove {
-        width: 100%;
-        display: inline-flex;
-        align-items: center;
-        justify-content: center;
-        gap: 0.375rem;
-        height: 34px;
-        min-height: 34px;
-        padding: 0 0.5rem;
-        font-size: 0.8125rem;
-        font-weight: 600;
-        background-color: var(--md-sys-color-surface-container-low, var(--color-bg-secondary, #f3f4f6));
-        color: var(--color-text-secondary, #4b5563);
-        border: 1px solid var(--color-border, #d1d5db);
-        border-radius: var(--radius-md, 8px);
-        cursor: pointer;
-        font-family: inherit;
-        white-space: nowrap;
-        transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease, transform 0.2s ease;
-        user-select: none;
-        box-sizing: border-box;
-    }
-
-    .btn-fav-remove .material-symbols-outlined {
-        font-size: 1.1rem;
-        line-height: 1;
-    }
-
-    .btn-fav-remove:hover {
-        background-color: var(--md-sys-color-error-container, #fee2e2);
-        color: var(--md-sys-color-on-error-container, #b91c1c);
-        border-color: var(--md-sys-color-error, #fca5a5);
-    }
-
-    .btn-fav-remove:active {
-        transform: translateY(1px);
-    }
-
-    /* ダークモード対応 */
-    [data-theme="dark"] .m3-badge-price-down {
-        background-color: rgba(22, 101, 52, 0.35);
-        color: #86efac;
-        border-color: rgba(74, 222, 128, 0.4);
-    }
-
-    [data-theme="dark"] .m3-badge-price-up {
-        background-color: #1e293b;
-        color: #94a3b8;
-        border-color: #334155;
-    }
-
-    [data-theme="dark"] .fav-discount-summary-badge {
-        background-color: rgba(22, 101, 52, 0.35);
-        color: #86efac;
-        border-color: rgba(74, 222, 128, 0.4);
-    }
-
-    [data-theme="dark"] .btn-fav-remove {
-        background-color: var(--md-sys-color-surface-container-low, #1e293b);
-        color: var(--md-sys-color-on-surface-variant, #94a3b8);
-        border-color: var(--md-sys-color-outline-variant, #334155);
-    }
-
-    [data-theme="dark"] .btn-fav-remove:hover {
-        background-color: var(--md-sys-color-error-container, #991b1b);
-        color: var(--md-sys-color-on-error-container, #fee2e2);
-        border-color: var(--md-sys-color-error, #f87171);
-    }
-
-    [data-theme="dark"] .fav-clear-btn:hover {
-        background-color: var(--md-sys-color-error-container, #991b1b);
-        color: var(--md-sys-color-on-error-container, #fee2e2);
-        border-color: var(--md-sys-color-error, #f87171);
-    }
-
-    @media (max-width: 640px) {
-        .fav-page-toolbar {
-            flex-direction: column;
-            align-items: flex-start;
-        }
-    }
-
-    @media (prefers-reduced-motion: reduce) {
-        .fav-clear-btn,
-        .btn-fav-remove {
-            transition: none;
-            transform: none;
-        }
-
-        .btn-fav-remove:active {
-            transform: none;
-        }
-    }
-</style>
-
-<script>
-    (function () {
-        const STORAGE_KEY = 'apa-favorites-v1';
-        const INDEX_URL = '{{ "index.json" | relURL }}';
-
-        let latestIndexMap = null;
-        let isIndexLoading = false;
-        let categoryUrlMap = null;
-
-        function getCategoryUrl(categoryName) {
-            if (!categoryName) return '';
-            if (!categoryUrlMap) {
-                const script = document.getElementById('category-url-data');
-                try {
-                    categoryUrlMap = script ? JSON.parse(script.textContent) : {};
-                } catch {
-                    categoryUrlMap = {};
-                }
-            }
-            if (categoryUrlMap && categoryUrlMap[categoryName]) {
-                return categoryUrlMap[categoryName];
-            }
-            return '{{ "categories/" | relURL }}' + encodeURIComponent(categoryName) + '/';
-        }
-
-        function loadFavorites() {
-            try {
-                const raw = globalThis.localStorage.getItem(STORAGE_KEY);
-                if (!raw) return [];
-                const parsed = JSON.parse(raw);
-                return Array.isArray(parsed) ? parsed.filter(function (i) { return i && i.asin; }) : [];
-            } catch { return []; }
-        }
-
-        function saveFavorites(list) {
-            try { globalThis.localStorage.setItem(STORAGE_KEY, JSON.stringify(list)); } catch { }
-        }
-
-        function parsePrice(str) {
-            if (!str) return 0;
-            const m = String(str).replaceAll(',', '').match(/\d+/);
-            return m ? Number(m[0]) : 0;
-        }
-
-        function fetchLatestIndex() {
-            if (latestIndexMap || isIndexLoading) return Promise.resolve(latestIndexMap);
-            isIndexLoading = true;
-            return fetch(INDEX_URL)
-                .then(function (res) {
-                    if (!res.ok) throw new Error('Network error');
-                    return res.json();
-                })
-                .then(function (data) {
-                    const map = new Map();
-                    if (Array.isArray(data)) {
-                        data.forEach(function (p) {
-                            if (p && p.asin) {
-                                map.set(p.asin, p);
-                            }
-                        });
-                    }
-                    latestIndexMap = map;
-                    isIndexLoading = false;
-                    return map;
-                })
-                .catch(function () {
-                    isIndexLoading = false;
-                    return null;
-                });
-        }
-
-        function extractLatestPrice(product, fallbackRaw, fallbackStr) {
-            if (!product) {
-                return { priceRaw: fallbackRaw, priceStr: fallbackStr, hasLatest: false };
-            }
-            const priceRaw = (product.price_value > 0) ? product.price_value : parsePrice(product.price);
-            const priceStr = product.price || (priceRaw > 0 ? '¥' + priceRaw.toLocaleString() : fallbackStr);
-            return { priceRaw: priceRaw, priceStr: priceStr, hasLatest: true };
-        }
-
-        function calculateDiff(savedPrice, currentPrice, hasLatest) {
-            if (!hasLatest || savedPrice <= 0 || currentPrice <= 0) {
-                return { diff: 0, diffRate: 0 };
-            }
-            const diff = currentPrice - savedPrice;
-            const diffRate = (diff < 0) ? Math.round((Math.abs(diff) / savedPrice) * 100) : 0;
-            return { diff: diff, diffRate: diffRate };
-        }
-
-        function getItemViewData(item) {
-            const savedPriceStr = item.savedPrice || item.price || '';
-            const savedPriceRaw = item.savedPriceRaw || parsePrice(savedPriceStr);
-            const product = latestIndexMap ? latestIndexMap.get(item.asin) : null;
-
-            const latestPrice = extractLatestPrice(product, savedPriceRaw, savedPriceStr);
-            const diffInfo = calculateDiff(savedPriceRaw, latestPrice.priceRaw, latestPrice.hasLatest);
-            const categoryName = (product && Array.isArray(product.categories) && product.categories.length > 0)
-                ? product.categories[0]
-                : (item.category || '');
-
-            return {
-                rawItem: item,
-                asin: item.asin,
-                title: (product && product.title) || item.title || '',
-                url: (product && product.permalink) || item.url || '',
-                affiliateUrl: item.affiliateUrl,
-                image: (product && product.image) || item.image || '',
-                category: categoryName,
-                savedAt: item.savedAt,
-                savedPriceStr: savedPriceStr,
-                savedPriceRaw: savedPriceRaw,
-                currentPriceStr: latestPrice.priceStr,
-                currentPriceRaw: latestPrice.priceRaw,
-                score: (product && product.score) ? Number(product.score) : (Number(item.score) || 0),
-                isFurusato: Boolean((product && product.is_furusato) || item.isFurusato),
-                hasLatest: latestPrice.hasLatest,
-                diff: diffInfo.diff,
-                diffRate: diffInfo.diffRate,
-                isDiscounted: diffInfo.diff < 0,
-                isPriceUp: diffInfo.diff > 0
-            };
-        }
-
-        function sortList(list, mode) {
-            const copy = list.slice();
-            switch (mode) {
-                case 'saved-asc':
-                    return copy.sort(function (a, b) { return (a.savedAt || 0) - (b.savedAt || 0); });
-                case 'discount-desc':
-                    return copy.sort(function (a, b) {
-                        const diffA = a.diff < 0 ? Math.abs(a.diff) : -1;
-                        const diffB = b.diff < 0 ? Math.abs(b.diff) : -1;
-                        if (diffB !== diffA) return diffB - diffA;
-                        return (b.savedAt || 0) - (a.savedAt || 0);
-                    });
-                case 'discount-rate-desc':
-                    return copy.sort(function (a, b) {
-                        if ((b.diffRate || 0) !== (a.diffRate || 0)) return (b.diffRate || 0) - (a.diffRate || 0);
-                        return (b.savedAt || 0) - (a.savedAt || 0);
-                    });
-                case 'score-desc':
-                    return copy.sort(function (a, b) { return (b.score || 0) - (a.score || 0); });
-                case 'price-asc':
-                    return copy.sort(function (a, b) { return a.currentPriceRaw - b.currentPriceRaw; });
-                case 'price-desc':
-                    return copy.sort(function (a, b) { return b.currentPriceRaw - a.currentPriceRaw; });
-                default:
-                    return copy.sort(function (a, b) { return (b.savedAt || 0) - (a.savedAt || 0); }); // saved-desc
-            }
-        }
-
-        function scoreClass(score) {
-            if (score >= 80) return 'score-excellent';
-            if (score >= 70) return 'score-good';
-            if (score >= 50) return 'score-fair';
-            return 'score-caution';
-        }
-
-        function renderPriceBlock(item) {
-            if (!item.currentPriceStr && !item.savedPriceStr) return '';
-
-            const priceText = item.currentPriceStr || item.savedPriceStr;
-            const priceMainHTML = `<span class="card-price"><span class="material-symbols-outlined icon-price" aria-hidden="true">payments</span> ${escapeHTML(priceText)}</span>`;
-
-            let badgeHTML = '';
-            let subHTML = '';
-
-            if (item.hasLatest && item.savedPriceRaw > 0 && item.currentPriceRaw > 0) {
-                if (item.diff < 0) {
-                    const diffAbs = Math.abs(item.diff);
-                    const rateText = item.diffRate > 0 ? ` (${item.diffRate}% OFF)` : '';
-                    badgeHTML = `<span class="m3-badge m3-badge-price-diff m3-badge-price-down" title="登録時より ¥${diffAbs.toLocaleString()} 値下げ"><span class="material-symbols-outlined icon-diff" aria-hidden="true">trending_down</span> -¥${diffAbs.toLocaleString()}${rateText}</span>`;
-                    subHTML = `<div class="card-saved-price">登録時: <span class="card-saved-price-del">${escapeHTML(item.savedPriceStr)}</span></div>`;
-                } else if (item.diff > 0) {
-                    badgeHTML = `<span class="m3-badge m3-badge-price-diff m3-badge-price-up" title="登録時より ¥${item.diff.toLocaleString()} 値上げ"><span class="material-symbols-outlined icon-diff" aria-hidden="true">trending_up</span> +¥${item.diff.toLocaleString()}</span>`;
-                    subHTML = `<div class="card-saved-price">登録時: ${escapeHTML(item.savedPriceStr)}</div>`;
-                }
-                // 同額（diff === 0）時は subHTML を空にして無駄な余白を完全に排除
-            } else if (item.savedPriceStr) {
-                subHTML = `<div class="card-saved-price">(登録時価格)</div>`;
-            }
-
-            return `
-                <div class="meta-price-block">
-                    <div class="meta-price-main">
-                        ${priceMainHTML}
-                        ${badgeHTML}
-                    </div>
-                    ${subHTML}
-                </div>
-            `;
-        }
-
-        function renderCategoryTag(category) {
-            if (!category) return '';
-            const categoryUrl = getCategoryUrl(category);
-            if (categoryUrl) {
-                return `<a href="${escapeHTML(categoryUrl)}" class="card-tag">${escapeHTML(category)}</a>`;
-            }
-            return `<span class="card-tag">${escapeHTML(category)}</span>`;
-        }
-
-        function renderCard(item) {
-            const img = item.image
-                ? `<img src="${escapeHTML(item.image)}" alt="${escapeHTML(item.title)}" loading="lazy" decoding="async">`
-                : `<div class="card-image-noimage" aria-hidden="true">画像なし</div>`;
-
-            const priceBlockHTML = renderPriceBlock(item);
-            const scoreHTML = item.score
-                ? `<div class="meta-score-block"><span class="card-score m3-badge m3-badge-score ${scoreClass(item.score)}"><span class="material-symbols-outlined icon-score" aria-hidden="true">trophy</span> ${item.score}点</span></div>`
-                : '';
-            const categoryHTML = renderCategoryTag(item.category);
-
-            return `
-        <article class="card fav-card" data-asin="${escapeHTML(item.asin)}">
-            <div class="card-image">
-                <a href="${escapeHTML(item.url)}">${img}</a>
-            </div>
-            <div class="card-content">
-                <div class="card-header">
-                    ${item.category ? `<div class="card-tags-row">${categoryHTML}</div>` : ''}
-                    <h3 class="card-title">
-                        <a href="${escapeHTML(item.url)}">${escapeHTML(item.title)}</a>
-                    </h3>
-                </div>
-                <div class="card-meta-ext">
-                    <div class="meta-main-row">
-                        ${priceBlockHTML}
-                        ${scoreHTML}
-                    </div>
-                    ${item.isFurusato ? `
-                    <div class="meta-details-row">
-                        <span class="badge-furusato m3-badge m3-badge-furusato">ふるさと納税</span>
-                    </div>` : ''}
-                </div>
-                <div class="card-footer fav-card-footer">
-                    <div class="card-footer-row card-footer-row-sub">
-                        <button type="button" class="btn-fav-remove" data-remove-asin="${escapeHTML(item.asin)}" aria-label="${escapeHTML(item.title)}をお気に入りから削除">
-                            <span class="material-symbols-outlined" aria-hidden="true">delete</span>
-                            <span>削除</span>
-                        </button>
-                    </div>
-                    <div class="card-footer-row card-footer-row-main">
-                        <span class="article-meta"><span class="material-symbols-outlined icon-date" aria-hidden="true">calendar_today</span> 登録日: ${formatDate(item.savedAt)}</span>
-                        ${item.affiliateUrl
-                    ? `<a href="${escapeHTML(item.affiliateUrl)}" class="btn-amazon-small" target="_blank" rel="noopener noreferrer" data-track-product="1" data-mall="amazon" data-position="favorites" data-asin="${escapeHTML(item.asin)}" data-title="${escapeHTML(item.title)}" data-category="${escapeHTML(item.category)}" data-price="${escapeHTML(item.price)}" data-score="${escapeHTML(item.score || 0)}" aria-label="${escapeHTML(item.title)}をAmazonで見る"><span class="material-symbols-outlined icon-cart" aria-hidden="true">shopping_cart</span> Amazonで見る</a>`
-                    : `<a href="${escapeHTML(item.url)}" class="btn-amazon-small" aria-label="${escapeHTML(item.title)}の詳細を見る"><span class="material-symbols-outlined" aria-hidden="true">auto_stories</span> 詳細を見る</a>`
-                }
-                    </div>
-                    <div class="card-footer-row card-footer-row-shops">
-                        <a href="https://af.moshimo.com/af/c/click?a_id=5756223&p_id=54&pc_id=54&pl_id=27059&url=${encodeURIComponent('https://search.rakuten.co.jp/search/mall/' + encodeURIComponent(item.title || '') + '/')}" class="btn-shop btn-shop-rakuten btn-shop--card" target="_blank" rel="noopener noreferrer" aria-label="${escapeHTML(item.title)}を楽天市場で見る">
-                            <span class="btn-shop-icon-wrapper"><span class="btn-shop-badge-icon">R</span></span>
-                            <span class="btn-shop-label">楽天市場</span>
-                        </a>
-                        <a href="https://af.moshimo.com/af/c/click?a_id=5756224&p_id=1225&pc_id=1925&pl_id=27061&url=${encodeURIComponent('https://shopping.yahoo.co.jp/search?first=1&p=' + encodeURIComponent(item.title || ''))}" class="btn-shop btn-shop-yahoo btn-shop--card" target="_blank" rel="noopener noreferrer" aria-label="${escapeHTML(item.title)}をYahoo!ショッピングで見る">
-                            <span class="btn-shop-icon-wrapper"><span class="btn-shop-badge-icon">Y!</span></span>
-                            <span class="btn-shop-label">Yahoo!</span>
-                        </a>
-                    </div>
-                </div>
-            </div>
-        </article>`;
-        }
-
-        function escapeHTML(str) {
-            return String(str || '').replace(/[&<>"']/g, function (c) {
-                return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c];
-            });
-        }
-
-        function formatDate(ts) {
-            if (!ts) return '不明';
-            const d = new Date(ts);
-            const month = String(d.getMonth() + 1).padStart(2, '0');
-            const day = String(d.getDate()).padStart(2, '0');
-            return `${d.getFullYear()}年${month}月${day}日`;
-        }
-
-        function render() {
-            const grid = document.getElementById('fav-grid');
-            const empty = document.getElementById('fav-empty');
-            const toolbar = document.getElementById('fav-toolbar');
-            const countLabel = document.getElementById('fav-count-label');
-            const discountBadge = document.getElementById('fav-discount-badge');
-            const sortSel = document.getElementById('fav-sort');
-            if (!grid || !empty) return;
-
-            const rawFavorites = loadFavorites();
-            if (rawFavorites.length === 0) {
-                grid.innerHTML = '';
-                empty.style.display = 'block';
-                if (toolbar) toolbar.style.display = 'none';
-                return;
-            }
-
-            empty.style.display = 'none';
-            if (toolbar) toolbar.style.display = 'flex';
-
-            const viewItems = rawFavorites.map(getItemViewData);
-            const discountCount = viewItems.filter(function (i) { return i.isDiscounted; }).length;
-
-            if (countLabel) countLabel.textContent = `${viewItems.length}件のお気に入り`;
-            if (discountBadge) {
-                if (discountCount > 0) {
-                    discountBadge.innerHTML = `<span class="material-symbols-outlined" aria-hidden="true">trending_down</span> ${discountCount}件 値下げ中！`;
-                    discountBadge.style.display = 'inline-flex';
-                } else {
-                    discountBadge.style.display = 'none';
-                }
-            }
-
-            const sortedList = sortList(viewItems, sortSel ? sortSel.value : 'saved-desc');
-            grid.innerHTML = sortedList.map(renderCard).join('');
-        }
-
-        // 個別削除ボタン
-        document.addEventListener('click', function (e) {
-            const btn = e.target.closest('[data-remove-asin]');
-            if (!btn) return;
-            e.preventDefault();
-            const asin = btn.dataset.removeAsin;
-            if (!asin) return;
-            const list = loadFavorites().filter(function (i) { return i.asin !== asin; });
-            saveFavorites(list);
-            // Favorites グローバルと同期
-            if (globalThis.Favorites) globalThis.Favorites.sync();
-            render();
-        });
-
-        // 並び替え
-        const sortSel = document.getElementById('fav-sort');
-        if (sortSel) sortSel.addEventListener('change', render);
-
-        // クリア後に再レンダリング
-        globalThis.FavoritesPage = { render: render };
-
-        // 1. 即時レンダリング（ローカルストレージデータ）
-        render();
-
-        // 2. index.json を非同期取得して最新価格・差額を反映
-        fetchLatestIndex().then(function () {
-            render();
-        });
-    })();
-</script>
+<script src="{{ `js/favorites-page.js` | relURL }}" defer></script>
 {{- end -}}
