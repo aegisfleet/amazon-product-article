@@ -88,7 +88,7 @@ GitHub Actions の実行一覧画面（`Actions` タブ）で同じワークフ�
 | トリガー種別 | 表示パターン例 |
 |---|---|
 | `schedule`（定時） | `最古記事リフレッシュ調査 (定時・5件)` |
-| `workflow_dispatch`（手動・入力あり） | `商品探索・新規調査 (カテゴリ: electronics, 最大10件)`<br>`商品探索・新規調査 (ASIN指定: B0XXXXXX)`<br>`読者リクエスト調査 (手動・最大3件)`<br>`IndexNow更新通知 (手動・過去24時間・ドライラン)` |
+| `workflow_dispatch`（手動・入力あり） | `商品探索・新規調査 (カテゴリ: electronics, 最大10件)`<br>`商品探索・新規調査 (ASIN指定: B0XXXXXX)`<br>`商品探索・新規調査 (手動・URL指定)`<br>`商品探索・新規調査 (手動・複数ASIN指定)`<br>`読者リクエスト調査 (手動・最大3件)`<br>`IndexNow更新通知 (手動・過去24時間・ドライラン)` |
 | `workflow_dispatch`（手動/連携） | `記事生成・デプロイ (手動/PR連携)` |
 | `pull_request` | `PR検証・自動マージ (#123: feat: ...)`<br>`ビルド・テスト検証 (PR #123: feat: ...)` |
 | `push` | `記事生成・デプロイ (push: main)` |
