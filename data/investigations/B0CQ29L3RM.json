@@ -1,180 +1,229 @@
 {
   "analysis": {
-    "productName": "エレコム USB-C ハブ ドッキングステーション 5in1 100W PD対応 HDMI 4K30Hz 5Gbps DST-W01",
+    "productName": "エレコム USB-C ハブ ドッキングステーション 5in1 100W PD対応 HDMI 4K30Hz 5Gbps ブラック DST-W01",
     "parentAsin": "B0CQ29L3RM",
-    "productDescription": "最大5Gbpsの高速データ転送と100WのUSB Power Delivery、そして4K30HzのHDMI映像出力に対応した、エレコム製の5in1 USB-Cハブ・ドッキングステーション。スリムで持ち運びやすく、テレワークやオフィスでの利用に適しています。",
+    "productDescription": "USB 5Gbps（USB3.2 Gen1）対応のType-Cアップストリームを備え、最大100W入力（最大85W出力）のUSB PD給電、4K/30Hz対応HDMI出力、および全ポート5Gbpsのデータ転送に対応したエレコム製5in1ドッキングステーションです。厚さ約10mmの薄型筐体で、ケーブル1本でのデスク接続と持ち運びの両方に対応します。",
     "productUsage": [
-      "ノートパソコンのUSBポート増設",
-      "HDMIケーブルでの外部ディスプレイ出力",
-      "ノートパソコンの充電（PD給電）"
+      "ノートパソコンへのUSB-A・USB-C周辺機器の一括接続",
+      "HDMIケーブルによる外部モニターへの映像出力（最大4K/30Hz）",
+      "USB PD充電器を経由したノートパソコン本体への給電",
+      "ミニPCやタブレットのポート拡張および配線整理"
     ],
     "positivePoints": [
-      "100W USB PD対応でPCを充電しながら使用可能",
-      "HDMIポートを搭載し、最大4K30Hzの高画質で映像出力が可能",
-      "最大5Gbpsの高速データ通信対応",
-      "スリムな筐体デザインとポート用途の印字表記が分かりやすい"
+      "ダウンストリームのUSB Type-A×2とUSB Type-C×1がいずれもUSB 5Gbps（USB3.2 Gen1）に対応し、安価な競合に多いUSB 2.0ポート混在がない",
+      "USB Power Deliveryに対応し、最大100W入力（最大85W出力）でノートパソコンへ給電しながら使用可能",
+      "HDMIポート搭載により、最大4K/30Hzの外部ディスプレイ出力に対応",
+      "幅122mm×奥行41mm×高さ10mmの薄型・スリム設計と約15cmの直付けケーブル",
+      "各ポートに用途の簡易表示（印字）があり、接続先を判別しやすい筐体設計",
+      "国内メーカー（エレコム）製で1年保証が付属し、価格.comのユーザー評価でも5.00（安定性・デザイン面）を確認"
     ],
     "negativePoints": [
-      "搭載されているUSB-Cポート自体は映像出力非対応のため、外部ディスプレイはHDMIポートを使う必要がある",
-      "ポートの挿し込みが硬い場合がある"
+      "HDMI映像出力は最大4K/30Hzまでとなり、4K/60Hzには非対応",
+      "搭載されたデータ用USB Type-Cポートはデータ通信専用で、映像出力には非対応",
+      "有線LAN（イーサネット）ポートおよびSD/microSDカードスロットは非搭載",
+      "USB PD専用ポートは給電（入力）専用であり、周辺機器のデータ通信には利用不可"
     ],
     "useCases": [
-      "オフィスや自宅でのノートパソコン周辺機器および外部モニターの接続",
-      "持ち歩き用のコンパクトなハブとしての利用"
+      "在宅ワークやオフィスで、外部モニター・マウス・キーボード・充電器をケーブル1本でノートPCに接続する環境",
+      "外出先や出張先へ薄型ハブとして持ち歩くモバイルワーク",
+      "USB-C給電・映像出力対応のミニPCを別室へ移動して運用する簡易ドック環境"
     ],
     "userStories": [
       {
-        "userType": "ビジネスパーソン",
-        "scenario": "ミニPCのUSB-Cポート拡張およびディスプレイ出力に利用",
-        "experience": "薄型で各ポートに簡易な表示があり、デザインが良いです。PCへの給電だけでなく、HDMIポートを利用したディスプレイ出力も問題なく使え、安定性も高いと感じました。",
+        "userType": "ミニPC・ビジネスユーザー",
+        "scenario": "USB-C1本で給電と映像出力が可能なミニPC（SkyBarium MN57）を移動させて使うため、100W PD充電器（Anker 317 Charger）および外部モニター（iiyama XUB2293HS-4）と組み合わせて運用",
+        "experience": "薄型でかさばらず、各ポートに簡易な表示があるため、機器の接続先を迷わず確認できた。PD給電とHDMI経由のディスプレイ出力ともに安定して動作し、問題なく運用できている。",
         "supportingSourceIds": [
           "src-1"
         ],
         "sentiment": "positive"
       }
     ],
-    "userImpression": "薄型で持ち運びやすく、ポートの印字が親切で使いやすいという声があります。PD給電やHDMI映像出力も安定して利用でき、総合的な評価が高い製品です。",
+    "userImpression": "薄型で各ポートに簡易表示がある分かりやすい設計と、PD給電・HDMI出力の安定した動作が高く評価されています。一方で、4K/30Hz上限や有線LAN・SDカードスロット非搭載という割り切った5in1構成であるため、事務作業や一般的なテレワーク用途では満足度が高いものの、4K/60Hzの滑らかな表示や多ポート拡張を求めるユーザーには上位モデルや別製品が向くという位置づけです。",
     "sources": [
       {
         "id": "src-1",
-        "name": "価格.com - エレコム DST-W01 [ブラック] のユーザーレビュー・評価",
+        "name": "価格.com - エレコム DST-W01 [ブラック] レビュー評価・評判",
         "url": "https://review.kakaku.com/review/K0001610237/",
         "tier": "high",
         "evidenceType": "primary",
         "publishedAt": "2024-04-29",
         "author": "価格.comユーザー",
         "conflictOfInterest": "none",
-        "notes": "デザインの薄さやポート表記の分かりやすさ、HDMI出力を利用した安定した動作環境に関する評価を確認。"
+        "notes": "薄型デザイン、各ポートの簡易表示の分かりやすさ、ミニPC（SkyBarium MN57）＋100W充電器＋外部ディスプレイ環境でのPD給電・HDMI出力の安定動作を確認（満足度5.00）。"
+      },
+      {
+        "id": "src-2",
+        "name": "価格.com - エレコム DST-W01 [ブラック] スペック・仕様",
+        "url": "https://kakaku.com/item/K0001610237/spec/",
+        "tier": "high",
+        "evidenceType": "secondary",
+        "publishedAt": "2024-03-07",
+        "author": "価格.com",
+        "conflictOfInterest": "none",
+        "notes": "幅122×高さ10×奥行き41mm、ケーブル長15cm、USB3.2 Gen1 Type-C接続、ダウンストリームUSB3.2 Gen1 Type-A×2／Type-C×1／HDMI×1、USB PD対応、最安価格￥2,490を確認。"
       }
     ],
     "claims": [
       {
-        "claim": "薄型デザインでポートの簡易表示が分かりやすく、HDMIやPDの動作が安定している",
+        "claim": "USB Type-Cケーブル1本でPCへの給電（PD対応）・HDMI出力・周辺機器接続が安定して動作する",
         "category": "quality",
         "confidence": "high",
         "supportingSourceIds": [
-          "src-1"
+          "src-1",
+          "src-2"
         ],
         "crossChecked": true,
-        "notes": "ユーザーレビューから確認。"
+        "notes": "スペック仕様と、価格.comにおける実際の100W PD充電器・外部ディスプレイ併用レビューの双方で安定動作を確認。"
+      },
+      {
+        "claim": "薄型筐体と各ポートの簡易表示により日常の使い勝手が良好である",
+        "category": "quality",
+        "confidence": "medium",
+        "supportingSourceIds": [
+          "src-1",
+          "src-2"
+        ],
+        "crossChecked": true,
+        "notes": "実測10mm厚のスリム仕様（src-2）と、ポート表示の分かりやすさに言及したユーザーレビュー（src-1）が一致。"
       }
     ],
-    "lastInvestigated": "2026-04-17",
+    "lastInvestigated": "2027-01-02",
+    "investigatedPrice": "￥2,490",
     "competitiveAnalysis": [
       {
-        "name": "UGREEN Revodok 105",
+        "name": "UGREEN Revodok 105 USB-C ハブ 5-IN-1",
         "asin": "B0BR3M8XHK",
-        "priceComparison": "対象商品よりも安価で機能構成が非常に似ている（5in1, HDMI 4K30Hz, 100W PD）。",
+        "priceComparison": "対象商品よりやや安価な価格帯。USB-Aの一部がUSB 2.0にコストダウンされており、全ポート5GbpsのDST-W01とは仕様差がある。",
         "featureComparison": [
-          "共通点：5in1、HDMI 4K30Hz出力、100W PD充電対応、5Gbps通信",
-          "相違点：対象商品は国内メーカーのエレコム製であり薄型デザインと印字の分かりやすさが特徴だが、UGREENは低価格な海外メーカー製。"
+          "共通点：5in1構成、HDMI 4K/30Hz出力、最大100W PD対応、USB-C接続",
+          "相違点：DST-W01はUSB-A×2とUSB-C×1のすべてが5Gbps対応かつ国内メーカー製。UGREENはUSB 3.0×1＋USB 2.0×2の構成。"
         ],
         "differentiators": [
-          "エレコム DST-W01の利点：国内メーカー製品ならではの安心感と、一目で用途が分かるポート印字などのユーザビリティ。",
-          "UGREEN Revodok 105の利点：ほぼ同等のスペックをより低価格で手に入れられるコストパフォーマンス。"
+          "エレコム DST-W01の利点：外付けSSDなど複数機器を高速（5Gbps）で接続したい場合や、国内メーカーの分かりやすいポート表示・サポートを重視するなら迷わずこちら。",
+          "UGREEN Revodok 105の利点：キーボードやマウスなどUSB 2.0機器が中心で、少しでも出費を抑えて基本的な5in1機能を手に入れたい場合に適している。"
         ]
       },
       {
-        "name": "UGREEN Revodok 6in1",
-        "asin": "B0D1XLNWP2",
-        "priceComparison": "対象商品よりも安価だが、HDMI 4K60Hzに対応するなど機能が多い。",
+        "name": "エレコム ドッキングステーション DST-053BPESV",
+        "asin": "B0HR92WYN6",
+        "priceComparison": "対象商品よりやや安価な同メーカー製モデル。4K/60Hzや10Gbps対応などスペック面で優れた点が多く、コストパフォーマンス面で強力な比較対象となる。",
         "featureComparison": [
-          "共通点：100W PD充電対応、HDMI搭載のUSB-Cハブ",
-          "相違点：対象商品は5in1で5Gbps通信・4K30Hz出力だが、UGREENは6in1で10Gbps通信・4K60Hz出力に対応している。"
+          "共通点：エレコム製、USB-C接続、100W PD入力対応、HDMI搭載のスリムなドッキングステーション",
+          "相違点：DST-W01はデータ用USB-C×1・USB-A×2（5Gbps）・HDMI 4K/30Hz。DST-053BPESVはUSB-A×3（10Gbps）・HDMI 4K/60Hzで、データ用USB-Cポートがない。"
         ],
         "differentiators": [
-          "エレコム DST-W01の利点：国内メーカーであるエレコムの安心感と携帯性に優れたスリムな形状。",
-          "UGREEN Revodok 6in1の利点：より高速な10Gbpsデータ通信と、滑らかな4K60Hzの映像出力が必要な場合に適している。"
+          "エレコム DST-W01の利点：ハブ側にデータ通信用のUSB-C機器を接続する必要があるなら、USB-Cポートを備えたこちらが有利。",
+          "エレコム DST-053BPESVの利点：USB-C機器の増設が不要で、より滑らかな4K/60Hz出力や10Gbps高速転送・アルミ筐体を重視するならこちら。"
         ]
       },
       {
-        "name": "Anker PowerExpand 6-in-1",
-        "asin": "B08C74W2QK",
-        "priceComparison": "対象商品より高価だが、イーサネットポートを備えている。",
+        "name": "Anker 332 USB-C ハブ (5-in-1)",
+        "asin": "B0BQMSXFP7",
+        "priceComparison": "対象商品よりやや高価な価格帯。基本スペックはほぼ同等のため、ブランド信頼性や保証・デザインへの対価として選ぶ位置づけ。",
         "featureComparison": [
-          "共通点：USB-C接続、HDMI 4K30Hz映像出力対応",
-          "相違点：対象商品は100W PD対応の5in1だが、Ankerは65W PD対応の6in1で有線LANポートを搭載している。"
+          "共通点：5in1構成、100W PD対応、HDMI 4K/30Hz出力、5Gbpsデータ転送",
+          "相違点：DST-W01はiPadOSなどにも対応表記があるのに対し、Anker 332はMacBook/Windows専用でスマホ・iPad非対応の注記がある。"
         ],
         "differentiators": [
-          "エレコム DST-W01の利点：100Wのより高いPD給電に対応しており、PCの急速充電に強い点。",
-          "Anker PowerExpand 6-in-1の利点：有線LAN接続が必要な環境に適している点。"
+          "エレコム DST-W01の利点：コストを抑えつつ同等の5in1性能を得たい人や、ノートPCだけでなくiPad等の対応機器でも併用したい人はこちら。",
+          "Anker 332 USB-C ハブ (5-in-1)の利点：Ankerブランドで周辺機器を統一したい場合や、MacBook/Windows専用として定番モデルを選びたい場合に適している。"
         ]
       },
       {
-        "name": "バッファロー BSH4U125C1BK",
-        "asin": "B07XPFHJ16",
-        "priceComparison": "対象商品よりも安価。ただしHDMIやPD充電には非対応。",
+        "name": "Anker USB-C ハブ (5-in-1, 4K, HDMI) グレー",
+        "asin": "B0DLWDJJQ8",
+        "priceComparison": "対象商品よりわずかに高価。ほぼ同スペックの5in1モデルであり、カラーや筐体デザイン・ブランド好みで選ばれる価格差。",
         "featureComparison": [
-          "共通点：国内メーカーのUSB-C接続ハブ",
-          "相違点：対象商品はPD充電とHDMI出力を備えるが、バッファローはデータ通信専用でバスパワー動作のみ。"
+          "共通点：5in1構成、100W PD対応、4K HDMI出力、5Gbps USB-C/USB-A搭載",
+          "相違点：DST-W01はブラックのスリム樹脂筐体にポート用途の印字入り。Ankerはグレーカラーの外観。"
         ],
         "differentiators": [
-          "エレコム DST-W01の利点：PCを充電しながら使用でき、外部モニターへの映像出力も可能な点。",
-          "バッファロー BSH4U125C1BKの利点：映像出力や充電が不要で、USBポートのみを安価に増やしたい場合に適している点。"
+          "エレコム DST-W01の利点：少しでも費用を抑えたい人や、ポート印字の分かりやすさ・国内メーカーのサポートを優先するならこちら。",
+          "Anker USB-C ハブ (5-in-1, 4K, HDMI) グレーの利点：スペースグレー系のPCと色を合わせたい場合や、Anker製品を好む場合に適している。"
         ]
       },
       {
-        "name": "UGREEN USB-C ハブ 4ポート",
-        "asin": "B0CR6JBJDH",
-        "priceComparison": "対象商品とほぼ同価格帯だが、全ポートが10GbpsのUSB-Cである。",
+        "name": "Belkin Connect USB-C ハブ 5-in-1",
+        "asin": "B0FRD7C9NJ",
+        "priceComparison": "対象商品より高価な価格帯だが、4K/60Hz HDMI出力や2年保証、5重安全保護機構など価格差に見合う機能強化がある。",
         "featureComparison": [
-          "共通点：USB-C接続",
-          "相違点：対象商品はHDMI出力とPD充電に対応したマルチハブだが、UGREENは映像出力非対応でUSB-Cポートのみの拡張ハブ。"
+          "共通点：5in1構成、100W PD対応、5Gbpsデータ転送、USB-C接続",
+          "相違点：DST-W01は4K/30Hz HDMI・1年保証。Belkinは4K/60Hz HDMI・5重安全保護機構・2年保証を備える。"
         ],
         "differentiators": [
-          "エレコム DST-W01の利点：HDMIを利用した外部モニター接続やPCの充電が同時に行える点。",
-          "UGREEN USB-C ハブ 4ポートの利点：複数のUSB-C機器のみを高速(10Gbps)で接続したい場合に特化している点。"
+          "エレコム DST-W01の利点：4K/60Hzが不要な事務作業・動画視聴用途で、初期費用を抑えつつ信頼できる国内メーカー品を選びたいならこちら。",
+          "Belkin Connect USB-C ハブ 5-in-1の利点：4K/60Hzでの滑らかな表示や長期の2年保証・安全保護機能を重視する在宅勤務・出張ユーザーに適している。"
         ]
       },
       {
-        "name": "UGREEN USB-Cハブ 4-in-1",
-        "asin": "B0C4DFB8RH",
-        "priceComparison": "対象商品より高価。映像出力はないが、全ポートが10Gbps対応。",
+        "name": "BENFEI USB-C ハブ 5in1",
+        "asin": "B0CSYYKB97",
+        "priceComparison": "対象商品より大幅に安価な価格帯。ただしUSB-A×2はUSB 2.0仕様であり、海外低価格ブランドの品質や長期サポート面には留意が必要。",
         "featureComparison": [
-          "共通点：USB-C接続",
-          "相違点：対象商品はHDMI出力やPD充電に対応しているが、UGREENはデータ転送専用で全ポートが10Gbps対応。"
+          "共通点：5in1構成、HDMI 4K/30Hz出力、100W PD急速充電対応",
+          "相違点：DST-W01は全データポート5Gbps・国内メーカー1年保証。BENFEIは1×USB 3.2＋2×USB 2.0で、アルミケース＋編みケーブルを採用。"
         ],
         "differentiators": [
-          "エレコム DST-W01の利点：映像出力機能やPD充電機能が揃っており、汎用性が高い点。",
-          "UGREEN USB-Cハブ 4-in-1の利点：大容量データを高速(10Gbps)で転送する用途に優れている点。"
+          "エレコム DST-W01の利点：電源周りや映像出力の安定性、国内メーカーの安心感、全ポート5Gbpsの使い勝手を重視するなら迷わずこちら。",
+          "BENFEI USB-C ハブ 5in1の利点：とにかく最安値クラスで一時的・予備用のUSB-Cハブを揃えたい場合に適している。"
         ]
       }
     ],
     "recommendation": {
       "targetUsers": [
-        "ノートパソコンを充電しながらHDMI出力やUSB機器を使いたい人",
-        "国内メーカーの製品を安心して使いたい人",
-        "各ポートの役割が一目でわかる使いやすいハブを求める人"
+        "海外製格安ハブではなく、国内メーカーの安心感と全ポート5Gbps仕様を手頃な価格で求めるノートPCユーザー（UGREEN Revodok 105等のUSB 2.0混在モデルを避けたい人）",
+        "データ通信用のUSB-Cポートも残したい人（同メーカーのUSB-A特化型DST-053BPESVよりUSB-C機器接続を優先する人）",
+        "4K/30Hzの外部モニター出力と100W PD給電、マウス・キーボード接続をケーブル1本でまとめたいテレワーク・ビジネスユーザー"
       ],
       "pros": [
-        "100W PD対応でPCを充電しながらの利用が可能",
-        "HDMIポート搭載で最大4K30Hzの映像出力に対応",
-        "スリムなデザインで携帯性が高く、ポートの印字が分かりやすい"
+        "外出先からデスクに戻った際、電源・外部モニター・USB機器をケーブル1本でまとめて接続でき、毎日の抜き差しから解放される",
+        "USB-AとUSB-Cのデータポートがすべて5Gbps対応のため、どのポートに挿しても速度低下を気にせず周辺機器や外部ストレージを使える",
+        "厚さ約10mmの薄型筐体と分かりやすいポート印字により、カフェや会議室など慣れない場所でも迷わずスマートに配線できる",
+        "最大85W出力のUSB PDパススルー給電により、ノートPCを充電しながら安定した作業環境を維持できる"
       ],
       "cons": [
-        "USB-Cポートでの映像出力には対応していない",
-        "同等スペックの海外製競合製品と比べると価格がやや高め"
+        "4K/60Hzの滑らかな外部ディスプレイ表示が必要なユーザーは、4K/30Hz上限のため本製品ではなく4K/60Hz対応モデル（DST-053BPESVやBelkin 5-in-1等）を選ぶべきである",
+        "データ通信用USB-Cポートは映像出力非対応のため、USB-Cモニターへ直接映像を出したい人は注意が必要",
+        "有線LANやSDカードスロットが必須のユーザーはポート数が足りないため、上位の多ポートドッキングステーションを検討すること",
+        "同じエレコム製のDST-053BPESVなど4K/60Hz・10Gbps対応の競合が近い価格帯にあるため、データ用USB-Cポートの要否を事前に確認してから購入すること"
       ],
-      "score": 85,
-      "scoreRationale": "[基本点: 70]\n[加点: +5] (HDMI 4K30Hz出力や100W PD対応など充実した機能)\n[加点: +5] (5Gbpsデータ転送の実用性)\n[加点: +5] (国内メーカー製で薄型デザインやポート表示が親切な品質)\n[加点: +5] (給電・映像出力ともに動作が安定しているというユーザーレビュー評価)\n[減点: -5] (海外製の競合（UGREEN等）と比較するとコストパフォーマンスがやや見劣りするため)\n[合計: 85]"
+      "score": 78,
+      "scoreRationale": "[基本点: 70]\n[加点: +4] (100W入力/最大85W出力のUSB PD給電、4K/30Hz HDMI出力、および全データポート5Gbps対応のバランスの良い機能性)\n[減点: -3] (HDMI出力が4K/30Hz上限で、有線LAN・SDカードスロット非搭載かつUSB-Cデータポートは映像出力非対応)\n[加点: +3] (Anker 332やBelkin Connect 5-in-1など同クラスの主要ブランド品より手頃な価格設定)\n[減点: -2] (同価格帯にエレコムDST-053BPESV等の4K/60Hz・10Gbps対応競合や、より安価なUGREEN Revodok 105が存在する)\n[加点: +3] (厚さ約10mmのスリム筐体と用途が一目で分かるポート印字の使いやすさ)\n[加点: +3] (国内メーカー製の安心感と、価格.comレビューでの給電・映像出力の安定性評価)\n[合計: 78]"
     },
     "technicalSpecs": {
       "dimensions": {
         "height": "10mm",
-        "width": "41mm",
-        "depth": "122mm"
+        "width": "122mm",
+        "depth": "41mm"
       },
-      "weight": "不明",
-      "capacity": "5ポート",
-      "material": "不明",
-      "origin": "不明",
+      "cableLength": "15cm",
+      "color": "ブラック",
+      "powerDelivery": "USB Power Delivery対応（最大100W入力 / 最大85W出力）",
+      "upstreamPort": "USB Type-C（USB 5Gbps / USB3.2 Gen1、DisplayPort Alt Mode対応）",
+      "downstreamPorts": [
+        "USB Type-A × 2（USB 5Gbps / USB3.2 Gen1）",
+        "USB Type-C × 1（USB 5Gbps / USB3.2 Gen1 ※データ通信専用、映像出力非対応）",
+        "HDMI × 1（最大4K / 30Hz）",
+        "USB Type-C × 1（USB PD給電入力専用）"
+      ],
+      "connectivity": [
+        "USB Type-C (USB 5Gbps / USB3.2 Gen1)",
+        "HDMI (最大4K/30Hz)",
+        "USB Power Delivery (最大100W入力 / 最大85W出力)"
+      ],
+      "supportedOS": [
+        "Windows 11 / Windows 10",
+        "macOS Sonoma (14) / Ventura (13) / Monterey (12)",
+        "iPadOS 17 / iPadOS 16"
+      ],
+      "warranty": "1年間",
       "other": [
-        "インターフェース: USB Type-C",
-        "USB PD対応: 100W",
-        "転送速度: 最大5Gbps (USB3.2 Gen1)",
-        "映像出力: HDMI (最大4K 30Hz) ※USB-Cポートはデータ専用"
+        "ポート構成: 5in1（映像出力×1、USB-A×2、データ用USB-C×1、PD入力用USB-C×1）",
+        "※データ通信用USB-Cポートは映像出力非対応",
+        "※有線LANポート・SD/microSDカードスロット非搭載",
+        "※USB PD入力専用ポートはデータ通信非対応"
       ]
-    },
-    "investigatedPrice": "￥2,490"
+    }
   }
 }
