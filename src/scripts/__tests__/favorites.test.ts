@@ -258,4 +258,100 @@ describe('Favorites data layer & page logic', () => {
       expect(Favorites.load()[0].memo).toBe('誕生日用');
     });
   });
+
+  describe('URL sanitization (XSS prevention)', () => {
+    it('blocks unsafe schemes and protocol-relative URLs while allowing http/https and site-relative paths', () => {
+      expect(Favorites.sanitizeSafeUrl('javascript:alert(1)', true)).toBe('');
+      expect(Favorites.sanitizeSafeUrl('data:text/html,<script>alert(1)</script>', true)).toBe('');
+      expect(Favorites.sanitizeSafeUrl('//evil.example/path', true)).toBe('');
+      expect(Favorites.sanitizeSafeUrl('/articles/test/', false)).toBe('');
+      expect(Favorites.sanitizeSafeUrl('/articles/test/', true)).toBe('/articles/test/');
+      expect(Favorites.sanitizeSafeUrl('https://www.amazon-hikaku.com/articles/test/', true)).toBe(
+        'https://www.amazon-hikaku.com/articles/test/',
+      );
+
+      const imported = Favorites.importData(
+        {
+          version: 1,
+          meta: { lists: [] },
+          items: [
+            {
+              asin: 'B0XSS1',
+              title: 'XSS test',
+              url: 'javascript:alert(1)',
+              affiliateUrl: 'data:text/html,evil',
+              image: '//evil.example/img.png',
+            },
+          ],
+        },
+        'replace',
+      );
+      expect(imported.ok).toBe(true);
+      const saved = Favorites.load()[0];
+      expect(saved.url).toBe('');
+      expect(saved.affiliateUrl).toBe('');
+      expect(saved.image).toBe('');
+    });
+  });
+
+  describe('storage save failure handling and rollback', () => {
+    it('returns failure responses when localStorage.setItem throws', () => {
+      const list = Favorites.createList('既存リスト').list;
+      Favorites.add({ asin: 'B0FAIL1', title: 'Item 1', price: '¥1,000' });
+      Favorites.add({ asin: 'B0FAIL2', title: 'Item 2', price: '¥2,000' });
+
+      const originalSetItem = globalThis.localStorage.setItem;
+      globalThis.localStorage.setItem = () => {
+        throw new Error('QuotaExceededError');
+      };
+      try {
+        expect(Favorites.createList('失敗リスト').ok).toBe(false);
+        expect(Favorites.renameList(list.id, '失敗名').ok).toBe(false);
+        expect(Favorites.togglePin('B0FAIL1')).toBeNull();
+        expect(Favorites.setMemo('B0FAIL1', '失敗メモ')).toBe(false);
+        expect(Favorites.toggleItemList('B0FAIL1', list.id)).toBe(false);
+        expect(Favorites.moveItemsToList(['B0FAIL1'], list.id)).toBe(0);
+        expect(Favorites.reorderItems(['B0FAIL2', 'B0FAIL1'])).toBe(false);
+        expect(Favorites.removeItems(['B0FAIL1'])).toBe(0);
+        expect(Favorites.getLists().map((l: any) => l.name)).toEqual(['既存リスト']);
+      } finally {
+        globalThis.localStorage.setItem = originalSetItem;
+      }
+    });
+
+    it('rolls back items when meta save fails during importData and deleteList', () => {
+      const list = Favorites.createList('元リスト').list;
+      Favorites.add({ asin: 'B0RB1', title: 'Rollback 1', price: '¥1,500' });
+      Favorites.toggleItemList('B0RB1', list.id);
+
+      const originalSetItem = globalThis.localStorage.setItem;
+      const failOnMeta = (key: string, value: string): void => {
+        if (key === Favorites.META_STORAGE_KEY) {
+          throw new Error('QuotaExceededError');
+        }
+        originalSetItem.call(globalThis.localStorage, key, value);
+      };
+
+      globalThis.localStorage.setItem = failOnMeta;
+      try {
+        const importRes = Favorites.importData(
+          {
+            version: 1,
+            meta: { lists: [{ id: 'new_l', name: '新リスト', createdAt: 1 }] },
+            items: [{ asin: 'B0RB2', title: 'New Item', listIds: ['new_l'] }],
+          },
+          'replace',
+        );
+        expect(importRes.ok).toBe(false);
+        expect(Favorites.load().map((i: any) => i.asin)).toEqual(['B0RB1']);
+        expect(Favorites.load()[0].listIds).toEqual([list.id]);
+
+        expect(Favorites.deleteList(list.id)).toBe(false);
+        expect(Favorites.getLists().map((l: any) => l.id)).toEqual([list.id]);
+        expect(Favorites.load()[0].listIds).toEqual([list.id]);
+      } finally {
+        globalThis.localStorage.setItem = originalSetItem;
+      }
+    });
+  });
 });

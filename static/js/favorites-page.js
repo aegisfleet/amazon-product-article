@@ -54,6 +54,22 @@
         return { diff: diff, diffRate: diffRate };
     }
 
+    function sanitizeSafeUrl(rawUrl, allowRelative) {
+        if (globalThis.Favorites && typeof globalThis.Favorites.sanitizeSafeUrl === 'function') {
+            return globalThis.Favorites.sanitizeSafeUrl(rawUrl, allowRelative);
+        }
+        if (typeof rawUrl !== 'string') return '';
+        const trimmed = rawUrl.trim();
+        if (!trimmed) return '';
+        if (allowRelative && /^\/(?!\/)/.test(trimmed)) return trimmed;
+        try {
+            const parsed = new URL(trimmed);
+            return (parsed.protocol === 'http:' || parsed.protocol === 'https:') ? trimmed : '';
+        } catch {
+            return '';
+        }
+    }
+
     function getItemViewData(item, indexMap, fallbackIndex) {
         const savedPriceStr = item.savedPrice || item.price || '';
         const savedPriceRaw = item.savedPriceRaw || parsePrice(savedPriceStr);
@@ -73,9 +89,9 @@
             rawItem: item,
             asin: item.asin,
             title: product?.title || item.title || '',
-            url: product?.permalink || item.url || '',
-            affiliateUrl: product?.affiliate_url || item.affiliateUrl || '',
-            image: product?.image || item.image || '',
+            url: sanitizeSafeUrl(product?.permalink || item.url || '', true),
+            affiliateUrl: sanitizeSafeUrl(product?.affiliate_url || item.affiliateUrl || '', false),
+            image: sanitizeSafeUrl(product?.image || item.image || '', true),
             category: categoryName,
             categoryParent: categoryParent,
             savedAt: item.savedAt || 0,
@@ -245,13 +261,17 @@
             bulkMode: false,
             selectedAsins: new Set(),
             editingMemoAsin: null,
+            memoDrafts: new Map(),
             draggingAsin: null
         };
 
         let latestIndexMap = null;
         let isIndexLoading = false;
         let categoryUrlMap = null;
+        let lastAllItems = [];
         let lastVisibleItems = [];
+        let activeModalId = null;
+        const modalTriggerMap = new Map();
         let listFormMode = 'create'; // 'create' | 'rename'
         let listFormTargetId = null;
 
@@ -364,9 +384,10 @@
         function renderMemoSection(item) {
             const asinEsc = escapeHTML(item.asin);
             if (state.editingMemoAsin === item.asin) {
+                const draftValue = state.memoDrafts.has(item.asin) ? state.memoDrafts.get(item.asin) : item.memo;
                 return `
                     <form class="fav-memo-form" data-memo-form="${asinEsc}">
-                        <input type="text" class="fav-memo-input" name="memo" maxlength="200" value="${escapeHTML(item.memo)}" placeholder="例: 黒のMサイズ / 1万円切ったら買う" aria-label="メモを編集">
+                        <input type="text" class="fav-memo-input" name="memo" maxlength="200" value="${escapeHTML(draftValue)}" placeholder="例: 黒のMサイズ / 1万円切ったら買う" aria-label="メモを編集">
                         <div class="fav-memo-form-actions">
                             <button type="submit" class="fav-memo-save-btn">保存</button>
                             <button type="button" class="fav-memo-cancel-btn" data-memo-cancel="1">キャンセル</button>
@@ -724,6 +745,7 @@
             syncToggleButtons();
             renderActiveFilterChips(lists);
 
+            lastAllItems = allItems;
             const filtered = filterItems(allItems, state);
             const sorted = sortItems(filtered, state.sortMode);
             lastVisibleItems = sorted;
@@ -742,15 +764,40 @@
             grid.innerHTML = sorted.map(function (item, idx) {
                 return renderCard(item, idx, sorted.length, listNameMap);
             }).join('');
+
+            if (state.editingMemoAsin) {
+                const activeInput = grid.querySelector('.fav-memo-input');
+                if (activeInput) {
+                    activeInput.focus();
+                    const len = activeInput.value.length;
+                    if (typeof activeInput.setSelectionRange === 'function') {
+                        activeInput.setSelectionRange(len, len);
+                    }
+                }
+            }
         }
 
         // ---- モーダル操作 ----
 
-        function openModal(id) {
+        function getFocusableElements(container) {
+            if (!container || typeof container.querySelectorAll !== 'function') return [];
+            const selectors = 'a[href], button:not([disabled]), input:not([disabled]), select:not([disabled]), textarea:not([disabled]), [tabindex]:not([tabindex="-1"])';
+            return Array.from(container.querySelectorAll(selectors)).filter(function (el) {
+                return !el.hasAttribute('hidden') && el.getAttribute('aria-hidden') !== 'true';
+            });
+        }
+
+        function openModal(id, initialFocusEl) {
             const modal = document.getElementById(id);
             if (!modal) return;
+            if (document.activeElement instanceof HTMLElement) {
+                modalTriggerMap.set(id, document.activeElement);
+            }
+            activeModalId = id;
             modal.classList.add('is-open');
             modal.setAttribute('aria-hidden', 'false');
+            const target = initialFocusEl || getFocusableElements(modal)[0];
+            if (target && typeof target.focus === 'function') target.focus();
         }
 
         function closeModal(id) {
@@ -758,6 +805,12 @@
             if (!modal) return;
             modal.classList.remove('is-open');
             modal.setAttribute('aria-hidden', 'true');
+            if (activeModalId === id) activeModalId = null;
+            const trigger = modalTriggerMap.get(id);
+            modalTriggerMap.delete(id);
+            if (trigger && trigger.isConnected && typeof trigger.focus === 'function') {
+                trigger.focus();
+            }
         }
 
         function openListFormModal(mode, targetListId) {
@@ -780,8 +833,7 @@
                 if (submitEl) submitEl.textContent = '作成する';
                 if (inputEl) inputEl.value = '';
             }
-            openModal('fav-list-modal');
-            if (inputEl) inputEl.focus();
+            openModal('fav-list-modal', inputEl);
         }
 
         function openBulkMoveModal() {
@@ -825,7 +877,7 @@
 
         function handleCompareSelected() {
             if (!globalThis.Compare) return;
-            const selected = lastVisibleItems.filter(function (item) {
+            const selected = lastAllItems.filter(function (item) {
                 return state.selectedAsins.has(item.asin);
             });
             if (selected.length < 2 || selected.length > 3) return;
@@ -992,9 +1044,13 @@
                     const asins = Array.from(state.selectedAsins);
                     if (asins.length === 0) return;
                     if (!confirm(`選択中の${asins.length}件をお気に入りから削除しますか？`)) return;
-                    Favorites.removeItems(asins);
+                    const removed = Favorites.removeItems(asins);
+                    if (removed === 0) {
+                        Favorites.showToast('削除の保存に失敗しました', 'error');
+                        return;
+                    }
                     state.selectedAsins.clear();
-                    Favorites.showToast(`${asins.length}件を削除しました`, 'remove');
+                    Favorites.showToast(`${removed}件を削除しました`, 'remove');
                     render();
                 });
             }
@@ -1015,11 +1071,42 @@
                 if (moveTarget) {
                     const targetListId = moveTarget.dataset.bulkMoveTarget;
                     const asins = Array.from(state.selectedAsins);
-                    Favorites.moveItemsToList(asins, targetListId);
+                    const moved = Favorites.moveItemsToList(asins, targetListId);
+                    if (moved === 0) {
+                        const errorEl = document.getElementById('fav-bulk-move-error');
+                        if (errorEl) errorEl.textContent = '移動の保存に失敗しました。ブラウザの保存容量を確認してください。';
+                        return;
+                    }
                     closeModal('fav-bulk-move-modal');
                     state.selectedAsins.clear();
-                    Favorites.showToast(`${asins.length}件を移動しました`, 'update');
+                    Favorites.showToast(`${moved}件を移動しました`, 'update');
                     render();
+                }
+            });
+
+            document.addEventListener('keydown', function (event) {
+                if (!activeModalId) return;
+                const modal = document.getElementById(activeModalId);
+                if (!modal || !modal.classList.contains('is-open')) {
+                    activeModalId = null;
+                    return;
+                }
+                if (event.key === 'Escape') {
+                    event.preventDefault();
+                    closeModal(activeModalId);
+                    return;
+                }
+                if (event.key !== 'Tab') return;
+                const focusable = getFocusableElements(modal);
+                if (focusable.length === 0) return;
+                const first = focusable[0];
+                const last = focusable[focusable.length - 1];
+                if (event.shiftKey && document.activeElement === first) {
+                    event.preventDefault();
+                    last.focus();
+                } else if (!event.shiftKey && document.activeElement === last) {
+                    event.preventDefault();
+                    first.focus();
                 }
             });
 
@@ -1159,7 +1246,10 @@
 
                 const pinBtn = target.closest('[data-pin-asin]');
                 if (pinBtn) {
-                    Favorites.togglePin(pinBtn.dataset.pinAsin);
+                    if (Favorites.togglePin(pinBtn.dataset.pinAsin) === null) {
+                        Favorites.showToast('固定状態の保存に失敗しました', 'error');
+                        return;
+                    }
                     render();
                     return;
                 }
@@ -1174,34 +1264,59 @@
                 if (removeBtn) {
                     event.preventDefault();
                     const asin = removeBtn.dataset.removeAsin;
-                    Favorites.remove(asin);
+                    if (!Favorites.remove(asin)) {
+                        Favorites.showToast('削除の保存に失敗しました', 'error');
+                        return;
+                    }
                     state.selectedAsins.delete(asin);
+                    state.memoDrafts.delete(asin);
                     render();
                     return;
                 }
 
                 const moveBtn = target.closest('[data-move-asin]');
                 if (moveBtn && !moveBtn.disabled) {
+                    const movedAsin = moveBtn.dataset.moveAsin;
+                    const moveDir = moveBtn.dataset.moveDir;
                     const visibleAsins = lastVisibleItems.map(function (i) { return i.asin; });
-                    Favorites.moveItemOrder(moveBtn.dataset.moveAsin, moveBtn.dataset.moveDir, visibleAsins);
+                    if (!Favorites.moveItemOrder(movedAsin, moveDir, visibleAsins)) {
+                        Favorites.showToast('並び替えの保存に失敗しました', 'error');
+                        return;
+                    }
                     render();
+                    const oppositeDir = moveDir === 'up' ? 'down' : 'up';
+                    const sameBtn = Array.from(root.querySelectorAll('[data-move-asin]')).find(function (btn) {
+                        return btn.dataset.moveAsin === movedAsin && btn.dataset.moveDir === moveDir && !btn.disabled;
+                    });
+                    const fallbackBtn = Array.from(root.querySelectorAll('[data-move-asin]')).find(function (btn) {
+                        return btn.dataset.moveAsin === movedAsin && btn.dataset.moveDir === oppositeDir && !btn.disabled;
+                    });
+                    (sameBtn || fallbackBtn)?.focus();
                     return;
                 }
 
                 const memoEditBtn = target.closest('[data-memo-edit]');
                 if (memoEditBtn) {
-                    state.editingMemoAsin = memoEditBtn.dataset.memoEdit;
+                    const asin = memoEditBtn.dataset.memoEdit;
+                    state.editingMemoAsin = asin;
                     render();
-                    const input = root.querySelector('.fav-memo-input');
-                    if (input) input.focus();
                     return;
                 }
 
                 const memoCancelBtn = target.closest('[data-memo-cancel]');
                 if (memoCancelBtn) {
+                    if (state.editingMemoAsin) state.memoDrafts.delete(state.editingMemoAsin);
                     state.editingMemoAsin = null;
                     render();
                 }
+            });
+
+            root.addEventListener('input', function (event) {
+                const input = event.target.closest?.('.fav-memo-input');
+                if (!input) return;
+                const form = input.closest('[data-memo-form]');
+                const asin = form?.dataset.memoForm;
+                if (asin) state.memoDrafts.set(asin, input.value);
             });
 
             root.addEventListener('change', function (event) {
@@ -1224,13 +1339,18 @@
                 event.preventDefault();
                 const asin = form.dataset.memoForm;
                 const input = form.querySelector('input[name="memo"]');
-                Favorites.setMemo(asin, input?.value || '');
+                if (!Favorites.setMemo(asin, input?.value || '')) {
+                    Favorites.showToast('メモの保存に失敗しました', 'error');
+                    return;
+                }
+                state.memoDrafts.delete(asin);
                 state.editingMemoAsin = null;
                 render();
             });
 
             root.addEventListener('keydown', function (event) {
                 if (event.key === 'Escape' && state.editingMemoAsin) {
+                    state.memoDrafts.delete(state.editingMemoAsin);
                     state.editingMemoAsin = null;
                     render();
                 }
