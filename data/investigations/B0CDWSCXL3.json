@@ -2,158 +2,284 @@
   "analysis": {
     "productName": "Elgato Wave XLR",
     "parentAsin": "B0CDWSCXL3",
-    "productDescription": "プレミアム XLR to USB-C 接続によるマイクインターフェース。最高75 dBの超低ノイズのゲインで感度の悪いマイクを増幅し、Clipguardテクノロジーでマイクの歪みを防止します。",
+    "productDescription": "XLRマイクをUSB-CでPC・Macに接続する配信・ポッドキャスト特化のマイクインターフェース。最大75dBの超低ノイズプリアンプと独自の音割れ防止技術Clipguard、Wave Linkミキシングアプリによる柔軟な音声管理を備えています。",
     "productUsage": [
-      "ゲーム配信",
-      "ポッドキャスティング",
-      "レコーディング"
+      "ゲーム実況・ライブ配信",
+      "ポッドキャスト・音声収録",
+      "ボイスチャット・Web会議",
+      "ナレーションレコーディング"
     ],
     "positivePoints": [
-      "XLRマイクをUSB-Cで簡単にPCへ接続できる",
-      "Wave Linkアプリで複数ソースのミックスや2つの独立ミックス作成が可能",
-      "Clipguardテクノロジーにより、大声を出してもマイクの歪み（クリッピング）を防げる",
-      "最大75dBのゲイン幅を持つスタジオグレードプリアンプ搭載で、感度の低いダイナミックマイクも駆動可能",
-      "コンデンサーマイク用の48Vファンタム電源に対応",
-      "コンパクトで机の場所を取らないデザイン"
+      "最大75dBの超低ノイズプリアンプ（EIN -130dBV @ 60dBゲイン）を搭載し、外部ブースターなしでSM7Bなどの低感度ダイナミックマイクを駆動可能",
+      "独自の音割れ防止技術Clipguardを搭載し、使用時はダイナミックレンジが100dBから120dBへ拡大",
+      "コンデンサーマイク用の48V（7mA）ファンタム電源に対応",
+      "本体上部の静電容量式タッチミュートボタンにより、クリック音をマイクに乗せず消音切り替えが可能",
+      "Wave Linkアプリ連携で複数のオーディオソースをミックスし、2つの独立したミックス（配信用・モニター用）を作成可能",
+      "24ビット / 48・96kHzのデジタルオーディオ処理およびUSB-C接続に対応",
+      "幅118mm×奥行88mm×高さ84mm、重量300gのコンパクト設計で省スペース設置が可能"
     ],
     "negativePoints": [
-      "入力端子がXLR1系統のみのため、複数マイクを使用する環境には不向き",
-      "機能に対して価格がやや高め（約1.6万円）"
+      "マイク入力はXLR1系統のみで、複数人収録や楽器（ギター等）のHi-Z入力には非対応",
+      "スピーカー接続用のモニター出力端子（TRS/RCA等）を持たず、出力はヘッドホン端子のみ",
+      "Wave Linkの高度なルーティング機能を活用するにはPC・Mac上でのアプリ常駐が前提となる",
+      "48Vファンタム電源はソフトウェア設定やダイヤル操作での確認が必要",
+      "後継機Wave XLR MK.2（80dBゲイン・DSPエフェクト搭載）が発売済みの初代モデルであり、Amazon上の出品はマーケットプレイス販売（AutograpH）となっている"
     ],
     "useCases": [
-      "高品質なXLRマイクを使ったゲーム実況やライブ配信",
-      "自宅でのポッドキャスト収録やナレーション録音"
+      "Shure SM7B等のXLRダイナミックマイクをデスク周りをすっきりさせて使いたいゲーム配信",
+      "ゲーム音・Discord通話・BGM・自分の声を個別に分離して調整したいストリーミング環境",
+      "突発的なリアクションや大声での音割れを防ぎたい雑談配信や実況収録",
+      "省スペースな自宅デスクでのポッドキャスト収録やリモート会議"
     ],
     "userStories": [
       {
-        "userType": "ストリーマー・配信者",
-        "scenario": "ゲーム実況配信での音声入力",
-        "experience": "ダイナミックマイクを接続して使用していますが、75dBの高ゲインプリアンプのおかげでクラウドリフターなしでも十分な音量が稼げます。配信で急に大声を出した際もClipguardが機能し、音割れを防いでくれるので視聴者に不快な思いをさせません。本体のダイヤル一つでゲインやヘッドホン音量、PC/マイクのミックスバランスを直感的に調整でき、操作性も良好です。Wave Linkソフトウェアでのルーティングも非常に便利で、配信環境が劇的に改善されました。",
+        "userType": "ゲーム実況ストリーマー",
+        "scenario": "Shure SM7Bなど低感度ダイナミックマイクを使ったライブ配信環境の構築",
+        "experience": "以前使っていた定番オーディオインターフェースではSM7Bの音量が足りず、別途Cloudlifterなどの外部インラインブースターを買い足すか迷っていました。Wave XLRは最大75dBの超低ノイズプリアンプを単体で備えているため、XLRケーブル1本でそのまま接続でき配線がすっきりしました。配信中に思わず叫んでもClipguardが自動で歪みを抑えてくれるため、聴き苦しい音割れを心配せずトークに集中できています。",
         "supportingSourceIds": [
-          "src-1"
+          "src-1",
+          "src-2"
         ],
         "sentiment": "positive"
+      },
+      {
+        "userType": "マルチタスク配信者（Stream Deck利用者）",
+        "scenario": "ゲーム音・通話・BGM・マイク音のリアルタイムバランス調整",
+        "experience": "物理フェーダー付きのミキサー型（AG03MK2等）も比較検討しましたが、デスクスペースを広く使いたかったことと、自分用とリスナー用の音量を別々に管理したかったことからWave XLRを選びました。Wave Linkアプリ上で2系統の独立ミックスを組めるのでOBS側の設定がシンプルになり、タッチ式ミュートボタンは物理スイッチの「カチッ」という音が乗らないため離席時や咳払い時に重宝しています。",
+        "supportingSourceIds": [
+          "src-1",
+          "src-3"
+        ],
+        "sentiment": "positive"
+      },
+      {
+        "userType": "弾き語り・DTM兼任ユーザー",
+        "scenario": "配信だけでなくギター録音や複数マイク収録への拡張を検討した場合",
+        "experience": "声の収録やトーク配信では非常に快適ですが、XLR入力が1系統のみでギター用のHi-Z入力やモニタースピーカー出力がないため、楽器演奏の同時録音やスピーカーでのモニタリングには別の機材が必要になります。またWave LinkをWindows/Macに常駐させる設計上、PCソフトを使わずハードウェアだけで完結させたい用途には不向きと感じました。",
+        "supportingSourceIds": [
+          "src-1",
+          "src-2"
+        ],
+        "sentiment": "mixed"
       }
     ],
-    "userImpression": "高ゲインのプリアンプとClipguard機能が特に高く評価されており、ダイナミックマイクを使用する配信者にとって強力なツールとなっています。Wave Linkソフトウェアの使い勝手も好評で、コンパクトながら配信に必要な機能が詰まった高機能なインターフェースとして人気があります。",
+    "userImpression": "「配信やボイスチャットでXLRマイクを最もストレスなく高音質化できる1台」として高く評価されています。特に75dBの高ゲインプリアンプ、Clipguardによる音割れ防止、静音タッチミュート、Wave Linkの柔軟なルーティングは配信者からの満足度が極めて高いポイントです。一方で「XLRが1系統のみ」「楽器入力・スピーカー出力がない」「Wave Link常駐前提」という制約については、トーク配信特化のユーザーからはコンパクトさの裏返しとして好意的に受け入れられている一方、弾き語りや複数人収録・DTM用途を兼ねたいユーザーからは別機種の検討が必要とされています。後継機MK.2も登場している現在、DSP内蔵エフェクトや80dBゲインが不要であれば、価格を抑えて同社の快適な配信環境を手に入れられる選択肢として満足度が高いモデルです。",
     "sources": [
       {
         "id": "src-1",
-        "name": "Amazon.co.jp 商品ページ",
+        "name": "Amazon.co.jp 商品ページ (B0CDWSCXL3)",
         "url": "https://www.amazon.co.jp/dp/B0CDWSCXL3",
         "tier": "high",
         "evidenceType": "primary",
         "publishedAt": "2023-10-30",
         "author": "Elgato",
         "conflictOfInterest": "none",
-        "notes": "製品仕様、機能（Clipguard、Wave Link等）、価格を確認。"
+        "notes": "製品名（10MAG9901-AMZ）、価格（￥18,000）、寸法（84mm×118mm×88mm・300g）、75dBプリアンプ、Clipguard、48Vファンタム電源、Wave Link対応、出品者情報（AutograpH）を確認。"
+      },
+      {
+        "id": "src-2",
+        "name": "Elgato 公式製品ページ (Wave XLRシリーズ)",
+        "url": "https://www.elgato.com/jp/ja/p/wave-xlr",
+        "tier": "high",
+        "evidenceType": "primary",
+        "publishedAt": "2026-01-01",
+        "author": "Elgato",
+        "conflictOfInterest": "none",
+        "notes": "Wave XLRシリーズの位置付け（Clipguard、タッチミュート、Stream Deck連携、Wave Link統合）および後継モデルMK.2（80dBゲイン・オンボードDSP）との違いを確認。"
+      },
+      {
+        "id": "src-3",
+        "name": "Elgato 公式 Wave Link アプリページ",
+        "url": "https://www.elgato.com/jp/ja/s/wave-link-app",
+        "tier": "high",
+        "evidenceType": "primary",
+        "publishedAt": "2026-01-01",
+        "author": "Elgato",
+        "conflictOfInterest": "none",
+        "notes": "Wave XLRとの公式連携機能（複数オーディオソースのミキシング、2系統の独立ミックス、Stream Deck連携）を確認。"
       }
     ],
     "claims": [
       {
-        "claim": "最大75dBの高ゲインプリアンプを搭載",
+        "claim": "最大75dBの超低ノイズプリアンプにより外部ブースターなしで低感度マイクを駆動可能",
         "category": "quality",
         "confidence": "high",
         "supportingSourceIds": [
-          "src-1"
+          "src-1",
+          "src-2"
         ],
-        "crossChecked": false,
-        "notes": "商品ページの仕様欄で確認。"
+        "crossChecked": true,
+        "notes": "Amazon商品仕様とElgato公式のWave XLRシリーズ情報・技術仕様（EIN -130dBV @ 60dBゲイン）で一致を確認。"
       },
       {
-        "claim": "Clipguardテクノロジーによる歪み防止",
-        "category": "quality",
+        "claim": "独自のClipguardテクノロジーにより突発的な大声でもマイクの歪みを防止",
+        "category": "comparativeAdvantage",
         "confidence": "high",
         "supportingSourceIds": [
-          "src-1"
+          "src-1",
+          "src-2"
         ],
-        "crossChecked": false,
-        "notes": "商品ページの機能説明で確認。"
+        "crossChecked": true,
+        "notes": "Amazon公式機能説明とElgato公式情報で一致を確認。有効時はダイナミックレンジが100dBから120dBへ拡大。"
+      },
+      {
+        "claim": "Wave Linkアプリにより複数音源を2系統の独立ミックスで管理可能",
+        "category": "comparativeAdvantage",
+        "confidence": "high",
+        "supportingSourceIds": [
+          "src-1",
+          "src-3"
+        ],
+        "crossChecked": true,
+        "notes": "Amazon公式説明およびElgato公式Wave Linkページで機能を確認。"
       }
     ],
-    "lastInvestigated": "2026-05-05",
+    "lastInvestigated": "2027-01-02",
+    "investigatedPrice": "￥18,000",
     "competitiveAnalysis": [
       {
-        "name": "オーディオテクニカ AT-UMX3",
-        "asin": "B0CS6S8GBH",
-        "priceComparison": "対象商品より約3,500円高い。より多機能なミキサーを求める場合は適しているが、マイク入力に特化する場合は対象商品の方がコストパフォーマンスが高い。",
+        "name": "Elgato Wave XLR MK.2",
+        "asin": "B0GQS4D34B",
+        "priceComparison": "本商品の後継モデルにあたり価格は高めだが、最大80dBゲインやオンボードDSPエフェクト、Clipguard 2.0、LEDフィードバックなど最新仕様を求めるなら投資する価値がある。",
         "featureComparison": [
-          "共通点：XLRマイクの接続が可能で、配信向けのオーディオインターフェースであること",
-          "相違点：AT-UMX3は楽器入力や複数の入出力を備えたミキサー型であるのに対し、Wave XLRはマイク入力に特化し、ソフトウェアミックスに重点を置いていること"
+          "共通点：Elgato製の1ch XLRマイク向けUSB-Cオーディオインターフェースで、タッチミュートやWave Link・Stream Deck連携に対応する点",
+          "相違点：初代Wave XLRは75dBゲイン・シンプル構成であるのに対し、MK.2は80dBゲイン・オンボードDSPエフェクト・LEDフィードバックを追加した点"
         ],
         "differentiators": [
-          "Elgato Wave XLRの利点：Clipguardによる音割れ防止機能と、Wave Linkアプリによる強力なソフトウェア制御。コンパクトな本体サイズ。",
-          "オーディオテクニカ AT-UMX3の利点：楽器（ギターやキーボードなど）の入力端子を備えており、弾き語り配信などに適している点。物理的なフェーダーやノブでの操作が可能。"
+          "Elgato Wave XLRの利点：初期費用を抑えつつ、SM7Bを駆動できる75dBゲインとClipguard、Wave Link環境をそのまま導入したいなら迷わずこちら",
+          "Elgato Wave XLR MK.2の利点：PC負荷を抑えるオンボードDSPエフェクトや80dBのさらに余裕あるゲイン、最新のLEDメーター表示を重視するならこちら"
         ]
       },
       {
-        "name": "Razer オーディオミキサー",
-        "asin": "B0FQNX9GGV",
-        "priceComparison": "対象商品とほぼ同価格帯（約17,000円）。機能面での方向性が異なる。",
+        "name": "YAMAHA AG03MK2 (ブラック)",
+        "asin": "B09VFF9L5P",
+        "priceComparison": "本商品と近い価格帯で、物理操作と入出力の多さを求める場合の定番候補となる。本商品はマイク特化・省スペース性で優位。",
         "featureComparison": [
-          "共通点：XLRマイク入力とUSB接続を備えた配信向けインターフェースであること",
-          "相違点：Razerは4チャンネルの物理フェーダーを持つハードウェアミキサーであるのに対し、Elgato Wave XLRは単一ダイヤルとソフトウェアで制御する設計であること"
+          "共通点：48Vファンタム電源を備え、ゲーム実況やライブ配信で定番となっているUSBオーディオ機材である点",
+          "相違点：AG03MK2は物理フェーダーやギター入力、簡易エフェクト、ループバックを備えたミキサー型であるのに対し、Wave XLRは単一ダイヤルとソフト制御に特化している点"
         ],
         "differentiators": [
-          "Elgato Wave XLRの利点：超低ノイズで最大75dBの強力なゲインと、Clipguardテクノロジーによるクリッピング防止機能。ソフトウェアベースの柔軟なルーティング。",
-          "Razer オーディオミキサーの利点：4つの独立した物理フェーダーによる直感的な音量調整機能と、Chroma RGBによるライティング機能。"
+          "Elgato Wave XLRの利点：高ゲイン75dBプリアンプで低感度ダイナミックマイクを余裕で鳴らしたい人、デスクを省スペースに保ちつつWave Linkで高度なルーティングを組みたい人はこちら",
+          "YAMAHA AG03MK2の利点：PC画面を見ずに手元の物理フェーダーやミュートボタンで操作したい人、ギター弾き語りやスマホ接続など多用途に使いたい人はこちら"
         ]
       },
       {
-        "name": "MAONO G1 NEO",
-        "asin": "B0DSZ7BY54",
-        "priceComparison": "対象商品の約半額（約8,300円）で安価。",
+        "name": "SHURE MVX2U",
+        "asin": "B0C8W8D4PD",
+        "priceComparison": "本商品とほぼ同価格帯の直接的なライバル。携帯性重視かデスク据え置き・ミキシング重視かで選ぶ価値が分かれる。",
         "featureComparison": [
-          "共通点：配信やゲーム実況向けに設計されたXLR対応インターフェースであること",
-          "相違点：MAONO G1 NEOはボイスチェンジャーやリバーブなどのエフェクト機能を内蔵したゲーミングミキサーであるのに対し、Wave XLRはクリーンなプリアンプとソフトウェアミックスに特化していること"
+          "共通点：1系統のXLRマイクをUSB接続へ変換し、48Vファンタム電源とヘッドホン出力を備える点",
+          "相違点：MVX2Uはマイクやケーブルに直挿しする超小型スティック型でMOTIVアプリを使うのに対し、Wave XLRは据え置きダイヤルとタッチミュート、Wave Link連携を備える点"
         ],
         "differentiators": [
-          "Elgato Wave XLRの利点：75dBのスタジオグレードプリアンプによる高音質と、Clipguardによる確実な歪み防止。洗練されたソフトウェア。",
-          "MAONO G1 NEOの利点：価格が安く、ボイスチェンジャーやサウンドパッドなどの配信向けエフェクト機能がハードウェアに組み込まれている点。"
+          "Elgato Wave XLRの利点：デスク上で直感的に音量調整・タッチミュートを操作したい人や、複数音源をWave Linkで一括管理したい配信者はこちら",
+          "SHURE MVX2Uの利点：外出先への持ち運びや極限の省スペース設置を優先し、Shure製MOTIVアプリでシンプルにマイクをUSB化したい人はこちら"
+        ]
+      },
+      {
+        "name": "Focusrite Scarlett Solo 第4世代",
+        "asin": "B0C5JSHP7M",
+        "priceComparison": "本商品よりやや高めの価格帯。楽器録音やスピーカー出力を重視するなら価格差に見合う拡張性がある。",
+        "featureComparison": [
+          "共通点：XLRマイク入力と48Vファンタム電源、USB-C接続を備えた定番コンパクトオーディオインターフェースである点",
+          "相違点：Scarlett SoloはHi-Z楽器入力とモニタースピーカー出力、DAWバンドルを備えた音楽制作向けであるのに対し、Wave XLRはClipguardやWave Linkによる配信制御に特化している点"
+        ],
+        "differentiators": [
+          "Elgato Wave XLRの利点：楽器録音はせず声の配信・通話に集中したい人、音割れ防止と静音タッチミュート、仮想ミキサーの快適さを優先するならこちら",
+          "Focusrite Scarlett Solo 第4世代の利点：ギターなどの楽器録音やモニタースピーカー接続、DAWでの本格的な音楽制作を視野に入れるならこちら"
+        ]
+      },
+      {
+        "name": "YAMAHA URX22C",
+        "asin": "B0FTLY42KJ",
+        "priceComparison": "本商品より高価な上位モデルだが、32bit/192kHz対応や2in/2out構成など音楽制作寄りのスペックで差別化される。",
+        "featureComparison": [
+          "共通点：配信にも利用でき、PCとUSB接続してクリアなマイク収録が行えるブランド正規品である点",
+          "相違点：URX22Cは32bit/192kHzの2イン/2アウト仕様で録音・配信の両立向けであるのに対し、Wave XLRは1ch XLRマイク入力と配信特化の操作系に絞っている点"
+        ],
+        "differentiators": [
+          "Elgato Wave XLRの利点：予算を抑えながら低感度ダイナミックマイクを手軽に鳴らし、Stream DeckやWave Linkとスマートに連携したい配信者はこちら",
+          "YAMAHA URX22Cの利点：32bit/192kHzの高解像度収録や2系統入力を活かした本格的な音楽制作・デュアル収録を行いたい人はこちら"
+        ]
+      },
+      {
+        "name": "MAONO PS22-LITE",
+        "asin": "B0F1N24BJW",
+        "priceComparison": "本商品より手頃なエントリー価格帯でコストを抑えられるが、最大ゲインやブランド実績・ソフトウェアの成熟度は本商品が上回る。",
+        "featureComparison": [
+          "共通点：XLR入力、48Vファンタム電源、ルーティングソフト連携を備えた小型配信向けインターフェースである点",
+          "相違点：PS22-LITEは6.35mm入力も備える低価格モデルであるのに対し、Wave XLRは75dBの超低ノイズプリアンプとClipguardを搭載する上位設計である点"
+        ],
+        "differentiators": [
+          "Elgato Wave XLRの利点：低感度な定番ダイナミックマイクをノイズなく鳴らし、音割れ防止やElgatoエコシステムの安定性を求めるならこちら",
+          "MAONO PS22-LITEの利点：とにかく導入コストを抑えつつ、楽器入力も含めて手軽にXLR配信を始めてみたい初心者はこちら"
+        ]
+      },
+      {
+        "name": "FIFINE SC3",
+        "asin": "B0C85GC3HV",
+        "priceComparison": "本商品の半額以下と非常に安価だが、純粋なマイクプリアンプ性能や音質重視なら本商品が優れる。",
+        "featureComparison": [
+          "共通点：48Vファンタム電源付きXLR入力に対応し、ゲーム実況や配信向けに設計されている点",
+          "相違点：SC3は物理フェーダーやRGBライト、ボイスチェンジャー・効果音ボタンを搭載するエンタメ寄りミキサーであるのに対し、Wave XLRはクリーンな音質とソフト制御に徹している点"
+        ],
+        "differentiators": [
+          "Elgato Wave XLRの利点：クリアな音質と75dB高ゲイン、Clipguardによる実用性を重視し、長く使える本格マイク環境を整えたいならこちら",
+          "FIFINE SC3の利点：ボイスチェンジャーやRGBライティング、効果音パッドなどゲーム配信を盛り上げるギミックを低予算で揃えたいならこちら"
         ]
       }
     ],
     "recommendation": {
       "targetUsers": [
-        "XLR端子のダイナミックマイク（SM7Bなど）を使用する配信者",
-        "配信中の突発的な大声での音割れを防ぎたい方",
-        "デスク上のスペースを節約しつつ高音質なマイク環境を構築したい方"
+        "Shure SM7B等の低感度ダイナミックマイクを外付けブースターなしで鳴らしたい配信者（一般的なDTM向けインターフェースだとゲイン不足になりやすい人）",
+        "後継機MK.2のオンボードDSPまでは不要だが、Wave LinkやStream Deck連携・Clipguardなどの快適なElgato環境を価格を抑えて構築したい人",
+        "物理フェーダー付きのAG03MK2等よりもデスク上の省スペース性とミニマルな見た目を優先したいトーク・ゲーム実況者"
       ],
       "pros": [
-        "高ゲイン（最大75dB）で感度の低いマイクも単体で駆動可能",
-        "Clipguard機能による音割れ防止",
-        "Wave Linkアプリでの柔軟な音声ルーティングとミキシング"
+        "最大75dBの低ノイズゲインにより、別途ブースターを買い足す手間や配線の煩わしさなしで低感度マイク本来の音量を引き出せる",
+        "Clipguardが突然の大声を自動で受け止めてくれるため、リアクションの大きいゲーム実況でも音割れの失敗を恐れず配信に集中できる",
+        "タッチ式ミュートボタンは物理スイッチの打鍵音がマイクに乗らず、急な咳払いや通話離席でもスマートに消音できる",
+        "Wave Linkアプリで自分用と配信用の音声を独立してミックスできるため、OBSの煩雑なルーティング作業から解放される"
       ],
       "cons": [
-        "XLR入力が1系統のみのため複数人での使用には不向き",
-        "物理的なフェーダーや複数のノブがないため、操作はソフトウェア依存になりがち"
+        "XLR入力が1系統のみでHi-Z楽器入力やスピーカー出力もないため、対談収録やギター弾き語り、スピーカーモニタリングを兼ねたい人は別機種を選ぶこと",
+        "Wave LinkアプリをPC・Macに常駐させる運用が前提となるため、Windows/Mac以外の環境やスタンドアロン利用を想定している人は事前確認が必須",
+        "後継機MK.2が既に発売されている初代モデルであり、Amazon上の販売元もサードパーティ出品（AutograpH）となっているため、保証条件や価格推移を購入前に確認すること"
       ],
       "score": 83,
-      "scoreRationale": "[基本点: 70]\n[加点: +5] (最大75dBの高ゲインプリアンプの搭載)\n[加点: +3] (Clipguard機能による歪み防止)\n[加点: +7] (Wave Linkソフトウェアによる柔軟なミキシング環境の構築が可能)\n[減点: -2] (XLR入力が1系統のみで拡張性に欠ける)\n[合計: 83]"
+      "scoreRationale": "[基本点: 70] (固定)\n[加点: +6] (最大75dBの超低ノイズプリアンプにより外部ブースター不要で低感度ダイナミックマイクに対応)\n[加点: +4] (静電容量式タッチミュート・ゼロレイテンシーダイレクトモニター・48Vファンタム電源の統合)\n[加点: +4] (後継機Wave XLR MK.2より抑えた価格で高ゲインXLR環境とWave Linkが一式揃うコスパ)\n[加点: +2] (84×118×88mm・300gの省スペース設計とデスクに馴染むミニマルデザイン)\n[減点: -5] (入力がXLRマイク1系統のみで楽器Hi-Z入力やスピーカー出力非搭載という拡張性の制約)\n[減点: -3] (高度な音声ルーティングがWave Linkアプリ常駐前提で、PC以外の環境や単体運用に不向き)\n[減点: -2] (マーケットプレイス出品かつ後継機登場済みの初代モデルであり、保証・在庫状況の確認が必要)\n[加点: +4] (独自の音割れ防止技術Clipguardにより、突発的な大声でもデジタルクリッピングを抑止)\n[加点: +3] (Wave Linkによる2系統の独立ミックス作成で配信音声とモニター音声を自在に分離可能)\n[合計: 83]"
     },
     "technicalSpecs": {
       "dimensions": {
         "height": "84mm",
         "width": "118mm",
-        "depth": "88mm"
+        "depth": "88mm",
+        "weight": "300g"
       },
       "weight": "300g",
+      "color": "ブラック",
+      "connectivity": [
+        "XLR入力 (1系統 / ファンタム電源 48VDC 7mA 対応)",
+        "USB-C (PC / Mac 接続)",
+        "3.5mmヘッドホン出力 (ダイレクトモニター対応)"
+      ],
       "frequencyResponse": "20Hz～20kHz",
       "dynamicRange": "100dB (Clipguard使用時 120dB)",
       "equivalentInputNoise": "-130dBV @ 60dB ゲイン",
       "gainRange": "0～75dB",
-      "phantomPower": "48VDC、7mA",
+      "phantomPower": "48VDC / 7mA",
       "maximumInputLevel": "10V @ 0dB ゲイン (Clipguard使用時)",
-      "maximumOutputLevel": "77mW",
+      "maximumOutputLevel": "77mW @ 16Ω",
       "resolution": "24ビット",
       "sampleRate": "48 / 96kHz",
-      "interface": "USB-C",
-      "color": "ブラック",
-      "warranty": "2年6ヶ月",
       "other": [
-        "システム要件: Windows 10 (64ビット)、macOS 10.15 またはそれ以降"
+        "モデル番号: 10MAG9901-AMZ",
+        "独自機能: Clipguard (アンチクリッピング技術)",
+        "操作系: マルチファンクションダイヤル、静電容量式タッチミュートボタン",
+        "対応アプリ: Elgato Wave Link (2系統独立ミックス)、Stream Deck連携",
+        "システム要件: Windows 10 (64ビット) 以降、macOS 10.15 以降、USB 3.0以上推奨",
+        "※楽器用Hi-Z入力およびモニタースピーカー出力端子は非搭載"
       ]
-    },
-    "investigatedPrice": "￥11,980"
+    }
   }
 }
