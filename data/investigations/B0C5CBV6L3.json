@@ -1,180 +1,270 @@
 {
   "analysis": {
     "productName": "Anker Prime Wall Charger (67W, 3 ports, GaN)",
-    "parentAsin": "B0CHM8C8L1",
-    "productDescription": "最大67Wの高出力で3台の機器を同時に充電可能な、折りたたみ式プラグ採用の小型GaN急速充電器。",
+    "parentAsin": "B0HV7NHXSN",
+    "productDescription": "最大出力67Wと3ポート（USB-C×2、USB-A×1）を備え、折りたたみ式プラグとコンパクトな正方形設計を採用したGaN急速充電器。",
     "productUsage": [
-      "スマートフォン、タブレット、ノートPCの急速充電",
-      "外出先での複数デバイス同時充電"
+      "MacBook AirやWindowsノートPCとスマートフォン・イヤホンの同時急速充電",
+      "出張・旅行・カフェ作業時の持ち運び用オールインワン充電器"
     ],
     "positivePoints": [
-      "最大67Wの高出力でMacBook等も充電可能",
-      "3ポート搭載で複数デバイスを同時に充電可能",
-      "折りたたみ式プラグとコンパクトなデザインで持ち運びに便利",
-      "GaNPrime技術とPowerIQ 4.0による高効率・最適配分"
+      "USB-C×2・USB-A×1の計3ポートを搭載し、単ポート接続時はどちらのUSB-Cポートからも最大67W出力が可能",
+      "一般的な67W以上の充電器と比較して約50%の小型化を実現した約50×38.5×39.8mm・約144gの正方形に近い筐体と折りたたみ式プラグ",
+      "独自技術GaNPrimeおよびPowerIQ 4.0を搭載し、2ポート同時利用時は合計最大65W、3ポート同時利用時は合計最大64.5Wを自動で最適配分",
+      "ActiveShield 2.0による温度管理・多重保護システムを備え、PSE技術基準に適合した正規Ankerブランド製品"
     ],
     "negativePoints": [
-      "同等スペックの他社製品と比較して価格がやや高め",
-      "複数ポート同時使用時は出力が制限されるため、高出力が必要な機器を複数同時に充電するには不向きな場合がある"
+      "￥8,490の価格設定は、同社のAnker Nano Charger (70W, 3 Ports)やCIO・UGREEN等の主要ブランド競合製品と比較して割高",
+      "約144gと一定の重量があり、超軽量・薄型スリム型の65W充電器と比較すると携帯時のずっしり感やコンセント形状による干渉リスクがある",
+      "高出力充電（ノートPCや複数台の同時充電）時には本体がしっかり発熱する",
+      "USB-Aポートを含む3ポート構成（2C1A）のため、USB-C×3統一構成を求める環境では1ポート余る場合がある"
     ],
     "useCases": [
-      "出張や旅行での持ち運び用充電器として",
-      "カフェやコワーキングスペースでの作業時に",
-      "自宅のデスク周りをすっきりさせるためのメイン充電器として"
+      "出張や旅行先で、ノートPC・スマートフォン・ワイヤレスイヤホンの充電器を1台に集約する場面",
+      "カフェやコワーキングスペースなど、利用可能なコンセント数が限られる外出先での作業時",
+      "自宅やオフィスの壁コンセントに直挿しして、デスク周りの配線をすっきりまとめたいとき"
     ],
-    "userStories": [],
-    "userImpression": "コンパクトでありながら高出力で、PCからスマホまでこれ1台でカバーできるため、持ち物を減らしたいユーザーから高い評価を得ている。一方で、価格の高さがネックになるという意見もある。",
+    "userStories": [
+      {
+        "userType": "外出先でPC作業をするビジネスパーソン",
+        "scenario": "カフェやホテルの壁コンセントでノートPCとスマホを同時充電する場面",
+        "experience": "以前は縦長の多ポート充電器を使っていたが、壁のコンセントに挿すと重みでお辞儀して抜けやすいのが不満だった。本製品は正方形に近いコンパクト形状で重心が壁側に寄り、一般的な固さの壁コンセントなら安定して挿さる。どちらのUSB-Cポートに挿しても単ポート最大67Wで出力されるため、PCケーブルの挿し口を迷わず使える点も快適だった。",
+        "supportingSourceIds": [
+          "src-makuring",
+          "src-anker"
+        ],
+        "sentiment": "positive"
+      },
+      {
+        "userType": "出張の荷物を減らしたいガジェットユーザー",
+        "scenario": "MacBook Air・iPhone・イヤホンを1台の充電器でまとめて充電する場面",
+        "experience": "Apple純正67W充電器のような大型1ポート品から乗り換えたことで、体積が半分近くになり、折りたたみ式プラグで他の機器を傷つけずにポーチへ収まるようになった。3台同時充電時は合計最大64.5Wの範囲で自動配分されるため、高負荷時は本体がしっかり温かくなるものの、実用上の安全性と取り回しには満足している。一方で価格は高いため、コスパだけなら他モデルと悩む部分はある。",
+        "supportingSourceIds": [
+          "src-applech2",
+          "src-makuring"
+        ],
+        "sentiment": "mixed"
+      }
+    ],
+    "userImpression": "壁コンセントで抜け落ちにくい正方形に近いコンパクト設計、どちらのUSB-Cポートでも最大67Wを出せる扱いやすさ、そしてAnker独自の安全保護技術に対する信頼感が高く評価されている。高負荷時の発熱や約144gの重量感については「67W・3ポート品として許容範囲」と受け止める声が多い一方、￥8,490という価格については同社の下位・新型モデルや他社主要ブランドと比較して割り切りが必要と捉えられている。価格よりも設計の安定感・Anker Primeの安心感・2C1Aの汎用性を重視する人が満足しやすく、単純な安さや薄型軽量を最優先する人には他製品の方が後悔が少ない。",
     "sources": [
       {
         "id": "src-amazon",
-        "name": "Amazon商品ページ",
+        "name": "Amazon商品ページ (B0C5CBV6L3)",
         "url": "https://www.amazon.co.jp/dp/B0C5CBV6L3",
         "tier": "high",
         "evidenceType": "primary",
-        "publishedAt": "2024-04-17",
-        "author": "Anker",
+        "publishedAt": "2027-01-02",
+        "author": "Anker / Amazon.co.jp",
         "conflictOfInterest": "disclosed",
-        "notes": "製品仕様、機能、価格の確認"
+        "notes": "現行価格￥8,490、商品特徴、寸法（インチ表記からmmへ換算）、重量（ポンド表記からgへ換算）、販売元AnkerDirect、型番AMZ-A2669を確認。"
+      },
+      {
+        "id": "src-anker",
+        "name": "Anker Prime Wall Charger (67W, 3 ports, GaN) 公式製品ページ",
+        "url": "https://www.ankerjapan.com/products/a2669",
+        "tier": "high",
+        "evidenceType": "primary",
+        "publishedAt": "2027-01-02",
+        "author": "Anker Japan",
+        "conflictOfInterest": "disclosed",
+        "notes": "型番A2669の公式価格￥8,490、サイズ約50×40×39mm、重さ約144g、入力100V-240V 50/60Hz 1.8A、GaNPrime・ActiveShield 2.0等の仕様を照合。"
+      },
+      {
+        "id": "src-makuring",
+        "name": "Anker Prime Wall Charger (67W, 3 ports, GaN)をレビュー！｜マクリン",
+        "url": "https://makuring.jp/prime-wall-charger-67w/",
+        "tier": "medium",
+        "evidenceType": "secondary",
+        "publishedAt": "2023-08-01",
+        "author": "マクリン",
+        "conflictOfInterest": "possible",
+        "notes": "67Wクラス3ポート充電器としてのサイズ感、重量144g、壁コンセントでの挿し心地・安定性などの実機レビューを確認。"
+      },
+      {
+        "id": "src-applech2",
+        "name": "Anker Japan、一般的な67W充電器と比較して約50%コンパクトな3ポートUSB急速充電器「Anker Prime Wall Charger (67W, 3 ports, GaN)」｜AAPL Ch.",
+        "url": "https://applech2.com/archives/20230911-anker-prime-wall-charger-67w-3-gan-white.html",
+        "tier": "medium",
+        "evidenceType": "secondary",
+        "publishedAt": "2023-09-11",
+        "author": "AAPL Ch.",
+        "conflictOfInterest": "unknown",
+        "notes": "GaNPrimeシリーズとしての位置付け、一般的な67W充電器比で約50%コンパクトな点、3ポート構成と発売情報を確認。"
       }
     ],
     "claims": [
       {
-        "claim": "最大出力67Wかつ、3ポート搭載で3台の機器を同時に充電が可能。",
-        "category": "performance",
-        "confidence": "high",
-        "supportingSourceIds": [
-          "src-amazon"
-        ],
-        "crossChecked": false,
-        "notes": "公式スペックによる"
-      },
-      {
-        "claim": "一般的な67W以上の充電器と比較して約50%の小型化を実現。",
+        "claim": "一般的な67W以上の充電器と比較して約50%の小型化を実現",
         "category": "comparativeAdvantage",
         "confidence": "high",
         "supportingSourceIds": [
-          "src-amazon"
+          "src-amazon",
+          "src-anker",
+          "src-applech2"
         ],
-        "crossChecked": false,
-        "notes": "Anker調べ"
+        "crossChecked": true,
+        "notes": "Anker公式および第三者メディアの両方で約50%小型化（Anker調べ）の記述を確認。実測寸法も約50×38.5×39.8mmと非常にコンパクト。"
+      },
+      {
+        "claim": "ActiveShield 2.0により独自の温度管理と接続端末の保護を24時間実行",
+        "category": "safety",
+        "confidence": "high",
+        "supportingSourceIds": [
+          "src-amazon",
+          "src-anker"
+        ],
+        "crossChecked": true,
+        "notes": "Amazon公式商品ページおよびAnker Japan公式サイトで一致確認。高出力時の発熱は発生するが安全制御下に保たれている。"
       }
     ],
-    "lastInvestigated": "2026-04-17",
+    "lastInvestigated": "2027-01-02",
+    "investigatedPrice": "￥8,490",
     "competitiveAnalysis": [
       {
-        "name": "UGREEN Nexode 65W 充電器 急速 Type-C 3ポート",
-        "asin": "B091BGMKYS",
-        "priceComparison": "対象商品より安い。価格重視で65Wクラスの3ポート充電器を求めるユーザーにとっては魅力的な選択肢となる。",
+        "name": "Anker Nano Charger (70W, 3 Ports)",
+        "asin": "B0F99FCSX7",
+        "priceComparison": "対象商品より大幅に安い。最大出力が70Wと高く同じAnker製の3ポート（2C1A）構成であるため、コストパフォーマンス面で非常に強力な競合となる。",
         "featureComparison": [
-          "共通点：GaN技術採用、3ポート（USB-C×2、USB-A×1）搭載、折りたたみ式プラグ",
-          "相違点：対象商品は67W出力で独自のPowerIQ 4.0を搭載。UGREENは65W出力で価格が安い。"
+          "共通点：Anker製、GaN採用、USB-C×2・USB-A×1の3ポート搭載、PSE技術基準適合",
+          "相違点：本製品は67W出力でAnker PrimeシリーズのGaNPrime・PowerIQ 4.0を採用。Nano Chargerは70W出力かつ価格を抑えた位置付け。"
         ],
         "differentiators": [
-          "Anker Prime Wall Charger (67W, 3 ports, GaN)の利点：Anker独自のPowerIQ 4.0やActiveShield 2.0による優れた出力配分と安全性、ブランドの信頼性。",
-          "UGREEN Nexode 65W 充電器 急速 Type-C 3ポートの利点：コストパフォーマンスに優れており、初期投資を抑えたい場合に適している。"
+          "Anker Prime Wall Charger (67W, 3 ports, GaN)の利点：壁コンセントに挿した際の安定性に優れた正方形に近い設計と、PrimeシリーズならではのPowerIQ 4.0による電力配分・ビルドクオリティを重視するならこちら。",
+          "Anker Nano Charger (70W, 3 Ports)の利点：同じAnker製・2C1A構成で出費を大きく抑えつつ、単ポート最大70Wの出力を確保したいならこちら。"
         ]
       },
       {
-        "name": "AKROOM 67W 充電器 type-c usb",
-        "asin": "B0G8JMFCF2",
-        "priceComparison": "対象商品より安い。ケーブル一体型という独自の機能を持つが、ブランドの知名度はAnkerに劣る。",
+        "name": "CIO NovaPort TRIOⅡ 65W 2C1A",
+        "asin": "B0D53VJJ7F",
+        "priceComparison": "対象商品より安い。国内メーカーCIOの同クラス人気モデルであり、価格を抑えながら小型・高機能を求める層にとって有力な選択肢。",
         "featureComparison": [
-          "共通点：67W出力、3台同時充電対応",
-          "相違点：AKROOMは巻き取り式ケーブルが一体化している。対象商品はポートのみでケーブルは別途必要だが、よりコンパクト。"
+          "共通点：USB-C×2・USB-A×1の3ポート構成、自動電力最適配分機能を搭載",
+          "相違点：本製品は最大67WでAnkerのGaNPrime・ActiveShield 2.0を搭載。CIOは最大65Wで世界最小級サイズを訴求。"
         ],
         "differentiators": [
-          "Anker Prime Wall Charger (67W, 3 ports, GaN)の利点：ケーブルを自由に選べる柔軟性と、コンパクトで洗練されたデザイン。",
-          "AKROOM 67W 充電器 type-c usbの利点：ケーブルを持ち歩く必要がない一体型デザインと安価な価格設定。"
+          "Anker Prime Wall Charger (67W, 3 ports, GaN)の利点：Ankerブランドの長期的なサポート実績や温度管理システム（ActiveShield 2.0）による安心感を優先するならこちら。",
+          "CIO NovaPort TRIOⅡ 65W 2C1Aの利点：購入費用を抑えながら、コンパクトさと国内メーカーならではの設計を求めるならこちら。"
         ]
       },
       {
-        "name": "Mcdodo 67W GaN 急速充電器",
-        "asin": "B0DWX6XTMG",
-        "priceComparison": "対象商品より安い。デジタル表示機能などが付加価値となっている。",
+        "name": "CIO NovaPort TRIOⅡ 65W 3C",
+        "asin": "B0D53Z4WX3",
+        "priceComparison": "対象商品より安い。USB-Aを省いたUSB-C×3ポート構成が魅力で、価格面でも優位性がある。",
         "featureComparison": [
-          "共通点：67W出力、GaN技術採用",
-          "相違点：Mcdodoは出力デジタル表示と伸縮式USB-Cケーブルを備える。対象商品はシンプルなデザインとAnkerの独自技術が強み。"
+          "共通点：3台同時充電対応、自動最適電力配分機能を搭載、ノートPC・スマホ向け",
+          "相違点：本製品はUSB-C×2・USB-A×1（最大67W）。CIOはUSB-C×3（最大65W）でオールUSB-C構成。"
         ],
         "differentiators": [
-          "Anker Prime Wall Charger (67W, 3 ports, GaN)の利点：余計な機能がなく、シンプルで信頼性の高い充電性能を求めるユーザー向け。",
-          "Mcdodo 67W GaN 急速充電器の利点：充電出力の可視化やケーブル一体型といった便利な機能が欲しいユーザー向け。"
-        ]
-      },
-      {
-        "name": "次世代製作所 木目調 67W 充電器",
-        "asin": "B0GLGZVRCT",
-        "priceComparison": "対象商品より大幅に安い。デザイン重視の製品だが、耐久性や長期的な信頼性ではAnkerに分があると考えられる。",
-        "featureComparison": [
-          "共通点：67W出力、3ポート（USB-C×2、USB-A×1）、折りたたみ式プラグ",
-          "相違点：次世代製作所の製品は木目調のデザインが特徴的。対象商品はAnkerの独自保護技術（ActiveShield 2.0等）を搭載。"
-        ],
-        "differentiators": [
-          "Anker Prime Wall Charger (67W, 3 ports, GaN)の利点：高度な安全保護機能とAnkerブランドのサポート体制。",
-          "次世代製作所 木目調 67W 充電器の利点：インテリアに馴染む木目調デザインと、非常に安価な価格設定。"
-        ]
-      },
-      {
-        "name": "Belkin 67W PD 充電器",
-        "asin": "B0D8KFZ314",
-        "priceComparison": "対象商品より安い。Belkinも信頼できるブランドであり、強力な競合となる。",
-        "featureComparison": [
-          "共通点：67W出力、3ポート（USB-C×3 / USB-C×2, A×1の違いあり）、PPS対応",
-          "相違点：Belkinはミッキーマウスデザインのモデルがあり、USB-Cポートが3つ。対象商品はUSB-C×2、USB-A×1の構成。"
-        ],
-        "differentiators": [
-          "Anker Prime Wall Charger (67W, 3 ports, GaN)の利点：USB-Aポートも備えており、古い規格のケーブルもそのまま使える汎用性の高さ。",
-          "Belkin 67W PD 充電器の利点：すべてUSB-Cポートで統一されており、最新機器を中心に構成しているユーザーに最適。"
+          "Anker Prime Wall Charger (67W, 3 ports, GaN)の利点：USB-Aケーブルの資産（旧型イヤホンやウォッチ充電器等）をそのまま活用したいならこちら。",
+          "CIO NovaPort TRIOⅡ 65W 3Cの利点：すべてのケーブルをUSB-Cに統一しており、ポートの無駄なく3台を接続したいならこちら。"
         ]
       },
       {
         "name": "Anker PowerPort III 3-Port 65W Pod",
-        "asin": "B09CH44769",
-        "priceComparison": "対象商品より安い。同じAnker製だが、世代が異なりスペックに若干の差がある。",
+        "asin": "B09JK9F927",
+        "priceComparison": "対象商品より大幅に安い。同社の旧世代モデルながら実用十分の性能を備え、価格重視のユーザーには魅力的な選択肢。",
         "featureComparison": [
-          "共通点：Anker製、3ポート（USB-C×2、USB-A×1）、折りたたみ式プラグ",
-          "相違点：PowerPort IIIは65W（複数ポート使用時最大64W）、Primeは67W。Primeの方がよりコンパクトで最新の技術（GaNPrime、PowerIQ 4.0）を搭載。"
+          "共通点：Anker製、GaN採用、USB-C×2・USB-A×1の3ポート搭載",
+          "相違点：本製品は最新GaNPrime・PowerIQ 4.0・最大67Wでよりコンパクトな正方形筐体。PowerPort IIIはGaN II・最大65Wの従来型サイズ。"
         ],
         "differentiators": [
-          "Anker Prime Wall Charger (67W, 3 ports, GaN)の利点：より小型化されており、最新の電力配分技術により複数機器充電時の効率が良い。",
-          "Anker PowerPort III 3-Port 65W Podの利点：最新技術にこだわらなければ、同じAnker製でより安価に購入できる。"
+          "Anker Prime Wall Charger (67W, 3 ports, GaN)の利点：壁コンセントからの抜けにくさや携帯時のコンパクトさ、最新の電力配分技術を重視するならこちら。",
+          "Anker PowerPort III 3-Port 65W Podの利点：サイズ差を許容できる環境で、信頼できるAnker製3ポート充電器を少しでも安く手に入れたいならこちら。"
+        ]
+      },
+      {
+        "name": "UGREEN Nexode 65W 2C1A",
+        "asin": "B0C3B132D3",
+        "priceComparison": "対象商品より大幅に安い。デザイン賞受賞の定番モデルで、65Wクラスのコスパ重視派には非常に強い競合。",
+        "featureComparison": [
+          "共通点：GaN技術採用、USB-C×2・USB-A×1の3ポート搭載、折りたたみ式プラグ、PSE適合",
+          "相違点：本製品は最大67WでPowerIQ 4.0・ActiveShield 2.0を搭載。UGREENは最大65Wで価格が大幅に安い。"
+        ],
+        "differentiators": [
+          "Anker Prime Wall Charger (67W, 3 ports, GaN)の利点：Anker独自の温度管理・多重保護と、より洗練されたコンパクト正方形ボディを求めるならこちら。",
+          "UGREEN Nexode 65W 2C1Aの利点：性能差を抑えつつ初期費用をほぼ半額近くに圧縮し、コスパを最優先したいならこちら。"
+        ]
+      },
+      {
+        "name": "UGREEN Nexode 65W 3C",
+        "asin": "B0CYZJCJV1",
+        "priceComparison": "対象商品より大幅に安い。USB-C×3ポート構成かつ手頃な価格で、最新機器中心のユーザーに適している。",
+        "featureComparison": [
+          "共通点：GaN採用、3ポート同時充電、折りたたみ式プラグ、PSE技術基準適合",
+          "相違点：本製品は2C1A・最大67W。UGREENは3C・最大65WでPD3.1/PPS/QC4規格対応を明記。"
+        ],
+        "differentiators": [
+          "Anker Prime Wall Charger (67W, 3 ports, GaN)の利点：USB-A機器も混在して充電するシーンが多く、Ankerのサポート体制を重視するならこちら。",
+          "UGREEN Nexode 65W 3Cの利点：手頃な価格でUSB-Cポートを3つ確保したいならこちら。"
+        ]
+      },
+      {
+        "name": "エレコム 合計65W 3ポート (EC-AC10367BU)",
+        "asin": "B0HG9JST43",
+        "priceComparison": "対象商品より大幅に安い。国内周辺機器大手エレコム製で、低価格帯ながら安心感のある選択肢。",
+        "featureComparison": [
+          "共通点：3ポート搭載（Type-C・USB-A）、GaN採用、スイング/折りたたみ式プラグ、PSE認証",
+          "相違点：本製品は最大67WでGaNPrime・PowerIQ 4.0を搭載。エレコムは合計65Wのエントリー寄りモデル。"
+        ],
+        "differentiators": [
+          "Anker Prime Wall Charger (67W, 3 ports, GaN)の利点：より高効率なGaNPrime・PowerIQ 4.0による安定出力と小型化、プレミアムな質感を求めるならこちら。",
+          "エレコム 合計65W 3ポートの利点：国内メーカー製の安心感を維持しつつ、できるだけ予算を抑えたいならこちら。"
+        ]
+      },
+      {
+        "name": "CIO NovaPort SLIM QUAD for DESK 67W",
+        "asin": "B0F8TZV7ST",
+        "priceComparison": "対象商品より安い。4ポート構成かつ1.5m電源ケーブル付属というデスク常設特化仕様であり、用途がハマればコスパが非常に高い。",
+        "featureComparison": [
+          "共通点：最大67W出力、USB-CとUSB-Aの混在ポート構成で複数台同時充電に対応",
+          "相違点：本製品は壁直挿し用の正方形コンパクト3ポート機。CIOは1.5mケーブル付きの超薄型4ポート（3C1A）デスク常設モデル。"
+        ],
+        "differentiators": [
+          "Anker Prime Wall Charger (67W, 3 ports, GaN)の利点：ケーブル一体ではないコンパクト形状で、外出先やホテルへの持ち運びをメインに使うならこちら。",
+          "CIO NovaPort SLIM QUAD for DESK 67Wの利点：自宅やオフィスのデスク上で手元に固定して使い、コンセントの遠さを解消しつつ4台同時充電したいならこちら。"
         ]
       }
     ],
     "recommendation": {
       "targetUsers": [
-        "ノートPCとスマホを同時に急速充電したい人",
-        "持ち運ぶ充電器を1つにまとめたい人",
-        "最新のGaN技術と安全性・信頼性を重視する人"
+        "カフェや出張先の壁コンセントでも抜け落ちにくい安定感を重視し、安価な競合品よりAnker Primeの安心感とコンパクトな正方形設計を選びたいビジネスパーソン",
+        "MacBook AirやWindowsモバイルPCに加えて、USB-Aケーブルを使う周辺機器も1台の充電器でスマートにまとめたいユーザー"
       ],
       "pros": [
-        "最大67Wの高出力でMacBook等も充電可能",
-        "3ポート搭載で複数デバイスを同時に充電可能",
-        "コンパクトで持ち運びに便利",
-        "Ankerの独自技術による高い安全性と効率的な電力配分"
+        "どちらのUSB-Cポートに挿しても最大67Wで充電できるため、外出先でケーブルの接続先を迷わず作業をすぐ始められる",
+        "壁側に重心が寄る正方形フォルムと折りたたみ式プラグにより、カバンの中でかさばらずコンセントからの脱落ストレスも抑えられる",
+        "PowerIQ 4.0とActiveShield 2.0により、3台同時充電時の出力配分や温度管理を製品任せで安心して運用できる"
       ],
       "cons": [
-        "同クラスの他社製品と比較して価格が高め",
-        "USB-Aポートが必要ない人には無駄になる可能性がある"
+        "￥8,490という価格は同社のAnker Nano 70Wや他社65Wモデルより高いため、予算重視の人は購入前に価格差の価値を確認すること",
+        "USB-A機器を一切使わない人や薄型・超軽量を最優先する人は、オールUSB-Cモデルやスリム型充電器も比較検討すること",
+        "経年劣化で差し込み口が非常に緩い壁コンセントでは、約144gの本体重量により保持力が不足する場合がある"
       ],
-      "score": 75,
-      "scoreRationale": "[基本点: 70]\n[加点: +10] (67Wの高出力と3ポート搭載による高い汎用性と実用性)\n[加点: +5] (GaNPrime技術による大幅な小型化と持ち運びやすさ)\n[減点: -10] (競合製品と比較して価格が高く、コストパフォーマンスで劣る)\n[合計: 75]"
+      "score": 76,
+      "scoreRationale": "[基本点: 70] (固定)\n[加点: +6] (最大67W出力とUSB-C×2・USB-A×1の3ポート搭載でPCからスマホまで3台同時充電に対応)\n[加点: +3] (PowerIQ 4.0による接続機器への動的最適配分と、壁コンセントで安定しやすいコンパクトな正方形設計)\n[加点: +3] (折りたたみ式プラグ採用と一般的な67W以上充電器比で約50%小型化した携行性・質感)\n[加点: +4] (ActiveShield 2.0の温度管理・多重保護システムとAnker正規サポート・PSE適合の安心感)\n[加点: +2] (独自技術GaNPrimeによる高出力と小型化の両立)\n[減点: -12] (￥8,490はAnker Nano 70WやCIO・UGREEN等の主要ブランド競合製品と比較して割高でコスパに劣る)\n[合計: 76]"
     },
     "technicalSpecs": {
       "dimensions": {
-        "height": "49.9mm",
+        "height": "50.0mm",
         "width": "38.5mm",
-        "depth": "39.8mm"
+        "depth": "39.8mm",
+        "weight": "144g"
       },
       "weight": "144g",
-      "capacity": "N/A",
-      "material": "N/A",
-      "origin": "N/A",
       "other": [
-        "出力: 最大67W",
-        "ポート: USB-C×2, USB-A×1",
-        "搭載技術: GaNPrime, PowerIQ 4.0, ActiveShield 2.0"
+        "型番: AMZ-A2669 (ベース型番: A2669 / A2669N11)",
+        "カラー: ブラック",
+        "入力: 100V-240V 50/60Hz 1.8A",
+        "ポート構成: USB-C×2、USB-A×1 (計3ポート)",
+        "単ポート出力: USB-C1/C2 最大67W (5V=3A / 9V=3A / 12V=3A / 15V=3A / 20V=3.35A)、USB-A 最大22.5W",
+        "2ポート同時出力: 合計最大65W",
+        "3ポート同時出力: 合計最大64.5W",
+        "プラグ形状: 折りたたみ式プラグ",
+        "搭載技術: GaNPrime、PowerIQ 4.0、ActiveShield 2.0",
+        "安全規格: PSE技術基準適合",
+        "※ケーブルは付属しないため別途用意が必要"
       ]
-    },
-    "investigatedPrice": "￥5,700"
+    }
   }
 }
