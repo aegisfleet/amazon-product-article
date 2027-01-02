@@ -28,7 +28,7 @@
 
     let toastTimer = null;
     let quickModalAsin = null;
-    let quickModalTriggerEl = null;
+    let restoreQuickModalFocus = null;
 
     // ---- ヘルパー ----
 
@@ -111,11 +111,28 @@
     }
 
     function getFocusableElements(container) {
-        if (!container || typeof container.querySelectorAll !== 'function') return [];
-        const selectors = 'a[href], button:not([disabled]), input:not([disabled]), select:not([disabled]), textarea:not([disabled]), [tabindex]:not([tabindex="-1"])';
+        const selectors = 'a[href], button, input, select, textarea, [tabindex]';
         return Array.from(container.querySelectorAll(selectors)).filter(function (el) {
-            return !el.hasAttribute('hidden') && el.getAttribute('aria-hidden') !== 'true';
+            return el.tabIndex >= 0 && !el.matches(':disabled') && el.getClientRects().length > 0 &&
+                !el.closest('[aria-hidden="true"], [inert]');
         });
+    }
+
+    function trapModalTab(event, modal) {
+        if (event.key !== 'Tab') return;
+        const focusable = getFocusableElements(modal);
+        const first = focusable[0];
+        const last = focusable[focusable.length - 1];
+        const active = document.activeElement;
+        if (!focusable.includes(active) || active === (event.shiftKey ? first : last)) {
+            event.preventDefault();
+            (event.shiftKey ? last : first)?.focus();
+        }
+    }
+
+    function restoreModalFocus(trigger, fallback) {
+        trigger?.focus?.();
+        if (document.activeElement !== trigger) fallback?.()?.focus();
     }
 
     function sanitizeItem(raw, fallbackIndex, validIdsSet) {
@@ -233,6 +250,28 @@
         } catch {
             // quota / security エラーは無視
             return false;
+        }
+    }
+
+    function saveItemsAndMeta(items, meta) {
+        if (!items) return saveMeta(meta) ? null : 'meta';
+
+        let previous;
+        try {
+            previous = globalThis.localStorage.getItem(STORAGE_KEY);
+        } catch {
+            return 'items';
+        }
+        if (!saveFavorites(items)) return 'items';
+        if (saveMeta(meta)) return null;
+
+        // A failed setItem leaves its key unchanged. Restore only the key that was written.
+        try {
+            if (previous === null) globalThis.localStorage.removeItem(STORAGE_KEY);
+            else globalThis.localStorage.setItem(STORAGE_KEY, previous);
+            return 'meta';
+        } catch {
+            return 'rollback';
         }
     }
 
@@ -388,8 +427,7 @@
         }
 
         // アイテム自体は削除せず、該当 listId のみ取り除く（2キー更新のためロールバック対応）
-        const prevItems = loadFavorites();
-        const items = prevItems.map(function (item) { return Object.assign({}, item); });
+        const items = loadFavorites();
         let changed = false;
         items.forEach(function (item) {
             if (!Array.isArray(item.listIds)) return;
@@ -403,13 +441,7 @@
                 }
             }
         });
-        if (changed && !saveFavorites(items)) {
-            return false;
-        }
-        if (!saveMeta(meta)) {
-            if (changed) saveFavorites(prevItems);
-            return false;
-        }
+        if (saveItemsAndMeta(changed ? items : null, meta)) return false;
         dispatchFavoritesUpdatedEvent('lists-update', null, null);
         return true;
     }
@@ -421,16 +453,14 @@
             ? listId
             : DEFAULT_LIST_ID;
         meta.activeListId = nextId;
-        saveMeta(meta);
-        return nextId;
+        return saveMeta(meta) ? nextId : null;
     }
 
     function setSortMode(sortMode) {
         const meta = loadMeta();
         const nextMode = VALID_SORT_MODES.has(sortMode) ? sortMode : DEFAULT_SORT_MODE;
         meta.sortMode = nextMode;
-        saveMeta(meta);
-        return nextMode;
+        return saveMeta(meta) ? nextMode : null;
     }
 
     // ---- アイテム属性（リスト所属・ピン留め・メモ・順序） ----
@@ -757,13 +787,15 @@
             nextMeta.activeListId = DEFAULT_LIST_ID;
         }
 
-        const prevItems = loadFavorites();
-        if (!saveFavorites(finalItems)) {
+        const failure = saveItemsAndMeta(finalItems, nextMeta);
+        if (failure === 'items') {
             return { ok: false, error: 'お気に入り商品の保存に失敗しました。ブラウザの保存容量を確認してください。' };
         }
-        if (!saveMeta(nextMeta)) {
-            saveFavorites(prevItems);
+        if (failure === 'meta') {
             return { ok: false, error: 'リスト設定の保存に失敗しました。元の状態に戻しました。' };
+        }
+        if (failure === 'rollback') {
+            return { ok: false, error: 'リスト設定の保存に失敗し、元の状態にも戻せませんでした。' };
         }
         dispatchFavoritesUpdatedEvent('import', null, null);
         return {
@@ -786,10 +818,11 @@
             modal.setAttribute('aria-hidden', 'true');
         }
         quickModalAsin = null;
-        if (quickModalTriggerEl && quickModalTriggerEl.isConnected && typeof quickModalTriggerEl.focus === 'function') {
-            quickModalTriggerEl.focus();
-        }
-        quickModalTriggerEl = null;
+        const restore = restoreQuickModalFocus;
+        restoreQuickModalFocus = null;
+        restore?.();
+        const toast = document.activeElement?.closest('.favorite-toast.is-visible');
+        if (toast) scheduleToastDismissal(toast);
     }
 
     function renderQuickListModalContent(modal) {
@@ -909,8 +942,8 @@
                 return;
             }
             if (quickModalAsin && !toggleItemList(quickModalAsin, res.list.id)) {
-                errorEl.textContent = 'リストは作成しましたが、商品への割り当て保存に失敗しました。';
                 renderQuickListModalContent(modal);
+                errorEl.textContent = 'リストは作成しましたが、商品への割り当て保存に失敗しました。';
                 return;
             }
             input.value = '';
@@ -943,19 +976,30 @@
         return modal;
     }
 
-    function openQuickListModal(asin) {
-        if (typeof document === 'undefined' || !asin) return;
-        quickModalTriggerEl = document.activeElement instanceof HTMLElement ? document.activeElement : null;
-        quickModalAsin = asin;
+    function openQuickListModal(asin, trigger, fallback) {
+        if (typeof document === 'undefined' || !asin || !isFavorite(asin)) return;
+        trigger = trigger || document.activeElement;
         const modal = ensureQuickListModal();
+        if (!modal.classList.contains('is-open')) {
+            restoreQuickModalFocus = function () { restoreModalFocus(trigger, fallback); };
+        }
+        quickModalAsin = asin;
         renderQuickListModalContent(modal);
         modal.classList.add('is-open');
         modal.setAttribute('aria-hidden', 'false');
-        const focusable = getFocusableElements(modal);
-        if (focusable.length > 0) focusable[0].focus();
+        getFocusableElements(modal)[0]?.focus();
     }
 
     // ---- UI 更新 & トースト表示 ----
+
+    function scheduleToastDismissal(toast) {
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(function () {
+            toast.classList.remove('is-visible');
+            toast.inert = true;
+            toastTimer = null;
+        }, 4500);
+    }
 
     /** トースト通知を表示する */
     function showToast(message, actionType, options) {
@@ -990,8 +1034,14 @@
                 listBtn.className = 'favorite-toast-action';
                 listBtn.textContent = 'リスト分け';
                 listBtn.addEventListener('click', function () {
-                    toast.classList.remove('is-visible');
-                    openQuickListModal(options.asin);
+                    if (!isFavorite(options.asin)) return;
+                    clearTimeout(toastTimer);
+                    openQuickListModal(options.asin, listBtn, function () {
+                        if (options.trigger?.isConnected) return options.trigger;
+                        return Array.from(document.querySelectorAll('[data-favorite-btn]')).find(function (btn) {
+                            return btn.dataset.asin === options.asin && btn.getClientRects().length > 0;
+                        }) || document.getElementById('favorites-nav-btn');
+                    });
                 });
                 toast.appendChild(listBtn);
             }
@@ -1017,6 +1067,7 @@
         closeBtn.appendChild(closeIcon);
         closeBtn.addEventListener('click', function () {
             toast.classList.remove('is-visible');
+            toast.inert = true;
             if (toastTimer) {
                 clearTimeout(toastTimer);
                 toastTimer = null;
@@ -1024,14 +1075,9 @@
         });
         toast.appendChild(closeBtn);
 
+        toast.inert = false;
         toast.classList.add('is-visible');
-
-        if (toastTimer) {
-            clearTimeout(toastTimer);
-        }
-        toastTimer = setTimeout(function () {
-            toast.classList.remove('is-visible');
-        }, 4500);
+        scheduleToastDismissal(toast);
     }
 
     /** ヘッダーおよびドロワーのバッジ件数を更新する */
@@ -1119,7 +1165,7 @@
                 if (addFavorite(itemData)) {
                     btn.classList.add('fav-bounce');
                     setTimeout(function () { btn.classList.remove('fav-bounce'); }, 600);
-                    showToast('お気に入りに追加しました', 'add', { asin: asin });
+                    showToast('お気に入りに追加しました', 'add', { asin: asin, trigger: btn });
                 }
             }
             syncAllButtons();
@@ -1160,22 +1206,13 @@
             const modal = document.getElementById('fav-quick-list-modal');
             if (!modal || !modal.classList.contains('is-open')) return;
             if (event.key === 'Escape') {
+                event.preventDefault();
+                event.stopPropagation();
                 closeQuickListModal();
                 return;
             }
-            if (event.key !== 'Tab') return;
-            const focusable = getFocusableElements(modal);
-            if (focusable.length === 0) return;
-            const first = focusable[0];
-            const last = focusable[focusable.length - 1];
-            if (event.shiftKey && document.activeElement === first) {
-                event.preventDefault();
-                last.focus();
-            } else if (!event.shiftKey && document.activeElement === last) {
-                event.preventDefault();
-                first.focus();
-            }
-        });
+            trapModalTab(event, modal);
+        }, true);
     }
 
     if (typeof document !== 'undefined') {
@@ -1220,6 +1257,9 @@
         moveItemOrder: moveItemOrder,
         exportData: exportData,
         importData: importData,
+        getFocusableElements: getFocusableElements,
+        trapModalTab: trapModalTab,
+        restoreModalFocus: restoreModalFocus,
         openQuickListModal: openQuickListModal,
         closeQuickListModal: closeQuickListModal,
         sync: syncAllButtons,

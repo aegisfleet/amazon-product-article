@@ -779,41 +779,35 @@
 
         // ---- モーダル操作 ----
 
-        function getFocusableElements(container) {
-            if (!container || typeof container.querySelectorAll !== 'function') return [];
-            const selectors = 'a[href], button:not([disabled]), input:not([disabled]), select:not([disabled]), textarea:not([disabled]), [tabindex]:not([tabindex="-1"])';
-            return Array.from(container.querySelectorAll(selectors)).filter(function (el) {
-                return !el.hasAttribute('hidden') && el.getAttribute('aria-hidden') !== 'true';
-            });
-        }
-
-        function openModal(id, initialFocusEl) {
+        function openModal(id, trigger, initialFocusEl) {
             const modal = document.getElementById(id);
             if (!modal) return;
-            if (document.activeElement instanceof HTMLElement) {
-                modalTriggerMap.set(id, document.activeElement);
-            }
+            modalTriggerMap.set(id, trigger);
             activeModalId = id;
             modal.classList.add('is-open');
             modal.setAttribute('aria-hidden', 'false');
-            const target = initialFocusEl || getFocusableElements(modal)[0];
-            if (target && typeof target.focus === 'function') target.focus();
+            (initialFocusEl || Favorites.getFocusableElements(modal)[0])?.focus();
         }
 
         function closeModal(id) {
             const modal = document.getElementById(id);
-            if (!modal) return;
+            if (!modal || activeModalId !== id) return;
             modal.classList.remove('is-open');
             modal.setAttribute('aria-hidden', 'true');
-            if (activeModalId === id) activeModalId = null;
+            activeModalId = null;
             const trigger = modalTriggerMap.get(id);
             modalTriggerMap.delete(id);
-            if (trigger && trigger.isConnected && typeof trigger.focus === 'function') {
-                trigger.focus();
-            }
+            Favorites.restoreModalFocus(trigger, function () {
+                if (id === 'fav-bulk-move-modal') return document.getElementById('fav-bulk-toggle');
+                if (id === 'fav-backup-modal') {
+                    const otherId = trigger?.id === 'fav-empty-backup-btn' ? 'fav-backup-btn' : 'fav-empty-backup-btn';
+                    return document.getElementById(otherId);
+                }
+                return document.getElementById('fav-create-list-btn');
+            });
         }
 
-        function openListFormModal(mode, targetListId) {
+        function openListFormModal(mode, trigger, targetListId) {
             listFormMode = mode;
             listFormTargetId = targetListId || null;
             const titleEl = document.getElementById('fav-list-modal-title');
@@ -833,10 +827,10 @@
                 if (submitEl) submitEl.textContent = '作成する';
                 if (inputEl) inputEl.value = '';
             }
-            openModal('fav-list-modal', inputEl);
+            openModal('fav-list-modal', trigger, inputEl);
         }
 
-        function openBulkMoveModal() {
+        function openBulkMoveModal(event) {
             const optionsEl = document.getElementById('fav-bulk-move-options');
             const errorEl = document.getElementById('fav-bulk-move-error');
             if (!optionsEl) return;
@@ -847,13 +841,13 @@
             ].concat(lists.map(function (list) {
                 return `<button type="button" class="fav-move-option" data-bulk-move-target="${escapeHTML(list.id)}"><span class="material-symbols-outlined" aria-hidden="true">folder</span> ${escapeHTML(list.name)}</button>`;
             })).join('');
-            openModal('fav-bulk-move-modal');
+            openModal('fav-bulk-move-modal', event.currentTarget);
         }
 
-        function openBackupModal() {
+        function openBackupModal(event) {
             const errorEl = document.getElementById('fav-backup-status');
             if (errorEl) errorEl.textContent = '';
-            openModal('fav-backup-modal');
+            openModal('fav-backup-modal', event.currentTarget);
         }
 
         function setBackupStatus(message, isError) {
@@ -863,13 +857,22 @@
             statusEl.classList.toggle('is-error', Boolean(isError));
         }
 
+        function selectList(listId) {
+            const savedListId = Favorites.setActiveList(listId);
+            if (savedListId === null) {
+                Favorites.showToast('表示するリストの保存に失敗しました', 'error');
+                return false;
+            }
+            state.activeListId = savedListId;
+            return true;
+        }
+
         function clearAllFilters() {
-            state.activeListId = DEFAULT_LIST_ID;
+            selectList(DEFAULT_LIST_ID);
             state.parentCategory = '';
             state.discountedOnly = false;
             state.pinnedOnly = false;
             state.query = '';
-            Favorites.setActiveList(DEFAULT_LIST_ID);
             const searchInput = document.getElementById('fav-search-input');
             if (searchInput) searchInput.value = '';
             render();
@@ -906,7 +909,13 @@
             const sortSel = document.getElementById('fav-sort');
             if (sortSel) {
                 sortSel.addEventListener('change', function () {
-                    state.sortMode = Favorites.setSortMode(sortSel.value);
+                    const sortMode = Favorites.setSortMode(sortSel.value);
+                    if (sortMode === null) {
+                        sortSel.value = state.sortMode;
+                        Favorites.showToast('並び順の設定を保存できませんでした', 'error');
+                        return;
+                    }
+                    state.sortMode = sortMode;
                     if (state.sortMode !== 'custom' && state.reorderMode) {
                         state.reorderMode = false;
                     }
@@ -957,11 +966,16 @@
             const reorderToggle = document.getElementById('fav-reorder-toggle');
             if (reorderToggle) {
                 reorderToggle.addEventListener('click', function () {
-                    state.reorderMode = !state.reorderMode;
-                    if (state.reorderMode) {
-                        state.sortMode = Favorites.setSortMode('custom');
+                    if (!state.reorderMode) {
+                        const sortMode = Favorites.setSortMode('custom');
+                        if (sortMode === null) {
+                            Favorites.showToast('並び順の設定を保存できませんでした', 'error');
+                            return;
+                        }
+                        state.sortMode = sortMode;
                         state.bulkMode = false;
                     }
+                    state.reorderMode = !state.reorderMode;
                     render();
                 });
             }
@@ -981,14 +995,14 @@
 
             const createListBtn = document.getElementById('fav-create-list-btn');
             if (createListBtn) {
-                createListBtn.addEventListener('click', function () { openListFormModal('create'); });
+                createListBtn.addEventListener('click', function (event) { openListFormModal('create', event.currentTarget); });
             }
 
             const renameListBtn = document.getElementById('fav-rename-list-btn');
             if (renameListBtn) {
-                renameListBtn.addEventListener('click', function () {
+                renameListBtn.addEventListener('click', function (event) {
                     if (state.activeListId !== DEFAULT_LIST_ID && state.activeListId !== UNCATEGORIZED_LIST_ID) {
-                        openListFormModal('rename', state.activeListId);
+                        openListFormModal('rename', event.currentTarget, state.activeListId);
                     }
                 });
             }
@@ -999,7 +1013,10 @@
                     const list = Favorites.getLists().find(function (l) { return l.id === state.activeListId; });
                     if (!list) return;
                     if (!confirm(`リスト「${list.name}」を削除しますか？\n（中の商品は「すべて／未分類」に残ります）`)) return;
-                    Favorites.deleteList(list.id);
+                    if (!Favorites.deleteList(list.id)) {
+                        Favorites.showToast('リストを削除できませんでした', 'error');
+                        return;
+                    }
                     state.activeListId = DEFAULT_LIST_ID;
                     Favorites.showToast(`リスト「${list.name}」を削除しました`, 'remove');
                     render();
@@ -1077,10 +1094,10 @@
                         if (errorEl) errorEl.textContent = '移動の保存に失敗しました。ブラウザの保存容量を確認してください。';
                         return;
                     }
-                    closeModal('fav-bulk-move-modal');
                     state.selectedAsins.clear();
                     Favorites.showToast(`${moved}件を移動しました`, 'update');
                     render();
+                    closeModal('fav-bulk-move-modal');
                 }
             });
 
@@ -1093,22 +1110,12 @@
                 }
                 if (event.key === 'Escape') {
                     event.preventDefault();
+                    event.stopPropagation();
                     closeModal(activeModalId);
                     return;
                 }
-                if (event.key !== 'Tab') return;
-                const focusable = getFocusableElements(modal);
-                if (focusable.length === 0) return;
-                const first = focusable[0];
-                const last = focusable[focusable.length - 1];
-                if (event.shiftKey && document.activeElement === first) {
-                    event.preventDefault();
-                    last.focus();
-                } else if (!event.shiftKey && document.activeElement === last) {
-                    event.preventDefault();
-                    first.focus();
-                }
-            });
+                Favorites.trapModalTab(event, modal);
+            }, true);
 
             const listForm = document.getElementById('fav-list-form');
             if (listForm) {
@@ -1124,7 +1131,7 @@
                         return;
                     }
                     if (listFormMode === 'create') {
-                        state.activeListId = Favorites.setActiveList(res.list.id);
+                        selectList(res.list.id);
                     }
                     closeModal('fav-list-modal');
                     render();
@@ -1210,14 +1217,14 @@
 
                 const tabBtn = target.closest('[data-list-tab]');
                 if (tabBtn) {
-                    state.activeListId = Favorites.setActiveList(tabBtn.dataset.listTab);
+                    if (!selectList(tabBtn.dataset.listTab)) return;
                     render();
                     return;
                 }
 
                 const switchBtn = target.closest('[data-switch-list]');
                 if (switchBtn) {
-                    state.activeListId = Favorites.setActiveList(switchBtn.dataset.switchList);
+                    if (!selectList(switchBtn.dataset.switchList)) return;
                     render();
                     return;
                 }
@@ -1228,7 +1235,7 @@
                     if (key === 'all') {
                         clearAllFilters();
                     } else if (key === 'list') {
-                        state.activeListId = Favorites.setActiveList(DEFAULT_LIST_ID);
+                        if (!selectList(DEFAULT_LIST_ID)) return;
                     } else if (key === 'parent') {
                         state.parentCategory = '';
                     } else if (key === 'discount') {
@@ -1256,7 +1263,12 @@
 
                 const assignBtn = target.closest('[data-assign-list-asin]');
                 if (assignBtn) {
-                    Favorites.openQuickListModal(assignBtn.dataset.assignListAsin);
+                    const asin = assignBtn.dataset.assignListAsin;
+                    Favorites.openQuickListModal(asin, assignBtn, function () {
+                        return Array.from(root.querySelectorAll('[data-assign-list-asin]')).find(function (btn) {
+                            return btn.dataset.assignListAsin === asin;
+                        }) || document.getElementById('fav-create-list-btn');
+                    });
                     return;
                 }
 
@@ -1396,8 +1408,11 @@
                 if (fromIdx >= 0 && toIdx >= 0 && fromIdx !== toIdx) {
                     const [moved] = visibleAsins.splice(fromIdx, 1);
                     visibleAsins.splice(toIdx, 0, moved);
-                    Favorites.reorderItems(visibleAsins);
-                    render();
+                    if (Favorites.reorderItems(visibleAsins)) {
+                        render();
+                    } else {
+                        Favorites.showToast('並び替えの保存に失敗しました', 'error');
+                    }
                 }
                 state.draggingAsin = null;
             });

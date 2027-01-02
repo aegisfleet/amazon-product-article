@@ -307,6 +307,9 @@ describe('Favorites data layer & page logic', () => {
       try {
         expect(Favorites.createList('失敗リスト').ok).toBe(false);
         expect(Favorites.renameList(list.id, '失敗名').ok).toBe(false);
+        expect(Favorites.setActiveList(list.id)).toBeNull();
+        expect(Favorites.setSortMode('custom')).toBeNull();
+        expect(Favorites.loadMeta()).toMatchObject({ activeListId: 'all', sortMode: 'saved-desc' });
         expect(Favorites.togglePin('B0FAIL1')).toBeNull();
         expect(Favorites.setMemo('B0FAIL1', '失敗メモ')).toBe(false);
         expect(Favorites.toggleItemList('B0FAIL1', list.id)).toBe(false);
@@ -316,6 +319,54 @@ describe('Favorites data layer & page logic', () => {
         expect(Favorites.getLists().map((l: any) => l.name)).toEqual(['既存リスト']);
       } finally {
         globalThis.localStorage.setItem = originalSetItem;
+      }
+    });
+
+    it('leaves metadata and items untouched when the first write fails', () => {
+      const list = Favorites.createList('既存リスト').list;
+      Favorites.add({ asin: 'B0RB1', title: 'Original item' });
+      Favorites.toggleItemList('B0RB1', list.id);
+      const previous = Favorites.exportData();
+      const originalSetItem = globalThis.localStorage.setItem;
+      const spy = jest.spyOn(globalThis.localStorage, 'setItem').mockImplementation((key, value) => {
+        if (key === Favorites.STORAGE_KEY) throw new Error('QuotaExceededError');
+        originalSetItem.call(globalThis.localStorage, key, value);
+      });
+      try {
+        expect(Favorites.importData({ items: [] }, 'replace').ok).toBe(false);
+        expect(Favorites.deleteList(list.id)).toBe(false);
+        expect(Favorites.loadMeta().lists).toEqual(previous.meta.lists);
+        expect(Favorites.load()).toEqual(previous.items);
+      } finally {
+        spy.mockRestore();
+      }
+    });
+
+    it('restores an absent products key and reports when rollback itself fails', () => {
+      const originalSetItem = globalThis.localStorage.setItem;
+      const spy = jest.spyOn(globalThis.localStorage, 'setItem');
+      spy.mockImplementation((key, value) => {
+        if (key === Favorites.META_STORAGE_KEY) throw new Error('QuotaExceededError');
+        originalSetItem.call(globalThis.localStorage, key, value);
+      });
+      try {
+        const payload = { items: [{ asin: 'B0RB2', title: 'New item' }] };
+        expect(Favorites.importData(payload, 'replace').ok).toBe(false);
+        expect(globalThis.localStorage.getItem(Favorites.STORAGE_KEY)).toBeNull();
+
+        const removeSpy = jest.spyOn(globalThis.localStorage, 'removeItem').mockImplementation(() => {
+          throw new Error('Storage unavailable');
+        });
+        try {
+          expect(Favorites.importData(payload, 'replace')).toEqual({
+            ok: false,
+            error: 'リスト設定の保存に失敗し、元の状態にも戻せませんでした。',
+          });
+        } finally {
+          removeSpy.mockRestore();
+        }
+      } finally {
+        spy.mockRestore();
       }
     });
 
