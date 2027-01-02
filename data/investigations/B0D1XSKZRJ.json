@@ -2,166 +2,240 @@
   "analysis": {
     "productName": "UGREEN 7 in 1 Revodok Pro USB C ドッキングステーション",
     "parentAsin": "B0D1XSKZRJ",
-    "productDescription": "2つのHDMI（4K@60Hz）、10Gbps対応のUSB-A/Cポートを各2つ、最大100W PD充電ポートを備えた7-in-1のUSB-Cドッキングステーションです。",
+    "productDescription": "2つの4K@60Hz対応HDMIポート、10Gbps高速データ転送対応のUSB-A/Cポート各2基、最大100W PD入力（PCへ最大85Wパススルー給電）を備えた7-in-1のUSB-Cドッキングステーションです。",
     "productUsage": [
-      "ノートパソコンのポート拡張",
-      "デュアルモニター（2画面）への4K映像出力",
-      "外付けSSD等との高速データ転送（10Gbps）",
-      "ノートPCのパススルー急速充電"
+      "ノートパソコンやタブレットのUSB-Cポート拡張",
+      "デュアルモニター（2画面）への最大4K@60Hz映像出力",
+      "外付けSSD等の高速周辺機器との10Gbpsデータ転送",
+      "ハブ経由でのノートPCへのパススルー急速充電（最大85W）"
     ],
     "positivePoints": [
-      "2つのHDMIポートでデュアル4K@60Hz出力が可能（Windows環境）",
-      "USB-AとUSB-Cが各2ポートあり、すべて10Gbpsの高速データ転送に対応",
-      "最大100WのPD入力（PCへは最大85W供給）に対応し、充電しながら使用可能"
+      "HDMIポートを2基搭載し、どちらも最大4K@60Hz出力に対応（Windows環境では2画面拡張モード利用可能）",
+      "USB-AおよびUSB-Cデータポートを各2基備え、全4ポートがUSB 3.2の最大10Gbps高速転送に対応",
+      "最大100W PD入力（PC側へ最大85W供給）に対応し、MacBook Pro 13を1時間で73%まで充電可能なパススルー設計",
+      "高さ12.4mm・幅20.3mm・奥行78.7mm・重量約91gのコンパクトな筐体設計",
+      "参考価格￥5,890に対して実売￥5,500（割引率7%）と適正な価格設定で、二重価格の兆候がない"
     ],
     "negativePoints": [
-      "有線LANポート（RJ45）が非搭載",
-      "SD/TFカードリーダーが非搭載",
-      "Mac環境ではデュアルモニター拡張モード非対応（ミラーモードのみ）"
+      "全7ポート構成のため有線LAN（RJ45）ポートが非搭載",
+      "SD / microSDカードリーダーが非搭載",
+      "macOS環境では2画面拡張モードに非対応（ミラーモードのみに制限）",
+      "PD充電ポートは充電専用（データ転送・映像出力非対応）であり、充電ケーブルと電源アダプターは別売り",
+      "USB-AおよびUSB-Cデータポートは映像出力に非対応",
+      "調査時点のAmazon販売元が公式直轄の「Ugreen Japan Co., Ltd」ではなくサードパーティ出品者（両国駅前堂）となっている"
     ],
     "useCases": [
-      "自宅やオフィスでのマルチモニター環境構築",
-      "動画や大容量データを外付けドライブとやり取りするクリエイティブ作業"
+      "WindowsノートPCを使った自宅やオフィスでのデュアル4Kモニター環境構築",
+      "動画素材や大容量データを外付けSSDとやり取りするクリエイティブ・デスクワーク",
+      "外出先や出張先でコンパクトに持ち運べるマルチポート拡張ハブとしての利用"
     ],
-    "userStories": [],
-    "userImpression": "価格帯に対してデュアルHDMI（4K@60Hz）と10Gbpsデータ転送のポート構成が非常に強力で、LANやカードリーダーが不要なユーザーにとっては極めてコストパフォーマンスが高いドッキングステーションです。",
-    "sources": [],
-    "claims": [
+    "userStories": [
       {
-        "claim": "2つのHDMIポートから最大4K@60Hzで映像出力が可能",
-        "category": "quality",
-        "confidence": "high",
-        "supportingSourceIds": [],
-        "crossChecked": false,
-        "notes": "メーカー公式スペックより"
+        "userType": "WindowsノートPCで在宅勤務をする会社員",
+        "scenario": "ノートPCのUSB-Cポート1本から、2台の4K外部モニターとキーボード・マウスを接続して作業環境を構築",
+        "experience": "一般的な安価なハブは2画面出力時に4K@30Hzに制限される製品も多い中、2つのHDMIがいずれも4K@60Hzに対応している点が決め手となり導入。Windowsの拡張モードで2台のモニターにそれぞれ異なるウィンドウを滑らかに表示でき、最大85Wのパススルー充電により電源アダプターの抜き差しも不要になる。一方で有線LANやSDカードスロットはないため、安定した有線接続やカメラデータの読み込みが必要な場合は別手段を用意している。",
+        "supportingSourceIds": [
+          "src-1"
+        ],
+        "sentiment": "positive"
       },
       {
-        "claim": "最大10Gbpsの高速データ転送が可能なUSB-AとUSB-Cポートを各2つ搭載",
-        "category": "quality",
-        "confidence": "high",
-        "supportingSourceIds": [],
-        "crossChecked": false,
-        "notes": "メーカー公式スペックより"
+        "userType": "MacBookと外付けSSDを併用するクリエイター",
+        "scenario": "大容量の動画・写真データの転送と外部モニター接続を同時に行おうとしたケース",
+        "experience": "USB-AとUSB-Cの両方が計4ポートすべて10Gbps対応である点を評価して検討・利用すると、外付けSSDとの高速データ転送自体はボトルネックになりにくい。ただし、macOSでは2つのHDMIがミラーモードに制限され別画面として拡張できないため、MacBookで独立したデュアルモニター環境を構築したい場合は期待に沿わない点に注意が必要。単一モニター出力＋高速データ転送ハブとして割り切れば実用性は高い。",
+        "supportingSourceIds": [
+          "src-1"
+        ],
+        "sentiment": "mixed"
       }
     ],
-    "lastInvestigated": "2026-04-18",
+    "userImpression": "公式仕様データから見ると、￥5,500前後の価格帯で『デュアル4K@60Hz HDMI』と『10Gbps対応USBポート×4基』を両立した割り切り設計が高く評価できるモデルです。有線LANやカードリーダーの非搭載、およびmacOSでのミラーモード制限は明確な制約ですが、Windows環境でそれらの端子が不要なユーザーにとっては合理的な選択として許容されやすく、逆にMacで独立2画面拡張を求めるユーザーや有線LAN必須のユーザーは購入後に後悔しやすい構成といえます。",
+    "sources": [
+      {
+        "id": "src-1",
+        "name": "Amazon.co.jp 商品公式ページ（UGREEN 7 in 1 Revodok Pro USB Cハブ / B0D1XSKZRJ）",
+        "url": "https://www.amazon.co.jp/dp/B0D1XSKZRJ",
+        "tier": "high",
+        "evidenceType": "primary",
+        "publishedAt": "2027-01-02",
+        "author": "UGREEN / Amazon.co.jp",
+        "conflictOfInterest": "none",
+        "notes": "製品仕様（7-in-1ポート構成、2×HDMI 4K@60Hz、2×USB-A 10Gbps、2×USB-C 10Gbps、100W PD入力/85Wパススルー）、Macでのミラーモード制限、寸法・重量、調査時点価格（￥5,500・割引率7%）、販売元情報（両国駅前堂）、およびUGREEN正規品販売元（Ugreen Japan Co., Ltd）に関する注意喚起を確認。"
+      }
+    ],
+    "claims": [
+      {
+        "claim": "2つのHDMIポートから最大4K@60Hzの映像出力が可能（第11世代以降のCPU搭載PC推奨）",
+        "category": "quality",
+        "confidence": "high",
+        "supportingSourceIds": [
+          "src-1"
+        ],
+        "crossChecked": false,
+        "notes": "Amazon公式商品仕様で明記。Windowsでは拡張デュアルディスプレイ対応、Macではミラーモードに制限される旨の注記あり。"
+      },
+      {
+        "claim": "USB-C PDポート経由の最大85Wパススルー充電によりMacBook Pro 13を1時間で73%まで充電可能",
+        "category": "comparativeAdvantage",
+        "confidence": "medium",
+        "supportingSourceIds": [
+          "src-1"
+        ],
+        "crossChecked": false,
+        "notes": "Amazon公式特徴文のメーカー公称値。充電ケーブルおよび電源アダプターは別売りのため、実際の充電速度は組み合わせる充電器に依存する。"
+      },
+      {
+        "claim": "USB-A×2・USB-C×2のデータポートで最大10Gbpsの高速転送が可能",
+        "category": "quality",
+        "confidence": "high",
+        "supportingSourceIds": [
+          "src-1"
+        ],
+        "crossChecked": false,
+        "notes": "Amazon公式商品仕様（USB 3.2対応）より確認。映像出力には非対応。"
+      }
+    ],
+    "lastInvestigated": "2027-01-02",
+    "investigatedPrice": "￥5,500",
     "competitiveAnalysis": [
       {
-        "name": "Anker 343 USB-C ハブ (7-in-1, Dual 4K HDMI)",
-        "asin": "B0BP6J23L7",
-        "priceComparison": "対象商品より約3,600円高い。ケーブルが着脱式である点は魅力的だが、データ転送速度は5Gbpsにとどまるため、価格差ほどの性能優位性は高くない。",
+        "name": "Anker USB-C ハブ (7-in-1, Dual Display)",
+        "asin": "B0D52GVLDP",
+        "priceComparison": "対象商品よりやや安価で、同じく7-in-1・デュアルディスプレイ・100W PD・10Gbps対応を謳う最有力ライバル。ブランド信頼性を重視するなら有力な選択肢となる。",
         "featureComparison": [
-          "共通点：7-in-1構成、デュアルHDMI出力、100W PD充電対応、USB-AおよびCポート搭載",
-          "相違点：対象商品はUSBポートがすべて10Gbps対応だが、Anker 343は5Gbps。また、対象商品はHDMIが4K@60Hz対応だが、Anker 343は2画面時4K@30Hz。一方、Anker 343は着脱式ケーブルを採用。"
+          "共通点：7-in-1構成、デュアルディスプレイ対応、100W PD給電対応、10Gbpsデータ転送対応、USB-A/Cポート搭載",
+          "相違点：対象商品は2つのHDMIがともに最大4K@60Hz出力に対応することを明記しているが、Anker側の詳細な2画面同時リフレッシュレート上限は接続環境と併せて確認が必要。"
         ],
         "differentiators": [
-          "UGREEN 7 in 1 Revodok Proの利点：データ転送速度が10Gbpsと高速で、2画面時も4K@60Hzに対応し、かつ価格が安い。",
-          "Anker 343 USB-C ハブの利点：ケーブルが着脱式で持ち運びやすく、断線時の交換が容易。"
+          "UGREEN 7 in 1 Revodok Proの利点：HDMI×2がどちらも4K@60Hz出力対応と明記されており、Windowsで高精細・滑らかなデュアルモニター環境を確実に組みたいならこちら。",
+          "Anker USB-C ハブ (7-in-1, Dual Display)の利点：価格を少し抑えつつAnkerブランドのサポート体制を優先したい場合に適している。"
         ]
       },
       {
-        "name": "UGREEN ドッキングステーション 10-in-1 M.2 NVMe SSD増設",
-        "asin": "B0F62RQ2QM",
-        "priceComparison": "対象商品より約3,100円高い。M.2 NVMe SSD増設機能、LAN、カードリーダーが追加されており、拡張性を求めるなら妥当な価格差。",
+        "name": "UGREEN Revodok USB-Cハブ ドッキングステーション 3画面出力 (2HDMI+DP)",
+        "asin": "B0CR6J2HCK",
+        "priceComparison": "対象商品よりやや高い価格帯だが、DisplayPortが追加され3画面出力に対応しているため、マルチモニター数を増やしたいなら妥当な価格差。",
         "featureComparison": [
-          "共通点：10Gbpsデータ転送対応のUSBポート、100W PD充電対応、4K@60Hz対応",
-          "相違点：10-in-1はHDMIが1つのみだが、SSD増設スロット、有線LAN、SD/TFカードリーダーを搭載している。"
+          "共通点：UGREEN Revodokシリーズ、2×HDMI（4K@60Hz）、10Gbpsデータ転送、100W PD充電対応",
+          "相違点：対象商品は2画面出力（HDMI×2）に特化した7-in-1だが、競合はDisplayPortを加えた3画面出力に対応。"
         ],
         "differentiators": [
-          "UGREEN 7 in 1 Revodok Proの利点：デュアルHDMI出力が可能で、価格が手頃。",
-          "UGREEN 10-in-1 SSD増設の利点：ハブ本体にSSDを内蔵でき、LANやカードリーダーなど幅広い端子を備えている。"
+          "UGREEN 7 in 1 Revodok Proの利点：モニターが2台までで十分であり、コンパクトさと価格を抑えたいなら迷わずこちら。",
+          "UGREEN Revodok 3画面出力モデルの利点：HDMIに加えてDisplayPort接続や3画面同時出力を必要とするパワーユーザーに適している。"
         ]
       },
       {
-        "name": "Anker 364 USB-C ハブ (10-in-1)",
-        "asin": "B0BP6WX7S4",
-        "priceComparison": "対象商品より約4,600円高い。有線LANやカードリーダーが必要な場合には選択肢となる。",
+        "name": "UGREEN Revodok 10-in-1 USB-Cハブ (2HDMI / 10Gbps / LAN / カードリーダー)",
+        "asin": "B0D1XK8H21",
+        "priceComparison": "対象商品より上位の価格帯だが、ギガビットLANとSD/microSDカードリーダーが追加されており、全部入りの拡張性を求めるなら納得できる価格差。",
         "featureComparison": [
-          "共通点：デュアルHDMI出力、100W PD充電対応",
-          "相違点：対象商品はUSBポートが10Gbps対応だが、Anker 364は5Gbps。Anker 364は有線LANとSDカードスロットを搭載。"
+          "共通点：UGREEN Revodokシリーズ、2×HDMI（4K@60Hz）、10Gbpsデータ転送（USB 3.2）、100W PD充電対応",
+          "相違点：対象商品は7-in-1でLAN・カードリーダー非搭載だが、競合は10-in-1で1Gbps LAN・SD/microSDカードリーダー・単一8K@30Hz出力に対応。"
         ],
         "differentiators": [
-          "UGREEN 7 in 1 Revodok Proの利点：価格が大幅に安く、データ転送速度（10Gbps）とHDMI出力（4K@60Hz）で優れる。",
-          "Anker 364 USB-C ハブの利点：有線LANとSDカードリーダーが搭載されており、ネットワーク安定性やカメラデータ取り込みに便利。"
+          "UGREEN 7 in 1 Revodok Proの利点：有線LANやSDカードリーダーが不要で、スリムな筐体とコストパフォーマンスを重視するならこちら。",
+          "UGREEN Revodok 10-in-1 (B0D1XK8H21)の利点：1つのハブで有線LANとカメラ用カードリーダーまで完結させたい場合に適している。"
         ]
       },
       {
-        "name": "UGREEN ドッキングステーション 14-in-1",
-        "asin": "B0FGHX59G2",
-        "priceComparison": "対象商品より約7,200円高い。3画面出力やより高度な拡張性を求めるプロ向けモデル。",
+        "name": "UGREEN Revodok Pro 10-in-1 USB-Cハブ (2HDMI / 5Gbps / LAN / カードリーダー)",
+        "asin": "B0BXDQS4BD",
+        "priceComparison": "対象商品より高価だがLANやカードリーダーを備える。一方USB転送速度は5Gbpsにとどまるため、用途によって価値が分かれる。",
         "featureComparison": [
-          "共通点：100W PD充電対応、10Gbpsデータ転送",
-          "相違点：14-in-1はDPポートを2つ搭載し、3画面出力が可能。LAN、SD/TF、オーディオジャックなどポート数が圧倒的に多い。"
+          "共通点：UGREEN Revodok Proシリーズ、2×HDMI（4K@60Hz）、100W PD充電対応",
+          "相違点：対象商品はUSB-A/C計4ポートが10Gbps対応だが、競合は5Gbps。代わりに競合は1Gbps LANとSD/TFカードリーダーを搭載。"
         ],
         "differentiators": [
-          "UGREEN 7 in 1 Revodok Proの利点：コンパクトで持ち運びやすく、一般的なデュアルモニター環境には十分な機能を低価格で提供。",
-          "UGREEN 14-in-1の利点：据え置き型として最高の拡張性を誇り、3画面出力（最大4K120Hz対応）が可能。"
+          "UGREEN 7 in 1 Revodok Proの利点：外付けSSDなどとの高速な10Gbpsデータ転送と価格の安さを優先するならこちら。",
+          "UGREEN Revodok Pro 10-in-1 (B0BXDQS4BD)の利点：転送速度より有線LANとカードスロットの有無を重視する場合に適している。"
         ]
       },
       {
-        "name": "Anker 332 USB-C ハブ (5-in-1)",
-        "asin": "B0BQMSXFP7",
-        "priceComparison": "対象商品より約2,300円安い。ただし、HDMIが1つで4K@30Hz、データ転送も5Gbpsとスペックは控えめ。",
+        "name": "UGREEN Revodok 6-in-1 USB-C ハブ (4K60Hz / 10Gbps / 100W PD)",
+        "asin": "B0D1XLNWP2",
+        "priceComparison": "対象商品より大幅に安価なエントリーモデル。HDMIが1ポートで十分な場合のコスト削減候補。",
         "featureComparison": [
-          "共通点：100W PD充電対応、USB-A/Cポート搭載",
-          "相違点：対象商品は7ポートでデュアルHDMI(4K@60Hz)・10Gbpsだが、Anker 332は5ポートでシングルHDMI(4K@30Hz)・5Gbps。"
+          "共通点：UGREEN Revodokシリーズ、4K@60Hz HDMI、10Gbpsデータ転送（USB 3.2）、100W PD充電対応",
+          "相違点：対象商品はHDMI×2の7-in-1だが、競合はHDMI×1の6-in-1。"
         ],
         "differentiators": [
-          "UGREEN 7 in 1 Revodok Proの利点：デュアルモニター環境の構築や、高速な外付けドライブの利用が可能。",
-          "Anker 332 USB-C ハブの利点：最低限のポート拡張で十分なユーザーにとって、非常に安価でコンパクト。"
+          "UGREEN 7 in 1 Revodok Proの利点：外部モニターを2台同時接続する予定があるならこちら一択。",
+          "UGREEN Revodok 6-in-1の利点：外部モニターが1台だけでよく、導入コストを徹底的に抑えたい場合に適している。"
         ]
       },
       {
-        "name": "Anker Prime ドッキングステーション (14-in-1)",
-        "asin": "B0D31FK2W6",
-        "priceComparison": "対象商品より約24,600円高いハイエンドモデル。ACアダプター内蔵で単体で160W給電可能な別次元の製品。",
+        "name": "Anker PowerExpand 8-in-1 USB-C PD 10Gbps データ ハブ",
+        "asin": "B087TB7YM7",
+        "priceComparison": "対象商品より高価だが、1GbpsイーサネットとSD/microSDスロットを追加したバランス型。",
         "featureComparison": [
-          "共通点：デュアルHDMI出力、100W PD給電（ノートPCへ）、10Gbpsデータ転送",
-          "相違点：Anker PrimeはACアダプタを内蔵し、コンセントから直接給電可能。ポートごとの出力状況のディスプレイ表示機能などがある。"
+          "共通点：100W PD対応、4K@60Hz HDMI出力、10Gbps高速データ転送対応",
+          "相違点：対象商品はデュアルHDMIの7-in-1だが、競合はシングルHDMIに有線LAN・SD/microSDを加えた8-in-1。"
         ],
         "differentiators": [
-          "UGREEN 7 in 1 Revodok Proの利点：バスパワーまたは手持ちの充電器で動作し、コストパフォーマンスに優れ持ち運びも容易。",
-          "Anker Prime 14-in-1の利点：デスク据え置き用としてACアダプタを排除でき、複数の機器へ超高出力で給電可能。"
+          "UGREEN 7 in 1 Revodok Proの利点：価格を抑えつつ2画面4K@60Hz出力を実現したいならこちら。",
+          "Anker PowerExpand 8-in-1の利点：外部モニターは1台で足りるが、有線LANとSDカードスロットは必須という人に適している。"
+        ]
+      },
+      {
+        "name": "Anker USB-C ハブ (10-in-1, Dual display)",
+        "asin": "B0CG56TZHW",
+        "priceComparison": "対象商品に近い価格帯で10ポートを搭載する多機能モデルだが、映像端子や転送速度に明確な差がある。",
+        "featureComparison": [
+          "共通点：デュアルディスプレイ対応、100W PD給電対応、USB-A/Cポート搭載",
+          "相違点：対象商品は2×HDMI（4K@60Hz）かつ10Gbpsデータ転送だが、競合は4K HDMI＋1080p VGA構成かつ5Gbpsデータ転送。代わりにLANとSD/microSDスロットを搭載。"
+        ],
+        "differentiators": [
+          "UGREEN 7 in 1 Revodok Proの利点：HDMIモニター2台への高精細4K@60Hz出力と10Gbps高速転送を重視するならこちら。",
+          "Anker USB-C ハブ (10-in-1, Dual display)の利点：VGA端子や有線LAN、カードリーダーなどレガシー端子込みで幅広く対応したい場合に適している。"
         ]
       }
     ],
     "recommendation": {
       "targetUsers": [
-        "デュアルモニター環境（4K@60Hz）を手軽に構築したいWindowsユーザー",
-        "外付けSSD等を利用するため、10Gbpsの高速USBポートが複数必要な人",
-        "有線LANやSDカードリーダーは不要で、価格を抑えたい人"
+        "有線LANやSDカードスロットは不要で、Ankerや上位10-in-1モデルより費用を抑えつつWindows PCでデュアル4K@60Hzモニター環境を組みたい人",
+        "外付けSSDなどの高速ストレージを複数接続するため、5Gbpsの競合ハブではなく全4ポート10Gbps対応のコンパクトなハブを求める人"
       ],
       "pros": [
-        "デュアルHDMI（4K@60Hz）対応でマルチモニター環境に最適",
-        "全USBデータポートが10Gbpsの高速転送に対応",
-        "競合他社と比較して圧倒的に高いコストパフォーマンス"
+        "HDMI 2ポートで4K@60Hzの2画面出力が可能なため、Windowsでの在宅勤務やデュアルモニター作業が滑らかで快適になる",
+        "USB-AとUSB-Cのデータポートが計4基すべて10Gbps対応なので、外付けSSDとの大容量ファイル転送の待ち時間を短縮できる",
+        "最大85Wのパススルー給電により、ノートPCを充電しながらデスクの配線をUSB-Cケーブル1本にすっきりまとめられる",
+        "約91g・厚さ12.4mmと軽量スリムなため、デスク据え置きだけでなく出張やカフェ作業のバッグにも無理なく収まる"
       ],
       "cons": [
-        "有線LAN（RJ45）ポートがない",
-        "SD/microSDカードリーダーがない",
-        "Macでは複数画面への拡張ができない（ミラーリングのみ）"
+        "有線LANポートがないため、オンライン会議や大容量通信で有線接続が必須な環境では別のLAN搭載モデルやアダプターが必要になる",
+        "SD / microSDカードリーダーがないため、カメラの写真を直接取り込みたい人は別途カードリーダーを用意すること",
+        "macOSでは2画面がミラーモードに制限されるため、MacBookで別々の画面を拡張したい人は購入を避けるべきである",
+        "PD充電用のケーブルと電源アダプターは付属しないため、手持ちに100Wクラス対応充電器がない場合は別途購入費用を見込むこと",
+        "購入時は国内正規保証・サポートを受けるため、販売元が「Ugreen Japan Co., Ltd」になっているかを必ず確認すること"
       ],
-      "score": 83,
-      "scoreRationale": "[基本点: 70] (固定)\n[加点: +10] (価格に対する高いスペック（￥5,364でデュアル4K@60Hz HDMIと10Gbps USBポート4つ搭載）による優れたコストパフォーマンス)\n[加点: +5] (USB-C、USB-Aともに10Gbpsの高速転送に対応している実用性の高さ)\n[減点: -2] (有線LANおよびSDカードスロットが非搭載であることによる汎用性の低下)\n[合計: 83]"
+      "score": 80,
+      "scoreRationale": "[基本点: 70] (固定)\n[加点: +7] (HDMIポートを2基搭載し、どちらも最大4K@60Hz出力とWindowsでの2画面拡張に対応)\n[加点: +3] (USB-A・USB-C計4基のデータポートがすべて10Gbps高速転送に対応)\n[加点: +6] (実売￥5,500でデュアル4K@60Hz・10Gbps×4ポート・100W PD入力を備え、同クラスの競合品と比較して高いコストパフォーマンスを実現)\n[加点: +2] (約91g・厚さ12.4mmの軽量コンパクト設計による高い携帯性)\n[減点: -3] (有線LANポートおよびSD/microSDカードリーダーが非搭載であることによる汎用性の制約)\n[減点: -3] (macOS環境ではデュアルモニター拡張に非対応でミラーモードのみに制限される点)\n[減点: -2] (調査時点の販売元が公式直轄の「Ugreen Japan Co., Ltd」以外の出品者であり、正規保証・サポートの確認が必要な点)\n[合計: 80]"
     },
     "technicalSpecs": {
       "dimensions": {
         "height": "12.4mm",
         "width": "20.3mm",
-        "depth": "78.7mm"
+        "depth": "78.7mm",
+        "weight": "91g"
       },
       "weight": "91g",
+      "color": "ブラック",
       "material": "不明",
       "origin": "不明",
+      "connectivity": [
+        "HDMI × 2 (最大4K@60Hz)",
+        "USB-A × 2 (USB 3.2 / 最大10Gbps データ転送専用)",
+        "USB-C × 2 (USB 3.2 / 最大10Gbps データ転送専用)",
+        "USB-C PD × 1 (最大100W入力 / PCへ最大85Wパススルー給電)"
+      ],
       "other": [
-        "HDMIポート1: 4K@60Hz",
-        "HDMIポート2: 4K@60Hz",
-        "USB-Aポート: 2基 (10Gbps)",
-        "USB-Cポート(データ用): 2基 (10Gbps)",
-        "USB-C PDポート: 最大100W入力 (PCへ最大85W給電)",
-        "対応OS: Windows, macOS (Macはミラーモードのみ)"
+        "対応OS・機器: Windows, macOS (MacBook Air M1/M2, iMac等), iPad Pro, Chromebook, ThinkPad X1, ZenBook, Surface等",
+        "※Windowsは拡張デュアルスクリーン対応、macOSはミラーモードのみに制限",
+        "※マルチスクリーンで最高解像度を得るには第11世代以降のCPU搭載PCを推奨",
+        "※USB-A / USB-Cデータポートは映像出力非対応",
+        "※PD充電ポートは充電専用（データ転送・映像出力非対応、電源アダプターとケーブルは別売）",
+        "※有線LAN（RJ45）ポート・SD/microSDカードリーダー非搭載"
       ]
-    },
-    "investigatedPrice": "￥3,849"
+    }
   }
 }
