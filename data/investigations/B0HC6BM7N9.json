@@ -1,171 +1,255 @@
 {
   "analysis": {
-    "productName": "COTGOD A90 13.4インチ タブレット",
+    "productName": "COTGOD A90 13.4インチ Android 16 タブレット (Wi-Fiモデル)",
     "parentAsin": "B0HDSMWCZP",
-    "productDescription": "UNISOC T610を搭載した安価な13.4インチ大画面タブレット。実在しない「Android 16」を謳うなど、虚偽のスペック表記が見られるノーブランド製品。",
+    "productDescription": "13.4インチFHD+大画面ディスプレイとWidevine L1対応を備えた、2万円台前半のエントリー向けAndroid 16 Wi-Fiタブレット。UNISOC T610と物理4GB RAM（仮想拡張26GB併用で30GB表記）を搭載し、動画視聴や電子書籍、オンライン学習などのライトな大画面用途を想定したモデル。",
     "productUsage": [
-      "動画鑑賞",
-      "電子書籍の閲覧",
-      "Webブラウジング"
+      "動画配信サービスの視聴（Netflix・Prime Video・Disney+・Hulu・YouTube）",
+      "電子書籍・雑誌・PDF資料の閲覧",
+      "オンライン授業・学習用ディスプレイ",
+      "Webブラウジング・SNS・軽作業",
+      "GPSを利用した地図確認・FMラジオ聴取"
     ],
     "positivePoints": [
-      "13.4インチ（1920×1200）の大型ディスプレイを搭載し、広い表示領域を持つ",
-      "8000mAhの大容量バッテリーを搭載している"
+      "13.4インチ・1920×1200（FHD+）の大画面ディスプレイを搭載し、Widevine L1に対応しているため主要動画配信サービスを高画質で視聴できる仕様",
+      "Android 16 OSを搭載し、Gemini AI（音声入力・翻訳・文章要約）およびワイヤレス画面投影に対応している点",
+      "内蔵128GBストレージに加え、最大1TBのmicroSDカード拡張に対応",
+      "Wi-Fi 5（2.4GHz/5GHz）・Bluetooth 5.0に加え、GPS・BeiDou・GLONASS・Galileoの4衛星測位システムを搭載",
+      "3.5mmイヤホンジャック、FMラジオ機能、前面5MP/背面13MPカメラ、顔認証機能を備える点",
+      "GMSおよびTELEC（技適）認証を取得済みで、標準1年保証・日本語仕様書・日本語オンラインカスタマーサポートが付属"
     ],
     "negativePoints": [
-      "「Android 16」という実在しないOSバージョンを詐称している（システム情報が改ざんされている可能性が極めて高い）",
-      "「30GBメモリ」と謳っているが、実体は4GBの物理メモリと26GBの仮想メモリであり、誤認を誘う表記となっている",
-      "参考価格を不当に高く設定し、60%以上の割引率を演出する二重価格（見せ金）の手法がとられている",
-      "UNISOC T610は数世代前のエントリークラスのSoCであり、処理性能は非常に低い",
-      "同一仕様の製品が「UBDXBD」「Hasskya」などの異なるノーブランド名で乱立しており、メーカーの実態やサポート体制が不透明"
+      "「30GBメモリ」の表記は物理RAM 4GBと仮想メモリ拡張26GBの合算であり、実効的なマルチタスク性能はエントリークラスにとどまる",
+      "搭載SoCが旧世代エントリー向けのUNISOC T610（12nm、AnTuTu総合約17万～20万点目安）であり、3Dゲームや重い画像・動画編集には不向き",
+      "バッテリー容量は8000mAh（PD18W充電）で、同価格帯の13インチ競合機に多い10000mAh～11000mAhクラスと比較すると控えめ",
+      "約700g（仕様値1.54ポンド換算）の重量があり、片手での長時間保持や頻繁な持ち運びには負担がかかる",
+      "リフレッシュレートやパネル種類（IPS等）の詳細、OSアップデートの長期提供方針に関する公式情報が乏しい",
+      "新興EC専売ブランド製品のため、第三者機関による実機検証や長期耐久性の実績が不足している"
     ],
     "useCases": [
-      "固定の場所に置いてのYouTube動画や動画配信サービスの視聴",
-      "大画面を活かした電子書籍や雑誌の閲覧"
+      "リビングや寝室での映画・ドラマ・YouTube大画面視聴",
+      "子どもやシニア向けの学習・ニュース閲覧・FMラジオ聴取端末",
+      "テレワーク時の資料確認用サブディスプレイ・オンライン会議",
+      "車内や外出先（テザリング・オフライン地図環境）でのGPS地図確認"
     ],
     "userStories": [
       {
-        "userType": "一般ユーザー",
-        "scenario": "安価な大画面タブレットを求めて購入",
-        "experience": "動画を見るための大画面タブレットとして購入しました。画面が大きく見やすいのは良いですが、動作は全体的にもっさりしており、複数のアプリを開くとすぐに重くなります。「Android 16」と書いてありますが、設定画面の表示が不自然で、本当に最新のOSなのか疑問に感じました。スピーカーの音質も価格なりです。",
+        "userType": "自宅での動画視聴・電子書籍ユーザー",
+        "scenario": "スマホの画面サイズに物足りなさを感じ、2万円台で大きな動画用タブレットを探していたケース",
+        "experience": "13.4インチFHD+の広い画面とWidevine L1対応が決めてとなり購入を検討しやすい。YouTubeやPrime Video、電子書籍の閲覧には十分な表示領域があり、3.5mmイヤホンジャック付きで有線イヤホンをそのまま使える点も扱いやすい。一方、約700gあるため手持ちよりもスタンドに立て掛けて据え置きで使う運用が現実的である。",
         "supportingSourceIds": [
-          "amazon-specs"
+          "src-1"
         ],
-        "sentiment": "negative"
+        "sentiment": "positive"
+      },
+      {
+        "userType": "シニア層・サブ機利用者",
+        "scenario": "ニュース閲覧やビデオ通話、災害時の備えを兼ねて操作の分かりやすい大画面端末を探しているケース",
+        "experience": "日本語仕様書や日本語サポート、標準1年保証、さらにWi-Fi環境がなくても聴けるFMラジオと顔認証を備えている点が導入の安心材料になる。ただし、物理メモリは4GBでUNISOC T610搭載のため、アプリを多数同時に開くと動作がもたつく可能性がある点は留意が必要。",
+        "supportingSourceIds": [
+          "src-1",
+          "src-2"
+        ],
+        "sentiment": "mixed"
       }
     ],
-    "userImpression": "13.4インチというタブレットとしては珍しい大画面を2万円台で手に入れられる点は一部のユーザーから評価される可能性がありますが、実体としては数年前の低性能SoC（UNISOC T610・実メモリ4GB）を搭載したローエンド端末です。特に「Android 16」という存在しないOSバージョンをシステム上で偽装表示させている可能性が高く、30GBの過大なメモリ表記や60%以上の異常な割引率（二重価格）など、販売手法とスペックの信頼性に重大な懸念があります。知識のないユーザーをターゲットにしたスペック詐欺製品と言わざるを得ず、全体的な印象は非常に悪いです。",
+    "userImpression": "22,999円で13.4インチFHD+・Widevine L1・Android 16・GPS・FMラジオ・日本語仕様書が揃うため、動画視聴や電子書籍に用途を絞るなら価格相応の実用性がある。一方で、「30GBメモリ」の内訳が物理4GB+拡張26GBである点や、旧世代エントリーSoC（UNISOC T610）、8000mAhバッテリー、新興ブランドのサポート実績不足に対する評価は分かれる。ゲームやマルチタスクを期待すると後悔しやすく、「据え置きで安く大画面の動画・資料閲覧機が欲しい」と割り切れるユーザー向けの製品である。",
     "sources": [
       {
-        "id": "amazon-specs",
-        "name": "Amazon公式商品ページ",
+        "id": "src-1",
+        "name": "Amazon.co.jp 商品ページ（COTGOD A90 / B0HC6BM7N9）",
         "url": "https://www.amazon.co.jp/dp/B0HC6BM7N9",
-        "tier": "medium",
+        "tier": "high",
         "evidenceType": "primary",
-        "publishedAt": "2026-09-26",
-        "author": "Amazonセラー",
+        "publishedAt": "2027-01-02",
+        "author": "COTGOD / Amazon Creators API",
         "conflictOfInterest": "possible",
-        "notes": "商品仕様に「Android 16」「30GBメモリ(4GB+26GB)」「60%オフ」との記載を確認。UNISOC T610搭載。"
+        "notes": "公式価格￥22,999、13.4インチFHD+、Widevine L1、Android 16、UNISOC T610、物理4GB+仮想26GB RAM、128GB ROM、8000mAh/PD18W、重量1.543ポンド（約700g）、GMS/TELEC認証等の仕様を取得。"
+      },
+      {
+        "id": "src-2",
+        "name": "Win And I Net（UNISOC T610搭載タブレット解説記事）",
+        "url": "https://winandinet.jp/entry/lenovo-tab-b10-overview/",
+        "tier": "medium",
+        "evidenceType": "secondary",
+        "publishedAt": "2027-01-02",
+        "author": "Win And I Net",
+        "conflictOfInterest": "none",
+        "notes": "UNISOC T610がエントリークラス向けタブレット（Lenovo Tab B10 3rd Gen等）に採用されるSoCであることの参考情報。"
       }
     ],
     "claims": [
       {
-        "claim": "最新のAndroid16 OSを搭載",
+        "claim": "30GBメモリ搭載により複数アプリの使用が快適である",
         "category": "comparativeAdvantage",
         "confidence": "low",
         "supportingSourceIds": [
-          "amazon-specs"
+          "src-1"
         ],
         "crossChecked": false,
-        "notes": "Android 16は現在実在せず、古いOS（Android 10〜12等）のシステムプロパティを書き換えて偽装している可能性が極めて高い虚偽表記。"
+        "notes": "仕様詳細には「4GB+26GB拡張」と明記されており、高速な物理RAMは4GBのみ。仮想メモリはストレージの一部を利用するため物理大容量RAMと同等の快適性ではなく、実際のマルチタスク性能は制限される。"
       },
       {
-        "claim": "30GB大容量メモリ",
-        "category": "comparativeAdvantage",
-        "confidence": "low",
+        "claim": "8コアCPU（UNISOC T610）により日常操作をスムーズにサポートする",
+        "category": "quality",
+        "confidence": "medium",
         "supportingSourceIds": [
-          "amazon-specs"
+          "src-1",
+          "src-2"
+        ],
+        "crossChecked": true,
+        "notes": "UNISOC T610は12nmのエントリー向け8コアSoCであり、動画視聴・Web閲覧・電子書籍など軽作業には対応できるが、重い3Dゲームや高負荷作業には非力。"
+      },
+      {
+        "claim": "Widevine L1対応により主要動画配信サービスを高画質で視聴できる",
+        "category": "quality",
+        "confidence": "medium",
+        "supportingSourceIds": [
+          "src-1"
         ],
         "crossChecked": false,
-        "notes": "実際の物理メモリは4GBのみ。ストレージの空き容量を仮想メモリとして割り当てる機能を合算し、30GBと誤認させる誇大表記。"
+        "notes": "Amazon公式商品特徴にNetflix・Prime Video・Disney+・Hulu・YouTubeの高画質視聴対応と記載されているが、新興ブランド製品のため実機でのHD/FHD再生挙動は個別確認が望ましい。"
       }
     ],
-    "lastInvestigated": "2026-09-26",
+    "lastInvestigated": "2027-01-02",
     "investigatedPrice": "￥22,999",
     "competitiveAnalysis": [
       {
-        "name": "ALLDOCUBE iPlay 70 Max Pro",
-        "asin": "B0GKFQJHDF",
-        "priceComparison": "対象商品より約6,000円高いが、性能とブランドの信頼性において圧倒的な差がある",
-        "featureComparison": [
-          "共通点：13インチクラスの大型ディスプレイを搭載している点",
-          "相違点：ALLDOCUBEは実績のあるタブレットメーカーであり、より高性能なUNISOC T7300を搭載し、解像度も2.5Kと高い。一方、対象商品は古いUNISOC T610搭載で、OSのバージョン偽装等を行っている"
-        ],
-        "differentiators": [
-          "COTGOD A90の利点：価格の安さのみを最優先し、スペックの真偽や動作の快適性を一切気にしない場合にのみ候補となるが、推奨はできない",
-          "ALLDOCUBE iPlay 70 Max Proの利点：数千円の追加投資で、信頼できるメーカーのより高性能（T7300搭載・2.5K液晶）な大画面タブレットを求めるなら迷わずこちらを選ぶべき"
-        ]
-      },
-      {
-        "name": "TECLAST T65",
-        "asin": "B0FW4GDV1Q",
-        "priceComparison": "対象商品より約7,000円高いが、実体のあるスペックとサポート体制を考慮すれば妥当な投資",
-        "featureComparison": [
-          "共通点：13インチの大画面を搭載している点",
-          "相違点：TECLASTは日本国内でも一定の知名度があるブランドであり、120Hzの高リフレッシュレート画面や実用的なスペックを備えているのに対し、対象商品はノーブランドの虚偽スペック品である"
-        ],
-        "differentiators": [
-          "COTGOD A90の利点：初期費用を数千円でも抑えたい場合。ただしスペック偽装のリスクを許容する必要がある",
-          "TECLAST T65の利点：滑らかな120Hzディスプレイと、実績のあるブランドによる一定の信頼性とサポートを求めるならこちら"
-        ]
-      },
-      {
-        "name": "UBDXBD A90",
-        "asin": "B0HCNG4KNN",
-        "priceComparison": "対象商品と同価格（￥22,999）",
-        "featureComparison": [
-          "共通点：型番（A90）、スペック（Android 16偽装、30GBメモリ表記等）、価格が完全に一致している",
-          "相違点：ブランド名（ロゴ印字や出品者）のみが異なり、中身は全く同一のOEM製品（コピー品）である可能性が高い"
-        ],
-        "differentiators": [
-          "COTGOD A90の利点：両者に本質的な違いはなく、購入する明確な利点は存在しない",
-          "UBDXBD A90の利点：対象商品と同一製品の別ブランド版であり、あえてこちらを選ぶ理由は特段ない"
-        ]
-      },
-      {
-        "name": "Hasskya A90",
+        "name": "Hasskya A90 13インチ Android 16 タブレット Wi-Fiモデル",
         "asin": "B0HC6C538D",
-        "priceComparison": "対象商品と同価格（￥22,999）",
+        "priceComparison": "対象商品よりやや安価で、ほぼ同等の仕様構成であればコストを抑えやすい。販売元や保証条件の違いを確認して選ぶべきである。",
         "featureComparison": [
-          "共通点：13インチ画面、8000mAhバッテリー、RAM30GB表記など仕様が酷似している",
-          "相違点：ブランド名のみの違いであり、対象商品と同じ製造元から供給されているホワイトラベル製品である"
+          "共通点：13インチクラス大画面、Android 16、RAM30GB（仮想込み）+128GB、Widevine L1、GPS、Gemini AI、顔認証、FMラジオ、無線投影、8000mAh/18W急速充電、GMS/TELEC認証、日本語仕様書",
+          "相違点：ブランド名・販売元が異なり、価格帯にわずかな差がある"
         ],
         "differentiators": [
-          "COTGOD A90の利点：機能差がないため、どちらを選んでも体験は変わらない",
-          "Hasskya A90の利点：機能差がないため、あえてこちらを選ぶ理由は特段ない"
+          "COTGOD A90の利点：標準1年品質保証と半年延長サポートキャンペーンの案内があり、購入時のサポート案内が明確な方を優先したい人に向く",
+          "Hasskya A90の利点：ほぼ同等の基本構成のまま少しでも初期費用を抑えたい人に向く"
         ]
       },
       {
-        "name": "BNCF 13インチタブレット",
-        "asin": "B0H33FDHPN",
-        "priceComparison": "対象商品より約6,000円高い",
+        "name": "RebotAi 13インチ FHD+ Android 16 大画面タブレット",
+        "asin": "B0HMJZRSK7",
+        "priceComparison": "対象商品と近い価格帯だが、バッテリー容量と90Hz液晶、タッチペン付属を考慮するとハードウェア面で競争力が高い。",
         "featureComparison": [
-          "共通点：13インチディスプレイを搭載している点",
-          "相違点：対象商品はUNISOC T610搭載だが、こちらはより新しいUNISOC T7250を搭載している"
+          "共通点：13インチFHD+（1920×1200）、Android 16、Widevine L1、30GB+128GB、Wi-Fi 5、BT5.0、GPS、無線投影、顔認証、デュアルスピーカー",
+          "相違点：RebotAiは10000mAhバッテリー・90Hzリフレッシュレート液晶・タッチペン付属を備えるのに対し、COTGOD A90は8000mAhでFMラジオや日本語仕様書を訴求"
         ],
         "differentiators": [
-          "COTGOD A90の利点：予算を優先して極力安価に購入したい場合",
-          "BNCF 13インチタブレットの利点：同じノーブランド系大画面タブレットでも、より性能の高いSoCとレザーケースの付属を求めるならこちら"
+          "COTGOD A90の利点：FMラジオ機能と3.5mmイヤホンジャックの明記、日本語仕様書による初期設定の安心感を優先する人に向く",
+          "RebotAi 13インチの利点：同じ2万円台前半で10000mAhの大容量バッテリーと90Hzの滑らかな表示、タッチペン付属を求める人に向く"
+        ]
+      },
+      {
+        "name": "BMAXPC 13.4インチ T7280 タブレット",
+        "asin": "B0HQSHVWDR",
+        "priceComparison": "対象商品と近い価格帯で、SoC・バッテリー・リフレッシュレートで上回るため性能重視ならコストパフォーマンスが高い。",
+        "featureComparison": [
+          "共通点：13.4インチ1920×1200 FHD+、Widevine L1、Gemini AI、30GB RAM+128GB ROM、3.5mmイヤホンジャック",
+          "相違点：BMAXPCはUNISOC T7280（最大2.2GHz）、90Hz液晶、10000mAh、最大2TB拡張に対応し、COTGOD A90はUNISOC T610、8000mAh、Android 16明記、FMラジオ搭載"
+        ],
+        "differentiators": [
+          "COTGOD A90の利点：Android 16およびGPS・FMラジオの明記、GMS/TELEC認証や日本語保証の案内を重視する人に向く",
+          "BMAXPC 13.4インチの利点：UNISOC T7280と90Hz液晶、10000mAhバッテリーによる快適性と電池持ちを優先する人に向く"
+        ]
+      },
+      {
+        "name": "DOOGEENEXT Tab E3 Pro 13インチ SIMフリー",
+        "asin": "B0H79G3ZCM",
+        "priceComparison": "対象商品よりやや高価だが、ストレージ倍増・上位SoC・4G LTE対応・4スピーカーを考えると価格差に見合う価値がある。",
+        "featureComparison": [
+          "共通点：13インチクラスFHD+、18W急速充電、顔認証、技適認証済み",
+          "相違点：Tab E3 ProはHelio G100、32GB+256GB、2TB拡張、11000mAh、90Hz、4G LTE SIMフリー、4スピーカーを搭載（OSはAndroid 15）"
+        ],
+        "differentiators": [
+          "COTGOD A90の利点：Wi-Fi環境でのみ使用し、少しでも予算を抑えつつAndroid 16やFMラジオを使いたい人に向く",
+          "DOOGEENEXT Tab E3 Proの利点：屋外での4G通信、クアッドスピーカー、11000mAhバッテリー、256GBストレージで総合的な快適さを求める人に向く"
+        ]
+      },
+      {
+        "name": "Blackview MEGA8 13インチ Android 16 SIMフリー",
+        "asin": "B0H2VBQG7X",
+        "priceComparison": "対象商品より高価だが、付属品（タッチペン・保護ケース）とSIMフリー・大容量バッテリー・ストレージ倍増を含むと納得感のある差額。",
+        "featureComparison": [
+          "共通点：13インチ1920×1200、Android 16、Widevine L1、GPS、Gemini AI",
+          "相違点：MEGA8は36GB+256GB、2TB拡張、11000mAh、4G LTE通話対応、タッチペン・保護ケース付属。COTGOD A90はWi-Fi専用・128GB・8000mAh"
+        ],
+        "differentiators": [
+          "COTGOD A90の利点：ケース・ペンやLTE通信が不要で、予算を2万円台前半に抑えたい人に向く",
+          "Blackview MEGA8の利点：開封後すぐ使える付属品と4G通信、大容量11000mAhバッテリー・256GBストレージを重視する人に向く"
+        ]
+      },
+      {
+        "name": "ALLDOCUBE iPlay 70 Max Pro 13インチ SIMフリー",
+        "asin": "B0GKFQJHDF",
+        "priceComparison": "対象商品より高価だが、2.5K高精細ディスプレイやWi-Fi 6・PD30W・上位SoCなど明確な格上仕様で投資価値がある。",
+        "featureComparison": [
+          "共通点：13インチクラス大画面、Android 16、Widevine L1、GPS、顔認証、Gemini AI、128GB+1TB拡張",
+          "相違点：iPlay 70 Max Proは2.5K解像度、UNISOC T7300、10000mAh/PD30W、4G LTE、Wi-Fi 6、クアッドスピーカー、PCモード・専用キーボード対応"
+        ],
+        "differentiators": [
+          "COTGOD A90の利点：Wi-Fi環境での動画視聴や資料確認が中心で、購入コストを最小限に抑えたい人に向く",
+          "ALLDOCUBE iPlay 70 Max Proの利点：2.5K高解像度とWi-Fi 6、PD30W充電、PCモード対応など実用性能とブランド実績を重視する人に向く"
+        ]
+      },
+      {
+        "name": "BNCF 13.4インチ Android タブレット",
+        "asin": "B0H33FDHPN",
+        "priceComparison": "対象商品より高価だが、256GBストレージ・上位SoC・10000mAhバッテリー・レザーケース付属を考慮すると差額に合理性がある。",
+        "featureComparison": [
+          "共通点：13.4インチ1920×1200 FHD、Widevine L1、5MP+13MPカメラ、2.4G/5G Wi-Fi、BT5.0、GPS、FMラジオ、18W急速充電、顔認証、無線投影、イヤホンジャック",
+          "相違点：BNCFはUNISOC T7250、20GB+256GB、10000mAh、レザーケース付属。COTGOD A90はUNISOC T610、128GB、8000mAh"
+        ],
+        "differentiators": [
+          "COTGOD A90の利点：ケース別購入や128GBで十分であり、初期費用を節約したい人に向く",
+          "BNCF 13.4インチの利点：処理性能とバッテリー持ちに余裕を持たせ、最初からレザーケース付きで運用したい人に向く"
+        ]
+      },
+      {
+        "name": "TECLAST T65 13インチ タブレット",
+        "asin": "B09FJQLLFZ",
+        "priceComparison": "対象商品より高価だが、120Hz駆動ディスプレイとUNISOC T7280、SIM対応、スタイラスペン付属で明確に上位クラス。",
+        "featureComparison": [
+          "共通点：13インチクラス大画面、128GBストレージ、8000mAhバッテリー、3.5mmイヤホンジャック、Widevine L1、Gemini AI",
+          "相違点：TECLAST T65は120Hz画面、UNISOC T7280、SIM対応、2TB拡張、スタイラスペン付属。COTGOD A90はWi-Fi専用・UNISOC T610"
+        ],
+        "differentiators": [
+          "COTGOD A90の利点：高リフレッシュレートやSIM・ペンが不要で、動画視聴中心の安価な大画面機を求める人に向く",
+          "TECLAST T65の利点：スクロールの滑らかな120Hz表示や比較的高めの処理性能、知名度の高い中華ブランドの安心感を求める人に向く"
         ]
       }
     ],
     "recommendation": {
       "targetUsers": [
-        "何らかの理由で極力安価に13.4インチの大画面タブレットの形をしたデバイスが必要で、実際のスペックやOSバージョンには一切こだわらない人（※一般ユーザーには推奨しない）"
+        "3Dゲームや重いマルチタスクを行わず、2万円台前半で13.4インチFHD+・Widevine L1の動画鑑賞機を手に入れたい人（ALLDOCUBE等の3万円前後の上位機までは予算を出さない人）",
+        "据え置きでのYouTube・電子書籍・資料閲覧に加え、FMラジオや3.5mmイヤホンジャック、日本語仕様書の分かりやすさを求めるシニア・ファミリー層"
       ],
       "pros": [
-        "13.4インチというノートパソコン並みの大画面を搭載しており、固定位置での動画視聴やデジタルサイネージ的な用途であれば、広い表示領域を活かすことができる"
+        "スマホより圧倒的に広い13.4インチFHD+画面とWidevine L1対応で、リビングや寝室での映画・ドラマ・電子書籍の没入感を安く手に入れられる",
+        "日本語仕様書・日本語サポート・標準1年保証に加えGMS/TELEC認証済みのため、初めて大画面Androidタブレットを導入する人でも設定を始めやすい",
+        "Wi-Fi専用ながら4衛星GPSやFMラジオ、3.5mmイヤホンジャックが揃っており、日常利用から防災時のサブ端末まで幅広く使い回せる"
       ],
       "cons": [
-        "「Android 16」という実在しないOSバージョンや「30GB」という過大なメモリ表記が行われている完全な虚偽スペック製品であり、セキュリティや動作の安定性に重大な懸念があるため、通常の用途での購入は控えるべき"
+        "「30GBメモリ」は物理4GB+仮想拡張26GBの表記であり、複数アプリを頻繁に切り替えて使う人や長期的に軽快な動作を求める人は購入前に注意が必要",
+        "UNISOC T610はエントリー向けの旧世代チップのため、重い3Dゲームや高負荷な動画編集目的のユーザーには向かない",
+        "13.4インチの競合には10000mAh以上のバッテリーや90Hz液晶を搭載するモデルが数千円差で存在するため、電池持ちや表示の滑らかさを重視するなら他機種も必ず比較すること",
+        "本体重量が約700gあるため、長時間手に持って電子書籍を読みたい人は別途タブレットスタンドの併用を前提に検討すべき"
       ],
-      "score": 55,
-      "scoreRationale": "[基本点: 70]\n[減点: -10] (実在しない「Android 16」の詐称および、4GB実メモリを30GBと謳う過剰な仮想メモリ表記によるスペック詐欺・信頼性欠如)\n[減点: -5] (参考価格を不当に高く設定し、異常な割引率を演出する二重価格表示の手法)\n[合計: 55]"
+      "score": 70,
+      "scoreRationale": "[基本点: 70] (固定)\n[加点: +4] (13.4インチFHD+大画面とWidevine L1対応により高画質な動画鑑賞が可能)\n[加点: +2] (4衛星対応GPS、3.5mmイヤホンジャック、FMラジオなど実用的な周辺機能を搭載)\n[加点: +5] (13.4インチの大画面Android 16タブレットとして22,999円と手頃な実売価格)\n[加点: +2] (GMS・TELEC認証取得済みで1年品質保証、日本語仕様書、日本語サポートが付属)\n[加点: +2] (Android 16とGemini AI、ワイヤレス投影への対応)\n[減点: -5] (搭載SoCのUNISOC T610はエントリー向けの旧世代チップで、重いゲームや高負荷処理に不向き)\n[減点: -3] (物理RAMが4GB（仮想拡張26GBで計30GB表記）にとどまり、実効的なマルチタスク性能に制約がある)\n[減点: -3] (2万円台前半～後半の競合には10000mAhバッテリーや上位SoC、90Hz液晶搭載機があり、価格差に対する優位性が限定的)\n[減点: -4] (新興ブランド製品のため第三者レビューや長期耐久性、継続的なOSアップデート実績が乏しい)\n[合計: 70]"
     },
     "technicalSpecs": {
-      "os": "Android 16 (※実在しないバージョンのため、システム改ざんによる虚偽表示の可能性が高い)",
-      "cpu": "UNISOC T610",
-      "ram": "4GB (※仮想メモリ26GBを含めて30GBと表記)",
-      "storage": "128GB",
+      "os": "Android 16",
+      "cpu": "UNISOC T610 (8コア: Cortex-A75×2 1.8GHz + Cortex-A55×6 1.8GHz / GPU: Mali-G52 MP2)",
+      "ram": "30GB (物理4GB + 仮想拡張26GB)",
+      "storage": "128GB (microSD最大1TB拡張対応)",
       "display": {
         "size": "13.4インチ",
-        "resolution": "1920×1200 (FHD+)",
-        "type": "不明",
-        "refreshRate": "60Hz (推測)"
+        "resolution": "1920×1200 (FHD+)"
       },
       "battery": {
         "capacity": "8000mAh",
-        "charging": "18W急速充電 (PD対応)"
+        "charging": "PD18W急速充電対応"
       },
       "camera": {
         "main": "13MP",
@@ -176,17 +260,22 @@
       },
       "weight": "約700g",
       "connectivity": [
-        "Wi-Fi 5 (802.11ac)",
+        "Wi-Fi 5 (2.4GHz/5GHz デュアルバンド)",
         "Bluetooth 5.0",
-        "GPS / BeiDou / GLONASS / Galileo"
+        "GPS / BeiDou / GLONASS / Galileo",
+        "ワイヤレス投影対応",
+        "3.5mmイヤホンジャック"
       ],
       "other": [
-        "Widevine L1対応 (※真偽不明)",
+        "カラー: ブラック",
+        "モデル名: A90",
+        "Widevine L1対応",
+        "Gemini AI対応（音声入力・翻訳・文章要約）",
         "デュアルスピーカー",
-        "顔認証対応",
-        "3.5mmイヤホンジャック搭載",
-        "FMラジオ対応",
-        "microSDカード対応 (最大1TB)"
+        "FMラジオ搭載",
+        "生体認証: 顔認証",
+        "認証: GMS / TELEC（技適）",
+        "保証・付属品: 標準1年間品質保証、日本語仕様書、日本語オンラインサポート"
       ]
     }
   }
