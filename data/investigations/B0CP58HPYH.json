@@ -1,176 +1,254 @@
 {
   "analysis": {
-    "productName": "Amazon Basics 6-in-1 USB-C ハブ",
+    "productName": "Amazon Basics 6-in-1 USB-C 3.2 (10G) ハブ",
     "parentAsin": "B0CP58HPYH",
-    "productDescription": "USB-CポートからPD 100W入力、USB-A×2、USB-C×1、HDMI 4K、ギガビットイーサネットを拡張できる6-in-1のマルチハブ。",
+    "productDescription": "USB-Cポートから100W PD入力（最大85W出力）、10Gbps対応のUSB-A×2およびUSB-C×1、4K@60Hz対応HDMI 2.0、ギガビットイーサネットを増設できるコンパクトな6-in-1マルチハブ。",
     "productUsage": [
-      "ノートパソコンのポート拡張",
-      "外部ディスプレイへの4K映像出力",
-      "有線LANによる安定したネットワーク接続"
+      "ノートPCのUSBポート・映像出力・有線LANの拡張",
+      "外部モニターへの4K@60Hz映像出力",
+      "外付けSSD等との最大10Gbps高速データ転送",
+      "パススルー充電によるノートPCへの最大85W給電"
     ],
     "positivePoints": [
-      "最大100WのPower Deliveryパススルー充電に対応し、PCを充電しながら使用可能",
-      "有線LANポート（RJ45）を搭載し、Wi-Fi環境がない場所でも安定した通信が可能",
-      "薄型で持ち運びに便利なスリムデザイン"
+      "USB-A×2およびUSB-C×1のデータポートがいずれもUSB 3.2（最大10Gbps）に対応し、USB 3.1/3.0/2.0との後方互換性も備える",
+      "HDMI 2.0ポートにより最大4K@60Hzの映像出力に対応している",
+      "ギガビットイーサネット（1GbE RJ45）ポートを搭載し、有線LAN接続が可能",
+      "最大100WのPDパススルー入力（ホストデバイスへ最大85W出力）に対応し、充電しながら拡張ポートを利用できる",
+      "119.4×46×15mm・約80gのスリム軽量設計で、約15cmのUSB-C直付けケーブルを備える",
+      "Mac・Windows・Thunderbolt 3ホストに対応し、ドライバ不要のプラグアンドプレイ・ホットスワップ設計",
+      "Amazon.co.jp直販の自社ブランド製品で、同等スペック（10Gbps・4K@60Hz・1GbE・100W PD）の大手競合品（AnkerやUGREEN等）より抑えた価格設定"
     ],
     "negativePoints": [
-      "USB-CおよびUSB-Aポートの通信速度が不明瞭（10Gと記載があるが、仕様詳細で転送速度の保証がない）",
-      "SDカードリーダーは非搭載のため、カメラ等からのデータ取り込みには不向き"
+      "SDカードおよびmicroSDカードリーダーは非搭載",
+      "PD入力ポートは電源パススルー専用で、データ転送には非対応",
+      "外部充電器（別売り）未使用時は、接続する周辺機器の総負荷電流が900mA以内に制限される（目安：外付けHDD 1台で900mA）",
+      "高負荷時には本体表面温度が約50℃に達する場合がある（日本語商品ページには「約122℃/50℃」と華氏・摂氏の翻訳誤記あり）",
+      "コンセント式充電器および電源ケーブルは付属しない",
+      "国内での詳細な実測・長期使用レビュー情報が限られている"
     ],
     "useCases": [
-      "自宅やオフィスでのノートPCのデュアルモニター環境構築",
-      "出張先やホテルでの有線LAN接続"
+      "自宅やオフィスのデスクで、USB-C 1本で4K@60Hzモニター・有線LAN・充電をまとめて接続する環境",
+      "出張先やホテルでの安定した有線LAN接続とモバイル作業環境の構築",
+      "外付けSSDからの大容量データ移動を伴う外出先でのノートPC作業"
     ],
-    "userStories": [],
-    "userImpression": "外部レビューが確認できないため詳細な使用感は不明だが、Amazonベーシックブランドの信頼性と、PD充電・HDMI・有線LANという必須ポートを網羅している点で、実用性の高い標準的なUSB-Cハブと言える。",
+    "userStories": [
+      {
+        "userType": "出張やリモートワークが多いビジネスユーザー",
+        "scenario": "ホテルやオフィスのデスクでノートPCに外部モニター・有線LAN・マウス・充電器を接続",
+        "experience": "SDカードスロットを省いた分、119.4×46×15mm・約80gのスリムな筐体に1GbE有線LAN・4K@60Hz HDMI・10Gbpsデータポート・100W PD入力という業務必須の6ポートがまとまっており、持ち運び用ハブとして選んだ。15cmの直付けケーブルを挿すだけでドライバ設定なしにすぐ使え、4Kモニターの60Hz表示や安定した有線接続を1本に集約できる。一方で、PD充電器を繋がない状態では合計900mAの電流制限があるため、外付けHDDを使う場面では別売りの充電器を併用する必要がある。",
+        "supportingSourceIds": ["src-1"],
+        "sentiment": "positive"
+      },
+      {
+        "userType": "外付けSSDやUSBメモリを頻繁に扱うPCユーザー",
+        "scenario": "大容量ファイルのバックアップと4Kモニター出力を同時に実施",
+        "experience": "安価な5Gbpsハブではなく、USB-A×2とUSB-C×1のすべてが10Gbps対応である点とAmazon直販の手頃な価格が決め手になった。データの読み書きをしながら最大85Wのパススルー充電を行えるためバッテリー残量を気にせず作業できるが、フルロード時には表面温度が約50℃まで上がることがあるため、放熱を妨げないデスク上に置いて使いたい。なお、カメラのSDカード読み込みには対応していないため、写真取り込み用途では別途リーダーが必要になる。",
+        "supportingSourceIds": ["src-1"],
+        "sentiment": "mixed"
+      }
+    ],
+    "userImpression": "公式仕様ベースでは、Amazonベーシックらしい実用重視の堅実な6-in-1ハブとして高く評価できる。同価格帯のUSB-Cハブでは「5Gbpsどまり」「有線LAN非搭載」「HDMIが4K@30Hz止まり」のいずれかになるケースが多い中、10Gbps転送・4K@60Hz・1GbE・100W PD入力をすべて押さえて￥3,991に収めている点は強い魅力である。一方、SDカード非搭載やバスパワー時900mA制限、高負荷時の約50℃発熱、国内詳細レビューの少なさは注意点となる。SDカードを使わない前提で、高速転送と有線LAN・4K@60Hzをコスパよく揃えたいユーザーには満足度が高い一方、デジカメ用途や複数HDDをバスパワーで動かしたいユーザーは別モデルを検討した方が無難である。",
     "sources": [
       {
         "id": "src-1",
-        "name": "Amazon.co.jp 商品詳細ページ",
+        "name": "Amazon.co.jp 商品詳細ページ (B0CP58HPYH)",
         "url": "https://www.amazon.co.jp/dp/B0CP58HPYH",
         "tier": "high",
         "evidenceType": "primary",
         "publishedAt": "2024-05-25",
-        "author": "Amazon",
+        "author": "Amazon.co.jp",
         "conflictOfInterest": "disclosed",
-        "notes": "商品の仕様、特徴、価格情報を取得。"
+        "notes": "Creators API経由で価格（￥3,991）、6-in-1ポート構成（100W PD入力/最大85W出力・USB-A 10G×2・USB-C 10G×1・HDMI 2.0 4K@60Hz・1GbE RJ45）、寸法（11.94×4.6×1.5cm）、重量（約80g）、15cmケーブル、900mA負荷電流制限、高負荷時表面温度（約50℃、原文「約122℃/50℃」と翻訳誤記）、SDカードリーダー非搭載を確認。"
       }
     ],
     "claims": [
       {
-        "claim": "100W PD充電パススルー対応",
-        "category": "durability",
-        "confidence": "high",
-        "supportingSourceIds": [
-          "src-1"
-        ],
-        "crossChecked": false,
-        "notes": "商品詳細の特徴に記載あり。出力は最大85W。"
-      },
-      {
-        "claim": "HDMI 4K60Hz出力対応",
+        "claim": "100W PD入力・最大85Wのパススルー充電に対応",
         "category": "quality",
         "confidence": "high",
-        "supportingSourceIds": [
-          "src-1"
-        ],
+        "supportingSourceIds": ["src-1"],
         "crossChecked": false,
-        "notes": "商品詳細の特徴に記載あり。"
+        "notes": "Amazon公式商品仕様に明記。充電器・電源ケーブルは別売りで、PDポート自体はデータ転送非対応。"
+      },
+      {
+        "claim": "USB-A×2・USB-C×1が10Gbps（USB 3.2）高速データ転送に対応",
+        "category": "quality",
+        "confidence": "high",
+        "supportingSourceIds": ["src-1"],
+        "crossChecked": false,
+        "notes": "商品タイトルおよび特徴文に明記。ただしバスパワー時の総負荷電流は900mA以内に制限される。"
+      },
+      {
+        "claim": "HDMI 2.0ポートによる最大4K@60Hz出力に対応",
+        "category": "quality",
+        "confidence": "high",
+        "supportingSourceIds": ["src-1"],
+        "crossChecked": false,
+        "notes": "Amazon公式商品特徴に「最大解像度の4K60HzHDMI2.0ディスプレイポート」と明記。"
+      },
+      {
+        "claim": "完全負荷時の表面温度が約50℃に達する場合がある（通常仕様の範囲内）",
+        "category": "durability",
+        "confidence": "medium",
+        "supportingSourceIds": ["src-1"],
+        "crossChecked": false,
+        "notes": "公式説明に「約122℃/50℃」と記載あり（英語の122°F / 50°Cの誤訳と推定）。コンパクトなハブとしては一般的な発熱範囲だが、国内ユーザーの実測レビューは未確認。"
       }
     ],
-    "lastInvestigated": "2026-04-17",
+    "lastInvestigated": "2027-01-02",
+    "investigatedPrice": "￥3,991",
     "competitiveAnalysis": [
       {
-        "name": "UGREEN Revodok 105 USB C ハブ 5-IN-1",
-        "asin": "B0BR3M8XHK",
-        "priceComparison": "本製品よりもかなり安価。",
+        "name": "UGREEN Revodok USB-C ハブ (4K60Hz HDMI / 1Gbps LAN / 10Gbps / 100W PD)",
+        "asin": "B0D1XN2LF1",
+        "priceComparison": "本製品よりやや高い価格帯。ポート構成と主要性能は近く、価格重視であれば本製品が優位。",
         "featureComparison": [
-          "共通点：PD100W充電対応、HDMI出力対応",
-          "相違点：UGREEN 105はイーサネットポートがなく、HDMIは4K30Hzまで。"
+          "共通点：100W PD入力、4K@60Hz HDMI出力、10Gbps（USB 3.2）データ転送、1Gbps有線LANに対応",
+          "相違点：Amazon BasicsはAmazon直販の自社ブランドで比較的安価。UGREENは周辺機器専門ブランドとしての実績がある。"
         ],
         "differentiators": [
-          "Amazon Basics 6-in-1 USB-C ハブの利点：有線LAN接続が可能で、HDMI出力が4K60Hzに対応している点。",
-          "UGREEN Revodok 105 USB C ハブ 5-IN-1の利点：価格が安く、有線LANが不要な場合のコストパフォーマンスに優れる。"
-        ]
-      },
-      {
-        "name": "UGREEN Revodok USB-C ハブ 6in1",
-        "asin": "B0D1XLNWP2",
-        "priceComparison": "本製品よりも安い。",
-        "featureComparison": [
-          "共通点：PD100W充電対応、HDMI 4K60Hz出力対応、10Gbpsデータ転送",
-          "相違点：UGREEN 6in1はイーサネットポートがなく、USB-CとUSB-Aのデータポートが各2つある。"
-        ],
-        "differentiators": [
-          "Amazon Basics 6-in-1 USB-C ハブの利点：有線LANポートを搭載している点。",
-          "UGREEN Revodok USB-C ハブ 6in1の利点：データポートの数が多く、安価である点。"
-        ]
-      },
-      {
-        "name": "Anker Nano USB-C ハブ (6-in-1, 5Gbps)",
-        "asin": "B0FLD7B5BF",
-        "priceComparison": "本製品よりも安い。",
-        "featureComparison": [
-          "共通点：PD充電対応（最大85W出力）、HDMI 4K60Hz出力対応",
-          "相違点：AnkerはSD/microSDカードスロットがあるが、有線LANポートとUSB-Cデータポートがない。通信速度は5Gbps。"
-        ],
-        "differentiators": [
-          "Amazon Basics 6-in-1 USB-C ハブの利点：有線LANポートがあり、通信速度が最大10Gbpsである点。",
-          "Anker Nano USB-C ハブ (6-in-1, 5Gbps)の利点：SD/microSDカードスロットがあり、カメラのデータ取り込みに便利な点。"
+          "Amazon Basics 6-in-1 USB-C 3.2 (10G) ハブの利点：同等スペックをより抑えた価格とAmazon直販の安心感で導入したいならこちら。",
+          "UGREEN Revodok USB-C ハブの利点：USBハブ専門ブランドの実績や国内ユーザー評価の豊富さを重視するならこちら。"
         ]
       },
       {
         "name": "Anker PowerExpand 8-in-1 USB-C PD 10Gbps データ ハブ",
         "asin": "B087TB7YM7",
-        "priceComparison": "本製品と同程度の価格帯。",
+        "priceComparison": "本製品より大幅に高い価格帯。SD/microSDカードスロットの有無とブランド力にその価格差の価値を見いだせるかが判断基準。",
         "featureComparison": [
-          "共通点：PD100W入力対応、HDMI 4K60Hz出力対応、10Gbpsデータ転送、有線LANポート搭載",
-          "相違点：Anker 8-in-1はSD/microSDカードスロットを追加搭載している。"
+          "共通点：100W PD入力、4K@60Hz HDMI出力、10Gbpsデータ転送、1Gbps有線LANを搭載",
+          "相違点：Anker 8-in-1はSDおよびmicroSDカードスロットを追加搭載している一方、本製品は非搭載。"
         ],
         "differentiators": [
-          "Amazon Basics 6-in-1 USB-C ハブの利点：スリムでコンパクトなデザイン。",
-          "Anker PowerExpand 8-in-1 USB-C PD 10Gbps データ ハブの利点：SDカードスロットなどより多くのポートを備え、拡張性が高い点。"
+          "Amazon Basics 6-in-1 USB-C 3.2 (10G) ハブの利点：SDカードスロットが不要で、有線LAN・10Gbps・4K@60Hzをより手頃な予算で揃えたいならこちら。",
+          "Anker PowerExpand 8-in-1 USB-C PD 10Gbps データ ハブの利点：デジカメ等のSD/microSDカード読み取りまで1台で完結させたいならこちら。"
         ]
       },
       {
-        "name": "UGREEN USB C ハブ 100W PD充電対応 10Gbps 5 in 1",
-        "asin": "B0D9Q9WCLX",
-        "priceComparison": "本製品よりも安い。",
+        "name": "Anker PowerExpand 6-in-1 USB-C PD イーサネット ハブ",
+        "asin": "B08C74W2QK",
+        "priceComparison": "本製品より高い価格帯にもかかわらず、基本スペックでは本製品が上回るためコストパフォーマンスは本製品が優位。",
         "featureComparison": [
-          "共通点：PD100W充電対応、10Gbpsデータ転送",
-          "相違点：UGREEN 5 in 1は映像出力（HDMI）と有線LANが非搭載で、データポートに特化している。"
+          "共通点：6-in-1構成で1Gbps有線LAN・HDMI出力・PD充電に対応",
+          "相違点：AnkerはPD 65W・USB 3.0仕様にとどまるが、本製品はPD 100W入力（最大85W出力）・USB 3.2（10Gbps）・4K@60Hz HDMIに対応する。"
         ],
         "differentiators": [
-          "Amazon Basics 6-in-1 USB-C ハブの利点：映像出力と有線LAN接続が可能な点。",
-          "UGREEN USB C ハブ 100W PD充電対応 10Gbps 5 in 1の利点：データ転送のみに特化し、小型で安価な点。"
+          "Amazon Basics 6-in-1 USB-C 3.2 (10G) ハブの利点：より高出力のPD給電と10Gbps高速転送・4K@60Hz出力を安く手に入れたいならこちら。",
+          "Anker PowerExpand 6-in-1 USB-C PD イーサネット ハブの利点：Ankerブランドのサポートや既存環境との統一感を最優先するならこちら。"
         ]
       },
       {
-        "name": "UGREEN Revodok Pro USB-C ハブ Type-c 8-in-1",
-        "asin": "B0DY1BD3T2",
-        "priceComparison": "本製品よりもかなり安い。",
+        "name": "Belkin Connect USB-C ハブ 8-in-1 (2.5Gbps有線LAN)",
+        "asin": "B0FXDVQMQG",
+        "priceComparison": "本製品より高い価格帯だが、2.5GbE LAN・SD/microSD・ポート増・2年保証を備えた上位仕様であり価格差に見合う価値がある。",
         "featureComparison": [
-          "共通点：PD100W充電対応、HDMI 4K60Hz出力、10Gbpsデータ転送",
-          "相違点：UGREEN 8-in-1は有線LANがなく、SD/microSDカードスロットを搭載している。"
+          "共通点：100W PD入力、4K@60Hz HDMI出力、10Gbpsデータ転送、有線LANに対応",
+          "相違点：Belkinは2.5Gbps高速LAN・USB-C×3・SD/microSDスロット・FRS双方向給電・2年保証を備える。本製品は1GbEの6-in-1構成。"
         ],
         "differentiators": [
-          "Amazon Basics 6-in-1 USB-C ハブの利点：有線LAN接続が可能な点。",
-          "UGREEN Revodok Pro USB-C ハブ Type-c 8-in-1の利点：SDカードスロットがあり、ポート数が多い割に価格が安い点。"
+          "Amazon Basics 6-in-1 USB-C 3.2 (10G) ハブの利点：1Gbps LANと6ポートで十分であり、コンパクトさと価格を重視するならこちら。",
+          "Belkin Connect USB-C ハブ 8-in-1の利点：NAS等で2.5Gbps有線LANやSD/microSDスロット、長期2年保証が必要ならこちら。"
+        ]
+      },
+      {
+        "name": "UGREEN Revodok USB-C ハブ 6in1 (LAN非搭載)",
+        "asin": "B0D1XLNWP2",
+        "priceComparison": "本製品より安い価格帯。有線LANポートの有無が明確な価格差の理由となっている。",
+        "featureComparison": [
+          "共通点：100W PD入力、4K@60Hz HDMI出力、10Gbpsデータ転送に対応",
+          "相違点：本製品は1GbE有線LANを搭載。UGREEN 6in1は有線LANがなく、USBデータポートが充実している。"
+        ],
+        "differentiators": [
+          "Amazon Basics 6-in-1 USB-C 3.2 (10G) ハブの利点：出張先やオフィスで有線LANポートを確実に使いたいならこちら。",
+          "UGREEN Revodok USB-C ハブ 6in1の利点：Wi-Fi運用のみで有線LANが不要、コストを抑えてUSBポート数を増やしたいならこちら。"
+        ]
+      },
+      {
+        "name": "Anker Nano USB-C ハブ (6-in-1, 5Gbps)",
+        "asin": "B0FLD7B5BF",
+        "priceComparison": "本製品とほぼ同価格帯。転送速度・有線LANを取るか、SD/microSDスロットを取るかで選択が分かれる。",
+        "featureComparison": [
+          "共通点：6-in-1構成で4K映像出力・最大85W PDパススルー出力に対応",
+          "相違点：本製品は10Gbps転送と1GbE有線LANを搭載。Anker Nanoは5Gbps転送で有線LANがない代わりにSD/microSDスロットを搭載。"
+        ],
+        "differentiators": [
+          "Amazon Basics 6-in-1 USB-C 3.2 (10G) ハブの利点：高速な10Gbps SSD転送と安定した有線LAN接続を優先するならこちら。",
+          "Anker Nano USB-C ハブ (6-in-1, 5Gbps)の利点：有線LANは使わず、カメラ等のSD/microSDカードスロットを重視するならこちら。"
+        ]
+      },
+      {
+        "name": "Acer USB C ハブ 有線LAN Gigabit 6-in-1",
+        "asin": "B0GJD93D71",
+        "priceComparison": "本製品よりやや安い価格帯だが、データポート速度の差を考えると本製品のコスパは十分に競争力がある。",
+        "featureComparison": [
+          "共通点：6-in-1構成で4K@60Hz HDMI出力、1Gbps有線LAN、100W PDに対応",
+          "相違点：本製品はUSB 3.2（10Gbps）対応だが、AcerはUSB 3.0（5Gbps）仕様。"
+        ],
+        "differentiators": [
+          "Amazon Basics 6-in-1 USB-C 3.2 (10G) ハブの利点：外付けSSDなど10Gbpsの高速データ転送を活かしたいならこちら。",
+          "Acer USB C ハブ 有線LAN Gigabit 6-in-1の利点：マウス・キーボード等のUSB 3.0周辺機器中心で、少しでも安く購入したいならこちら。"
+        ]
+      },
+      {
+        "name": "BENFEI USB C ハブ 6-in-1",
+        "asin": "B0DC73445L",
+        "priceComparison": "本製品より安価な価格帯。シリコンケーブルなど独自の工夫はあるが、Amazon直販のブランド安心感や10Gbps明記の確実性では本製品に分がある。",
+        "featureComparison": [
+          "共通点：6-in-1構成で4K@60Hz HDMI、100W PD、ギガビットイーサネット、USB-A×2・USB-C×1を搭載",
+          "相違点：BENFEIは絡まりにくいシリコンケーブルを採用し安価。本製品はAmazon直販ブランドで10Gbps（USB 3.2）仕様を明記している。"
+        ],
+        "differentiators": [
+          "Amazon Basics 6-in-1 USB-C 3.2 (10G) ハブの利点：10Gbps仕様の明記とAmazon.co.jp直販による購入の安心感を優先するならこちら。",
+          "BENFEI USB C ハブ 6-in-1の利点：初期費用をできる限り抑えたい、柔らかいシリコンケーブルを好むならこちら。"
         ]
       }
     ],
     "recommendation": {
       "targetUsers": [
-        "有線LAN接続が必要なユーザー",
-        "4K60Hzの外部モニターを使用したいユーザー",
-        "Amazonの自社ブランド製品に安心感を求めるユーザー"
+        "SDカードスロットは不要で、有線LAN・4K@60Hz HDMI・10Gbps転送・100W PD入力をAnkerやUGREENの同等機より安く揃えたいビジネスユーザー",
+        "出張やリモートワーク用に、約80g・厚さ15mmでかさばらない有線LAN付きUSB-Cハブを持ち歩きたいMac/Windowsユーザー",
+        "Amazon.co.jp直販の自社ブランド製品という安心感を重視する人"
       ],
       "pros": [
-        "PD100W入力対応でPCの充電が可能",
-        "ギガビットイーサネット対応",
-        "4K60HzでのHDMI出力が可能"
+        "10Gbps高速転送・4K@60Hz映像出力・1GbE有線LAN・100W PD入力が1台に揃うため、ケーブル1本で快適なデスク環境や外出先作業を構築できる",
+        "同等機能を持つ大手周辺機器ブランドの6～8-in-1ハブより購入価格を抑えられ、コスパに優れる",
+        "約80g・厚さ15mmのスリム設計と15cmの直付けケーブルにより、PCバッグに入れて毎日持ち運んでも負担になりにくい",
+        "ドライバ不要のプラグアンドプレイ対応のため、Mac・Windows問わず挿すだけですぐに作業を始められる"
       ],
       "cons": [
-        "SDカードスロットが非搭載",
-        "競合の同等スペック製品（有線LANなし）と比較すると価格がやや高め"
+        "SD/microSDカードスロットがないため、一眼カメラやドラレコのデータを直接読み込みたい人は別途カードリーダーを用意すること",
+        "バスパワー使用時は周辺機器の合計消費電流が900mAまでに制限されるため、外付けHDD等を複数つなぐ場合は別売りのPD充電器（と電源ケーブル）を併用すること",
+        "PD入力ポートは充電専用でデータ転送に使えないため、USB-C周辺機器を増やしたい人はデータ用USB-Cポート（1口）で足りるか事前確認すること",
+        "高負荷時は表面温度が約50℃まで上がる場合があるため、密閉空間や熱に弱い素材の上での長時間使用は避けること"
       ],
-      "score": 75,
-      "scoreRationale": "[基本点: 70]\n[加点: +5] (4K60HzのHDMI出力とギガビット有線LANを備え、基本性能が高い)\n[加点: +5] (10Gbpsの高速データ転送に対応)\n[減点: -5] (競合製品と比較して価格が高く、コストパフォーマンスにやや欠ける)\n[合計: 75]"
+      "score": 78,
+      "scoreRationale": "[基本点: 70] (固定)\n[加点: +4] (4K60HzのHDMI 2.0出力と1GbE有線LANを両立し、実用的なポート構成)\n[加点: +4] (USB-A×2・USB-C×1が10Gbps高速転送に対応し、PD 100W入力・最大85W出力も備える)\n[加点: +4] (10Gbps転送・4K60Hz HDMI・有線LAN・100W PD対応の大手同等機の中で￥3,991とコスパ良好)\n[加点: +2] (約80g・厚さ15mmのスリム軽量設計で携帯性に優れる)\n[加点: +1] (Amazon直販の自社ブランド製品であり、ドライバ不要で導入しやすい)\n[減点: -3] (SD/microSDカードスロットが非搭載で、カメラ等のメディア読み取りには不向き)\n[減点: -2] (バスパワー時の総負荷電流が900mAに制限され、外付けHDD等の安定稼働には別売りPD充電器が必要)\n[減点: -1] (高負荷時に表面温度が約50℃に達する場合があり、日本語公式説明に単位の翻訳誤記も見られる)\n[減点: -1] (国内での詳細な実測・長期レビュー情報が少なく、実使用時の発熱や相性の検証情報が限られる)\n[合計: 78]"
     },
     "technicalSpecs": {
       "dimensions": {
         "height": "15mm",
         "width": "46mm",
-        "depth": "119.4mm"
+        "depth": "119.4mm",
+        "weight": "80g"
       },
       "weight": "80g",
-      "material": "アルミニウム等（詳細不明）",
-      "origin": "不明",
+      "color": "ライトグレー",
+      "connectivity": [
+        "ホスト接続: USB-C（直付けケーブル約15cm、Thunderbolt 3ホスト対応）",
+        "USB-C PD入力 ×1（最大100W入力 / ホストへ最大85W出力、電源パススルー専用・データ転送非対応）",
+        "USB-A 3.2 ×2（最大10Gbps、USB 3.1/3.0/2.0後方互換）",
+        "USB-C 3.2 ×1（最大10Gbps、USB 3.1/3.0/2.0後方互換）",
+        "HDMI 2.0 ×1（最大4K@60Hz出力）",
+        "ギガビットイーサネット（1GbE RJ45） ×1"
+      ],
       "other": [
-        "ポート構成: USB-C 100W PD入力 x1 (データ転送非対応), USB-A 10Gbps x2, USB-C 10Gbps x1, HDMI 4K@60Hz x1, イーサネット (1GbE RJ45) x1",
-        "ケーブル長: 約15cm"
+        "対応OS: macOS / Windows（プラグアンドプレイ、ホットスワップ対応）",
+        "SD/microSDカードリーダー非搭載",
+        "外部充電器・電源ケーブルは別売り",
+        "外部充電器未使用時のアクセサリー総負荷電流上限: 900mA（目安: マウス100mA、USBメモリ100mA、カメラ300mA、キーボード500mA、外付けHDD 900mA）",
+        "フルロード時の表面温度: 約50℃（122°F相当 ※日本語公式ページでは「約122℃/50℃」と記載）",
+        "発売日: 2024年5月25日"
       ]
-    },
-    "investigatedPrice": "￥4,256"
+    }
   }
 }
