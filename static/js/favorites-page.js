@@ -759,6 +759,15 @@
                 return;
             }
 
+            let memoSelection = null;
+            if (state.editingMemoAsin && document.activeElement?.classList?.contains('fav-memo-input')) {
+                const start = document.activeElement.selectionStart;
+                const end = document.activeElement.selectionEnd;
+                if (typeof start === 'number' && typeof end === 'number') {
+                    memoSelection = { start: start, end: end };
+                }
+            }
+
             if (filteredEmpty) filteredEmpty.style.display = 'none';
             const listNameMap = buildListNameMap(lists);
             grid.innerHTML = sorted.map(function (item, idx) {
@@ -771,7 +780,9 @@
                     activeInput.focus();
                     const len = activeInput.value.length;
                     if (typeof activeInput.setSelectionRange === 'function') {
-                        activeInput.setSelectionRange(len, len);
+                        const start = memoSelection ? Math.min(memoSelection.start, len) : len;
+                        const end = memoSelection ? Math.min(memoSelection.end, len) : len;
+                        activeInput.setSelectionRange(start, end);
                     }
                 }
             }
