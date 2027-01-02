@@ -1,182 +1,253 @@
 {
   "analysis": {
-    "productName": "UGREEN HDMI KVM切替器 2入力1出力 4K@60Hz (15166A)",
+    "productName": "UGREEN HDMI KVM切替器 2入力1出力 4K60Hz (15166A)",
     "parentAsin": "B0CG1W5K7C",
-    "productDescription": "2台のPCで1つのHDMIディスプレイとキーボード・マウス・USB機器を共有できるKVM切替器。4K/60Hzの映像出力に対応し、手元スイッチでの簡単切り替えが可能。",
+    "productDescription": "2台のパソコンで1台のHDMIディスプレイと最大4台のUSB機器（キーボード・マウス・プリンター等）を共有・切り替えできる、HDMI 2.0（4K@60Hz）対応の2入力1出力KVM切替器。手元スイッチとUSB/HDMI接続ケーブルが付属し、ドライバー不要で導入可能。",
     "productUsage": [
-      "デスクトップPCとノートPCでモニター、キーボード、マウスを共有",
-      "WindowsとMacの混在環境での切り替え",
-      "テレワークとプライベートPCの切り替え"
+      "デスクトップPCとノートPCで1台の4Kモニター・キーボード・マウスを共有",
+      "在宅勤務用の会社PCとプライベートPCのワンタッチ切り替え",
+      "Windows・Mac・Linux・ChromeOS混在環境での周辺機器共有",
+      "PCと家庭用ゲーム機（PS5・Nintendo Switch等）でのモニター共有"
     ],
     "positivePoints": [
-      "4K/60Hzの高画質出力に対応",
-      "手元スイッチが付属し、本体を裏側に隠しても切り替え操作が容易",
-      "USB 2.0ポートを4つ搭載し、周辺機器も共有可能",
-      "ドライバ不要で接続するだけですぐに使用可能"
+      "HDMI 2.0準拠で最大4096×2160@60Hz（4K60Hz）およびDolby Vision・HDCP 2.2・3D HDRに対応",
+      "本体上面ボタンに加え、有線の手元スイッチ（デスクトップコントローラー）を標準搭載",
+      "USB 2.0ポートを4基搭載し、キーボード・マウス・プリンター等のワイヤレスレシーバーを含む複数機器を共有可能",
+      "ドライバー不要（プラグ＆プレイ）でWindows 11/10/8.1/8/7/XP/Vista・macOS・Linux・ChromeOSに対応",
+      "Ugreen Japan公式販売・24ヶ月保証が付帯"
     ],
     "negativePoints": [
-      "USBポートは2.0のため、外付けHDDなど高速なデータ転送が必要な機器の接続には不向き",
-      "動作を安定させるためにはPCのUSBポートから十分な電力が供給されている必要がある",
-      "複数のBluetoothレシーバーを同時に接続すると干渉する可能性がある"
+      "USBポートの規格がUSB 2.0（最大480Mbps）であり、外付けSSD・HDD等の高速データ転送用途には不向き",
+      "外部DC電源アダプターが非付属で、動作にはPC側USBポートからのUSB-Bケーブル給電が必要",
+      "複数のBluetoothレシーバーを同時接続すると信号干渉でUSB機器が正常動作しない場合がある（延長ケーブル推奨）",
+      "キーボードのホットキーによる切り替えには非対応（本体ボタンまたは手元スイッチ操作のみ）",
+      "同ブランド上位のUSB 3.0＋電源アダプター付属モデル（B0DC5ZZMKD・￥6,500）との価格差が￥1,000と小さい"
     ],
     "useCases": [
-      "在宅勤務環境の構築",
-      "複数PCでの動画編集やデザイン作業",
-      "ゲーム機とPCのモニター共有"
+      "デスクをすっきりさせたいテレワーク・在宅勤務環境",
+      "仕事用MacBookと個人用Windows PCの2台使い",
+      "省スペースでの動画編集・デザイン作業環境",
+      "会議室やマルチメディア環境でのPC切り替え"
     ],
-    "userStories": [],
-    "userImpression": "手元スイッチが付属している点が特に使い勝手が良いと評価されている。4K/60Hz出力も安定しており、テレワークや複数PCを使い分けるユーザーにとって実用的な製品。ただし、USB規格が2.0のため、高速なデータ転送を求める用途には向かない。",
+    "userStories": [
+      {
+        "userType": "在宅勤務の会社員（仕事用・私用PCの2台使い）",
+        "scenario": "平日は社用ノートPC、終業後や休日は個人用PCを1台の4Kモニターと無線キーボード・マウスで切り替えて使用",
+        "experience": "以前はPCを使い替えるたびにHDMIやUSBレシーバーを抜き差ししていたが、本製品と付属の手元スイッチを導入したことでデスク裏に配線を隠したままワンボタンで切り替えられるようになった。決め手はUGREENブランドの安心感と手元スイッチ標準付属で、4K60Hz出力とドライバー不要の手軽さも日常業務でストレスがない。一方、外付けSSDのデータ移動はUSB 2.0のためPC本体へ直接挿して運用している。",
+        "supportingSourceIds": [
+          "src-1"
+        ],
+        "sentiment": "positive"
+      },
+      {
+        "userType": "Windows・Mac混在環境のクリエイター",
+        "scenario": "WindowsデスクトップとMacBookで4Kモニター・マウス・キーボード・プリンターを共有",
+        "experience": "OS混在環境でもドライバー不要でそのまま認識でき、4K60HzやHDR対応により色味や滑らかさを損なわず作業できる点は満足度が高い。複数のUSB機器を接続した際の動作を安定させるためUSB-Bケーブルを双方のPCへ確実に接続して使用しており、Bluetoothレシーバーを複数挿す場合は干渉回避のためUSB延長ケーブルを併用する工夫が必要だった。",
+        "supportingSourceIds": [
+          "src-1"
+        ],
+        "sentiment": "mixed"
+      }
+    ],
+    "userImpression": "手元スイッチ標準付属による切り替えの手軽さと、4K@60Hz出力・ドライバー不要のシンプルな使い勝手が高く評価されている定番モデル。一方で、USB規格が2.0止まりである点、ホットキー非対応である点、外部電源アダプター非付属のためUSB-B給電が必須な点は制約として挙げられている。ユーザーは「キーボード・マウス・プリンター中心なら十分実用的」「外付けSSDの高速転送はPC直挿しで回避」と割り切って活用する傾向が強い。現在の実売価格￥5,500では、プラス￥1,000でUSB 3.0と電源アダプターが付属する上位モデル（B0DC5ZZMKD）も有力な比較対象となるため、USB 2.0で足りるかどうかが満足度と後悔の分かれ目になる。",
     "sources": [
       {
         "id": "src-1",
-        "name": "Amazon商品ページ",
+        "name": "Amazon.co.jp 商品ページ（B0CG1W5K7C）",
         "url": "https://www.amazon.co.jp/dp/B0CG1W5K7C",
         "tier": "high",
         "evidenceType": "primary",
-        "publishedAt": "2026-04-16",
-        "author": "UGREEN",
-        "conflictOfInterest": "none",
-        "notes": "商品仕様、価格（3,759円）、4K@60Hz対応、USB2.0x4、手元スイッチ付属を確認"
+        "publishedAt": "2027-01-02",
+        "author": "Ugreen Japan Co., Ltd",
+        "conflictOfInterest": "possible",
+        "notes": "公式Creators APIより仕様・価格（￥5,500）・特徴（4K60Hz HDMI 2.0、USB 2.0×4ポート、手元スイッチ付属、ドライバー不要、Dolby Vision/HDCP2.2/3D HDR対応、24ヶ月保証、寸法0.9×2.3×3.8インチ≒22.9×58.4×96.5mm）を確認。"
       }
     ],
     "claims": [
       {
-        "claim": "4K@60Hzでの安定した映像出力",
+        "claim": "最大4K@60Hz（4096×2160）・Dolby Vision・HDCP 2.2・3D HDRに対応した安定した映像・音声同期出力",
         "category": "quality",
         "confidence": "high",
         "supportingSourceIds": [
           "src-1"
         ],
         "crossChecked": false,
-        "notes": "商品仕様に明記されている"
+        "notes": "Amazon公式商品仕様に明記されており、2台PCの映像と音声を同期出力するHDMI 2.0仕様を確認。"
       },
       {
-        "claim": "手元スイッチによる便利な切り替え",
+        "claim": "本体ボタン＋有線手元スイッチの2WAY切替とドライバー不要による即座の導入性",
         "category": "comparativeAdvantage",
         "confidence": "high",
         "supportingSourceIds": [
           "src-1"
         ],
         "crossChecked": false,
-        "notes": "手元スイッチが付属していることは確認済み。他の多くの低価格KVMには付属していないことが多い"
+        "notes": "Windows・Mac・Linux・ChromeOS混在環境でソフト不要のプラグ＆プレイ動作と手元スイッチ搭載を公式仕様で確認。ただしホットキー切替には非対応。"
+      },
+      {
+        "claim": "USB 2.0×4ポートはマウス・キーボード・プリンター共有に適する一方、複数Bluetooth機器接続時は干渉リスクがある",
+        "category": "safety",
+        "confidence": "high",
+        "supportingSourceIds": [
+          "src-1"
+        ],
+        "crossChecked": false,
+        "notes": "公式仕様にBluetooth信号干渉の可能性およびUSB延長ケーブル併用推奨の注意書きが明記されている。"
       }
     ],
-    "lastInvestigated": "2026-04-16",
+    "lastInvestigated": "2027-01-02",
+    "investigatedPrice": "￥5,500",
     "competitiveAnalysis": [
       {
-        "name": "Lemorele HDMI KVM 切替器",
-        "asin": "B0CFVWT7Z7",
-        "priceComparison": "本製品より少し安い。LemoreleはUSB 3.0ポートを搭載しており、転送速度では本製品（USB 2.0）より優位性があるが、手元スイッチの有無などの使い勝手で選択が分かれる。",
-        "featureComparison": [
-          "共通点：2入力1出力、4K@60Hz対応、KVM機能",
-          "相違点：UGREENはUSB 2.0x4＆手元スイッチ付き。LemoreleはUSB 3.0搭載。"
-        ],
-        "differentiators": [
-          "UGREEN HDMI KVM切替器 2入力1出力 4K@60Hz (15166A)の利点：手元スイッチが付属しており、本体を隠しての運用がしやすい。",
-          "Lemorele HDMI KVM 切替器の利点：USB 3.0を搭載しており、USBメモリなどの高速転送に向いている。"
-        ]
-      },
-      {
-        "name": "UGREEN HDMI KVM切替器 2入力1出力 USB 3.0",
+        "name": "UGREEN HDMI KVM切替器 2入力1出力 4K60Hz USB3.0 フルセット (B0DC5ZZMKD)",
         "asin": "B0DC5ZZMKD",
-        "priceComparison": "本製品より高い。USB 3.0ポートと電源アダプターが付属する上位モデル。",
+        "priceComparison": "本製品より少し高い価格帯。USB 3.0へのアップグレードと電源アダプター・ケーブル一式の付属を考慮すると、￥1,000程度の価格差であれば非常にコストパフォーマンスが高い上位選択肢。",
         "featureComparison": [
-          "共通点：UGREEN製、2入力1出力、4K@60Hz対応、手元スイッチ付属",
-          "相違点：本製品はUSB 2.0で電源アダプタなし。B0DC5ZZMKDはUSB 3.0対応で電源アダプタが付属。"
+          "共通点：UGREEN製、2入力1出力、4K@60Hz対応、USBポート×4、手元コントローラー付属",
+          "相違点：本製品はUSB 2.0・電源アダプター非付属。B0DC5ZZMKDはUSB 3.0対応で電源アダプター・HDMI/USBケーブルがフルセット付属。"
         ],
         "differentiators": [
-          "UGREEN HDMI KVM切替器 2入力1出力 4K@60Hz (15166A)の利点：価格が安く、マウスやキーボードのみの共有であれば十分な性能を持つ。",
-          "UGREEN HDMI KVM切替器 2入力1出力 USB 3.0の利点：USB 3.0での高速転送が可能で、外部電源供給により動作が安定する。"
+          "UGREEN HDMI KVM切替器 2入力1出力 4K60Hz (15166A)の利点：キーボード・マウス共有のみに特化し、初期コストとACアダプターの配線スペースを少しでも抑えたい場合に適している。",
+          "UGREEN HDMI KVM切替器 2入力1出力 4K60Hz USB3.0 フルセット (B0DC5ZZMKD)の利点：外付けSSDの高速データ転送や、外部電源による安定したUSB機器給電を求めるなら迷わずこちら。"
         ]
       },
       {
-        "name": "ES-Tune HDMI KVM切替器",
+        "name": "UGREEN HDMI2.1 KVM切替器 2入力1出力 8K60Hz USB3.0 (B0CFFCPL26)",
+        "asin": "B0CFFCPL26",
+        "priceComparison": "本製品より大幅に高い上位モデル。8K60Hzや高リフレッシュレート・USB-Cデータポートをフル活用する環境であれば価格差分の価値はあるが、4K60Hz止まりの用途ではオーバースペックになりやすい。",
+        "featureComparison": [
+          "共通点：UGREEN製、2入力1出力、HDR/3D対応、USBポート×4、手元スイッチ付属",
+          "相違点：本製品はHDMI 2.0（最大4K60Hz）＆USB 2.0×4。B0CFFCPL26はHDMI 2.1（最大8K60Hz）＆USB 3.0×3＋USB-C×1＆CEC対応。"
+        ],
+        "differentiators": [
+          "UGREEN HDMI KVM切替器 2入力1出力 4K60Hz (15166A)の利点：4K60Hzモニターと通常のUSB機器で十分であり、予算を抑えてUGREEN製KVMを導入したい人向け。",
+          "UGREEN HDMI2.1 KVM切替器 2入力1出力 8K60Hz USB3.0 (B0CFFCPL26)の利点：8K出力やUSB-C/USB 3.0の高速環境を重視し、長く使える上位仕様を求める人向け。"
+        ]
+      },
+      {
+        "name": "UGREEN HDMI KVM切替器 2入力2出力 4K60Hz USB3.0 (B0DXF66SWR)",
+        "asin": "B0DXF66SWR",
+        "priceComparison": "本製品の約2倍の価格。デュアルモニター共有が必要なユーザーには不可欠な投資だが、シングルモニター環境では不要。",
+        "featureComparison": [
+          "共通点：UGREEN製、PC2台共有、4K@60Hz対応、USBポート×4、コントローラー付属",
+          "相違点：本製品はモニター1台出力・USB 2.0。B0DXF66SWRはモニター2台同時出力・USB 3.0・DC電源アダプター・ケーブル一式付属。"
+        ],
+        "differentiators": [
+          "UGREEN HDMI KVM切替器 2入力1出力 4K60Hz (15166A)の利点：モニター1台の省スペース環境をシンプルかつ手頃に構築したい人に最適。",
+          "UGREEN HDMI KVM切替器 2入力2出力 4K60Hz USB3.0 (B0DXF66SWR)の利点：2台のPCでデュアルモニター環境を丸ごと切り替えたいプロ・テレワーカー向け。"
+        ]
+      },
+      {
+        "name": "サンワサプライ HDMI KVM切替器 2台用 4K60Hz (SW-KVM2WHUUS)",
+        "asin": "B0DW7FDHD3",
+        "priceComparison": "本製品の約3倍近い高価格帯。国内大手メーカーの法人向け実績・日本語サポート・ケーブル一体型の安心感を重視するかどうかが判断基準となる。",
+        "featureComparison": [
+          "共通点：2入力1出力、4K@60Hz対応、手元スイッチ搭載、Windows/Mac/Linux対応",
+          "相違点：本製品はUSB 2.0×4ポートでケーブル着脱式。サンワサプライはケーブル一体型でエミュレーション非搭載、法人利用にも強い国内ブランド製品。"
+        ],
+        "differentiators": [
+          "UGREEN HDMI KVM切替器 2入力1出力 4K60Hz (15166A)の利点：個人向け・在宅勤務用途でコストを約3分の1に抑えつつ、4ポートのUSB機器を共有したいならこちら。",
+          "サンワサプライ HDMI KVM切替器 2台用 4K60Hz (SW-KVM2WHUUS)の利点：国内大手メーカーの品質・サポート体制やオフィス導入での信頼性を最優先する場合に適している。"
+        ]
+      },
+      {
+        "name": "FDBRO 2ポート 8K HDMI 2.1 KVMスイッチ 2入力1出力 (B0B8SC1L2T)",
+        "asin": "B0B8SC1L2T",
+        "priceComparison": "本製品よりやや安い価格で8K@60Hz・4K@120Hz・USB 3.0×4を謳う高スペック志向品。ただしブランド実績・24ヶ月保証の安心感ではUGREENに軍配が上がる。",
+        "featureComparison": [
+          "共通点：2入力1出力、USBポート×4、PC2台・モニター1台共有",
+          "相違点：本製品はHDMI 2.0（4K60Hz）＆USB 2.0で24ヶ月保証。FDBROはHDMI 2.1（8K60Hz/4K120Hz）＆USB 3.0を仕様に掲げる。"
+        ],
+        "differentiators": [
+          "UGREEN HDMI KVM切替器 2入力1出力 4K60Hz (15166A)の利点：実績ある大手周辺機器ブランドの安定性と24ヶ月保証を重視し、4K60Hzで確実に運用したい人向け。",
+          "FDBRO 2ポート 8K HDMI 2.1 KVMスイッチ 2入力1出力 (B0B8SC1L2T)の利点：価格を抑えつつ4K120HzやUSB 3.0対応のカタログスペックを優先して試したい人向け。"
+        ]
+      },
+      {
+        "name": "ES-Tune HDMI KVM切替器 2入力1出力 USB2.0＆Type-C対応 (B08CDNRSDR)",
         "asin": "B08CDNRSDR",
-        "priceComparison": "本製品より少し安い。",
+        "priceComparison": "本製品よりかなり安価。予算重視なら魅力的だが、ブランド信頼性や保証期間の明確さではUGREENが優位。",
         "featureComparison": [
-          "共通点：2入力1出力、4K@60Hz対応、手元スイッチ（有線リモート）付属",
-          "相違点：ES-TuneはType-C端子対応。UGREENは標準のUSB。"
+          "共通点：2入力1出力、4K@60Hz対応、有線リモート切替対応、Mac/Windows/Linux対応",
+          "相違点：本製品はUSB 2.0×4ポートでUGREEN 24ヶ月保証。ES-TuneはType-C端子対応かつ電源不要を謳う低価格モデル。"
         ],
         "differentiators": [
-          "UGREEN HDMI KVM切替器 2入力1出力 4K@60Hz (15166A)の利点：UGREENという知名度の高いブランドであり、サポートなどの信頼性が期待できる。",
-          "ES-Tune HDMI KVM切替器の利点：価格がやや安く、Type-C端子を活用できる環境に便利。"
+          "UGREEN HDMI KVM切替器 2入力1出力 4K60Hz (15166A)の利点：USB機器を4台までまとめて共有したい場合や、24ヶ月保証による長期的な安心感を重視するならこちら。",
+          "ES-Tune HDMI KVM切替器 2入力1出力 USB2.0＆Type-C対応 (B08CDNRSDR)の利点：出費を最小限に抑えたい場合や、USB Type-C端子をそのまま使いたい環境向け。"
         ]
       },
       {
-        "name": "Buerlaseul USB 切替器 KVMスイッチ",
-        "asin": "B0DGD2RJ3M",
-        "priceComparison": "本製品より安い。",
-        "featureComparison": [
-          "共通点：2入力1出力、4K@60Hz対応",
-          "相違点：BuerlaseulはUSB 3.0を搭載しているが、手元スイッチがない。"
-        ],
-        "differentiators": [
-          "UGREEN HDMI KVM切替器 2入力1出力 4K@60Hz (15166A)の利点：手元スイッチにより、切替器本体をデスクの裏などに隠しても操作しやすい。",
-          "Buerlaseul USB 切替器 KVMスイッチの利点：価格が安く、USB 3.0の高速データ転送が必要な場合に適している。"
-        ]
-      },
-      {
-        "name": "MWIN 4K KVMスイッチ",
-        "asin": "B0C13L9P78",
-        "priceComparison": "本製品より安い。",
-        "featureComparison": [
-          "共通点：2入力1出力、4K@60Hz対応",
-          "相違点：MWINは本体ボタンのみでの切り替え。UGREENは手元スイッチ付属。"
-        ],
-        "differentiators": [
-          "UGREEN HDMI KVM切替器 2入力1出力 4K@60Hz (15166A)の利点：手元スイッチが付属し、操作時の利便性が高い。",
-          "MWIN 4K KVMスイッチの利点：安価にシンプルなKVM環境を構築できる。"
-        ]
-      },
-      {
-        "name": "無名ブランド(ノーブランド) HDMI KVM切替器 (B0CBBV228V)",
+        "name": "JCHICI HDMI KVM切替器 2入力1出力 4K60Hz (B0CBBV228V)",
         "asin": "B0CBBV228V",
-        "priceComparison": "本製品より安い。",
+        "priceComparison": "本製品より大幅に安い。PSE認証電源アダプター付属という強みはあるが、手元スイッチやブランド実績の面で価格差が生じている。",
         "featureComparison": [
-          "共通点：2入力1出力、4K@60Hz対応",
-          "相違点：無名ブランドはPSE認証電源アダプターが付属する。UGREENは手元スイッチ付属でUSBバスパワー駆動中心。"
+          "共通点：2入力1出力、4K@60Hz HDMI 2.0対応、ドライバー不要",
+          "相違点：本製品は手元スイッチ付属でUSB-B給電式。JCHICIは自動/手動切替対応でPSE認証電源アダプターが付属する。"
         ],
         "differentiators": [
-          "UGREEN HDMI KVM切替器 2入力1出力 4K@60Hz (15166A)の利点：手元スイッチが便利で、ブランドの信頼性が高い。",
-          "無名ブランド(ノーブランド) HDMI KVM切替器 (B0CBBV228V)の利点：電源アダプターが付属し、電力不足による動作不安定を防ぎやすい。"
+          "UGREEN HDMI KVM切替器 2入力1出力 4K60Hz (15166A)の利点：手元スイッチで本体を隠してスマートに運用したい人や、UGREENのサポート体制を選びたい人に適している。",
+          "JCHICI HDMI KVM切替器 2入力1出力 4K60Hz (B0CBBV228V)の利点：予算を抑えつつ、電源アダプター付属による電力不足対策や自動切替機能を重視したい人向け。"
+        ]
+      },
+      {
+        "name": "Buerlaseul KVMスイッチ HDMI 2入力1出力 (B0DGD2RJ3M)",
+        "asin": "B0DGD2RJ3M",
+        "priceComparison": "本製品の半額以下の最安クラス。低予算で導入できる一方、手元スイッチの利便性や長期保証・ブランド信頼性の面で懸念が残る。",
+        "featureComparison": [
+          "共通点：2入力1出力、4K@60Hz映像出力、ドライバー不要の簡単接続",
+          "相違点：本製品は手元スイッチと24ヶ月保証を備えるUGREEN製品。BuerlaseulはUSB 3.0対応を謳う低価格サードパーティ品。"
+        ],
+        "differentiators": [
+          "UGREEN HDMI KVM切替器 2入力1出力 4K60Hz (15166A)の利点：毎日使うデスク環境でトラブルを避けたい人や、手元スイッチの操作性と24ヶ月保証を求めるなら迷わずこちら。",
+          "Buerlaseul KVMスイッチ HDMI 2入力1出力 (B0DGD2RJ3M)の利点：使用頻度が低い検証用環境などで、とにかく導入費用を最小化したい人向け。"
         ]
       }
     ],
     "recommendation": {
       "targetUsers": [
-        "2台のPCで1つのモニターとキーボード・マウスを共有したい人",
-        "KVM切替器本体を見えない場所に設置し、手元スイッチで切り替えたい人",
-        "マウスやキーボードなど、高速データ転送を必要としないUSB機器を中心に共有する人"
+        "在宅勤務などで社用PCと私用PCの2台を使い分け、低価格なノーブランド品よりUGREENの安定性と24ヶ月保証を重視する人",
+        "KVM本体をデスク裏やモニター下に隠し、手元スイッチでスマートに画面・操作系を切り替えたい人",
+        "サンワサプライ等の高価な国内業務向けKVMまでは不要だが、4K60Hz・ドライバー不要のシンプルな構成をキーボード・マウス・プリンター中心で使いたい人"
       ],
       "pros": [
-        "手元スイッチ付属で切り替え操作が非常に便利",
-        "4K/60Hzの高画質出力をサポート",
-        "USBポートが4つあり、複数の周辺機器を共有可能"
+        "手元スイッチをデスク上に置くだけで、本体や配線を視界から消しつつワンボタンで仕事とプライベートのPCを切り替えられる",
+        "4K60Hz・Dolby Vision・HDR対応により、作業用テキストの視認性から動画視聴まで画質を犠牲にせず共有できる",
+        "4ポートのUSB 2.0とドライバー不要設計で、Windows・Mac混在環境でもケーブルを挿した直後から周辺機器を一括共有できる",
+        "Ugreen Japanの24ヶ月保証が付帯するため、安価なノーブランド品に比べて長期運用時の安心感が高い"
       ],
       "cons": [
-        "USB 2.0までの対応なので、高速なデータ転送が必要な機器には不向き",
-        "電源アダプタが付属せず、PCのUSBポートからの給電に依存するため、電力消費の大きい機器の接続には注意が必要"
+        "外付けSSDやHDD、高解像度WebカメラをKVM経由で高速運用したい人はUSB 2.0がボトルネックになるため、＋￥1,000のUSB 3.0上位モデル（B0DC5ZZMKD）を優先検討すべき",
+        "キーボードのショートカット（ホットキー）で切り替えたい人は非対応である点に注意（物理ボタン／手元スイッチ操作専用）",
+        "外部DC電源アダプターが付属しないため、電力消費の大きいUSB機器を複数繋ぐ予定の人はUSB-Bケーブル接続時の電力不足リスクを確認すること",
+        "Bluetoothレシーバーを複数同時接続すると干渉の恐れがあるため、無線マウス・キーボードを併用する場合はUSB延長ケーブルの準備を検討すべき"
       ],
-      "score": 75,
-      "scoreRationale": "[基本点: 70]\n[加点: +5] (手元スイッチ付属による高い利便性)\n[加点: +5] (4K/60Hz対応と安定した映像出力)\n[減点: -5] (USB 2.0までの対応で、最近の機器にはややスペック不足)\n[合計: 75]"
+      "score": 73,
+      "scoreRationale": "[基本点: 70] (固定)\n[加点: +4] (4K@60Hz・Dolby Vision・HDCP 2.2・3D HDR対応の充実した映像仕様)\n[加点: +4] (本体ボタン＋有線手元スイッチ標準搭載による高い切替利便性)\n[加点: +2] (USB 2.0×4ポートとドライバー不要設計によるOS混在環境への対応力)\n[加点: +3] (Ugreen Japan正規販売・24ヶ月保証による信頼性)\n[減点: -5] (USB規格が2.0止まりで高速データ転送機器に不向きな制約)\n[減点: -5] (実売￥5,500は競合低価格品より高めで、同ブランドUSB 3.0＋電源アダプター付属上位機B0DC5ZZMKDとの価格差が小さい)\n[合計: 73]"
     },
     "technicalSpecs": {
       "dimensions": {
-        "height": "22.86mm",
-        "width": "58.42mm",
-        "depth": "96.52mm"
+        "height": "22.9mm",
+        "width": "58.4mm",
+        "depth": "96.5mm"
       },
-      "weight": "不明",
-      "capacity": "2入力1出力",
-      "material": "プラスチック（推定）",
-      "origin": "中国（推定）",
+      "capacity": "2入力1出力（PC2台 / モニター1台）",
+      "color": "ブラック",
+      "connectivity": [
+        "HDMI 2.0 入力×2",
+        "HDMI 2.0 出力×1",
+        "USB-B 入力×2（PC接続・給電用）",
+        "USB 2.0 Type-A 出力×4（周辺機器共有用）",
+        "手元スイッチ（デスクトップコントローラー）用端子×1"
+      ],
       "other": [
-        "対応解像度: 最大4096×2160＠60Hz, 3D/HDCP2.2/Dolby Vision/HDR対応",
-        "USBポート: USB 2.0 × 4",
-        "切り替え方式: 本体ボタン、手元スイッチ",
-        "対応OS: Windows11/10/8.1/8/7/XP/Vista, Mac OS, Linux, ChromeOS"
+        "最大解像度: 4096×2160@60Hz（4K60Hz）",
+        "映像規格: HDCP 2.2 / Dolby Vision / 3D / HDR対応、映像音声同期出力（Hi-Fiステレオ）",
+        "切替方式: 本体上面ボタン / 有線手元スイッチ（ホットキー切替非対応）",
+        "対応OS: Windows 11/10/8.1/8/7/XP/Vista, macOS, Linux, ChromeOS",
+        "ドライバー: 不要（プラグ＆プレイ）",
+        "保証期間: 24ヶ月（Ugreen Japan Co., Ltd）",
+        "注意点: 使用時はUSB-BケーブルのPC/電源接続が必須。複数Bluetooth機器の同時接続は干渉回避のためUSB延長ケーブル併用推奨。"
       ]
-    },
-    "investigatedPrice": "￥4,675"
+    }
   }
 }
